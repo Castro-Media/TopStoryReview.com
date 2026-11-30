@@ -19,7 +19,7 @@ title: World News
     </fieldset>
 </section>
 
-<div class="byline small text-muted">List updated <span class="datetime">2026-11-30 04:14 UTC</span>.</div>
+<div class="byline small text-muted">List updated <span class="datetime">2026-11-30 05:14 UTC</span>.</div>
 
 <p>Every aspect of this analysis and app are running in github and completely open source.
 Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> and
@@ -31,70 +31,63 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <li><a href="https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html">North Korean Leader Kim Jong Un to Visit China</a>
             <div class='byline small text-muted'>
             nyt, 
-            <span class="datetime">2026-11-30-02-27-26 +0000</span></div>
+            <span class="datetime">2026-11-30-03-22-29 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.wsj.com/economy/jobs/why-a-stable-job-market-feels-so-frustrating-ea2d5b23?mod=rss_socialeconomyfeed">The U.S. labor market has settled into an unusual state. Nearly everyone who wants a job has one, but workers are holding on to those jobs for longer and job openings are hard to come by.</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-11-30-02-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/finance/stocks/asian-stocks-rise-as-chips-fuel-tech-rally-61a52a99?mod=pls_whats_news_us_business_f">Asian Stocks Rise as Chips Fuel Tech Rally</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-11-30-02-42-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss">What you need to know about Rodrigo Duterte&#8217;s historic ICC trial</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-11-30-02-00-50 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/11/25/travel/bhutan-travel.html">Traveling to Bhutan in 2026: Wood-Fired Pizzas and Monks With Cellphones</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-11-30-01-56-36 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.startribune.com/minnesota-timberwolves-sacramento-kings-score-today-live-anthony-edwards-lamelo-ball-injury-updates/601928125">Live: Wolves hit the road looking to rebound vs. struggling Sacramento</a>
+            <li><a href="https://www.startribune.com/minnesota-gophers-volleyball-ncaa-tournament-2026-bracket-schedule-first-round/601928703">Gophers volleyball earns No. 5 seed, will face Georgia in first round of NCAA tournament</a>
             <div class='byline small text-muted'>
             startribune, 
-            <span class="datetime">2026-11-30-02-39-14 +0000</span></div>
+            <span class="datetime">2026-11-30-03-15-06 +0000</span></div>
             </li>
         
 
-            <li><a href="https://nypost.com/2026/11/29/us-news/mom-chased-by-turkey-gang-ahead-of-thanksgiving-reunited-with-saviors-over-lunch/">Mom chased by turkey gang ahead of Thanksgiving reunited with saviors over lunch</a>
+            <li><a href="https://www.startribune.com/minnesota-timberwolves-sacramento-kings-score-today-live-anthony-edwards-lamelo-ball-injury-updates/601928125">Live: Wolves surge to lead on the road against struggling Sacramento</a>
             <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-11-30-02-38-03 +0000</span></div>
+            startribune, 
+            <span class="datetime">2026-11-30-03-11-02 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.wsj.com/economy/central-banking/boj-governor-signals-possible-december-rate-hike-1879923d?mod=rss_socialeconomyfeed">BOJ Governor Signals Possible December Rate Hike</a>
+            <li><a href="https://www.bbc.co.uk/news/articles/cwe9kdn0g3mro?at_medium=RSS&at_campaign=rss">Blaze at Hong Kong warehouse triggers probe and inspections</a>
             <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-11-30-02-35-00 +0000</span></div>
+            bbc, 
+            <span class="datetime">2026-11-30-03-06-39 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.wsj.com/world/china/xi-jinping-purges-china-government-c6c7bd6d?mod=rss_worldnews">Xi Jinping Has Made His Government Afraid to Govern</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-11-30-02-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/finance/investing/jgb-yields-rise-as-japan-chip-stocks-gain-sharply-6bd5ee4a?mod=rss_markets_main">JGB Yields Rise as Japan Chip Stocks Gain Sharply</a>
+            <li><a href="https://www.wsj.com/finance/currencies/u-s-dollar-seen-supported-unless-jobs-data-cools-df5e421d?mod=rss_markets_main">Singapore Dollar Weakens Vs. Greenback; U.S. Data in Focus</a>
             <div class='byline small text-muted'>
             wsj, 
-            <span class="datetime">2026-11-30-02-11-00 +0000</span></div>
+            <span class="datetime">2026-11-30-03-32-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/economy/chinas-economic-activity-remained-subdued-in-november-67e46d6e?mod=rss_socialeconomyfeed">China&#8217;s Economic Activity Remained Subdued in November</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-11-30-03-49-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss">Kim Jong Un to visit China, says state media</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-11-30-03-37-32 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss">Kim Jong Un to visit China, says state media</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-11-30-03-37-32 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html">North Korean Leader Kim Jong Un to Visit China</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-11-30-03-22-29 +0000</span></div>
             </li>
         
     </ul>
@@ -111,17 +104,17 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2026/11/29/us-news/manhattan-beach-family-reveal-they-were-packing-up-for-florida-when-5-0-magnitude-quake-hit/">I was moving out of my Manhattan Beach home for a new life in Florida. Then the earthquake hit</a>
+            <li><a href="https://www.nytimes.com/live/2026/11/29/world/spain-election-results/who-is-santiago-abascal">Who is Santiago Abascal, the far-right leader who could join a new conservative government?</a>
             <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-11-30-01-33-42 +0000</span></div>
+            nyt, 
+            <span class="datetime">2026-11-29-22-57-23 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.wsj.com/world/europe/conservatives-take-lead-in-spanish-elections-2e80d09b?mod=rss_worldnews">Conservatives Win Spanish Elections, Clearing Path to Government With Hard-Right</a>
+            <li><a href="https://nypost.com/2026/11/29/us-news/california-employers-sibtf-workers-comp-bill-nearly-doubles-to-1-56b/">California employers face near-100% hike for injury program paying out for asthma, erectile dysfunction</a>
             <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-11-29-23-53-00 +0000</span></div>
+            nypost, 
+            <span class="datetime">2026-11-29-19-35-02 +0000</span></div>
             </li>
         
 
@@ -132,24 +125,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html">North Korean Leader Kim Jong Un to Visit China</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-11-30-02-27-26 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.washingtonpost.com/business/2026/11/29/should-you-close-credit-card-you-no-longer-use/">Should you close a credit card you no longer use?</a>
             <div class='byline small text-muted'>
             wapo, 
             <span class="datetime">2026-11-29-22-30-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.latimes.com/politics/story/2026-11-29/how-californias-new-house-members-seek-to-make-their-mark">California elected 48 House Democrats. How the new members want to make their mark</a>
-            <div class='byline small text-muted'>
-            latimes, 
-            <span class="datetime">2026-11-29-11-00-00 +0000</span></div>
             </li>
         
 
@@ -160,17 +139,31 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.wsj.com/opinion/huang-2-0-ai-stocks-yo-yo-oh-my-55c48e0f?mod=rss_markets_main">Opinion | Huang 2.0, AI Stocks Yo-Yo, Oh My</a>
+            <li><a href="https://www.wsj.com/opinion/huang-2-0-ai-stocks-yo-yo-oh-my-55c48e0f?mod=rss_usnews">Opinion | Huang 2.0, AI Stocks Yo-Yo, Oh My</a>
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-11-29-20-27-00 +0000</span></div>
             </li>
         
 
-            <li><a href="https://nypost.com/2026/11/29/world-news/witnesses-at-harry-styles-concert-describe-sickening-moment-falling-fan-did-cartwheels-in-the-air-after-slipping-off-balcony/">Witnesses at Harry Styles concert describe sickening moment falling fan did &#8216;cartwheels&#8217; in the air after slipping off balcony</a>
+            <li><a href="https://nypost.com/2026/11/29/world-news/taiwan-votes-to-end-its-nuclear-free-status-in-election-where-anti-china-party-makes-huge-gains/">Taiwan votes to end its &#8216;nuclear-free&#8217; status in election where anti-China party makes huge gains</a>
             <div class='byline small text-muted'>
             nypost, 
-            <span class="datetime">2026-11-29-21-46-39 +0000</span></div>
+            <span class="datetime">2026-11-29-20-37-21 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/economy/jobs/why-a-stable-job-market-feels-so-frustrating-ea2d5b23?mod=rss_socialeconomyfeed">The U.S. labor market has settled into an unusual state. Nearly everyone who wants a job has one, but workers are holding on to those jobs for longer and job openings are hard to come by.</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-11-30-02-00-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.latimes.com/california/story/2026-11-29/controversial-venice-dell-homeless-housing-project-may-return-from-the-dead">Venice Beach housing project was left for dead. Will Raman and Roy help revive it?</a>
+            <div class='byline small text-muted'>
+            latimes, 
+            <span class="datetime">2026-11-29-11-00-00 +0000</span></div>
             </li>
         
     </ul>
@@ -187,17 +180,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.wsj.com/politics/elections/new-zealand-election-ends-in-deadlock-turns-outsider-into-kingmaker-b1708432?mod=rss_socialeconomyfeed">New Zealand&#8217;s election ended in a deadlock after the counting of late ballots, putting the future of Prime Minister Christopher Luxon&#8217;s government in the hands of a 38-year-old political novice</a>
+            <li><a href="https://nypost.com/2026/11/29/us-news/manhattan-beach-family-reveal-they-were-packing-up-for-florida-when-5-0-magnitude-quake-hit/">I was moving out of my Manhattan Beach home for a new life in Florida. Then the earthquake hit</a>
             <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-11-27-04-06-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/11/26/business/energy-environment/vertical-data-center-kansas-city.html">Data Center Developer Wanted to Build Up, Not Out. Kansas City Said No.</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-11-26-15-12-12 +0000</span></div>
+            nypost, 
+            <span class="datetime">2026-11-30-01-33-42 +0000</span></div>
             </li>
         
 
@@ -208,17 +194,31 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2026/11/29/us-news/dad-shot-and-killed-ex-in-front-of-their-children-while-she-was-preparing-for-thanksgiving-cops/">Dad shot and killed ex in front of their 4 children while she was preparing for Thanksgiving: cops</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-11-29-23-30-55 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.latimes.com/california/story/2026-11-23/what-you-need-to-know-about-historic-flooding-threat-on-california-coast-this-week">California coast faces historic flooding threat this week: Here's what you need to know</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-11-23-17-08-40 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/11/26/business/energy-environment/vertical-data-center-kansas-city.html">Data Center Developer Wanted to Build Up, Not Out. Kansas City Said No.</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-11-26-15-12-12 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/politics/elections/new-zealand-election-ends-in-deadlock-turns-outsider-into-kingmaker-b1708432?mod=rss_socialpoliticsfeed">New Zealand&#8217;s election ended in a deadlock after the counting of late ballots, putting the future of Prime Minister Christopher Luxon&#8217;s government in the hands of a 38-year-old political novice</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-11-27-04-06-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.chicagotribune.com/2026/11/28/doctors-without-borders-condemns-israeli-strike-that-killed-2-gaza-staff/">Doctors Without Borders condemns Israeli strike that killed 2 Gaza staff, and other Mideast news</a>
+            <div class='byline small text-muted'>
+            chitri, 
+            <span class="datetime">2026-11-28-19-24-10 +0000</span></div>
             </li>
         
 
@@ -236,13 +236,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.chicagotribune.com/2026/11/26/israeli-strikes-kill-10-in-gaza/">Israeli strikes kill 10 in Gaza as Iranian drones kill 2 Italians in Kuwait, and other Mideast news</a>
-            <div class='byline small text-muted'>
-            chitri, 
-            <span class="datetime">2026-11-26-21-26-56 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.nytimes.com/2026/11/27/world/canada/canada-supreme-court-quebec-religion-bill-21.html">Quebec Can Keep Its Ban on Religious Symbols, Canada&#8217;s Top Court Rules</a>
             <div class='byline small text-muted'>
             nyt, 
@@ -256,115 +249,66 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
     <h2>All 1h</h2>
     <ul>
         
-            <li><a href="https://www.wsj.com/finance/stocks/asian-stocks-rise-as-chips-fuel-tech-rally-61a52a99?mod=pls_whats_news_us_business_f">Asian Stocks Rise as Chips Fuel Tech Rally</a>
+            <li><a href="https://www.wsj.com/economy/chinas-economic-activity-remained-subdued-in-november-67e46d6e?mod=rss_socialeconomyfeed">China&#8217;s Economic Activity Remained Subdued in November</a>
             <div class='byline small text-muted'>
             wsj, 
-            <span class="datetime">2026-11-30-02-42-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/finance/stocks/asian-stocks-rise-as-chips-fuel-tech-rally-61a52a99?mod=rss_markets_main">Asian Stocks Rise as Chips Fuel Tech Rally</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-11-30-02-42-00 +0000</span></div>
+            <span class="datetime">2026-11-30-03-49-00 +0000</span></div>
             </li>
         
 
             <li><a href="https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss">Kim Jong Un to visit China, says state media</a>
             <div class='byline small text-muted'>
             bbc, 
-            <span class="datetime">2026-11-30-02-41-45 +0000</span></div>
+            <span class="datetime">2026-11-30-03-37-32 +0000</span></div>
             </li>
         
 
             <li><a href="https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss">Kim Jong Un to visit China, says state media</a>
             <div class='byline small text-muted'>
             bbc, 
-            <span class="datetime">2026-11-30-02-41-45 +0000</span></div>
+            <span class="datetime">2026-11-30-03-37-32 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.startribune.com/minnesota-timberwolves-sacramento-kings-score-today-live-anthony-edwards-lamelo-ball-injury-updates/601928125">Live: Wolves hit the road looking to rebound vs. struggling Sacramento</a>
+            <li><a href="https://www.wsj.com/finance/currencies/u-s-dollar-seen-supported-unless-jobs-data-cools-df5e421d?mod=rss_markets_main">Singapore Dollar Weakens Vs. Greenback; U.S. Data in Focus</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-11-30-03-32-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html">North Korean Leader Kim Jong Un to Visit China</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-11-30-03-22-29 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html">North Korean Leader Kim Jong Un to Visit China</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-11-30-03-22-29 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.startribune.com/minnesota-gophers-volleyball-ncaa-tournament-2026-bracket-schedule-first-round/601928703">Gophers volleyball earns No. 5 seed, will face Georgia in first round of NCAA tournament</a>
             <div class='byline small text-muted'>
             startribune, 
-            <span class="datetime">2026-11-30-02-39-14 +0000</span></div>
+            <span class="datetime">2026-11-30-03-15-06 +0000</span></div>
             </li>
         
 
-            <li><a href="https://nypost.com/2026/11/29/us-news/mom-chased-by-turkey-gang-ahead-of-thanksgiving-reunited-with-saviors-over-lunch/">Mom chased by turkey gang ahead of Thanksgiving reunited with saviors over lunch</a>
+            <li><a href="https://www.startribune.com/minnesota-timberwolves-sacramento-kings-score-today-live-anthony-edwards-lamelo-ball-injury-updates/601928125">Live: Wolves surge to lead on the road against struggling Sacramento</a>
             <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-11-30-02-38-03 +0000</span></div>
+            startribune, 
+            <span class="datetime">2026-11-30-03-11-02 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.wsj.com/economy/central-banking/boj-governor-signals-possible-december-rate-hike-1879923d?mod=rss_socialeconomyfeed">BOJ Governor Signals Possible December Rate Hike</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-11-30-02-35-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html">North Korean Leader Kim Jong Un to Visit China</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-11-30-02-27-26 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html">North Korean Leader Kim Jong Un to Visit China</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-11-30-02-27-26 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/finance/investing/jgb-yields-rise-as-japan-chip-stocks-gain-sharply-6bd5ee4a?mod=rss_markets_main">JGB Yields Rise as Japan Chip Stocks Gain Sharply</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-11-30-02-11-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss">What you need to know about Rodrigo Duterte&#8217;s historic ICC trial</a>
+            <li><a href="https://www.bbc.co.uk/news/articles/cwe9kdn0g3mro?at_medium=RSS&at_campaign=rss">Blaze at Hong Kong warehouse triggers probe and inspections</a>
             <div class='byline small text-muted'>
             bbc, 
-            <span class="datetime">2026-11-30-02-00-50 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss">What you need to know about Rodrigo Duterte&#8217;s historic ICC trial</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-11-30-02-00-50 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/economy/jobs/why-a-stable-job-market-feels-so-frustrating-ea2d5b23?mod=rss_socialeconomyfeed">The U.S. labor market has settled into an unusual state. Nearly everyone who wants a job has one, but workers are holding on to those jobs for longer and job openings are hard to come by.</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-11-30-02-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/world/china/xi-jinping-purges-china-government-c6c7bd6d?mod=rss_worldnews">Xi Jinping Has Made His Government Afraid to Govern</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-11-30-02-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/11/25/travel/bhutan-travel.html">Traveling to Bhutan in 2026: Wood-Fired Pizzas and Monks With Cellphones</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-11-30-01-56-36 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/11/25/travel/bhutan-travel.html">Traveling to Bhutan in 2026: Wood-Fired Pizzas and Monks With Cellphones</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-11-30-01-56-36 +0000</span></div>
+            <span class="datetime">2026-11-30-03-06-39 +0000</span></div>
             </li>
         
     </ul>
@@ -374,6 +318,76 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
     <h2>All 24h</h2>
     <ul>
         
+            <li><a href="https://www.wsj.com/economy/chinas-economic-activity-remained-subdued-in-november-67e46d6e?mod=rss_socialeconomyfeed">China&#8217;s Economic Activity Remained Subdued in November</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-11-30-03-49-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss">Kim Jong Un to visit China, says state media</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-11-30-03-37-32 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss">Kim Jong Un to visit China, says state media</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-11-30-03-37-32 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/finance/currencies/u-s-dollar-seen-supported-unless-jobs-data-cools-df5e421d?mod=rss_markets_main">Singapore Dollar Weakens Vs. Greenback; U.S. Data in Focus</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-11-30-03-32-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html">North Korean Leader Kim Jong Un to Visit China</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-11-30-03-22-29 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html">North Korean Leader Kim Jong Un to Visit China</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-11-30-03-22-29 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.startribune.com/minnesota-gophers-volleyball-ncaa-tournament-2026-bracket-schedule-first-round/601928703">Gophers volleyball earns No. 5 seed, will face Georgia in first round of NCAA tournament</a>
+            <div class='byline small text-muted'>
+            startribune, 
+            <span class="datetime">2026-11-30-03-15-06 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.startribune.com/minnesota-timberwolves-sacramento-kings-score-today-live-anthony-edwards-lamelo-ball-injury-updates/601928125">Live: Wolves surge to lead on the road against struggling Sacramento</a>
+            <div class='byline small text-muted'>
+            startribune, 
+            <span class="datetime">2026-11-30-03-11-02 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cwe9kdn0g3mro?at_medium=RSS&at_campaign=rss">Blaze at Hong Kong warehouse triggers probe and inspections</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-11-30-03-06-39 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss">Spain's conservatives and far right head for power, after eight years of  S&#225;nchez</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-11-30-02-51-15 +0000</span></div>
+            </li>
+        
+
             <li><a href="https://www.wsj.com/finance/stocks/asian-stocks-rise-as-chips-fuel-tech-rally-61a52a99?mod=pls_whats_news_us_business_f">Asian Stocks Rise as Chips Fuel Tech Rally</a>
             <div class='byline small text-muted'>
             wsj, 
@@ -388,24 +402,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss">Kim Jong Un to visit China, says state media</a>
+            <li><a href="https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss">Watch: Questions remain as People's Party claims victory in Spain's election</a>
             <div class='byline small text-muted'>
             bbc, 
-            <span class="datetime">2026-11-30-02-41-45 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss">Kim Jong Un to visit China, says state media</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-11-30-02-41-45 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.startribune.com/minnesota-timberwolves-sacramento-kings-score-today-live-anthony-edwards-lamelo-ball-injury-updates/601928125">Live: Wolves hit the road looking to rebound vs. struggling Sacramento</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-11-30-02-39-14 +0000</span></div>
+            <span class="datetime">2026-11-30-02-40-09 +0000</span></div>
             </li>
         
 
@@ -420,20 +420,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-11-30-02-35-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html">North Korean Leader Kim Jong Un to Visit China</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-11-30-02-27-26 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html">North Korean Leader Kim Jong Un to Visit China</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-11-30-02-27-26 +0000</span></div>
             </li>
         
 
@@ -591,13 +577,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.wsj.com/finance/currencies/u-s-dollar-seen-supported-unless-jobs-data-cools-df5e421d?mod=rss_markets_main">Asian Currencies Mixed as Investors Focus on U.S. Data</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-11-30-00-59-00 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://48hills.org/2026/11/ny-mayor-pushes-more-paths-to-social-housing-sf-mayor-is-trying-to-close-them/">NY mayor pushes more paths to social housing; SF mayor is trying to close them</a>
             <div class='byline small text-muted'>
             48hills, 
@@ -668,13 +647,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.startribune.com/minnesota-gophers-volleyball-ncaa-tournament-2026-bracket-schedule-first-round/601928703">Gophers volleyball earns No. 5 seed, will face Georgia in first round of NCAA tournament</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-11-30-00-09-32 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.latimes.com/california/story/2026-11-29/video-shows-federal-agent-violently-dragging-worker-out-of-california-grocery-store">Video shows federal agent violently dragging worker out of California grocery store</a>
             <div class='byline small text-muted'>
             latimes, 
@@ -700,6 +672,13 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             bbc, 
             <span class="datetime">2026-11-30-00-02-13 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cm792ldwj01do?at_medium=RSS&at_campaign=rss">'I'm not going back - I nearly lost my life': Survivors tell of deadly Canary Islands crossings</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-11-30-00-01-40 +0000</span></div>
             </li>
         
 
@@ -1494,7 +1473,7 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.cbc.ca/news/world/spain-election-conservatives-housing-9.7441027?cmp=rss">Spain's socialist PM concedes; conservatives, far-right poised to form coalition</a>
+            <li><a href="https://www.cbc.ca/news/world/spain-election-conservatives-housing-9.7441027?cmp=rss">Conservative, far-right parties defeat Socialist PM in Spain's election</a>
             <div class='byline small text-muted'>
             cbc, 
             <span class="datetime">2026-11-29-16-35-25 +0000</span></div>
@@ -1809,14 +1788,14 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.latimes.com/politics/story/2026-11-29/when-will-2028-presidential-race-heat-up-heres-how-it-works">When will the 2028 presidential race heat up? Here's how it works</a>
+            <li><a href="https://www.latimes.com/california/story/2026-11-29/ballot-measure-spending-tops-1-billion-in-california-november-election">Ballot measure spending tops $1 billion in California November election</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-11-29-11-00-00 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.latimes.com/california/story/2026-11-29/ballot-measure-spending-tops-1-billion-in-california-november-election">Ballot measure spending tops $1 billion in California November election</a>
+            <li><a href="https://www.latimes.com/politics/story/2026-11-29/when-will-2028-presidential-race-heat-up-heres-how-it-works">When will the 2028 presidential race heat up? Here's how it works</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-11-29-11-00-00 +0000</span></div>
@@ -1872,14 +1851,14 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.washingtonpost.com/obituaries/2026/11/29/pilot-whose-favorite-call-sign-was-mom-other-lives-weve-lost/">A pilot whose favorite call sign was Mom, and other lives we&#8217;ve lost</a>
+            <li><a href="https://www.washingtonpost.com/nation/2026/11/29/florida-voted-cut-property-taxes-cities-are-already-feeling-pain/">Florida voted to cut property taxes. Cities are already feeling the pain.</a>
             <div class='byline small text-muted'>
             wapo, 
             <span class="datetime">2026-11-29-11-00-00 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.washingtonpost.com/nation/2026/11/29/florida-voted-cut-property-taxes-cities-are-already-feeling-pain/">Florida voted to cut property taxes. Cities are already feeling the pain.</a>
+            <li><a href="https://www.washingtonpost.com/obituaries/2026/11/29/pilot-whose-favorite-call-sign-was-mom-other-lives-weve-lost/">A pilot whose favorite call sign was Mom, and other lives we&#8217;ve lost</a>
             <div class='byline small text-muted'>
             wapo, 
             <span class="datetime">2026-11-29-11-00-00 +0000</span></div>
@@ -2130,20 +2109,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <span class="datetime">2026-11-29-04-29-42 +0000</span></div>
             </li>
         
-
-            <li><a href="https://www.nytimes.com/2026/11/28/business/ai-offices-nyc-perplexity.html">A.I. Companies Race for Space in New York, a City That Doesn&#8217;t Have Much of It</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-11-29-03-06-38 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/world/india/indias-caste-census-spurs-political-reckoning-over-affirmative-action-f5c22f5e?mod=rss_worldnews">India&#8217;s Caste Census Spurs Political Reckoning Over Affirmative Action</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-11-29-03-00-00 +0000</span></div>
-            </li>
-        
     </ul>
 </div>
 
@@ -2151,6 +2116,76 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
     <h2>All 7d</h2>
     <ul>
         
+            <li><a href="https://www.wsj.com/economy/chinas-economic-activity-remained-subdued-in-november-67e46d6e?mod=rss_socialeconomyfeed">China&#8217;s Economic Activity Remained Subdued in November</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-11-30-03-49-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss">Kim Jong Un to visit China, says state media</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-11-30-03-37-32 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss">Kim Jong Un to visit China, says state media</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-11-30-03-37-32 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/finance/currencies/u-s-dollar-seen-supported-unless-jobs-data-cools-df5e421d?mod=rss_markets_main">Singapore Dollar Weakens Vs. Greenback; U.S. Data in Focus</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-11-30-03-32-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html">North Korean Leader Kim Jong Un to Visit China</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-11-30-03-22-29 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html">North Korean Leader Kim Jong Un to Visit China</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-11-30-03-22-29 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.startribune.com/minnesota-gophers-volleyball-ncaa-tournament-2026-bracket-schedule-first-round/601928703">Gophers volleyball earns No. 5 seed, will face Georgia in first round of NCAA tournament</a>
+            <div class='byline small text-muted'>
+            startribune, 
+            <span class="datetime">2026-11-30-03-15-06 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.startribune.com/minnesota-timberwolves-sacramento-kings-score-today-live-anthony-edwards-lamelo-ball-injury-updates/601928125">Live: Wolves surge to lead on the road against struggling Sacramento</a>
+            <div class='byline small text-muted'>
+            startribune, 
+            <span class="datetime">2026-11-30-03-11-02 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cwe9kdn0g3mro?at_medium=RSS&at_campaign=rss">Blaze at Hong Kong warehouse triggers probe and inspections</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-11-30-03-06-39 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss">Spain's conservatives and far right head for power, after eight years of  S&#225;nchez</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-11-30-02-51-15 +0000</span></div>
+            </li>
+        
+
             <li><a href="https://www.wsj.com/finance/stocks/asian-stocks-rise-as-chips-fuel-tech-rally-61a52a99?mod=pls_whats_news_us_business_f">Asian Stocks Rise as Chips Fuel Tech Rally</a>
             <div class='byline small text-muted'>
             wsj, 
@@ -2165,24 +2200,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss">Kim Jong Un to visit China, says state media</a>
+            <li><a href="https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss">Watch: Questions remain as People's Party claims victory in Spain's election</a>
             <div class='byline small text-muted'>
             bbc, 
-            <span class="datetime">2026-11-30-02-41-45 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss">Kim Jong Un to visit China, says state media</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-11-30-02-41-45 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.startribune.com/minnesota-timberwolves-sacramento-kings-score-today-live-anthony-edwards-lamelo-ball-injury-updates/601928125">Live: Wolves hit the road looking to rebound vs. struggling Sacramento</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-11-30-02-39-14 +0000</span></div>
+            <span class="datetime">2026-11-30-02-40-09 +0000</span></div>
             </li>
         
 
@@ -2197,20 +2218,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-11-30-02-35-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html">North Korean Leader Kim Jong Un to Visit China</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-11-30-02-27-26 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html">North Korean Leader Kim Jong Un to Visit China</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-11-30-02-27-26 +0000</span></div>
             </li>
         
 
@@ -2368,13 +2375,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.wsj.com/finance/currencies/u-s-dollar-seen-supported-unless-jobs-data-cools-df5e421d?mod=rss_markets_main">Asian Currencies Mixed as Investors Focus on U.S. Data</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-11-30-00-59-00 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://48hills.org/2026/11/ny-mayor-pushes-more-paths-to-social-housing-sf-mayor-is-trying-to-close-them/">NY mayor pushes more paths to social housing; SF mayor is trying to close them</a>
             <div class='byline small text-muted'>
             48hills, 
@@ -2445,13 +2445,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.startribune.com/minnesota-gophers-volleyball-ncaa-tournament-2026-bracket-schedule-first-round/601928703">Gophers volleyball earns No. 5 seed, will face Georgia in first round of NCAA tournament</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-11-30-00-09-32 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.latimes.com/california/story/2026-11-29/video-shows-federal-agent-violently-dragging-worker-out-of-california-grocery-store">Video shows federal agent violently dragging worker out of California grocery store</a>
             <div class='byline small text-muted'>
             latimes, 
@@ -2477,6 +2470,13 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             bbc, 
             <span class="datetime">2026-11-30-00-02-13 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cm792ldwj01do?at_medium=RSS&at_campaign=rss">'I'm not going back - I nearly lost my life': Survivors tell of deadly Canary Islands crossings</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-11-30-00-01-40 +0000</span></div>
             </li>
         
 
@@ -3271,7 +3271,7 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.cbc.ca/news/world/spain-election-conservatives-housing-9.7441027?cmp=rss">Spain's socialist PM concedes; conservatives, far-right poised to form coalition</a>
+            <li><a href="https://www.cbc.ca/news/world/spain-election-conservatives-housing-9.7441027?cmp=rss">Conservative, far-right parties defeat Socialist PM in Spain's election</a>
             <div class='byline small text-muted'>
             cbc, 
             <span class="datetime">2026-11-29-16-35-25 +0000</span></div>
@@ -3586,14 +3586,14 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.latimes.com/politics/story/2026-11-29/when-will-2028-presidential-race-heat-up-heres-how-it-works">When will the 2028 presidential race heat up? Here's how it works</a>
+            <li><a href="https://www.latimes.com/california/story/2026-11-29/ballot-measure-spending-tops-1-billion-in-california-november-election">Ballot measure spending tops $1 billion in California November election</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-11-29-11-00-00 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.latimes.com/california/story/2026-11-29/ballot-measure-spending-tops-1-billion-in-california-november-election">Ballot measure spending tops $1 billion in California November election</a>
+            <li><a href="https://www.latimes.com/politics/story/2026-11-29/when-will-2028-presidential-race-heat-up-heres-how-it-works">When will the 2028 presidential race heat up? Here's how it works</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-11-29-11-00-00 +0000</span></div>
@@ -3649,14 +3649,14 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.washingtonpost.com/obituaries/2026/11/29/pilot-whose-favorite-call-sign-was-mom-other-lives-weve-lost/">A pilot whose favorite call sign was Mom, and other lives we&#8217;ve lost</a>
+            <li><a href="https://www.washingtonpost.com/nation/2026/11/29/florida-voted-cut-property-taxes-cities-are-already-feeling-pain/">Florida voted to cut property taxes. Cities are already feeling the pain.</a>
             <div class='byline small text-muted'>
             wapo, 
             <span class="datetime">2026-11-29-11-00-00 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.washingtonpost.com/nation/2026/11/29/florida-voted-cut-property-taxes-cities-are-already-feeling-pain/">Florida voted to cut property taxes. Cities are already feeling the pain.</a>
+            <li><a href="https://www.washingtonpost.com/obituaries/2026/11/29/pilot-whose-favorite-call-sign-was-mom-other-lives-weve-lost/">A pilot whose favorite call sign was Mom, and other lives we&#8217;ve lost</a>
             <div class='byline small text-muted'>
             wapo, 
             <span class="datetime">2026-11-29-11-00-00 +0000</span></div>
@@ -4510,13 +4510,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/cr9309nyg2vno?at_medium=RSS&at_campaign=rss">A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-11-28-16-18-58 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.bbc.co.uk/news/articles/c6074pyreg2eo?at_medium=RSS&at_campaign=rss">Burnham's No 10 influencer row shows reach matters - but so does scrutiny</a>
             <div class='byline small text-muted'>
             bbc, 
@@ -5263,13 +5256,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             bbc, 
             <span class="datetime">2026-11-28-01-31-28 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cm3vg3lkrk03o?at_medium=RSS&at_campaign=rss">Nigeria's acting legend who was loved across Africa and beyond</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-11-28-01-20-35 +0000</span></div>
             </li>
         
 
@@ -6295,13 +6281,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/crx209ekq5xdo?at_medium=RSS&at_campaign=rss">Ex-Kenyan governor jailed for 25 years over pregnant girlfriend's murder</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-11-27-11-22-02 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.wsj.com/business/earnings/arms-maker-rheinmetall-slashes-midterm-forecasts-after-order-setbacks-6f24dfad?mod=pls_whats_news_us_business_f">Arms Maker Rheinmetall Slashes Midterm Forecasts After Order Setbacks</a>
             <div class='byline small text-muted'>
             wsj, 
@@ -6659,13 +6638,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.wsj.com/politics/elections/new-zealand-election-ends-in-deadlock-turns-outsider-into-kingmaker-b1708432?mod=rss_socialeconomyfeed">New Zealand&#8217;s election ended in a deadlock after the counting of late ballots, putting the future of Prime Minister Christopher Luxon&#8217;s government in the hands of a 38-year-old political novice</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-11-27-04-06-00 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.wsj.com/politics/elections/new-zealand-election-ends-in-deadlock-turns-outsider-into-kingmaker-b1708432?mod=rss_worldnews">New Zealand Election Ends in Deadlock, Turns Outsider Into Kingmaker</a>
             <div class='byline small text-muted'>
             wsj, 
@@ -6677,13 +6649,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-11-27-04-06-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/c670278qk879o?at_medium=RSS&at_campaign=rss">New Zealand's ruling coalition falls short of parliamentary majority by one seat</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-11-27-03-28-15 +0000</span></div>
             </li>
         
 
@@ -7520,14 +7485,14 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2026/11/26/world/canada/port-hardy-woman-dies-outside-er.html">The E.R. Closed at 5 P.M. A Dying Woman Showed Up 11 Minutes Too Late.</a>
+            <li><a href="https://www.nytimes.com/2026/11/26/world/americas/nayib-bukele-salvador-haiti.html">El Salvador&#8217;s Nayib Bukele Elates Haiti With Fight Against Gangs</a>
             <div class='byline small text-muted'>
             nyt, 
             <span class="datetime">2026-11-26-10-04-18 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2026/11/26/world/americas/nayib-bukele-salvador-haiti.html">El Salvador&#8217;s Nayib Bukele Elates Haiti With Fight Against Gangs</a>
+            <li><a href="https://www.nytimes.com/2026/11/26/world/canada/port-hardy-woman-dies-outside-er.html">The E.R. Closed at 5 P.M. A Dying Woman Showed Up 11 Minutes Too Late.</a>
             <div class='byline small text-muted'>
             nyt, 
             <span class="datetime">2026-11-26-10-04-18 +0000</span></div>
@@ -7685,13 +7650,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             bbc, 
             <span class="datetime">2026-11-26-05-20-42 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/11/26/world/europe/london-pedicab-regulations-music-ban-nyc.html">London Banning Noise and Capping Fares for Its Pedicabs</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-11-26-05-01-11 +0000</span></div>
             </li>
         
 
@@ -10170,13 +10128,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-11-23-06-03-41 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/economy/trade/eu-inks-trade-deal-with-indonesia-to-cut-tariffs-catalyze-investment-9810d41f?mod=rss_socialeconomyfeed">EU Inks Trade Deal With Indonesia to Cut Tariffs, Catalyze Investment</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-11-23-03-44-00 +0000</span></div>
             </li>
         
     </ul>
