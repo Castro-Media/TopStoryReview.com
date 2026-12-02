@@ -19,7 +19,7 @@ title: World News
     </fieldset>
 </section>
 
-<div class="byline small text-muted">List updated <span class="datetime">2026-12-02 08:18 UTC</span>.</div>
+<div class="byline small text-muted">List updated <span class="datetime">2026-12-02 09:16 UTC</span>.</div>
 
 <p>Every aspect of this analysis and app are running in github and completely open source.
 Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> and
@@ -28,27 +28,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
     <h2>Top 1h</h2>
     <ul>
         
-            <li><a href="https://nypost.com/2026/12/02/sports/nj-high-school-football-star-aj-lopez-suspended-for-celebrating-state-title-with-prop-cigar-at-metlife-stadium/">NJ high school football star AJ Lopez suspended for celebrating state title with &#8216;prop&#8217; cigar at MetLife Stadium</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-02-06-43-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/02/us-news/charges-filed-against-callous-construction-workers-property-management-company-in-nyc-barn-owl-nest-fiasco/">Charges filed against callous construction workers, property management company that destroyed NYC barn owl nest</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-02-06-26-21 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/02/world/asia/australia-victoria-election-labor-albanese.html">What&#8217;s Next for Australia After Labor&#8217;s &#8216;Humiliating&#8217; Defeat in Victoria?</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-02-06-19-42 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://nypost.com/2026/12/02/us-news/canadian-tourist-mitchell-fairbarn-convicted-of-stealing-peachy-the-flamingo-from-flamingo-las-vegas/">Drunk Canadian tourist who snatched flamingo from Vegas casino as a &#8216;silly joke&#8217; avoids jail</a>
             <div class='byline small text-muted'>
             nypost, 
@@ -56,45 +35,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/02/us-news/us-population-could-shrink-after-trumps-immigration-crackdown/">Trump&#8217;s immigration crackdown puts US on brink of historic population reversal: study</a>
+            <li><a href="https://48hills.org/2026/12/with-handsome-voice-and-raw-candor-john-errol-takes-control-on-damage/">With handsome voice and raw candor, John Errol takes control on &#8216;Damage&#8217;</a>
             <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-02-06-19-29 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/01/climate/hot-november-days-2-degrees-celsius.html">Global Warming Has Crossed an Ominous Line. For a Few Days, at Least.</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-02-06-49-39 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/c68x0drxwnzgo?at_medium=RSS&at_campaign=rss">Tanzania: Father and priest sentenced to death over murder of girl with albinism</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-02-06-30-48 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/c6rrgk2vvgdpo?at_medium=RSS&at_campaign=rss">Ugandan music legend Jose Chameleone dies aged 47</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-02-06-21-58 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cm70293ypp48o?at_medium=RSS&at_campaign=rss">New support hub opens after surge in demand</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-02-06-23-57 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cq99e7rypz3no?at_medium=RSS&at_campaign=rss">Christmas toy exchange cancelled over venue woes</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-02-06-14-05 +0000</span></div>
+            48hills, 
+            <span class="datetime">2026-12-02-07-22-48 +0000</span></div>
             </li>
         
     </ul>
@@ -160,17 +104,17 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
+            <li><a href="https://nypost.com/2026/12/01/us-news/house-approves-major-permitting-reform-bill-taking-sledgehammer-to-infrastructure-factory-and-energy-development-red-tape-in-bipartisan-effort/">House approves major permitting reform bill, taking&#160;sledgehammer to infrastructure, factory, and energy development red tape in bipartisan effort</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-01-22-57-05 +0000</span></div>
+            </li>
+        
+
             <li><a href="https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss">Canada warns some public websites may go offline after AI cyber threats</a>
             <div class='byline small text-muted'>
             bbc, 
             <span class="datetime">2026-12-01-19-35-47 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.chicagotribune.com/2026/12/01/illinois-veto-session-bears-data-centers-agenda/">Chicago Bears stadium, data center bills top Illinois lawmakers&#8217; veto session agenda as speaker race looms</a>
-            <div class='byline small text-muted'>
-            chitri, 
-            <span class="datetime">2026-12-02-01-01-00 +0000</span></div>
             </li>
         
     </ul>
@@ -256,94 +200,17 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
     <h2>All 1h</h2>
     <ul>
         
+            <li><a href="https://48hills.org/2026/12/with-handsome-voice-and-raw-candor-john-errol-takes-control-on-damage/">With handsome voice and raw candor, John Errol takes control on &#8216;Damage&#8217;</a>
+            <div class='byline small text-muted'>
+            48hills, 
+            <span class="datetime">2026-12-02-07-22-48 +0000</span></div>
+            </li>
+        
+
             <li><a href="https://nypost.com/2026/12/02/us-news/canadian-tourist-mitchell-fairbarn-convicted-of-stealing-peachy-the-flamingo-from-flamingo-las-vegas/">Drunk Canadian tourist who snatched flamingo from Vegas casino as a &#8216;silly joke&#8217; avoids jail</a>
             <div class='byline small text-muted'>
             nypost, 
             <span class="datetime">2026-12-02-07-01-32 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.startribune.com/minnesota-timberwolves-portland-trail-blazers-score-today-live-lamelo-ball-injury-updates-nba-news/601928129">Timberwolves hang on to beat Trail Blazers</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-02-06-57-24 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/01/climate/hot-november-days-2-degrees-celsius.html">Global Warming Has Crossed an Ominous Line. For a Few Days, at Least.</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-02-06-49-39 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/02/sports/nj-high-school-football-star-aj-lopez-suspended-for-celebrating-state-title-with-prop-cigar-at-metlife-stadium/">NJ high school football star AJ Lopez suspended for celebrating state title with &#8216;prop&#8217; cigar at MetLife Stadium</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-02-06-43-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/c68x0drxwnzgo?at_medium=RSS&at_campaign=rss">Tanzania: Father and priest sentenced to death over murder of girl with albinism</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-02-06-30-48 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/02/us-news/charges-filed-against-callous-construction-workers-property-management-company-in-nyc-barn-owl-nest-fiasco/">Charges filed against callous construction workers, property management company that destroyed NYC barn owl nest</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-02-06-26-21 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cm70293ypp48o?at_medium=RSS&at_campaign=rss">New support hub opens after surge in demand</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-02-06-23-57 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/c6rrgk2vvgdpo?at_medium=RSS&at_campaign=rss">Ugandan music legend Jose Chameleone dies aged 47</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-02-06-21-58 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/02/world/asia/australia-victoria-election-labor-albanese.html">What&#8217;s Next for Australia After Labor&#8217;s &#8216;Humiliating&#8217; Defeat in Victoria?</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-02-06-19-42 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/02/world/asia/australia-victoria-election-labor-albanese.html">What&#8217;s Next for Australia After Labor&#8217;s &#8216;Humiliating&#8217; Defeat in Victoria?</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-02-06-19-42 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/02/us-news/us-population-could-shrink-after-trumps-immigration-crackdown/">Trump&#8217;s immigration crackdown puts US on brink of historic population reversal: study</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-02-06-19-29 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cq99e7rypz3no?at_medium=RSS&at_campaign=rss">Christmas toy exchange cancelled over venue woes</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-02-06-14-05 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/c3ewv5n0r9n5o?at_medium=RSS&at_campaign=rss">'Soaring cost has forced us to stop selling fuel'</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-02-06-11-33 +0000</span></div>
             </li>
         
     </ul>
@@ -353,6 +220,13 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
     <h2>All 24h</h2>
     <ul>
         
+            <li><a href="https://48hills.org/2026/12/with-handsome-voice-and-raw-candor-john-errol-takes-control-on-damage/">With handsome voice and raw candor, John Errol takes control on &#8216;Damage&#8217;</a>
+            <div class='byline small text-muted'>
+            48hills, 
+            <span class="datetime">2026-12-02-07-22-48 +0000</span></div>
+            </li>
+        
+
             <li><a href="https://nypost.com/2026/12/02/us-news/canadian-tourist-mitchell-fairbarn-convicted-of-stealing-peachy-the-flamingo-from-flamingo-las-vegas/">Drunk Canadian tourist who snatched flamingo from Vegas casino as a &#8216;silly joke&#8217; avoids jail</a>
             <div class='byline small text-muted'>
             nypost, 
@@ -591,6 +465,13 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
+            <li><a href="https://48hills.org/2026/12/end-murder-for-profit-an-open-letter-to-rep-scott-wiener/">End murder for profit: An open letter to Rep. Scott Wiener</a>
+            <div class='byline small text-muted'>
+            48hills, 
+            <span class="datetime">2026-12-02-04-55-33 +0000</span></div>
+            </li>
+        
+
             <li><a href="https://www.bbc.co.uk/news/videos/cj1dvzqxqqr0o?at_medium=RSS&at_campaign=rss">Watch: How Warren Buffett became a billionaire through investing</a>
             <div class='byline small text-muted'>
             bbc, 
@@ -763,6 +644,13 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nyt, 
             <span class="datetime">2026-12-02-03-46-02 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://48hills.org/2026/12/live-shots-agriculture-delivered-ferocious-death-metal-expansion-at-august-hall/">Live Shots: Agriculture delivered ferocious death metal expansion at August Hall</a>
+            <div class='byline small text-muted'>
+            48hills, 
+            <span class="datetime">2026-12-02-03-44-00 +0000</span></div>
             </li>
         
 
@@ -4265,13 +4153,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <span class="datetime">2026-12-01-08-28-58 +0000</span></div>
             </li>
         
-
-            <li><a href="https://www.bbc.co.uk/news/articles/c9n70e4g3r7yo?at_medium=RSS&at_campaign=rss">Pakistan asks Netflix to block Indian content in tit-for-tat move</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-01-07-33-52 +0000</span></div>
-            </li>
-        
     </ul>
 </div>
 
@@ -4279,6 +4160,13 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
     <h2>All 7d</h2>
     <ul>
         
+            <li><a href="https://48hills.org/2026/12/with-handsome-voice-and-raw-candor-john-errol-takes-control-on-damage/">With handsome voice and raw candor, John Errol takes control on &#8216;Damage&#8217;</a>
+            <div class='byline small text-muted'>
+            48hills, 
+            <span class="datetime">2026-12-02-07-22-48 +0000</span></div>
+            </li>
+        
+
             <li><a href="https://nypost.com/2026/12/02/us-news/canadian-tourist-mitchell-fairbarn-convicted-of-stealing-peachy-the-flamingo-from-flamingo-las-vegas/">Drunk Canadian tourist who snatched flamingo from Vegas casino as a &#8216;silly joke&#8217; avoids jail</a>
             <div class='byline small text-muted'>
             nypost, 
@@ -4517,6 +4405,13 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
+            <li><a href="https://48hills.org/2026/12/end-murder-for-profit-an-open-letter-to-rep-scott-wiener/">End murder for profit: An open letter to Rep. Scott Wiener</a>
+            <div class='byline small text-muted'>
+            48hills, 
+            <span class="datetime">2026-12-02-04-55-33 +0000</span></div>
+            </li>
+        
+
             <li><a href="https://www.bbc.co.uk/news/videos/cj1dvzqxqqr0o?at_medium=RSS&at_campaign=rss">Watch: How Warren Buffett became a billionaire through investing</a>
             <div class='byline small text-muted'>
             bbc, 
@@ -4689,6 +4584,13 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nyt, 
             <span class="datetime">2026-12-02-03-46-02 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://48hills.org/2026/12/live-shots-agriculture-delivered-ferocious-death-metal-expansion-at-august-hall/">Live Shots: Agriculture delivered ferocious death metal expansion at August Hall</a>
+            <div class='byline small text-muted'>
+            48hills, 
+            <span class="datetime">2026-12-02-03-44-00 +0000</span></div>
             </li>
         
 
@@ -10957,13 +10859,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://48hills.org/2026/11/andrey-zvyagintsevs-war-drenched-minotaur-its-about-whats-happening-in-russia-today/">Andrey Zvyagintsev&#8217;s war-drenched &#8216;Minotaur&#8217;: &#8216;It&#8217;s about what&#8217;s happening in Russia today&#8217;</a>
-            <div class='byline small text-muted'>
-            48hills, 
-            <span class="datetime">2026-11-27-23-07-23 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.chicagotribune.com/2026/11/27/black-friday-shopping/">Shoppers turn out for Black Friday deals as holiday shopping season begins</a>
             <div class='byline small text-muted'>
             chitri, 
@@ -11269,13 +11164,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             missionlocal, 
             <span class="datetime">2026-11-27-12-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://48hills.org/2026/11/si-se-pudo-emotional-scenes-at-dolores-huertas-memorial-celebrations/">&#8216;S&#237; se pudo&#8217;: Emotional scenes at Dolores Huerta memorials</a>
-            <div class='byline small text-muted'>
-            48hills, 
-            <span class="datetime">2026-11-27-11-45-18 +0000</span></div>
             </li>
         
 
@@ -11654,13 +11542,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             bbc, 
             <span class="datetime">2026-11-26-16-29-54 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://48hills.org/2026/11/big-week-black-ass-weekend-art-of-metallica-velveteen-rabbit-dickens-fair/">BIG WEEK: Black Ass Weekend, Art of Metallica, Velveteen Rabbit, Dickens Fair&#8230;</a>
-            <div class='byline small text-muted'>
-            48hills, 
-            <span class="datetime">2026-11-26-16-22-29 +0000</span></div>
             </li>
         
 
