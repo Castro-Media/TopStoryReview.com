@@ -19,7 +19,7 @@ title: World News
     </fieldset>
 </section>
 
-<div class="byline small text-muted">List updated <span class="datetime">2026-12-05 21:09 UTC</span>.</div>
+<div class="byline small text-muted">List updated <span class="datetime">2026-12-05 22:09 UTC</span>.</div>
 
 <p>Every aspect of this analysis and app are running in github and completely open source.
 Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> and
@@ -31,70 +31,70 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <li><a href="https://www.startribune.com/an-army-firing-squad-is-set-to-execute-nidal-hasan-for-fatally-shooting-13-at-fort-hood/601937481">Firing squad executes former Army Maj. Nidal Hasan at Fort Hood, where he killed 13 people</a>
             <div class='byline small text-muted'>
             startribune, 
-            <span class="datetime">2026-12-05-19-45-02 +0000</span></div>
+            <span class="datetime">2026-12-05-20-15-02 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.chicagotribune.com/2026/12/05/the-biz-week-that-was-bears-new-hope-new-downtown-apartments-job-losses-are-among-the-highlights/">The Biz Week That Was: Bears new hope, new downtown apartments, job losses are among the highlights</a>
-            <div class='byline small text-muted'>
-            chitri, 
-            <span class="datetime">2026-12-05-19-45-40 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/world/americas/he-poured-millions-into-a-luxury-resort-in-venezuela-now-its-mired-in-court-5726d8f2?mod=rss_usnews">He Poured Millions Into a Luxury Resort in Venezuela. Now It&#8217;s Mired in Court.</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-05-19-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss">Pilot rescued after US fighter jet downed in Strait of Hormuz</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-05-19-04-15 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/us-news/fort-hood-shooter-executed-by-military-firing-squad-f761fc2a?mod=rss_usnews">Fort Hood Shooter Executed by Military Firing Squad</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-05-19-36-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/05/world-news/russia-fires-drone-straight-into-crowd-gathered-at-zaporizhzhia-town-square-christmas-tree/">Russian drone strikes Ukrainians gathered at Christmas tree &#8212; injuring toddler, her baby brother</a>
+            <li><a href="https://nypost.com/2026/12/05/us-news/nyc-councils-asian-pols-disgraceful-response-chinese-immigrants-beating-death-improve-translation-services/">NYC Council&#8217;s Asian pols &#8216;disgraceful&#8217; response Chinese immigrant&#8217;s beating death: improve translation services</a>
             <div class='byline small text-muted'>
             nypost, 
-            <span class="datetime">2026-12-05-19-08-53 +0000</span></div>
+            <span class="datetime">2026-12-05-20-15-19 +0000</span></div>
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/05/us-news/wild-video-appears-to-show-boat-plunging-over-dam-during-southern-california-storm/">Wild video appears to show boat plunging over massive dam as monster storm hammered SoCal</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-05-19-08-49 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/05/us-news/baltimore-hanukkah-display-vandalized-as-cops-investigate-possible-hate-crime/">Annual Hanukkah display vandalized in Baltimore as cops investigate possible hate crime</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-05-19-07-30 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/05/climate/energy-bill-environmental-movement.html">Defeat on Energy Bill Forces Green Groups to Rethink Their Playbook</a>
+            <li><a href="https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html">Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan</a>
             <div class='byline small text-muted'>
             nyt, 
-            <span class="datetime">2026-12-05-19-43-37 +0000</span></div>
+            <span class="datetime">2026-12-05-20-38-32 +0000</span></div>
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/05/us-news/nyc-principal-caught-hiring-twin-daughters-to-work-as-paraprofessionals/">NYC principal&#8217;s nepotism case raises fresh questions over hiring of &#8216;paraprofessionals&#8217;</a>
+            <li><a href="https://nypost.com/2026/12/05/us-news/fentanyl-fiends-busted-with-bizarre-brand-name-drugs-in-nyc/">Illegal migrant among fentanyl fiends busted in NYC with bizarre &#8216;brand-name&#8217; drugs &#8212; including &#8216;Dirty Urine&#8217; and &#8216;Donald Trump&#8217;</a>
             <div class='byline small text-muted'>
             nypost, 
-            <span class="datetime">2026-12-05-19-34-46 +0000</span></div>
+            <span class="datetime">2026-12-05-19-58-40 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html">Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-05-20-35-27 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss">Greece tax site temporarily taken offline over cyber-attack</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-05-20-16-36 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/05/us-news/former-nhl-no-1-pick-joe-murphy-homeless-on-santa-monica-beach-as-ex-teammates-search/">Stanley Cup champ who made $15M now homeless on California beach as former teammates launch desperate search</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-05-20-26-55 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/05/us-news/inside-fort-hood-terrorist-nidal-hasans-pretty-fast-execution-inside-garage/">Inside Fort Hood terrorist Nidal Hasan&#8217;s &#8216;pretty fast&#8217; execution inside &#8216;garage&#8217;</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-05-20-46-21 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/05/us-news/la-adviser-claire-simonich-pushed-mental-health-over-trial/">LA public safety adviser wants attempted murder suspects sent to therapy instead of trial</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-05-20-38-01 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss">Three foreigners among eight killed in militant attack on Pakistan mine</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-05-20-30-55 +0000</span></div>
             </li>
         
     </ul>
@@ -114,7 +114,7 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <li><a href="https://www.startribune.com/an-army-firing-squad-is-set-to-execute-nidal-hasan-for-fatally-shooting-13-at-fort-hood/601937481">Firing squad executes former Army Maj. Nidal Hasan at Fort Hood, where he killed 13 people</a>
             <div class='byline small text-muted'>
             startribune, 
-            <span class="datetime">2026-12-05-19-45-02 +0000</span></div>
+            <span class="datetime">2026-12-05-20-15-02 +0000</span></div>
             </li>
         
 
@@ -153,24 +153,24 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/05/us-news/warren-buffett-funneled-billions-to-woke-activists/">Warren Buffett quietly funneled billions to anti-cop protests, woke activists pushing &#8216;post-capitalist world&#8217;</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-05-17-36-57 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.cbc.ca/news/world/supreme-court-fort-hood-shooter-execution-9.7448663?cmp=rss">Fort Hood shooter makes last-ditch attempt to block execution after Supreme Court denial</a>
-            <div class='byline small text-muted'>
-            cbc, 
-            <span class="datetime">2026-12-04-20-00-52 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.wsj.com/world/middle-east/militants-take-hostages-including-foreigners-in-attack-on-mine-in-pakistan-0752653c?mod=rss_worldnews">Militant Attack on Mine in Pakistan Kills Eight, Including Three Foreigners</a>
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-12-05-18-56-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/05/world-news/british-spy-chief-warns-of-ais-catastrophic-risks-and-widespread-cyber-disruption-ahead/">British spy chief warns of AI&#8217;s &#8216;catastrophic risks&#8217; and widespread cyber disruption ahead</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-05-18-22-57 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/05/us-news/nyc-councils-asian-pols-disgraceful-response-chinese-immigrants-beating-death-improve-translation-services/">NYC Council&#8217;s Asian pols &#8216;disgraceful&#8217; response Chinese immigrant&#8217;s beating death: improve translation services</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-05-20-15-19 +0000</span></div>
             </li>
         
     </ul>
@@ -197,7 +197,7 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <li><a href="https://www.startribune.com/an-army-firing-squad-is-set-to-execute-nidal-hasan-for-fatally-shooting-13-at-fort-hood/601937481">Firing squad executes former Army Maj. Nidal Hasan at Fort Hood, where he killed 13 people</a>
             <div class='byline small text-muted'>
             startribune, 
-            <span class="datetime">2026-12-05-19-45-02 +0000</span></div>
+            <span class="datetime">2026-12-05-20-15-02 +0000</span></div>
             </li>
         
 
@@ -222,13 +222,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.wsj.com/politics/policy/nvidia-china-us-relationship-ec968e6b?mod=rss_socialpoliticsfeed">Nvidia CEO Jensen Huang&#8217;s hearing signaled that lawmakers from both parties want to put national security back at the center of the U.S.-China relationship</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-05-01-00-00 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.wsj.com/politics/five-things-to-know-about-mike-waltz-trumps-new-press-secretary-6820bb93?mod=rss_socialpoliticsfeed">President Trump has selected U.N. Ambassador Mike Waltz to become his next White House press secretary. Here are five things to know.</a>
             <div class='byline small text-muted'>
             wsj, 
@@ -236,10 +229,17 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/04/business/bitcoin-dives-below-50k-for-first-time-in-two-years-on-fears-ai-could-hack-safeguards/">Bitcoin dives below $50K for first time in two years on fears AI could hack cryptographic safeguards</a>
+            <li><a href="https://www.chicagotribune.com/2026/11/30/canada-suspected-ai-assisted-cyberattack/">Canada detects a suspected AI-assisted cyberattack and warns some services may be taken offline</a>
             <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-04-21-06-21 +0000</span></div>
+            chitri, 
+            <span class="datetime">2026-12-01-02-32-45 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/politics/policy/nvidia-china-us-relationship-ec968e6b?mod=rss_socialpoliticsfeed">Nvidia CEO Jensen Huang&#8217;s hearing signaled that lawmakers from both parties want to put national security back at the center of the U.S.-China relationship</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-05-01-00-00 +0000</span></div>
             </li>
         
 
@@ -256,178 +256,241 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
     <h2>All 1h</h2>
     <ul>
         
-            <li><a href="https://www.nytimes.com/2026/12/05/us/politics/nidal-hasan-fort-hood-execution-firing-squad.html">Nidal Hasan, Fort Hood Shooter, Is Executed by Firing Squad</a>
+            <li><a href="https://www.nytimes.com/2026/12/04/us/ice-shooting-san-antonio.html">ICE Agent Shoots a Man in San Antonio, the Police Say</a>
             <div class='byline small text-muted'>
             nyt, 
-            <span class="datetime">2026-12-05-19-51-49 +0000</span></div>
+            <span class="datetime">2026-12-05-20-50-06 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.washingtonpost.com/national-security/2026/12/05/fort-hood-shooter-nidal-hasan-set-be-executed-by-firing-squad/">Army executes Fort Hood shooter Nidal Hasan by firing squad</a>
+            <li><a href="https://www.washingtonpost.com/politics/2026/12/05/mike-waltz-trumps-new-press-secretary-is-former-lawmaker-green-beret/">Trump&#8217;s new press secretary is a diplomat, former Green Beret &#8212; and an unusual pick</a>
             <div class='byline small text-muted'>
             wapo, 
-            <span class="datetime">2026-12-05-19-50-09 +0000</span></div>
+            <span class="datetime">2026-12-05-20-47-08 +0000</span></div>
             </li>
         
 
             <li><a href="https://www.nytimes.com/2026/12/05/us/politics/nidal-hasan-fort-hood-execution-firing-squad.html">Nidal Hasan, Fort Hood Shooter, Is Executed by Firing Squad</a>
             <div class='byline small text-muted'>
             nyt, 
-            <span class="datetime">2026-12-05-19-49-43 +0000</span></div>
+            <span class="datetime">2026-12-05-20-46-33 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.chicagotribune.com/2026/12/05/the-biz-week-that-was-bears-new-hope-new-downtown-apartments-job-losses-are-among-the-highlights/">The Biz Week That Was: Bears new hope, new downtown apartments, job losses are among the highlights</a>
+            <li><a href="https://www.nytimes.com/2026/12/05/us/politics/nidal-hasan-fort-hood-execution-firing-squad.html">Nidal Hasan, Fort Hood Shooter, Is Executed by Firing Squad</a>
             <div class='byline small text-muted'>
-            chitri, 
-            <span class="datetime">2026-12-05-19-45-40 +0000</span></div>
+            nyt, 
+            <span class="datetime">2026-12-05-20-46-33 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/05/us-news/inside-fort-hood-terrorist-nidal-hasans-pretty-fast-execution-inside-garage/">Inside Fort Hood terrorist Nidal Hasan&#8217;s &#8216;pretty fast&#8217; execution inside &#8216;garage&#8217;</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-05-20-46-21 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss">US military executes Fort Hood attacker by firing squad</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-05-20-41-14 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss">US military executes Fort Hood attacker by firing squad</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-05-20-41-14 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.latimes.com/california/story/2026-12-05/former-deputy-gets-9-years-for-hiding-heroin-in-pringles-cans">Former L.A. County deputy sentenced to prison for sneaking heroin into jail in Pringles canisters</a>
+            <div class='byline small text-muted'>
+            latimes, 
+            <span class="datetime">2026-12-05-20-40-40 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html">Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-05-20-38-32 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html">Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-05-20-38-32 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html">Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-05-20-38-32 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/05/us-news/la-adviser-claire-simonich-pushed-mental-health-over-trial/">LA public safety adviser wants attempted murder suspects sent to therapy instead of trial</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-05-20-38-01 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html">Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-05-20-35-27 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html">Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-05-20-35-27 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss">Three foreigners among eight killed in militant attack on Pakistan mine</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-05-20-30-55 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss">Three foreigners among eight killed in militant attack on Pakistan mine</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-05-20-30-55 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/05/us-news/former-nhl-no-1-pick-joe-murphy-homeless-on-santa-monica-beach-as-ex-teammates-search/">Stanley Cup champ who made $15M now homeless on California beach as former teammates launch desperate search</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-05-20-26-55 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/05/us-news/firing-squad-that-executed-fort-hood-terrorist-nidal-hasan-made-up-of-14-soldiers/">Firing squad that executed Fort Hood terrorist Nidal Hasan made up of 14 soldiers &#8212; including one woman</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-05-20-19-29 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss">Greece tax site temporarily taken offline over cyber-attack</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-05-20-16-36 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss">Greece tax site temporarily taken offline over cyber-attack</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-05-20-16-36 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/05/us-news/nyc-councils-asian-pols-disgraceful-response-chinese-immigrants-beating-death-improve-translation-services/">NYC Council&#8217;s Asian pols &#8216;disgraceful&#8217; response Chinese immigrant&#8217;s beating death: improve translation services</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-05-20-15-19 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/05/us-news/nyc-councils-asian-pols-disgraceful-response-chinese-immigrants-beating-death-improve-translation-services/">NYC Council&#8217;s Asian pols &#8216;disgraceful&#8217; response Chinese immigrant&#8217;s beating death: improve translation services</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-05-20-15-19 +0000</span></div>
             </li>
         
 
             <li><a href="https://www.startribune.com/an-army-firing-squad-is-set-to-execute-nidal-hasan-for-fatally-shooting-13-at-fort-hood/601937481">Firing squad executes former Army Maj. Nidal Hasan at Fort Hood, where he killed 13 people</a>
             <div class='byline small text-muted'>
             startribune, 
-            <span class="datetime">2026-12-05-19-45-02 +0000</span></div>
+            <span class="datetime">2026-12-05-20-15-02 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2026/12/05/climate/energy-bill-environmental-movement.html">Defeat on Energy Bill Forces Green Groups to Rethink Their Playbook</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-05-19-43-37 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss">US military executes Fort Hood attacker by firing squad</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-05-19-42-19 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss">US military executes Fort Hood attacker by firing squad</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-05-19-42-19 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.latimes.com/politics/story/2026-12-05/california-lawmakers-urge-congress-to-provide-1-5-billion-for-la-olympics">California lawmakers urge Congress to provide $1.5 billion for L.A. Olympics</a>
-            <div class='byline small text-muted'>
-            latimes, 
-            <span class="datetime">2026-12-05-19-38-44 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/us-news/fort-hood-shooter-executed-by-military-firing-squad-f761fc2a?mod=rss_usnews">Fort Hood Shooter Executed by Military Firing Squad</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-05-19-36-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/05/us-news/nyc-principal-caught-hiring-twin-daughters-to-work-as-paraprofessionals/">NYC principal&#8217;s nepotism case raises fresh questions over hiring of &#8216;paraprofessionals&#8217;</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-05-19-34-46 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.startribune.com/minneapolis-police-chief-search-city-hall-politics/601930842">Opinion | Let&#8217;s make Minneapolis City Council part-time</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-05-19-30-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/politics/2026/12/05/former-dhs-secretary-kristi-l-noems-divorce-has-been-finalized/">Former DHS secretary Kristi L. Noem&#8217;s divorce is finalized</a>
+            <li><a href="https://www.washingtonpost.com/world/2026/12/05/mi6-chief-warns-cognitive-warfare-increased-threats-by-russia/">MI6 chief warns of &#8216;cognitive warfare&#8217; and increased threats by Russia</a>
             <div class='byline small text-muted'>
             wapo, 
-            <span class="datetime">2026-12-05-19-30-00 +0000</span></div>
+            <span class="datetime">2026-12-05-20-15-00 +0000</span></div>
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/05/us-news/nidal-hasan-terrorist-responsible-for-fort-hood-massacre-executed-by-firing-squad/">Nidal Hasan, terrorist responsible for Fort Hood massacre, executed by firing squad</a>
+            <li><a href="https://nypost.com/2026/12/05/us-news/high-temperatures-almost-reach-record-set-for-december-in-nyc/">NYC basks in near-record December warmth &#8212; with a white Christmas looking unlikely</a>
             <div class='byline small text-muted'>
             nypost, 
-            <span class="datetime">2026-12-05-19-24-32 +0000</span></div>
+            <span class="datetime">2026-12-05-20-13-40 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2026/12/05/business/uncrustables-smuckers-shortage.html">Uncrustables Announced a Possible Shortage. Cue Panic.</a>
+            <li><a href="https://www.startribune.com/luigi-mangione-says-hes-not-a-hero-apologizes-for-killing-unitedhealthcare-ceo/601937754">Luigi Mangione says he's 'not a hero,' apologizes for killing UnitedHealthcare CEO</a>
+            <div class='byline small text-muted'>
+            startribune, 
+            <span class="datetime">2026-12-05-20-10-04 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/05/us/politics/execution-nidal-hasan-firing-squad-fort-hood.html">Army Set to Execute Nidal Hasan by Firing Squad</a>
             <div class='byline small text-muted'>
             nyt, 
-            <span class="datetime">2026-12-05-19-15-44 +0000</span></div>
+            <span class="datetime">2026-12-05-20-07-27 +0000</span></div>
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/05/world-news/russia-fires-drone-straight-into-crowd-gathered-at-zaporizhzhia-town-square-christmas-tree/">Russian drone strikes Ukrainians gathered at Christmas tree &#8212; injuring toddler, her baby brother</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-05-19-08-53 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/05/us-news/wild-video-appears-to-show-boat-plunging-over-dam-during-southern-california-storm/">Wild video appears to show boat plunging over massive dam as monster storm hammered SoCal</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-05-19-08-49 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/05/us-news/baltimore-hanukkah-display-vandalized-as-cops-investigate-possible-hate-crime/">Annual Hanukkah display vandalized in Baltimore as cops investigate possible hate crime</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-05-19-07-30 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/05/us/politics/execution-nidal-hasan-firing-squad-fort-hood.html">Army Set to Execute Nidal Hasan, Fort Hood Shooter, by Firing Squad</a>
+            <li><a href="https://www.nytimes.com/2026/12/05/us/politics/execution-nidal-hasan-firing-squad-fort-hood.html">Army Set to Execute Nidal Hasan by Firing Squad</a>
             <div class='byline small text-muted'>
             nyt, 
-            <span class="datetime">2026-12-05-19-05-28 +0000</span></div>
+            <span class="datetime">2026-12-05-20-07-27 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2026/12/05/us/politics/execution-nidal-hasan-firing-squad-fort-hood.html">Army Set to Execute Nidal Hasan, Fort Hood Shooter, by Firing Squad</a>
+            <li><a href="https://nypost.com/2026/12/05/us-news/subway-slayings-more-than-double-after-fatal-bronx-stabbing/">NYC man killed in front of wife in subway clash as transit fatalities soar</a>
             <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-05-19-05-28 +0000</span></div>
+            nypost, 
+            <span class="datetime">2026-12-05-20-04-25 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss">Pilot rescued after US fighter jet downed in Strait of Hormuz</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-05-19-04-15 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss">Pilot rescued after US fighter jet downed in Strait of Hormuz</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-05-19-04-15 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/world/americas/he-poured-millions-into-a-luxury-resort-in-venezuela-now-its-mired-in-court-5726d8f2?mod=rss_worldnews">He Poured Millions Into a Luxury Resort in Venezuela. Now It&#8217;s Mired in Court.</a>
+            <li><a href="https://www.wsj.com/lifestyle/travel/the-boss-behind-the-ikon-ski-pass-bets-there-is-still-room-to-grow-ca86a527?mod=pls_whats_news_us_business_f">The Boss Behind the Ikon Ski Pass Bets There Is Still Room to Grow</a>
             <div class='byline small text-muted'>
             wsj, 
-            <span class="datetime">2026-12-05-19-00-00 +0000</span></div>
+            <span class="datetime">2026-12-05-20-00-00 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.wsj.com/world/americas/he-poured-millions-into-a-luxury-resort-in-venezuela-now-its-mired-in-court-5726d8f2?mod=rss_usnews">He Poured Millions Into a Luxury Resort in Venezuela. Now It&#8217;s Mired in Court.</a>
+            <li><a href="https://www.nytimes.com/2026/12/05/business/media/ynon-kreiz-skydance.html">Skydance Has a New Co-C.E.O. Some Call Him the Terminator.</a>
             <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-05-19-00-00 +0000</span></div>
+            nyt, 
+            <span class="datetime">2026-12-05-19-59-07 +0000</span></div>
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/05/us-news/driver-killed-in-violent-crash-involving-on-duty-cop-in-southern-california/">Driver killed in violent crash involving on-duty cop in Southern California</a>
+            <li><a href="https://nypost.com/2026/12/05/business/economist-warns-homeowners-of-risky-borrowing-habit-that-could-leave-them-in-a-financial-bind/">Economist sends warning to homeowners who routinely tap into home equity for cash</a>
             <div class='byline small text-muted'>
             nypost, 
-            <span class="datetime">2026-12-05-18-57-35 +0000</span></div>
+            <span class="datetime">2026-12-05-19-59-04 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.washingtonpost.com/politics/2026/12/05/military-firing-squad-will-execute-nidal-malik-hasan-fort-hood/">What to know about the military firing squad execution at Fort Hood</a>
+            <div class='byline small text-muted'>
+            wapo, 
+            <span class="datetime">2026-12-05-19-58-42 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/05/us-news/fentanyl-fiends-busted-with-bizarre-brand-name-drugs-in-nyc/">Illegal migrant among fentanyl fiends busted in NYC with bizarre &#8216;brand-name&#8217; drugs &#8212; including &#8216;Dirty Urine&#8217; and &#8216;Donald Trump&#8217;</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-05-19-58-40 +0000</span></div>
             </li>
         
     </ul>
@@ -437,10 +500,248 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
     <h2>All 24h</h2>
     <ul>
         
+            <li><a href="https://www.nytimes.com/2026/12/04/us/ice-shooting-san-antonio.html">ICE Agent Shoots a Man in San Antonio, the Police Say</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-05-20-50-06 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.washingtonpost.com/politics/2026/12/05/mike-waltz-trumps-new-press-secretary-is-former-lawmaker-green-beret/">Trump&#8217;s new press secretary is a diplomat, former Green Beret &#8212; and an unusual pick</a>
+            <div class='byline small text-muted'>
+            wapo, 
+            <span class="datetime">2026-12-05-20-47-08 +0000</span></div>
+            </li>
+        
+
             <li><a href="https://www.nytimes.com/2026/12/05/us/politics/nidal-hasan-fort-hood-execution-firing-squad.html">Nidal Hasan, Fort Hood Shooter, Is Executed by Firing Squad</a>
             <div class='byline small text-muted'>
             nyt, 
-            <span class="datetime">2026-12-05-19-51-49 +0000</span></div>
+            <span class="datetime">2026-12-05-20-46-33 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/05/us/politics/nidal-hasan-fort-hood-execution-firing-squad.html">Nidal Hasan, Fort Hood Shooter, Is Executed by Firing Squad</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-05-20-46-33 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/05/us-news/inside-fort-hood-terrorist-nidal-hasans-pretty-fast-execution-inside-garage/">Inside Fort Hood terrorist Nidal Hasan&#8217;s &#8216;pretty fast&#8217; execution inside &#8216;garage&#8217;</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-05-20-46-21 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss">US military executes Fort Hood attacker by firing squad</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-05-20-41-14 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss">US military executes Fort Hood attacker by firing squad</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-05-20-41-14 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.latimes.com/california/story/2026-12-05/former-deputy-gets-9-years-for-hiding-heroin-in-pringles-cans">Former L.A. County deputy sentenced to prison for sneaking heroin into jail in Pringles canisters</a>
+            <div class='byline small text-muted'>
+            latimes, 
+            <span class="datetime">2026-12-05-20-40-40 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html">Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-05-20-38-32 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html">Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-05-20-38-32 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html">Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-05-20-38-32 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/05/us-news/la-adviser-claire-simonich-pushed-mental-health-over-trial/">LA public safety adviser wants attempted murder suspects sent to therapy instead of trial</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-05-20-38-01 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html">Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-05-20-35-27 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html">Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-05-20-35-27 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss">Three foreigners among eight killed in militant attack on Pakistan mine</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-05-20-30-55 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss">Three foreigners among eight killed in militant attack on Pakistan mine</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-05-20-30-55 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/05/us-news/former-nhl-no-1-pick-joe-murphy-homeless-on-santa-monica-beach-as-ex-teammates-search/">Stanley Cup champ who made $15M now homeless on California beach as former teammates launch desperate search</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-05-20-26-55 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/05/us-news/firing-squad-that-executed-fort-hood-terrorist-nidal-hasan-made-up-of-14-soldiers/">Firing squad that executed Fort Hood terrorist Nidal Hasan made up of 14 soldiers &#8212; including one woman</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-05-20-19-29 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss">Greece tax site temporarily taken offline over cyber-attack</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-05-20-16-36 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss">Greece tax site temporarily taken offline over cyber-attack</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-05-20-16-36 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/05/us-news/nyc-councils-asian-pols-disgraceful-response-chinese-immigrants-beating-death-improve-translation-services/">NYC Council&#8217;s Asian pols &#8216;disgraceful&#8217; response Chinese immigrant&#8217;s beating death: improve translation services</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-05-20-15-19 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/05/us-news/nyc-councils-asian-pols-disgraceful-response-chinese-immigrants-beating-death-improve-translation-services/">NYC Council&#8217;s Asian pols &#8216;disgraceful&#8217; response Chinese immigrant&#8217;s beating death: improve translation services</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-05-20-15-19 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.startribune.com/an-army-firing-squad-is-set-to-execute-nidal-hasan-for-fatally-shooting-13-at-fort-hood/601937481">Firing squad executes former Army Maj. Nidal Hasan at Fort Hood, where he killed 13 people</a>
+            <div class='byline small text-muted'>
+            startribune, 
+            <span class="datetime">2026-12-05-20-15-02 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.washingtonpost.com/world/2026/12/05/mi6-chief-warns-cognitive-warfare-increased-threats-by-russia/">MI6 chief warns of &#8216;cognitive warfare&#8217; and increased threats by Russia</a>
+            <div class='byline small text-muted'>
+            wapo, 
+            <span class="datetime">2026-12-05-20-15-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/05/us-news/high-temperatures-almost-reach-record-set-for-december-in-nyc/">NYC basks in near-record December warmth &#8212; with a white Christmas looking unlikely</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-05-20-13-40 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.startribune.com/luigi-mangione-says-hes-not-a-hero-apologizes-for-killing-unitedhealthcare-ceo/601937754">Luigi Mangione says he's 'not a hero,' apologizes for killing UnitedHealthcare CEO</a>
+            <div class='byline small text-muted'>
+            startribune, 
+            <span class="datetime">2026-12-05-20-10-04 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/05/us/politics/execution-nidal-hasan-firing-squad-fort-hood.html">Army Set to Execute Nidal Hasan by Firing Squad</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-05-20-07-27 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/05/us/politics/execution-nidal-hasan-firing-squad-fort-hood.html">Army Set to Execute Nidal Hasan by Firing Squad</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-05-20-07-27 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/05/us-news/subway-slayings-more-than-double-after-fatal-bronx-stabbing/">NYC man killed in front of wife in subway clash as transit fatalities soar</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-05-20-04-25 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/lifestyle/travel/the-boss-behind-the-ikon-ski-pass-bets-there-is-still-room-to-grow-ca86a527?mod=pls_whats_news_us_business_f">The Boss Behind the Ikon Ski Pass Bets There Is Still Room to Grow</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-05-20-00-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/05/business/media/ynon-kreiz-skydance.html">Skydance Has a New Co-C.E.O. Some Call Him the Terminator.</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-05-19-59-07 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/05/business/economist-warns-homeowners-of-risky-borrowing-habit-that-could-leave-them-in-a-financial-bind/">Economist sends warning to homeowners who routinely tap into home equity for cash</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-05-19-59-04 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.washingtonpost.com/politics/2026/12/05/military-firing-squad-will-execute-nidal-malik-hasan-fort-hood/">What to know about the military firing squad execution at Fort Hood</a>
+            <div class='byline small text-muted'>
+            wapo, 
+            <span class="datetime">2026-12-05-19-58-42 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/05/us-news/fentanyl-fiends-busted-with-bizarre-brand-name-drugs-in-nyc/">Illegal migrant among fentanyl fiends busted in NYC with bizarre &#8216;brand-name&#8217; drugs &#8212; including &#8216;Dirty Urine&#8217; and &#8216;Donald Trump&#8217;</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-05-19-58-40 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.washingtonpost.com/national-security/2026/12/05/mangiones-lawyers-seek-more-lenient-sentence-argue-hes-capable-change/">Mangione&#8217;s lawyers seek more lenient sentence, argue he&#8217;s capable of change</a>
+            <div class='byline small text-muted'>
+            wapo, 
+            <span class="datetime">2026-12-05-19-53-28 +0000</span></div>
             </li>
         
 
@@ -451,10 +752,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2026/12/05/us/politics/nidal-hasan-fort-hood-execution-firing-squad.html">Nidal Hasan, Fort Hood Shooter, Is Executed by Firing Squad</a>
+            <li><a href="https://www.washingtonpost.com/national-security/2026/12/05/fort-hood-shooter-nidal-hasan-set-be-executed-by-firing-squad/">Army executes Fort Hood shooter Nidal Hasan by firing squad</a>
             <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-05-19-49-43 +0000</span></div>
+            wapo, 
+            <span class="datetime">2026-12-05-19-50-09 +0000</span></div>
             </li>
         
 
@@ -465,31 +766,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.startribune.com/an-army-firing-squad-is-set-to-execute-nidal-hasan-for-fatally-shooting-13-at-fort-hood/601937481">Firing squad executes former Army Maj. Nidal Hasan at Fort Hood, where he killed 13 people</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-05-19-45-02 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.nytimes.com/2026/12/05/climate/energy-bill-environmental-movement.html">Defeat on Energy Bill Forces Green Groups to Rethink Their Playbook</a>
             <div class='byline small text-muted'>
             nyt, 
             <span class="datetime">2026-12-05-19-43-37 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss">US military executes Fort Hood attacker by firing squad</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-05-19-42-19 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss">US military executes Fort Hood attacker by firing squad</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-05-19-42-19 +0000</span></div>
             </li>
         
 
@@ -538,7 +818,7 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <li><a href="https://www.nytimes.com/2026/12/05/business/uncrustables-smuckers-shortage.html">Uncrustables Announced a Possible Shortage. Cue Panic.</a>
             <div class='byline small text-muted'>
             nyt, 
-            <span class="datetime">2026-12-05-19-15-44 +0000</span></div>
+            <span class="datetime">2026-12-05-19-15-45 +0000</span></div>
             </li>
         
 
@@ -560,20 +840,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nypost, 
             <span class="datetime">2026-12-05-19-07-30 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/05/us/politics/execution-nidal-hasan-firing-squad-fort-hood.html">Army Set to Execute Nidal Hasan, Fort Hood Shooter, by Firing Squad</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-05-19-05-28 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/05/us/politics/execution-nidal-hasan-firing-squad-fort-hood.html">Army Set to Execute Nidal Hasan, Fort Hood Shooter, by Firing Squad</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-05-19-05-28 +0000</span></div>
             </li>
         
 
@@ -623,27 +889,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             bbc, 
             <span class="datetime">2026-12-05-18-55-01 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html">Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-05-18-50-40 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html">Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-05-18-50-40 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html">Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-05-18-50-40 +0000</span></div>
             </li>
         
 
@@ -703,13 +948,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.startribune.com/luigi-mangione-says-hes-not-a-hero-apologizes-for-killing-unitedhealthcare-ceo/601937754">Luigi Mangione says he's 'not a hero,' apologizes for killing UnitedHealthcare CEO</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-05-18-20-02 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.nytimes.com/2026/12/05/us/politics/guantanamo-nidal-hasan-fort-hood-court-hearing.html">How Guant&#225;namo Lawyers Ended Up at Nidal Hasan&#8217;s Last Court Hearing</a>
             <div class='byline small text-muted'>
             nyt, 
@@ -759,20 +997,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss">Three foreigners among eight killed in militant attack on Pakistan mine</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-05-18-08-07 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss">Three foreigners among eight killed in militant attack on Pakistan mine</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-05-18-08-07 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://nypost.com/2026/12/05/us-news/woman-sues-museum-of-ice-cream-after-breaking-ankle-jumping-into-pool-of-sprinkles/">Woman sues Museum of Ice Cream after breaking ankle jumping into pool of &#8216;sprinkles&#8217;</a>
             <div class='byline small text-muted'>
             nypost, 
@@ -794,31 +1018,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/05/us-news/missing-72-year-old-man-found-dead-after-ventura-county-mudslide/">California man found dead under 15 feet of mud and rubble after monster flood destroyed his home</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-05-17-40-09 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://nypost.com/2026/12/05/us-news/warren-buffett-funneled-billions-to-woke-activists/">Warren Buffett quietly funneled billions to anti-cop protests, woke activists pushing &#8216;post-capitalist world&#8217;</a>
             <div class='byline small text-muted'>
             nypost, 
             <span class="datetime">2026-12-05-17-36-57 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/05/us-news/warren-buffett-funneled-billions-to-woke-activists/">Warren Buffett quietly funneled billions to anti-cop protests, woke activists pushing &#8216;post-capitalist world&#8217;</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-05-17-36-57 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/05/us-news/mta-imposes-overnight-curfew-on-giant-brooklyn-billboard-after-residents-complain-of-blinding-light/">MTA puts blinding NYC billboard on overnight curfew &#8212; but residents think it&#8217;s still not enough</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-05-17-34-30 +0000</span></div>
             </li>
         
 
@@ -836,34 +1039,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/05/us-news/second-teen-arrested-in-deadly-california-spirit-halloween-shooting-that-killed-pregnant-mom/">Second teen arrested in deadly California Spirit Halloween shooting that killed pregnant mom</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-05-17-28-39 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/05/us-news/severe-storms-heightened-tornado-risk-target-over-20m-americans/">Over 20M Americans face threats from severe storms and possible tornadoes</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-05-17-20-17 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/05/us-news/tragic-details-emerge-about-student-who-died-in-uc-berkeley-library/">Tragic details emerge about death of &#8216;gifted&#8217; California college student after body found in elite university&#8217;s library</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-05-17-19-08 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/05/opinion/nycs-iconic-plaza-plus-the-pierre-and-sherry-netherland-losing-their-fiscal-luster/">NYC&#8217;s iconic Plaza, plus the Pierre and Sherry-Netherland, losing their fiscal luster</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-05-17-17-34 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html">Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says</a>
             <div class='byline small text-muted'>
             nyt, 
@@ -882,13 +1057,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nyt, 
             <span class="datetime">2026-12-05-17-13-38 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/05/us-news/exclusive-tour-inside-bankrupt-1b-obama-era-solar-plant-reveals-its-inner-workings/">Exclusive tour inside bankrupt $1B Obama-era solar plant reveals its inner workings</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-05-17-09-30 +0000</span></div>
             </li>
         
 
@@ -896,13 +1064,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             chitri, 
             <span class="datetime">2026-12-05-17-07-36 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/politics/2026/12/05/military-firing-squad-will-execute-nidal-malik-hasan-fort-hood/">What to know about the military firing squad execution at Fort Hood</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-05-17-02-19 +0000</span></div>
             </li>
         
 
@@ -931,13 +1092,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nypost, 
             <span class="datetime">2026-12-05-16-47-24 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/national-security/2026/12/05/fort-hood-shooter-nidal-hasan-set-be-executed-by-firing-squad/">Army executes Fort Hood shooter Nidal Hasan by firing squad</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-05-16-33-42 +0000</span></div>
             </li>
         
 
@@ -1186,13 +1340,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2026/12/05/business/media/ynon-kreiz-skydance.html">Skydance Has a New Co-C.E.O. Some Call Him the Terminator.</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-05-13-13-50 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.wsj.com/health/wellness/the-toll-of-caring-for-both-your-parents-and-children-ed67397d?mod=rss_markets_main">The Toll of Caring for Both Your Parents and Children</a>
             <div class='byline small text-muted'>
             wsj, 
@@ -1403,14 +1550,14 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.latimes.com/california/story/2026-12-05/anti-immigrant-crimes-increased-sharply-in-la-county-last-year">Anti-immigrant crimes increased sharply in L.A. County last year</a>
+            <li><a href="https://www.latimes.com/california/story/2026-12-05/la-me-el-nino-deaths-ventura">Swept away in an instant: Flash-flood, mudslide deaths highlight El Ni&#241;o dangers ahead</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-05-11-00-00 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.latimes.com/california/story/2026-12-05/la-me-el-nino-deaths-ventura">Swept away in an instant: Flash-flood, mudslide deaths highlight El Ni&#241;o dangers ahead</a>
+            <li><a href="https://www.latimes.com/california/story/2026-12-05/anti-immigrant-crimes-increased-sharply-in-la-county-last-year">Anti-immigrant crimes increased sharply in L.A. County last year</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-05-11-00-00 +0000</span></div>
@@ -1634,13 +1781,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.washingtonpost.com/politics/2026/12/05/what-happened-2028-presidential-race-this-week/">Vance tries a new message about 2028 on for size</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-05-10-00-00 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.washingtonpost.com/politics/2026/12/05/trumps-pet-projects-may-accelerate-with-new-permitting-law-democrats-warn/">Democrats, wary of Trump &#8216;vanity projects,&#8217; say permitting bill 2.0 needed</a>
             <div class='byline small text-muted'>
             wapo, 
@@ -1648,7 +1788,14 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.washingtonpost.com/nation/2026/12/05/how-utah-utah-ended-prohibition/">How Utah &#8212; Utah! &#8212; ended prohibition</a>
+            <li><a href="https://www.washingtonpost.com/politics/2026/12/05/what-happened-2028-presidential-race-this-week/">Vance tries a new message about 2028 on for size</a>
+            <div class='byline small text-muted'>
+            wapo, 
+            <span class="datetime">2026-12-05-10-00-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.washingtonpost.com/nation/2026/12/05/how-utah-utah-ended-prohibition/">How Utah &#8212; Utah! &#8212; ended Prohibition for all the country</a>
             <div class='byline small text-muted'>
             wapo, 
             <span class="datetime">2026-12-05-10-00-00 +0000</span></div>
@@ -2061,13 +2208,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss">Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-05-02-34-15 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.wsj.com/business/eight-new-things-we-learned-from-the-jensen-huang-testimony-transcript-972cf0d3?mod=rss_worldnews">Eight New Things We Learned From the Jensen Huang Testimony Transcript</a>
             <div class='byline small text-muted'>
             wsj, 
@@ -2107,13 +2247,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nyt, 
             <span class="datetime">2026-12-05-02-09-29 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss">The biggest revelations of Jensen Huang's week in Washington</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-05-02-08-26 +0000</span></div>
             </li>
         
 
@@ -2229,24 +2362,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss">Second US judge blocks Trump's plan to build giant arch</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-05-01-32-05 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.nytimes.com/2026/12/04/climate/peru-anchovies-seafood-industry.html">El Ni&#241;o Drives Peru&#8217;s Anchovies Out of Reach</a>
             <div class='byline small text-muted'>
             nyt, 
             <span class="datetime">2026-12-05-01-27-50 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/04/us/ice-shooting-san-antonio.html">ICE Agent Shoots a Man in San Antonio, the Police Say</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-05-01-27-23 +0000</span></div>
             </li>
         
 
@@ -2919,167 +3038,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             wapo, 
             <span class="datetime">2026-12-04-20-57-48 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cm4gnvnw4890o?at_medium=RSS&at_campaign=rss">Chancellor confirms &#163;1.2bn miners' pension cash move</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-04-20-51-29 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/finance/commodities-futures/oil-muted-as-positive-supply-signs-vie-with-war-risks-b239bb97?mod=rss_markets_main">Oil Futures Extend Losses on Supply Outlook</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-04-20-51-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/business/retail/retailers-want-to-sell-more-hanukkah-gifts-they-need-to-stop-making-mistakes-c5cc5293?mod=pls_whats_news_us_business_f">Retailers Want to Sell More Hanukkah Gifts. They Need to Stop Making Mistakes.</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-04-20-45-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.chicagotribune.com/2026/12/04/new-route-proposed-for-transformers-bound-for-hobarts-amazon-data-center/">New route proposed for transformers bound for Hobart&#8217;s Amazon data center</a>
-            <div class='byline small text-muted'>
-            chitri, 
-            <span class="datetime">2026-12-04-20-38-58 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/business/energy-oil/oil-prices-extend-losses-as-global-supply-concerns-ease-0ede290f?mod=pls_whats_news_us_business_f">Oil Posts Back-to-Back Losses on Abundant Supply Outlook</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-04-20-35-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/nation/2026/12/04/john-wayne-name-still-used-by-faa-after-orange-county-renamed-airport/">FAA will still use John Wayne&#8217;s name after Orange County airport renaming, Duffy says</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-04-20-30-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/politics/interactive/2025/trump-appointee-tracker/">Tracking who Trump is appointing to fill key administration roles</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-04-20-28-38 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.chicagotribune.com/2026/12/04/southland-legislators-third-airport-bears-stadium/">&#8216;Governor, what&#8217;s wrong with the south suburbs?&#8217;: Legislators push for investment while supporting Bears stadium bill.</a>
-            <div class='byline small text-muted'>
-            chitri, 
-            <span class="datetime">2026-12-04-20-24-47 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-give-back-some-gains-65e64b7a?mod=rss_markets_main">U.S. Natural Gas Futures Give Back Some Gains</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-04-20-24-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html">Aided by A.I., China Is Said to Have Hacked Several U.S. Agencies</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-04-20-22-25 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html">Aided by A.I., China Is Said to Have Hacked Several U.S. Agencies</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-04-20-22-25 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html">Aided by A.I., China Is Said to Have Hacked Several U.S. Agencies</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-04-20-22-25 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.chicagotribune.com/2026/12/04/gary-sixth-district-councilwoman-selected-in-democratic-caucus/">Gary sixth district councilwoman selected in Democratic caucus</a>
-            <div class='byline small text-muted'>
-            chitri, 
-            <span class="datetime">2026-12-04-20-21-55 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/04/world/asia/vietnam-motorcyclist-train-tracks-friends.html">He Saved a Man Lying on the Train Tracks, Then Realized It Was an Old Friend</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-04-20-17-51 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/04/world/asia/vietnam-motorcyclist-train-tracks-friends.html">He Saved a Man Lying on the Train Tracks, Then Realized It Was an Old Friend</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-04-20-17-51 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/04/world-news/benjamin-day-admits-to-murdering-woman-in-kill-room-inspired-by-dexter/">Psycho science student learns fate for butchering sex worker in &#8216;kill room&#8217; inspired by &#8216;Dexter&#8217;</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-04-20-15-23 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.chicagotribune.com/2026/12/04/plane-havana-drops-leaflets/">Plane drops anti-government leaflets over Havana near Capitol</a>
-            <div class='byline small text-muted'>
-            chitri, 
-            <span class="datetime">2026-12-04-20-10-38 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/world/europe/german-defense-minister-warns-u-s-against-embracing-putins-vision-for-europe-d1ac6f53?mod=rss_worldnews">German Defense Minister Warns U.S. Against Embracing Putin&#8217;s Vision for Europe</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-04-20-08-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cqm25j2dv11yo?at_medium=RSS&at_campaign=rss">Analysis: Trump's total backing for Nvidia's boss comes with stark political risk</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-04-20-03-12 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.cbc.ca/news/world/supreme-court-fort-hood-shooter-execution-9.7448663?cmp=rss">Fort Hood shooter makes last-ditch attempt to block execution after Supreme Court denial</a>
-            <div class='byline small text-muted'>
-            cbc, 
-            <span class="datetime">2026-12-04-20-00-52 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://missionlocal.org/2026/12/excelsior-buzz-holiday-raffle/">Excelsior Buzz: &#8216;Tis the season to be jolly &#8212; and win a blender</a>
-            <div class='byline small text-muted'>
-            missionlocal, 
-            <span class="datetime">2026-12-04-20-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/us-news/law/supreme-court-lets-fort-hood-shooters-execution-proceed-1de4a9a2?mod=rss_usnews">Supreme Court Lets Execution of Fort Hood Shooter Proceed</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-04-19-58-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/04/us-news/read-john-boltons-full-statement-before-being-senteced-to-6-months-in-prison/">Read John Bolton&#8217;s full statement before being sentenced to 6 months in prison</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-04-19-56-15 +0000</span></div>
             </li>
         
     </ul>
@@ -3089,10 +3047,248 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
     <h2>All 7d</h2>
     <ul>
         
+            <li><a href="https://www.nytimes.com/2026/12/04/us/ice-shooting-san-antonio.html">ICE Agent Shoots a Man in San Antonio, the Police Say</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-05-20-50-06 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.washingtonpost.com/politics/2026/12/05/mike-waltz-trumps-new-press-secretary-is-former-lawmaker-green-beret/">Trump&#8217;s new press secretary is a diplomat, former Green Beret &#8212; and an unusual pick</a>
+            <div class='byline small text-muted'>
+            wapo, 
+            <span class="datetime">2026-12-05-20-47-08 +0000</span></div>
+            </li>
+        
+
             <li><a href="https://www.nytimes.com/2026/12/05/us/politics/nidal-hasan-fort-hood-execution-firing-squad.html">Nidal Hasan, Fort Hood Shooter, Is Executed by Firing Squad</a>
             <div class='byline small text-muted'>
             nyt, 
-            <span class="datetime">2026-12-05-19-51-49 +0000</span></div>
+            <span class="datetime">2026-12-05-20-46-33 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/05/us/politics/nidal-hasan-fort-hood-execution-firing-squad.html">Nidal Hasan, Fort Hood Shooter, Is Executed by Firing Squad</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-05-20-46-33 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/05/us-news/inside-fort-hood-terrorist-nidal-hasans-pretty-fast-execution-inside-garage/">Inside Fort Hood terrorist Nidal Hasan&#8217;s &#8216;pretty fast&#8217; execution inside &#8216;garage&#8217;</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-05-20-46-21 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss">US military executes Fort Hood attacker by firing squad</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-05-20-41-14 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss">US military executes Fort Hood attacker by firing squad</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-05-20-41-14 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.latimes.com/california/story/2026-12-05/former-deputy-gets-9-years-for-hiding-heroin-in-pringles-cans">Former L.A. County deputy sentenced to prison for sneaking heroin into jail in Pringles canisters</a>
+            <div class='byline small text-muted'>
+            latimes, 
+            <span class="datetime">2026-12-05-20-40-40 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html">Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-05-20-38-32 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html">Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-05-20-38-32 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html">Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-05-20-38-32 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/05/us-news/la-adviser-claire-simonich-pushed-mental-health-over-trial/">LA public safety adviser wants attempted murder suspects sent to therapy instead of trial</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-05-20-38-01 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html">Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-05-20-35-27 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html">Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-05-20-35-27 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss">Three foreigners among eight killed in militant attack on Pakistan mine</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-05-20-30-55 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss">Three foreigners among eight killed in militant attack on Pakistan mine</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-05-20-30-55 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/05/us-news/former-nhl-no-1-pick-joe-murphy-homeless-on-santa-monica-beach-as-ex-teammates-search/">Stanley Cup champ who made $15M now homeless on California beach as former teammates launch desperate search</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-05-20-26-55 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/05/us-news/firing-squad-that-executed-fort-hood-terrorist-nidal-hasan-made-up-of-14-soldiers/">Firing squad that executed Fort Hood terrorist Nidal Hasan made up of 14 soldiers &#8212; including one woman</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-05-20-19-29 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss">Greece tax site temporarily taken offline over cyber-attack</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-05-20-16-36 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss">Greece tax site temporarily taken offline over cyber-attack</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-05-20-16-36 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/05/us-news/nyc-councils-asian-pols-disgraceful-response-chinese-immigrants-beating-death-improve-translation-services/">NYC Council&#8217;s Asian pols &#8216;disgraceful&#8217; response Chinese immigrant&#8217;s beating death: improve translation services</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-05-20-15-19 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/05/us-news/nyc-councils-asian-pols-disgraceful-response-chinese-immigrants-beating-death-improve-translation-services/">NYC Council&#8217;s Asian pols &#8216;disgraceful&#8217; response Chinese immigrant&#8217;s beating death: improve translation services</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-05-20-15-19 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.startribune.com/an-army-firing-squad-is-set-to-execute-nidal-hasan-for-fatally-shooting-13-at-fort-hood/601937481">Firing squad executes former Army Maj. Nidal Hasan at Fort Hood, where he killed 13 people</a>
+            <div class='byline small text-muted'>
+            startribune, 
+            <span class="datetime">2026-12-05-20-15-02 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.washingtonpost.com/world/2026/12/05/mi6-chief-warns-cognitive-warfare-increased-threats-by-russia/">MI6 chief warns of &#8216;cognitive warfare&#8217; and increased threats by Russia</a>
+            <div class='byline small text-muted'>
+            wapo, 
+            <span class="datetime">2026-12-05-20-15-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/05/us-news/high-temperatures-almost-reach-record-set-for-december-in-nyc/">NYC basks in near-record December warmth &#8212; with a white Christmas looking unlikely</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-05-20-13-40 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.startribune.com/luigi-mangione-says-hes-not-a-hero-apologizes-for-killing-unitedhealthcare-ceo/601937754">Luigi Mangione says he's 'not a hero,' apologizes for killing UnitedHealthcare CEO</a>
+            <div class='byline small text-muted'>
+            startribune, 
+            <span class="datetime">2026-12-05-20-10-04 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/05/us/politics/execution-nidal-hasan-firing-squad-fort-hood.html">Army Set to Execute Nidal Hasan by Firing Squad</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-05-20-07-27 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/05/us/politics/execution-nidal-hasan-firing-squad-fort-hood.html">Army Set to Execute Nidal Hasan by Firing Squad</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-05-20-07-27 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/05/us-news/subway-slayings-more-than-double-after-fatal-bronx-stabbing/">NYC man killed in front of wife in subway clash as transit fatalities soar</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-05-20-04-25 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/lifestyle/travel/the-boss-behind-the-ikon-ski-pass-bets-there-is-still-room-to-grow-ca86a527?mod=pls_whats_news_us_business_f">The Boss Behind the Ikon Ski Pass Bets There Is Still Room to Grow</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-05-20-00-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/05/business/media/ynon-kreiz-skydance.html">Skydance Has a New Co-C.E.O. Some Call Him the Terminator.</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-05-19-59-07 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/05/business/economist-warns-homeowners-of-risky-borrowing-habit-that-could-leave-them-in-a-financial-bind/">Economist sends warning to homeowners who routinely tap into home equity for cash</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-05-19-59-04 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.washingtonpost.com/politics/2026/12/05/military-firing-squad-will-execute-nidal-malik-hasan-fort-hood/">What to know about the military firing squad execution at Fort Hood</a>
+            <div class='byline small text-muted'>
+            wapo, 
+            <span class="datetime">2026-12-05-19-58-42 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/05/us-news/fentanyl-fiends-busted-with-bizarre-brand-name-drugs-in-nyc/">Illegal migrant among fentanyl fiends busted in NYC with bizarre &#8216;brand-name&#8217; drugs &#8212; including &#8216;Dirty Urine&#8217; and &#8216;Donald Trump&#8217;</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-05-19-58-40 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.washingtonpost.com/national-security/2026/12/05/mangiones-lawyers-seek-more-lenient-sentence-argue-hes-capable-change/">Mangione&#8217;s lawyers seek more lenient sentence, argue he&#8217;s capable of change</a>
+            <div class='byline small text-muted'>
+            wapo, 
+            <span class="datetime">2026-12-05-19-53-28 +0000</span></div>
             </li>
         
 
@@ -3103,10 +3299,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2026/12/05/us/politics/nidal-hasan-fort-hood-execution-firing-squad.html">Nidal Hasan, Fort Hood Shooter, Is Executed by Firing Squad</a>
+            <li><a href="https://www.washingtonpost.com/national-security/2026/12/05/fort-hood-shooter-nidal-hasan-set-be-executed-by-firing-squad/">Army executes Fort Hood shooter Nidal Hasan by firing squad</a>
             <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-05-19-49-43 +0000</span></div>
+            wapo, 
+            <span class="datetime">2026-12-05-19-50-09 +0000</span></div>
             </li>
         
 
@@ -3117,31 +3313,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.startribune.com/an-army-firing-squad-is-set-to-execute-nidal-hasan-for-fatally-shooting-13-at-fort-hood/601937481">Firing squad executes former Army Maj. Nidal Hasan at Fort Hood, where he killed 13 people</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-05-19-45-02 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.nytimes.com/2026/12/05/climate/energy-bill-environmental-movement.html">Defeat on Energy Bill Forces Green Groups to Rethink Their Playbook</a>
             <div class='byline small text-muted'>
             nyt, 
             <span class="datetime">2026-12-05-19-43-37 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss">US military executes Fort Hood attacker by firing squad</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-05-19-42-19 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss">US military executes Fort Hood attacker by firing squad</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-05-19-42-19 +0000</span></div>
             </li>
         
 
@@ -3190,7 +3365,7 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <li><a href="https://www.nytimes.com/2026/12/05/business/uncrustables-smuckers-shortage.html">Uncrustables Announced a Possible Shortage. Cue Panic.</a>
             <div class='byline small text-muted'>
             nyt, 
-            <span class="datetime">2026-12-05-19-15-44 +0000</span></div>
+            <span class="datetime">2026-12-05-19-15-45 +0000</span></div>
             </li>
         
 
@@ -3212,20 +3387,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nypost, 
             <span class="datetime">2026-12-05-19-07-30 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/05/us/politics/execution-nidal-hasan-firing-squad-fort-hood.html">Army Set to Execute Nidal Hasan, Fort Hood Shooter, by Firing Squad</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-05-19-05-28 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/05/us/politics/execution-nidal-hasan-firing-squad-fort-hood.html">Army Set to Execute Nidal Hasan, Fort Hood Shooter, by Firing Squad</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-05-19-05-28 +0000</span></div>
             </li>
         
 
@@ -3275,27 +3436,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             bbc, 
             <span class="datetime">2026-12-05-18-55-01 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html">Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-05-18-50-40 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html">Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-05-18-50-40 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html">Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-05-18-50-40 +0000</span></div>
             </li>
         
 
@@ -3355,13 +3495,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.startribune.com/luigi-mangione-says-hes-not-a-hero-apologizes-for-killing-unitedhealthcare-ceo/601937754">Luigi Mangione says he's 'not a hero,' apologizes for killing UnitedHealthcare CEO</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-05-18-20-02 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.nytimes.com/2026/12/05/us/politics/guantanamo-nidal-hasan-fort-hood-court-hearing.html">How Guant&#225;namo Lawyers Ended Up at Nidal Hasan&#8217;s Last Court Hearing</a>
             <div class='byline small text-muted'>
             nyt, 
@@ -3411,20 +3544,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss">Three foreigners among eight killed in militant attack on Pakistan mine</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-05-18-08-07 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss">Three foreigners among eight killed in militant attack on Pakistan mine</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-05-18-08-07 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://nypost.com/2026/12/05/us-news/woman-sues-museum-of-ice-cream-after-breaking-ankle-jumping-into-pool-of-sprinkles/">Woman sues Museum of Ice Cream after breaking ankle jumping into pool of &#8216;sprinkles&#8217;</a>
             <div class='byline small text-muted'>
             nypost, 
@@ -3446,31 +3565,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/05/us-news/missing-72-year-old-man-found-dead-after-ventura-county-mudslide/">California man found dead under 15 feet of mud and rubble after monster flood destroyed his home</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-05-17-40-09 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://nypost.com/2026/12/05/us-news/warren-buffett-funneled-billions-to-woke-activists/">Warren Buffett quietly funneled billions to anti-cop protests, woke activists pushing &#8216;post-capitalist world&#8217;</a>
             <div class='byline small text-muted'>
             nypost, 
             <span class="datetime">2026-12-05-17-36-57 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/05/us-news/warren-buffett-funneled-billions-to-woke-activists/">Warren Buffett quietly funneled billions to anti-cop protests, woke activists pushing &#8216;post-capitalist world&#8217;</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-05-17-36-57 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/05/us-news/mta-imposes-overnight-curfew-on-giant-brooklyn-billboard-after-residents-complain-of-blinding-light/">MTA puts blinding NYC billboard on overnight curfew &#8212; but residents think it&#8217;s still not enough</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-05-17-34-30 +0000</span></div>
             </li>
         
 
@@ -3488,34 +3586,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/05/us-news/second-teen-arrested-in-deadly-california-spirit-halloween-shooting-that-killed-pregnant-mom/">Second teen arrested in deadly California Spirit Halloween shooting that killed pregnant mom</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-05-17-28-39 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/05/us-news/severe-storms-heightened-tornado-risk-target-over-20m-americans/">Over 20M Americans face threats from severe storms and possible tornadoes</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-05-17-20-17 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/05/us-news/tragic-details-emerge-about-student-who-died-in-uc-berkeley-library/">Tragic details emerge about death of &#8216;gifted&#8217; California college student after body found in elite university&#8217;s library</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-05-17-19-08 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/05/opinion/nycs-iconic-plaza-plus-the-pierre-and-sherry-netherland-losing-their-fiscal-luster/">NYC&#8217;s iconic Plaza, plus the Pierre and Sherry-Netherland, losing their fiscal luster</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-05-17-17-34 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html">Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says</a>
             <div class='byline small text-muted'>
             nyt, 
@@ -3534,13 +3604,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nyt, 
             <span class="datetime">2026-12-05-17-13-38 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/05/us-news/exclusive-tour-inside-bankrupt-1b-obama-era-solar-plant-reveals-its-inner-workings/">Exclusive tour inside bankrupt $1B Obama-era solar plant reveals its inner workings</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-05-17-09-30 +0000</span></div>
             </li>
         
 
@@ -3548,13 +3611,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             chitri, 
             <span class="datetime">2026-12-05-17-07-36 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/politics/2026/12/05/military-firing-squad-will-execute-nidal-malik-hasan-fort-hood/">What to know about the military firing squad execution at Fort Hood</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-05-17-02-19 +0000</span></div>
             </li>
         
 
@@ -3583,13 +3639,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nypost, 
             <span class="datetime">2026-12-05-16-47-24 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/national-security/2026/12/05/fort-hood-shooter-nidal-hasan-set-be-executed-by-firing-squad/">Army executes Fort Hood shooter Nidal Hasan by firing squad</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-05-16-33-42 +0000</span></div>
             </li>
         
 
@@ -3838,13 +3887,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2026/12/05/business/media/ynon-kreiz-skydance.html">Skydance Has a New Co-C.E.O. Some Call Him the Terminator.</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-05-13-13-50 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.wsj.com/health/wellness/the-toll-of-caring-for-both-your-parents-and-children-ed67397d?mod=rss_markets_main">The Toll of Caring for Both Your Parents and Children</a>
             <div class='byline small text-muted'>
             wsj, 
@@ -4055,14 +4097,14 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.latimes.com/california/story/2026-12-05/anti-immigrant-crimes-increased-sharply-in-la-county-last-year">Anti-immigrant crimes increased sharply in L.A. County last year</a>
+            <li><a href="https://www.latimes.com/california/story/2026-12-05/la-me-el-nino-deaths-ventura">Swept away in an instant: Flash-flood, mudslide deaths highlight El Ni&#241;o dangers ahead</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-05-11-00-00 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.latimes.com/california/story/2026-12-05/la-me-el-nino-deaths-ventura">Swept away in an instant: Flash-flood, mudslide deaths highlight El Ni&#241;o dangers ahead</a>
+            <li><a href="https://www.latimes.com/california/story/2026-12-05/anti-immigrant-crimes-increased-sharply-in-la-county-last-year">Anti-immigrant crimes increased sharply in L.A. County last year</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-05-11-00-00 +0000</span></div>
@@ -4286,13 +4328,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.washingtonpost.com/politics/2026/12/05/what-happened-2028-presidential-race-this-week/">Vance tries a new message about 2028 on for size</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-05-10-00-00 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.washingtonpost.com/politics/2026/12/05/trumps-pet-projects-may-accelerate-with-new-permitting-law-democrats-warn/">Democrats, wary of Trump &#8216;vanity projects,&#8217; say permitting bill 2.0 needed</a>
             <div class='byline small text-muted'>
             wapo, 
@@ -4300,7 +4335,14 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.washingtonpost.com/nation/2026/12/05/how-utah-utah-ended-prohibition/">How Utah &#8212; Utah! &#8212; ended prohibition</a>
+            <li><a href="https://www.washingtonpost.com/politics/2026/12/05/what-happened-2028-presidential-race-this-week/">Vance tries a new message about 2028 on for size</a>
+            <div class='byline small text-muted'>
+            wapo, 
+            <span class="datetime">2026-12-05-10-00-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.washingtonpost.com/nation/2026/12/05/how-utah-utah-ended-prohibition/">How Utah &#8212; Utah! &#8212; ended Prohibition for all the country</a>
             <div class='byline small text-muted'>
             wapo, 
             <span class="datetime">2026-12-05-10-00-00 +0000</span></div>
@@ -4713,13 +4755,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss">Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-05-02-34-15 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.wsj.com/business/eight-new-things-we-learned-from-the-jensen-huang-testimony-transcript-972cf0d3?mod=rss_worldnews">Eight New Things We Learned From the Jensen Huang Testimony Transcript</a>
             <div class='byline small text-muted'>
             wsj, 
@@ -4759,13 +4794,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nyt, 
             <span class="datetime">2026-12-05-02-09-29 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss">The biggest revelations of Jensen Huang's week in Washington</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-05-02-08-26 +0000</span></div>
             </li>
         
 
@@ -4881,24 +4909,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss">Second US judge blocks Trump's plan to build giant arch</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-05-01-32-05 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.nytimes.com/2026/12/04/climate/peru-anchovies-seafood-industry.html">El Ni&#241;o Drives Peru&#8217;s Anchovies Out of Reach</a>
             <div class='byline small text-muted'>
             nyt, 
             <span class="datetime">2026-12-05-01-27-50 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/04/us/ice-shooting-san-antonio.html">ICE Agent Shoots a Man in San Antonio, the Police Say</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-05-01-27-23 +0000</span></div>
             </li>
         
 
@@ -5634,13 +5648,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-12-04-20-24-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html">Aided by A.I., China Is Said to Have Hacked Several U.S. Agencies</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-04-20-22-25 +0000</span></div>
             </li>
         
 
@@ -6540,13 +6547,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.wsj.com/politics/policy/the-hidden-costs-of-americas-transactional-capitalism-db4e364f?mod=pls_whats_news_us_business_f">The Hidden Costs of America&#8217;s Transactional Capitalism</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-04-16-13-00 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.wsj.com/politics/policy/the-hidden-costs-of-americas-transactional-capitalism-db4e364f?mod=rss_socialpoliticsfeed">What is emerging in America might is transactional power: the exercise of discretionary authority, one deal at a time, for political or personal gain within a system the president has less control of.</a>
             <div class='byline small text-muted'>
             wsj, 
@@ -6761,13 +6761,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             bbc, 
             <span class="datetime">2026-12-04-14-33-37 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/04/us-news/trump-reveals-i-dont-believe-putin-coming-to-miami-g20-summit-after-controversial-invite/">Trump reveals &#8216;I don&#8217;t believe&#8217; Putin is coming to Miami G20 summit after controversial invite</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-04-14-29-07 +0000</span></div>
             </li>
         
 
@@ -7870,13 +7863,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/03/business/amazon-plans-to-scrap-nyc-warehouse-expansion-over-mamdanis-delivery-bill-sources/">Amazon plans to scrap NYC warehouse expansion over Mamdani&#8217;s delivery bill: sources</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-03-22-32-03 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.washingtonpost.com/politics/2026/12/03/first-time-black-women-will-serve-us-senate-leadership/">For the first time, Black women will serve in U.S. Senate leadership</a>
             <div class='byline small text-muted'>
             wapo, 
@@ -8143,13 +8129,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.washingtonpost.com/politics/2026/11/28/alan-armstrong-is-leaving-senate-after-helping-it-pass-permitting-bill/">How a little-known senator helped pass the permitting bill Trump just signed</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-03-20-21-22 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.nytimes.com/2026/12/03/world/europe/vatican-abuse-clerical-orders.html">Catholic Religious Order Members Vulnerable to Abuse, Vatican Report Warns</a>
             <div class='byline small text-muted'>
             nyt, 
@@ -8171,13 +8150,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.washingtonpost.com/business/2026/12/03/medicare-open-enrollment-ends-dec-7-dont-miss-out/">Medicare open enrollment ends Dec. 7. Don&#8217;t miss out.</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-03-20-15-00 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.latimes.com/california/story/2026-12-03/3-7-magnitude-earthquake-strikes-manhattan-beach">Magnitude 4 earthquake strikes Manhattan Beach. There could be aftershocks.</a>
             <div class='byline small text-muted'>
             latimes, 
@@ -8189,27 +8161,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             48hills, 
             <span class="datetime">2026-12-03-20-11-56 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/health/2026/12/03/cdc-director-says-us-may-need-years-regain-measles-elimination/">CDC director says U.S. may need years to regain measles-elimination status</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-03-20-01-22 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html">Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-03-19-53-31 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html">Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-03-19-53-31 +0000</span></div>
             </li>
         
 
@@ -9074,13 +9025,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.latimes.com/environment/story/2026-12-03/extreme-storm-record-rainfall">Record-setting 'wettest day' brings L.A. region an average 23% of annual rainfall</a>
-            <div class='byline small text-muted'>
-            latimes, 
-            <span class="datetime">2026-12-03-11-00-00 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.latimes.com/california/story/2026-12-03/la-me-rent-program">L.A. takes first step toward rent subsidy program for older and disabled tenants</a>
             <div class='byline small text-muted'>
             latimes, 
@@ -9089,6 +9033,13 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
         
 
             <li><a href="https://www.latimes.com/science/story/2026-12-03/southern-californias-great-sea-turtle-baby-boom-has-ended-for-now">Southern California's great sea turtle baby boom has ended &#8212; for now</a>
+            <div class='byline small text-muted'>
+            latimes, 
+            <span class="datetime">2026-12-03-11-00-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.latimes.com/environment/story/2026-12-03/extreme-storm-record-rainfall">Record-setting 'wettest day' brings L.A. region an average 23% of annual rainfall</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-03-11-00-00 +0000</span></div>
@@ -11713,13 +11664,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.latimes.com/california/story/2026-11-29/video-shows-federal-agent-violently-dragging-worker-out-of-california-grocery-store">'As if he was a dog': Video shows federal agent dragging man out of California grocery store</a>
-            <div class='byline small text-muted'>
-            latimes, 
-            <span class="datetime">2026-11-30-00-06-33 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss">BBQ restaurants are a sign of new wealth in North Korea - but where is the money from?</a>
             <div class='byline small text-muted'>
             bbc, 
@@ -11829,13 +11773,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             missionlocal, 
             <span class="datetime">2026-11-29-14-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html">Netanyahu, Under Pressure, Offers Rival Lead in Unity Government</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-11-29-13-33-07 +0000</span></div>
             </li>
         
 
