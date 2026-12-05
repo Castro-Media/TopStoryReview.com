@@ -19,7 +19,7 @@ title: World News
     </fieldset>
 </section>
 
-<div class="byline small text-muted">List updated <span class="datetime">2026-12-05 14:10 UTC</span>.</div>
+<div class="byline small text-muted">List updated <span class="datetime">2026-12-05 15:10 UTC</span>.</div>
 
 <p>Every aspect of this analysis and app are running in github and completely open source.
 Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> and
@@ -27,75 +27,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
 <div id="top1h" class="col-12">
     <h2>Top 1h</h2>
     <ul>
-        
-            <li><a href="https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html">Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-05-12-11-47 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss">Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-05-12-07-15 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss">Pilot rescued after US fighter jet downed in Strait of Hormuz</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-05-12-28-39 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/world/middle-east/militants-take-hostages-including-foreigners-in-attack-on-mine-in-pakistan-0752653c?mod=rss_worldnews">Militants Take Hostages Including Foreigners in Attack on Mine in Pakistan</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-05-12-43-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/business/2026/12/05/us-workforce-has-only-shrunk-handful-times-modern-history-always-during-recessions-or-their-recoveries/">U.S. economy is losing workers due to immigration restrictions, retirements</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-05-12-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.startribune.com/minnesota-gop-klobuchar-taxes/601936918">Minnesota Republicans rally behind Klobuchar &#8212; at least on taxes</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-05-12-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.startribune.com/northern-minnesota-cabin-30-acres-for-sale-off-grid/601928209">This log hunting shack with 30 acres is a throwback to simpler times</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-05-12-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/c9ly4dnlyd5mo?at_medium=RSS&at_campaign=rss">Community cafe tackles food poverty and isolation</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-05-12-20-06 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://missionlocal.org/2026/12/dani-butler-was-everyones-friend/">Danette &#8216;Dani&#8217; Butler was everyone&#8217;s friend</a>
-            <div class='byline small text-muted'>
-            missionlocal, 
-            <span class="datetime">2026-12-05-12-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.startribune.com/this-man-is-combating-loneliness-in-minneapolis-with-powerpoint-presentations/601921490">This man is combating loneliness in Minneapolis &#8212; with PowerPoint presentations</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-05-12-00-00 +0000</span></div>
-            </li>
         
     </ul>
 </div>
@@ -125,17 +56,17 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/04/us-news/john-bolton-sentenced-to-six-months-in-prison-in-classified-documents-case/">John Bolton sentenced to six months in prison in classified documents case</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-04-18-28-32 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.chicagotribune.com/2026/12/04/our-necessary-first-down-arlington-heights-mayor-tries-to-reassure-taxpayers-schools-and-other-towns-after-stadium-bill-approved/">&#8216;Our necessary first down&#8217;: Arlington Heights mayor tries to reassure taxpayers, schools and other towns after stadium bill approved</a>
             <div class='byline small text-muted'>
             chitri, 
             <span class="datetime">2026-12-04-23-54-57 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.cbc.ca/news/world/us-bolton-sentencing-9.7447727?cmp=rss">Trump adviser-turned-critic John Bolton gets 6 months in prison in classified documents case</a>
+            <div class='byline small text-muted'>
+            cbc, 
+            <span class="datetime">2026-12-04-18-45-10 +0000</span></div>
             </li>
         
 
@@ -167,10 +98,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss">She spent millions on her ex-husband and his family - then they brutally killed her</a>
+            <li><a href="https://www.wsj.com/politics/policy/the-hidden-costs-of-americas-transactional-capitalism-db4e364f?mod=rss_socialpoliticsfeed">What is emerging in America might is transactional power: the exercise of discretionary authority, one deal at a time, for political or personal gain within a system the president has less control of.</a>
             <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-04-19-02-19 +0000</span></div>
+            wsj, 
+            <span class="datetime">2026-12-04-16-13-00 +0000</span></div>
             </li>
         
     </ul>
@@ -255,110 +186,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
 <div id="all1h" class="col-12">
     <h2>All 1h</h2>
     <ul>
-        
-            <li><a href="https://www.wsj.com/world/middle-east/militants-take-hostages-including-foreigners-in-attack-on-mine-in-pakistan-0752653c?mod=rss_worldnews">Militants Take Hostages Including Foreigners in Attack on Mine in Pakistan</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-05-12-43-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss">Pilot rescued after US fighter jet downed in Strait of Hormuz</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-05-12-28-39 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss">Pilot rescued after US fighter jet downed in Strait of Hormuz</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-05-12-28-39 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/c9ly4dnlyd5mo?at_medium=RSS&at_campaign=rss">Community cafe tackles food poverty and isolation</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-05-12-20-06 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/politics/2026/12/05/military-firing-squad-will-execute-nidal-malik-hasan-fort-hood/">What to know about the military firing squad execution at Fort Hood</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-05-12-17-20 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html">Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-05-12-11-47 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html">Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-05-12-11-47 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html">Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-05-12-11-47 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss">Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-05-12-07-15 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss">Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-05-12-07-15 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.startribune.com/minnesota-gop-klobuchar-taxes/601936918">Minnesota Republicans rally behind Klobuchar &#8212; at least on taxes</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-05-12-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.startribune.com/this-man-is-combating-loneliness-in-minneapolis-with-powerpoint-presentations/601921490">This man is combating loneliness in Minneapolis &#8212; with PowerPoint presentations</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-05-12-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.startribune.com/northern-minnesota-cabin-30-acres-for-sale-off-grid/601928209">This log hunting shack with 30 acres is a throwback to simpler times</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-05-12-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/business/2026/12/05/us-workforce-has-only-shrunk-handful-times-modern-history-always-during-recessions-or-their-recoveries/">U.S. economy is losing workers due to immigration restrictions, retirements</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-05-12-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://missionlocal.org/2026/12/dani-butler-was-everyones-friend/">Danette &#8216;Dani&#8217; Butler was everyone&#8217;s friend</a>
-            <div class='byline small text-muted'>
-            missionlocal, 
-            <span class="datetime">2026-12-05-12-00-00 +0000</span></div>
-            </li>
         
     </ul>
 </div>
@@ -3836,83 +3663,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nyt, 
             <span class="datetime">2026-12-04-13-55-06 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/nation/2026/12/04/democrats-have-now-won-260-house-seats-most-since-1990/">Democrats have now won 260 House seats &#8212; the most since 1990</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-04-13-50-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/c6jrezve7yw5o?at_medium=RSS&at_campaign=rss">Remains of another 21 infants found at former mother-and-baby home</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-04-13-37-02 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/04/us-news/john-bolton-carries-white-house-tagged-bag-to-court-for-sentencing-in-classified-documents-case/">John Bolton carries White House-tagged bag as he heads to sentencing in classified documents case</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-04-13-32-06 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.chicagotribune.com/2026/12/04/chicago-bears-soldier-field-stadium-news/">What to know about the Chicago Bears&#8217; possible move from Soldier Field</a>
-            <div class='byline small text-muted'>
-            chitri, 
-            <span class="datetime">2026-12-04-13-30-02 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.chicagotribune.com/2026/12/04/chicago-bears-soldier-field-stadium-news/">What to know about the Chicago Bears&#8217; possible move from Soldier Field</a>
-            <div class='byline small text-muted'>
-            chitri, 
-            <span class="datetime">2026-12-04-13-30-02 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/world/2026/12/04/edmundo-gonzlez-who-proved-he-beat-maduro-2024-vote-returns-venezuela/">Edmundo Gonz&#225;lez, who proved he beat Maduro in 2024 vote, returns to Venezuela</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-04-13-30-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/02/business/tesla-california-racism-verdict.html">California Judge Likely to Rule Against Tesla in Racism Case</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-04-13-28-34 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss">Wall Street to launch all-night share trading</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-04-13-26-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/world/2026/12/04/russia-threatens-retaliation-after-us-arrests-journalist-mikhail-akinchenko/">Moscow threatens retaliation after U.S. arrests Russian journalist</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-04-13-14-59 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/04/us-news/iran-linked-hackers-steal-us-inmate-data-across-multiple-states-send-bomb-threats-to-jails/">Iran-linked hackers steal US inmate data across multiple states, send bomb threats to jails</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-04-13-05-49 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/04/arts/russell-brand-appeal.html">Russell Brand Applies to Appeal Rape Conviction and Prison Sentence</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-04-12-59-40 +0000</span></div>
             </li>
         
     </ul>
