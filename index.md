@@ -19,7 +19,7 @@ title: World News
     </fieldset>
 </section>
 
-<div class="byline small text-muted">List updated <span class="datetime">2026-12-06 22:09 UTC</span>.</div>
+<div class="byline small text-muted">List updated <span class="datetime">2026-12-06 23:09 UTC</span>.</div>
 
 <p>Every aspect of this analysis and app are running in github and completely open source.
 Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> and
@@ -27,75 +27,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
 <div id="top1h" class="col-12">
     <h2>Top 1h</h2>
     <ul>
-        
-            <li><a href="https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html">Chuck Schumer, Senate Democratic Leader, Won&#8217;t Seek Re-Election in 2028, Ending a Nearly Half-Century Run</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-06-20-34-44 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/06/world-news/israeli-opposition-leader-gadi-eisenkot-says-he-has-formed-government-will-oust-netanyahu-as-prime-minister/">Israeli opposition leader Gadi Eisenkot says he has formed government, will oust Netanyahu as prime minister</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-06-20-09-23 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/06/us-news/gop-nyc-councilwoman-paladino-rips-mamdani-dems-over-response-to-chefs-fatal-subway-beating/">GOP NYC Councilwoman rips Mamdani, Dems over response to chef&#8217;s fatal subway beating: &#8216;Enemy of civilization&#8217;</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-06-20-49-35 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/06/world/africa/gambia-adama-barrow-election.html">Gambia&#8217;s President, Adama Barrow, Wins Third Term Despite Pledge</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-06-20-13-24 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/06/us-news/california-homes-above-abandoned-mines-see-added-risk-from-el-nino/">California&#8217;s Gold Rush-era ticking time bomb revealed &#8212; leaving thousands of homes at risk</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-06-20-13-27 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/06/us-news/tragic-nyc-straphanger-killed-in-seat-flap-was-very-cautious-doting-married-dad/">Tragic NYC straphanger killed in seat flap was &#8216;very cautious,&#8217; doting married dad:&#160; &#8216;He wasn&#8217;t about trouble&#8217;</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-06-20-01-31 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/06/us/politics/schumers-decision-democrats-criticism.html">Chuck Schumer Announces Retirement After Recent Criticisms From Democrats</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-06-19-58-06 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/business/2026/12/06/she-lost-her-16m-winning-lottery-ticket-heres-what-happened-next/">She lost her $16M-winning lottery ticket. Here&#8217;s what happened next.</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-06-20-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/06/world-news/feds-lead-crackdown-of-sextortion-networks-in-africa-and-asia-leading-to-13-arrests-linked-to-us-teen-suicides/">Feds lead crackdown of sextortion networks in Africa and Asia &#8212; leading to 13 arrests linked to US teen suicides</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-06-20-45-37 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.startribune.com/minnesota-vikings-carolina-panthers-score-today-nfl-week-13-live-updates-channel-kirk-cousins-stats/601932070">Live: Vikings QB Kirk Cousins gets key target back for Panthers game</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-06-20-23-32 +0000</span></div>
-            </li>
         
     </ul>
 </div>
@@ -118,13 +49,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.wsj.com/us-news/fort-hood-shooter-executed-by-military-firing-squad-f761fc2a?mod=rss_usnews">Fort Hood Shooter Executed by Military Firing Squad</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-05-21-05-00 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.wsj.com/politics/policy/stephen-miller-trump-chief-of-staff-b178cf1f?mod=rss_socialpoliticsfeed">Trump&#8217;s new chief of staff, Stephen Miller, has been preparing for years to flex the president&#8217;s executive authority</a>
             <div class='byline small text-muted'>
             wsj, 
@@ -139,10 +63,24 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
+            <li><a href="https://www.washingtonpost.com/national-security/2026/12/05/fort-hood-shooter-nidal-hasan-set-be-executed-by-firing-squad/">Army executes Fort Hood shooter Nidal Hasan by firing squad</a>
+            <div class='byline small text-muted'>
+            wapo, 
+            <span class="datetime">2026-12-05-23-56-21 +0000</span></div>
+            </li>
+        
+
             <li><a href="https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss">Three foreigners among eight killed in militant attack on Pakistan mine</a>
             <div class='byline small text-muted'>
             bbc, 
             <span class="datetime">2026-12-06-03-21-21 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/06/world-news/israel-kills-chief-of-hamas-military-wing-nafez-sabih-in-gaza/">Israel kills Hamas military chief Nafez Sabih in overnight strike &#8212; sixth slain boss in recent months</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-06-09-46-19 +0000</span></div>
             </li>
         
 
@@ -157,13 +95,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nypost, 
             <span class="datetime">2026-12-06-18-44-30 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/06/world-news/israel-kills-chief-of-hamas-military-wing-nafez-sabih-in-gaza/">Israel kills Hamas military chief Nafez Sabih in overnight strike &#8212; sixth slain boss in recent months</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-06-09-46-19 +0000</span></div>
             </li>
         
 
@@ -255,341 +186,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
 <div id="all1h" class="col-12">
     <h2>All 1h</h2>
     <ul>
-        
-            <li><a href="https://nypost.com/2026/12/06/us-news/porn-star-dani-daniels-reveals-husband-killed-himself-after-wedding-anniversary/">Porn star Dani Daniels reveals husband killed himself after wedding anniversary</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-06-20-54-11 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government">Live Updates: Gadi Eisenkot Says He Is Ready to Form Government in Israel</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-06-20-53-42 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/politics/2026/12/06/what-schumers-departure-means-future-democratic-party/">What Schumer&#8217;s departure means for the future of the Democratic Party</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-06-20-49-46 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/06/us-news/gop-nyc-councilwoman-paladino-rips-mamdani-dems-over-response-to-chefs-fatal-subway-beating/">GOP NYC Councilwoman rips Mamdani, Dems over response to chef&#8217;s fatal subway beating: &#8216;Enemy of civilization&#8217;</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-06-20-49-35 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/06/world-news/feds-lead-crackdown-of-sextortion-networks-in-africa-and-asia-leading-to-13-arrests-linked-to-us-teen-suicides/">Feds lead crackdown of sextortion networks in Africa and Asia &#8212; leading to 13 arrests linked to US teen suicides</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-06-20-45-37 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/world/2026/12/06/iran-ends-legal-limbo-women-who-use-motorcycles/">Iran ends legal limbo for women who use motorcycles</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-06-20-45-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/06/us-news/influencer-claims-horror-beating-death-of-chinese-chef-on-subway-is-white-peoples-fault/">Influencer claims Western culture is to blame for Chinese chef&#8217;s NYC subway beating</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-06-20-43-48 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/world/middle-east/israeli-opposition-agrees-to-a-government-that-will-oust-netanyahu-3f531834?mod=rss_worldnews">Israeli Opposition Agrees to Form Government That Will Oust Netanyahu</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-06-20-42-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/06/world/ukraine-russia-war-israel.html">Breaking Ukraine&#8217;s Will</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-06-20-41-31 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html">Yemen&#8217;s Houthis Hit Saudi Skyscraper in Riyadh</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-06-20-37-49 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html">Yemen&#8217;s Houthis Hit Saudi Skyscraper in Riyadh</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-06-20-37-49 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.startribune.com/a-prescribed-cocktail-of-drugs-then-years-of-civil-commitments-the-stain-endures/601515139">Teacher says misdiagnosis began her &#8216;nightmare&#8217; in state&#8217;s civil commitment system</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-06-20-35-52 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html">Chuck Schumer, Senate Democratic Leader, Won&#8217;t Seek Re-Election in 2028, Ending a Nearly Half-Century Run</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-06-20-34-44 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html">Chuck Schumer, Senate Democratic Leader, Won&#8217;t Seek Re-Election in 2028, Ending a Nearly Half-Century Run</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-06-20-34-44 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/06/us/politics/schumer-retirement-ocasio-cortez-senate-president-2028.html">Schumer&#8217;s Retirement Sharpens a Dilemma for Ocasio-Cortez: Run for Senate or President?</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-06-20-31-20 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/06/us/politics/schumer-retirement-ocasio-cortez-senate-president-2028.html">Schumer&#8217;s Retirement Sharpens a Dilemma for Ocasio-Cortez: Run for Senate or President?</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-06-20-31-20 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/06/us-news/south-dakota-gop-leader-amber-hulse-28-says-partys-messaging-to-young-voters-is-awful/">South Dakota GOP leader, 28, says party&#8217;s messaging to young voters is &#8216;awful&#8217;</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-06-20-31-11 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/06/business/kohls-holiday-shopping-chief-executive.html">After Four Messy Years, Kohl&#8217;s Finally Picks Up the Clutter</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-06-20-30-16 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.startribune.com/minnesota-vikings-carolina-panthers-score-today-nfl-week-13-live-updates-channel-kirk-cousins-stats/601932070">Live: Vikings QB Kirk Cousins gets key target back for Panthers game</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-06-20-23-32 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/06/us-news/california-man-dubbed-king-of-xmas-goes-to-war-with-county-over-lights-display/">California man dubbed &#8216;King of Xmas&#8217; goes to war with county over blockbuster lights display: &#8216;They can&#8217;t stop me&#8217;</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-06-20-22-48 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/06/us/california-trump-john-wayne-renaming.html">Trump&#8217;s Renaming of California Landmarks for John Wayne Is a &#8216;Waste of Time,&#8217; Some Say</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-06-20-22-14 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/heres-the-latest">Here&#8217;s the latest.</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-06-20-20-09 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/heres-the-latest">Here&#8217;s the latest.</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-06-20-20-09 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/06/us-news/daniel-penny-calls-out-aoc-for-double-standard-on-nyc-subway-stomping/">Daniel Penny calls out AOC for double standard on NYC subway stomping: &#8216;Hiding like a rat&#8217;</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-06-20-17-47 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/06/us-news/california-homes-above-abandoned-mines-see-added-risk-from-el-nino/">California&#8217;s Gold Rush-era ticking time bomb revealed &#8212; leaving thousands of homes at risk</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-06-20-13-27 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/06/world/africa/gambia-adama-barrow-election.html">Gambia&#8217;s President, Adama Barrow, Wins Third Term Despite Pledge</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-06-20-13-24 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/06/world/africa/gambia-adama-barrow-election.html">Gambia&#8217;s President, Adama Barrow, Wins Third Term Despite Pledge</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-06-20-13-24 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/world/russia/cia-director-says-putin-doesnt-want-peace-in-ukraine-for-now-despite-trump-hopes-cb80c0a1?mod=rss_worldnews">CIA Director Says Putin Doesn&#8217;t Want Peace in Ukraine for Now, Despite Trump Hopes</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-06-20-13-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.startribune.com/minnesota-gophers-ucf-football-2026-cactus-bowl-game-time-date-how-to-watch-central-florida-pj-fleck/601932813">Gophers return to familiar bowl game thanks to Michigan and Ohio State opt-outs</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-06-20-11-30 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/06/business/bath-body-works-tops-off-120000-square-foot-of-leasing-at-herald-towers/">Bath & Body Works tops off 120,000 square-foot of leasing at Herald Towers</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-06-20-10-02 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/06/world-news/israeli-opposition-leader-gadi-eisenkot-says-he-has-formed-government-will-oust-netanyahu-as-prime-minister/">Israeli opposition leader Gadi Eisenkot says he has formed government, will oust Netanyahu as prime minister</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-06-20-09-23 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/eisenkot-still-has-work-to-do-before-he-can-become-prime-minister">Eisenkot still has work to do before he can become prime minister.</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-06-20-08-19 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/eisenkot-still-has-work-to-do-before-he-can-become-prime-minister">Eisenkot still has work to do before he can become prime minister.</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-06-20-08-19 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/06/us/hiker-fall-death-colorado.html">Hiker&#8217;s Fatal Fall in Colorado Mountains Is the Second in Less Than Two Weeks</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-06-20-06-54 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/world/2026/12/06/israels-gadi-eisenkot-announces-new-government-that-would-oust-netanyahu/">Israel&#8217;s Gadi Eisenkot announces plan for new government that would oust Netanyahu</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-06-20-06-06 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/politics/2026/12/06/mike-waltz-says-background-war-congress-will-guide-press-secretary-approach/">Waltz says background in war, Congress will guide approach as press secretary</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-06-20-04-21 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/06/us-news/tragic-nyc-straphanger-killed-in-seat-flap-was-very-cautious-doting-married-dad/">Tragic NYC straphanger killed in seat flap was &#8216;very cautious,&#8217; doting married dad:&#160; &#8216;He wasn&#8217;t about trouble&#8217;</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-06-20-01-31 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/business/2026/12/06/she-lost-her-16m-winning-lottery-ticket-heres-what-happened-next/">She lost her $16M-winning lottery ticket. Here&#8217;s what happened next.</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-06-20-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/06/lifestyle/where-to-see-santa-in-nyc-top-holiday-events-photo-ops/">Santa&#8217;s coming to town! Here&#8217;s where to find him in NYC this Christmas season</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-06-20-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/opinion/the-oracle-knew-how-to-pivot-9d7a1b72?mod=rss_markets_main">Opinion | The Oracle Knew How to Pivot</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-06-19-59-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/opinion/the-oracle-knew-how-to-pivot-9d7a1b72?mod=rss_usnews">Opinion | The Oracle Knew How to Pivot</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-06-19-59-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/06/us/politics/schumers-decision-democrats-criticism.html">Chuck Schumer Announces Retirement After Recent Criticisms From Democrats</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-06-19-58-06 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/06/us/politics/schumers-decision-democrats-criticism.html">Chuck Schumer Announces Retirement After Recent Criticisms From Democrats</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-06-19-58-06 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/opinion/germany-reverts-to-appeasing-moscow-0abe74c8?mod=rss_worldnews">Opinion | Germany Reverts to Appeasing Moscow</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-06-19-58-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.startribune.com/stolen-vehicle-bell-investigation/601938486">Stolen vehicle recovered in investigation into killing of Elko New Market police chief</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-06-19-57-32 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/opinion/congress-can-deliver-affordable-electricity-c14d14c0?mod=pls_whats_news_us_business_f">Opinion | Congress Can Deliver Affordable Electricity</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-06-19-57-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/opinion/congress-can-deliver-affordable-electricity-c14d14c0?mod=rss_usnews">Opinion | Congress Can Deliver Affordable Electricity</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-06-19-57-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/opinion/why-mike-waltzs-move-makes-sense-366c4d84?mod=rss_usnews">Opinion | Why Mike Waltz&#8217;s Move Makes Sense</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-06-19-57-00 +0000</span></div>
-            </li>
         
     </ul>
 </div>
@@ -2506,62 +2102,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nyt, 
             <span class="datetime">2026-12-05-21-57-47 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss">US military executes Fort Hood attacker by firing squad</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-05-21-48-29 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss">US military executes Fort Hood attacker by firing squad</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-05-21-48-29 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/world/2026/12/05/hezbollah-leader-vows-more-protests-after-clashes-erupt-across-beirut-over-groups-arms/">Hezbollah leader vows more protests after Beirut clashes erupt over group&#8217;s arms</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-05-21-30-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.chicagotribune.com/2026/12/05/hobart-plan-commission-moves-data-center-site-plan-vote-to-january/">Hobart Plan Commission moves data center site plan vote to January</a>
-            <div class='byline small text-muted'>
-            chitri, 
-            <span class="datetime">2026-12-05-21-25-22 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.chicagotribune.com/2026/12/05/jennifer-hudson-sings-for-pope/">Jennifer Hudson wows Vatican, Pope Leo at Christmas concert with songs popularized by Aretha Franklin</a>
-            <div class='byline small text-muted'>
-            chitri, 
-            <span class="datetime">2026-12-05-21-16-37 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/us-news/fort-hood-shooter-executed-by-military-firing-squad-f761fc2a?mod=rss_worldnews">Fort Hood Shooter Executed by Military Firing Squad</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-05-21-05-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/us-news/fort-hood-shooter-executed-by-military-firing-squad-f761fc2a?mod=rss_usnews">Fort Hood Shooter Executed by Military Firing Squad</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-05-21-05-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/politics/policy/newly-blue-states-lay-plans-to-curb-immigration-crackdown-0bc04ab5?mod=rss_socialpoliticsfeed">Incoming Democratic governors are identifying ways to stop cooperating with the Trump administration&#8217;s enforcement agenda</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-05-21-00-00 +0000</span></div>
             </li>
         
     </ul>
@@ -11374,13 +10914,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             chitri, 
             <span class="datetime">2026-11-29-22-35-42 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss">Houthis say they targeted Saudi gas facilities and port of Jeddah</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-11-29-21-25-49 +0000</span></div>
             </li>
         
     </ul>
