@@ -19,7 +19,7 @@ title: World News
     </fieldset>
 </section>
 
-<div class="byline small text-muted">List updated <span class="datetime">2026-12-06 14:10 UTC</span>.</div>
+<div class="byline small text-muted">List updated <span class="datetime">2026-12-06 15:09 UTC</span>.</div>
 
 <p>Every aspect of this analysis and app are running in github and completely open source.
 Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> and
@@ -28,73 +28,73 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
     <h2>Top 1h</h2>
     <ul>
         
-            <li><a href="https://nypost.com/2026/12/06/us-news/aoc-gushes-about-schumer-following-his-retirement-news-after-shading-him-just-days-earlier/">AOC gushes about Schumer following his retirement news &#8212; after shading him just days earlier</a>
+            <li><a href="https://www.startribune.com/senate-democratic-leader-schumer-will-retire-in-2028-ending-a-nearly-half-century-run/601938445">Senate Democratic leader Schumer will retire in 2028, ending a nearly half-century run</a>
             <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-06-12-43-25 +0000</span></div>
+            startribune, 
+            <span class="datetime">2026-12-06-13-48-15 +0000</span></div>
             </li>
         
 
             <li><a href="https://www.wsj.com/politics/policy/schumer-wont-seek-re-election-in-2028-after-securing-majority-leader-role-c3b6ba2b?mod=rss_socialpoliticsfeed">Sen. Chuck Schumer won&#8217;t seek re-election in 2028 after more than four decades representing New York in Congress and the past 10 years as the top Senate Democrat.</a>
             <div class='byline small text-muted'>
             wsj, 
-            <span class="datetime">2026-12-06-12-42-00 +0000</span></div>
+            <span class="datetime">2026-12-06-13-23-00 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html">Schumer Will Retire in 2028, Ending a Nearly Half-Century Run</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-06-11-56-57 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss">Hamas military chief killed in overnight Gaza strike</a>
+            <li><a href="https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss">Business secretary warns against laws to slow AI development</a>
             <div class='byline small text-muted'>
             bbc, 
-            <span class="datetime">2026-12-06-12-17-02 +0000</span></div>
+            <span class="datetime">2026-12-06-13-49-15 +0000</span></div>
             </li>
         
 
-            <li><a href="https://missionlocal.org/2026/12/tenderloin-tiny-movie-house-opens-soon/">Good art comes in small packages: A Tenderloin (tiny) movie house opens soon</a>
+            <li><a href="https://nypost.com/2026/12/06/world-news/surfer-killed-by-shark-australias-fifth-fatal-attack-in-2026/">Surfer killed in suspected shark attack &#8212; Australia&#8217;s fifth fatal encounter in 2026</a>
             <div class='byline small text-muted'>
-            missionlocal, 
-            <span class="datetime">2026-12-06-12-00-00 +0000</span></div>
+            nypost, 
+            <span class="datetime">2026-12-06-13-49-22 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss">Chicago Med star Marlyne Barrett dies aged 48</a>
+            <li><a href="https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html">Israel&#8217;s Eisenkot Pushes to Form a Government as Deadline Looms</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-06-13-05-48 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss">Burnham's meetings with Man City to be published 'shortly', minister says</a>
             <div class='byline small text-muted'>
             bbc, 
-            <span class="datetime">2026-12-06-12-09-52 +0000</span></div>
+            <span class="datetime">2026-12-06-12-58-27 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2026/12/06/business/nfl-packers-games-cost.html">A $2,000 Trip to an NFL Game Can Blitz a Family&#8217;s Budget</a>
+            <li><a href="https://nypost.com/2026/12/06/science/fiji-ships-luxury-water-abroad-as-el-nino-keeps-locals-parched/">Fiji ships luxury water abroad &#8212; as El Ni&#241;o keeps locals parched</a>
             <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-06-12-08-45 +0000</span></div>
+            nypost, 
+            <span class="datetime">2026-12-06-13-00-00 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.startribune.com/sen-chuck-schumer-will-not-seek-reelection-in-2028-after-fending-off-a-bid-to-oust-him-as-the-senate-democratic-leader/601938426">Senate Democratic leader Chuck Schumer won't run in 2028, ending a career that's shaped his party</a>
+            <li><a href="https://www.latimes.com/california/story/2026-12-06/ai-toys-parents-holidays">AI toys infiltrate holiday gifts, leading parents to ponder the future of childhood play</a>
             <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-06-12-40-13 +0000</span></div>
+            latimes, 
+            <span class="datetime">2026-12-06-13-00-00 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2026/12/06/business/retirement-illness-cystic-fibrosis.html">Planning for a Retirement They Didn&#8217;t Think They&#8217;d Live to See</a>
+            <li><a href="https://www.cbc.ca/news/world/hamas-leader-killed-gaza-strike-israeli-military-9.7449984?cmp=rss">Israeli military kills chief of Hamas's armed wing in Gaza strike</a>
             <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-06-12-12-29 +0000</span></div>
+            cbc, 
+            <span class="datetime">2026-12-06-13-23-45 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.startribune.com/we-both-cheated-can-we-build-a-trusting-relationship/601932752">We both cheated. Can we build a trusting relationship?</a>
+            <li><a href="https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss">Criticism grows of potential BBC funding proposal as licence fee decision looms</a>
             <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-06-12-00-00 +0000</span></div>
+            bbc, 
+            <span class="datetime">2026-12-06-13-17-16 +0000</span></div>
             </li>
         
     </ul>
@@ -121,14 +121,14 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <li><a href="https://www.wsj.com/politics/policy/schumer-wont-seek-re-election-in-2028-after-securing-majority-leader-role-c3b6ba2b?mod=rss_socialpoliticsfeed">Sen. Chuck Schumer won&#8217;t seek re-election in 2028 after more than four decades representing New York in Congress and the past 10 years as the top Senate Democrat.</a>
             <div class='byline small text-muted'>
             wsj, 
-            <span class="datetime">2026-12-06-12-42-00 +0000</span></div>
+            <span class="datetime">2026-12-06-13-23-00 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2026/12/05/us/politics/ratcliffe-cia-alice-huang-chinese-intelligence.html">C.I.A. Chief Broadly Confirms Alice Huang&#8217;s Ties to Chinese Intelligence</a>
+            <li><a href="https://www.wsj.com/politics/policy/eight-new-things-we-learned-from-the-jensen-huang-testimony-transcript-972cf0d3?mod=rss_socialpoliticsfeed">Jensen Huang gave details about his affair with Alice Huang while sidestepping hundreds of questions in a closed-door congressional interview earlier this week</a>
             <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-06-02-41-51 +0000</span></div>
+            wsj, 
+            <span class="datetime">2026-12-06-03-43-00 +0000</span></div>
             </li>
         
 
@@ -139,10 +139,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.wsj.com/politics/national-security/u-s-investigating-whether-friendly-fire-brought-down-f-16-near-iran-f2223c94?mod=rss_socialpoliticsfeed">The U.S. is investigating the possibility that friendly fire took down the F-16 that crashed near the Strait of Hormuz on Friday, according to U.S. officials familiar with the incident</a>
+            <li><a href="https://nypost.com/2026/12/06/world-news/israel-kills-chief-of-hamas-military-wing-nafez-sabih-in-gaza/">Israel kills Hamas military chief Nafez Sabih in overnight strike &#8212; sixth slain boss in recent months</a>
             <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-05-23-17-00 +0000</span></div>
+            nypost, 
+            <span class="datetime">2026-12-06-09-46-19 +0000</span></div>
             </li>
         
 
@@ -150,6 +150,13 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nypost, 
             <span class="datetime">2026-12-06-02-30-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/05/world-news/iran-claims-us-f-16-downed-near-strait-of-hormuz-was-hit-by-friendly-fire/">Iran changes its tune on downed US F-16 near Strait of Hormuz &#8212; now claiming American friendly fire</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-05-15-00-16 +0000</span></div>
             </li>
         
 
@@ -166,13 +173,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <span class="datetime">2026-12-05-15-30-00 +0000</span></div>
             </li>
         
-
-            <li><a href="https://www.cbc.ca/news/world/fort-hood-shooter-execution-9.7449612?cmp=rss">U.S. army executes Fort Hood shooter by firing squad at same base where he killed 13</a>
-            <div class='byline small text-muted'>
-            cbc, 
-            <span class="datetime">2026-12-05-18-33-26 +0000</span></div>
-            </li>
-        
     </ul>
 </div>
 
@@ -180,24 +180,24 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
     <h2>Top 7d</h2>
     <ul>
         
-            <li><a href="https://www.wsj.com/politics/national-security/jensen-huang-says-he-didnt-give-sensitive-nvidia-information-to-alice-huang-5da20168?mod=rss_socialpoliticsfeed">Jensen Huang told lawmakers he doesn&#8217;t think he gave sensitive information about Nvidia to Alice Huang, defending himself from allegations that his affair compromised national security</a>
+            <li><a href="https://www.wsj.com/politics/policy/trump-defends-nvidias-jensen-huang-after-rocky-senate-hearing-a44e4d31?mod=rss_socialpoliticsfeed">President Trump defended Nvidia CEO Jensen Huang, saying he should continue to lead the company despite rocky testimony before Congress</a>
             <div class='byline small text-muted'>
             wsj, 
-            <span class="datetime">2026-12-02-02-20-00 +0000</span></div>
+            <span class="datetime">2026-12-04-17-10-00 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.wsj.com/politics/policy/new-york-sues-trump-administration-to-block-immigration-detention-facility-ffe14bb2?mod=rss_socialpoliticsfeed">New York Attorney General Letitia James is suing the Trump administration to block the opening of a new 100-bed immigration detention facility that will house migrants in a tent-like structure</a>
+            <li><a href="https://www.nytimes.com/2026/12/01/world/middleeast/netanyahu-eisenkot-iran.html">Will Israel Get a New Prime Minister, or Will There Be New Strikes on Iran?</a>
             <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-04-21-37-00 +0000</span></div>
+            nyt, 
+            <span class="datetime">2026-12-01-16-59-22 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.chicagotribune.com/2026/12/02/bears-stadium-veto-session-legislation/">Chicago Bears stadium bill unveiled in Illinois Senate, setting up vote on final day of fall session</a>
+            <li><a href="https://www.chicagotribune.com/2026/12/01/illinois-veto-session-bears-data-centers-agenda/">Chicago Bears stadium, data center bills top Illinois lawmakers&#8217; veto session agenda as speaker race looms</a>
             <div class='byline small text-muted'>
             chitri, 
-            <span class="datetime">2026-12-03-01-50-39 +0000</span></div>
+            <span class="datetime">2026-12-02-01-01-00 +0000</span></div>
             </li>
         
 
@@ -208,38 +208,31 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.wsj.com/politics/policy/the-hidden-costs-of-americas-transactional-capitalism-db4e364f?mod=rss_socialpoliticsfeed">What is emerging in America might is transactional power: the exercise of discretionary authority, one deal at a time, for political or personal gain within a system the president has less control of.</a>
+            <li><a href="https://www.wsj.com/politics/five-things-to-know-about-mike-waltz-trumps-new-press-secretary-6820bb93?mod=rss_socialpoliticsfeed">President Trump has selected U.N. Ambassador Mike Waltz to become his next White House press secretary. Here are five things to know.</a>
             <div class='byline small text-muted'>
             wsj, 
-            <span class="datetime">2026-12-04-16-13-00 +0000</span></div>
+            <span class="datetime">2026-12-05-18-38-00 +0000</span></div>
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/06/world-news/cia-chief-says-russia-wont-end-ukraine-war-this-winter-touts-trumps-strategic-patience-on-iran/">CIA chief says Russia won&#8217;t end Ukraine war this winter, touts Trump&#8217;s &#8216;strategic patience&#8217; on Iran</a>
+            <li><a href="https://nypost.com/2026/12/05/world-news/british-spy-chief-warns-of-ais-catastrophic-risks-and-widespread-cyber-disruption-ahead/">British spy chief warns of AI&#8217;s &#8216;catastrophic risks&#8217; and widespread cyber disruption ahead</a>
             <div class='byline small text-muted'>
             nypost, 
-            <span class="datetime">2026-12-06-08-29-04 +0000</span></div>
+            <span class="datetime">2026-12-05-18-22-57 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.chicagotribune.com/2026/11/30/canada-suspected-ai-assisted-cyberattack/">Canada detects a suspected AI-assisted cyberattack and warns some services may be taken offline</a>
+            <li><a href="https://www.latimes.com/business/story/2026-12-01/la-me-warren-buffett">Warren Buffett, stock market genius and one of the world's richest men, dies at 96</a>
+            <div class='byline small text-muted'>
+            latimes, 
+            <span class="datetime">2026-12-01-23-23-31 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.chicagotribune.com/2026/12/02/orange-county-john-wayne-airport/">Orange County will take John Wayne&#8217;s name off its airport</a>
             <div class='byline small text-muted'>
             chitri, 
-            <span class="datetime">2026-12-01-02-32-45 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/05/us-news/nvidia-ceo-jensen-huang-was-asked-if-he-had-a-memory-disorder-during-congressional-hearing-where-he-responded-i-dont-know-or-i-do-not-recall-260-times/">Nvidia CEO Jensen Huang was asked if he had a &#8216;memory disorder&#8217; during congressional hearing where he responded &#8216;I don&#8217;t know&#8217; or &#8216;I do not recall&#8217; 260 times</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-05-05-31-40 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.chicagotribune.com/2026/12/03/cook-county-calumet-city-river-oaks/">Cook County provides tax break for partially occupied retail building near Calumet City&#8217;s River Oaks Center</a>
-            <div class='byline small text-muted'>
-            chitri, 
-            <span class="datetime">2026-12-03-19-36-59 +0000</span></div>
+            <span class="datetime">2026-12-02-15-32-46 +0000</span></div>
             </li>
         
 
@@ -249,6 +242,13 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <span class="datetime">2026-12-04-14-11-00 +0000</span></div>
             </li>
         
+
+            <li><a href="https://www.wsj.com/politics/policy/huangs-senate-hearing-was-bad-lutnicks-might-be-worse-c2d6d3e6?mod=rss_socialpoliticsfeed">Jensen Huang&#8217;s Senate testimony was rough, but Commerce Secretary Howard Lutnick might have an even harder time at his own hearing Dec. 17. Read more in today&#8217;s WSJ Politics newsletter:</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-04-11-42-00 +0000</span></div>
+            </li>
+        
     </ul>
 </div>
 
@@ -256,108 +256,164 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
     <h2>All 1h</h2>
     <ul>
         
-            <li><a href="https://nypost.com/2026/12/06/us-news/aoc-gushes-about-schumer-following-his-retirement-news-after-shading-him-just-days-earlier/">AOC gushes about Schumer following his retirement news &#8212; after shading him just days earlier</a>
+            <li><a href="https://www.nytimes.com/live/2026/12/06/us/chuck-schumer-retiring/heres-the-latest">Here&#8217;s the latest.</a>
             <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-06-12-43-25 +0000</span></div>
+            nyt, 
+            <span class="datetime">2026-12-06-13-51-19 +0000</span></div>
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/06/us-news/aoc-gushes-about-schumer-following-his-retirement-news-after-shading-him-just-days-earlier/">AOC gushes about Schumer following his retirement news &#8212; after shading him just days earlier</a>
+            <li><a href="https://www.nytimes.com/live/2026/12/06/us/chuck-schumer-retiring/heres-the-latest">Here&#8217;s the latest.</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-06-13-51-19 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/06/world-news/surfer-killed-by-shark-australias-fifth-fatal-attack-in-2026/">Surfer killed in suspected shark attack &#8212; Australia&#8217;s fifth fatal encounter in 2026</a>
             <div class='byline small text-muted'>
             nypost, 
-            <span class="datetime">2026-12-06-12-43-25 +0000</span></div>
+            <span class="datetime">2026-12-06-13-49-22 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss">Business secretary warns against laws to slow AI development</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-06-13-49-15 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss">Business secretary warns against laws to slow AI development</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-06-13-49-15 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.startribune.com/senate-democratic-leader-schumer-will-retire-in-2028-ending-a-nearly-half-century-run/601938445">Senate Democratic leader Schumer will retire in 2028, ending a nearly half-century run</a>
+            <div class='byline small text-muted'>
+            startribune, 
+            <span class="datetime">2026-12-06-13-48-15 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html">Schumer Will Retire in 2028, Ending a Nearly Half-Century Run</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-06-13-38-04 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html">Schumer Will Retire in 2028, Ending a Nearly Half-Century Run</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-06-13-38-04 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.cbc.ca/news/world/search-for-missing-mh370-plane-resumes-9.7449971?cmp=rss">Families say search for missing MH370 plane resumes</a>
+            <div class='byline small text-muted'>
+            cbc, 
+            <span class="datetime">2026-12-06-13-35-13 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.cbc.ca/news/world/barrick-suspends-operations-at-pakistan-mining-project-9.7449976?cmp=rss">Barrick suspends operations at Pakistan mining project after militant attack</a>
+            <div class='byline small text-muted'>
+            cbc, 
+            <span class="datetime">2026-12-06-13-27-07 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss">Surfer dies in shark attack in eastern Australia</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-06-13-24-41 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.cbc.ca/news/world/hamas-leader-killed-gaza-strike-israeli-military-9.7449984?cmp=rss">Israeli military kills chief of Hamas's armed wing in Gaza strike</a>
+            <div class='byline small text-muted'>
+            cbc, 
+            <span class="datetime">2026-12-06-13-23-45 +0000</span></div>
             </li>
         
 
             <li><a href="https://www.wsj.com/politics/policy/schumer-wont-seek-re-election-in-2028-after-securing-majority-leader-role-c3b6ba2b?mod=rss_socialpoliticsfeed">Sen. Chuck Schumer won&#8217;t seek re-election in 2028 after more than four decades representing New York in Congress and the past 10 years as the top Senate Democrat.</a>
             <div class='byline small text-muted'>
             wsj, 
-            <span class="datetime">2026-12-06-12-42-00 +0000</span></div>
+            <span class="datetime">2026-12-06-13-23-00 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.startribune.com/sen-chuck-schumer-will-not-seek-reelection-in-2028-after-fending-off-a-bid-to-oust-him-as-the-senate-democratic-leader/601938426">Senate Democratic leader Chuck Schumer won't run in 2028, ending a career that's shaped his party</a>
+            <li><a href="https://www.startribune.com/a-prescribed-cocktail-of-drugs-then-years-of-civil-commitments-the-stain-endures/601515139">A prescribed cocktail of drugs, then years of civil commitments. The stain endures.</a>
             <div class='byline small text-muted'>
             startribune, 
-            <span class="datetime">2026-12-06-12-40-13 +0000</span></div>
+            <span class="datetime">2026-12-06-13-22-07 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss">Hamas military chief killed in overnight Gaza strike</a>
+            <li><a href="https://www.cbc.ca/news/world/chuck-schumer-retiring-2028-senate-democrats-9.7449986?cmp=rss">Chuck Schumer will not seek re-election in 2028 after bid to oust him as Senate Democratic leader</a>
+            <div class='byline small text-muted'>
+            cbc, 
+            <span class="datetime">2026-12-06-13-21-13 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss">Criticism grows of potential BBC funding proposal as licence fee decision looms</a>
             <div class='byline small text-muted'>
             bbc, 
-            <span class="datetime">2026-12-06-12-17-02 +0000</span></div>
+            <span class="datetime">2026-12-06-13-17-16 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss">Hamas military chief killed in overnight Gaza strike</a>
+            <li><a href="https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html">Israel&#8217;s Eisenkot Pushes to Form a Government as Deadline Looms</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-06-13-05-48 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html">Israel&#8217;s Eisenkot Pushes to Form a Government as Deadline Looms</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-06-13-05-48 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss">One year on from Bondi Beach shooting, Australia remembers</a>
             <div class='byline small text-muted'>
             bbc, 
-            <span class="datetime">2026-12-06-12-17-02 +0000</span></div>
+            <span class="datetime">2026-12-06-13-04-25 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2026/12/06/business/retirement-illness-cystic-fibrosis.html">Planning for a Retirement They Didn&#8217;t Think They&#8217;d Live to See</a>
+            <li><a href="https://nypost.com/2026/12/06/science/fiji-ships-luxury-water-abroad-as-el-nino-keeps-locals-parched/">Fiji ships luxury water abroad &#8212; as El Ni&#241;o keeps locals parched</a>
             <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-06-12-12-29 +0000</span></div>
+            nypost, 
+            <span class="datetime">2026-12-06-13-00-00 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss">Chicago Med star Marlyne Barrett dies aged 48</a>
+            <li><a href="https://www.latimes.com/california/story/2026-12-06/ai-toys-parents-holidays">AI toys infiltrate holiday gifts, leading parents to ponder the future of childhood play</a>
+            <div class='byline small text-muted'>
+            latimes, 
+            <span class="datetime">2026-12-06-13-00-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss">Burnham's meetings with Man City to be published 'shortly', minister says</a>
             <div class='byline small text-muted'>
             bbc, 
-            <span class="datetime">2026-12-06-12-09-52 +0000</span></div>
+            <span class="datetime">2026-12-06-12-58-27 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2026/12/06/business/nfl-packers-games-cost.html">A $2,000 Trip to an NFL Game Can Blitz a Family&#8217;s Budget</a>
+            <li><a href="https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss">Burnham's meetings with Man City to be published 'shortly', minister says</a>
             <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-06-12-08-45 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/live/2026/12/06/us/chuck-schumer-retiring/heres-the-latest">Here&#8217;s the latest.</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-06-12-05-16 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/live/2026/12/06/us/chuck-schumer-retiring/heres-the-latest">Here&#8217;s the latest.</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-06-12-05-16 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.startribune.com/we-both-cheated-can-we-build-a-trusting-relationship/601932752">We both cheated. Can we build a trusting relationship?</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-06-12-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://missionlocal.org/2026/12/tenderloin-tiny-movie-house-opens-soon/">Good art comes in small packages: A Tenderloin (tiny) movie house opens soon</a>
-            <div class='byline small text-muted'>
-            missionlocal, 
-            <span class="datetime">2026-12-06-12-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html">Schumer Will Retire in 2028, Ending a Nearly Half-Century Run</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-06-11-56-57 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html">Schumer Will Retire in 2028, Ending a Nearly Half-Century Run</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-06-11-56-57 +0000</span></div>
+            bbc, 
+            <span class="datetime">2026-12-06-12-58-27 +0000</span></div>
             </li>
         
     </ul>
@@ -367,31 +423,178 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
     <h2>All 24h</h2>
     <ul>
         
-            <li><a href="https://nypost.com/2026/12/06/us-news/aoc-gushes-about-schumer-following-his-retirement-news-after-shading-him-just-days-earlier/">AOC gushes about Schumer following his retirement news &#8212; after shading him just days earlier</a>
+            <li><a href="https://www.nytimes.com/live/2026/12/06/us/chuck-schumer-retiring/heres-the-latest">Here&#8217;s the latest.</a>
             <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-06-12-43-25 +0000</span></div>
+            nyt, 
+            <span class="datetime">2026-12-06-13-51-19 +0000</span></div>
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/06/us-news/aoc-gushes-about-schumer-following-his-retirement-news-after-shading-him-just-days-earlier/">AOC gushes about Schumer following his retirement news &#8212; after shading him just days earlier</a>
+            <li><a href="https://www.nytimes.com/live/2026/12/06/us/chuck-schumer-retiring/heres-the-latest">Here&#8217;s the latest.</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-06-13-51-19 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/06/world-news/surfer-killed-by-shark-australias-fifth-fatal-attack-in-2026/">Surfer killed in suspected shark attack &#8212; Australia&#8217;s fifth fatal encounter in 2026</a>
             <div class='byline small text-muted'>
             nypost, 
-            <span class="datetime">2026-12-06-12-43-25 +0000</span></div>
+            <span class="datetime">2026-12-06-13-49-22 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss">Business secretary warns against laws to slow AI development</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-06-13-49-15 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss">Business secretary warns against laws to slow AI development</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-06-13-49-15 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.startribune.com/senate-democratic-leader-schumer-will-retire-in-2028-ending-a-nearly-half-century-run/601938445">Senate Democratic leader Schumer will retire in 2028, ending a nearly half-century run</a>
+            <div class='byline small text-muted'>
+            startribune, 
+            <span class="datetime">2026-12-06-13-48-15 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html">Schumer Will Retire in 2028, Ending a Nearly Half-Century Run</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-06-13-38-04 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html">Schumer Will Retire in 2028, Ending a Nearly Half-Century Run</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-06-13-38-04 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.cbc.ca/news/world/search-for-missing-mh370-plane-resumes-9.7449971?cmp=rss">Families say search for missing MH370 plane resumes</a>
+            <div class='byline small text-muted'>
+            cbc, 
+            <span class="datetime">2026-12-06-13-35-13 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.cbc.ca/news/world/barrick-suspends-operations-at-pakistan-mining-project-9.7449976?cmp=rss">Barrick suspends operations at Pakistan mining project after militant attack</a>
+            <div class='byline small text-muted'>
+            cbc, 
+            <span class="datetime">2026-12-06-13-27-07 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss">Surfer dies in shark attack in eastern Australia</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-06-13-24-41 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.cbc.ca/news/world/hamas-leader-killed-gaza-strike-israeli-military-9.7449984?cmp=rss">Israeli military kills chief of Hamas's armed wing in Gaza strike</a>
+            <div class='byline small text-muted'>
+            cbc, 
+            <span class="datetime">2026-12-06-13-23-45 +0000</span></div>
             </li>
         
 
             <li><a href="https://www.wsj.com/politics/policy/schumer-wont-seek-re-election-in-2028-after-securing-majority-leader-role-c3b6ba2b?mod=rss_socialpoliticsfeed">Sen. Chuck Schumer won&#8217;t seek re-election in 2028 after more than four decades representing New York in Congress and the past 10 years as the top Senate Democrat.</a>
             <div class='byline small text-muted'>
             wsj, 
-            <span class="datetime">2026-12-06-12-42-00 +0000</span></div>
+            <span class="datetime">2026-12-06-13-23-00 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.startribune.com/sen-chuck-schumer-will-not-seek-reelection-in-2028-after-fending-off-a-bid-to-oust-him-as-the-senate-democratic-leader/601938426">Senate Democratic leader Chuck Schumer won't run in 2028, ending a career that's shaped his party</a>
+            <li><a href="https://www.startribune.com/a-prescribed-cocktail-of-drugs-then-years-of-civil-commitments-the-stain-endures/601515139">A prescribed cocktail of drugs, then years of civil commitments. The stain endures.</a>
             <div class='byline small text-muted'>
             startribune, 
-            <span class="datetime">2026-12-06-12-40-13 +0000</span></div>
+            <span class="datetime">2026-12-06-13-22-07 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.cbc.ca/news/world/chuck-schumer-retiring-2028-senate-democrats-9.7449986?cmp=rss">Chuck Schumer will not seek re-election in 2028 after bid to oust him as Senate Democratic leader</a>
+            <div class='byline small text-muted'>
+            cbc, 
+            <span class="datetime">2026-12-06-13-21-13 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss">Criticism grows of potential BBC funding proposal as licence fee decision looms</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-06-13-17-16 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html">Israel&#8217;s Eisenkot Pushes to Form a Government as Deadline Looms</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-06-13-05-48 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html">Israel&#8217;s Eisenkot Pushes to Form a Government as Deadline Looms</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-06-13-05-48 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss">One year on from Bondi Beach shooting, Australia remembers</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-06-13-04-25 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/06/science/fiji-ships-luxury-water-abroad-as-el-nino-keeps-locals-parched/">Fiji ships luxury water abroad &#8212; as El Ni&#241;o keeps locals parched</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-06-13-00-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.latimes.com/california/story/2026-12-06/ai-toys-parents-holidays">AI toys infiltrate holiday gifts, leading parents to ponder the future of childhood play</a>
+            <div class='byline small text-muted'>
+            latimes, 
+            <span class="datetime">2026-12-06-13-00-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss">Burnham's meetings with Man City to be published 'shortly', minister says</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-06-12-58-27 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss">Burnham's meetings with Man City to be published 'shortly', minister says</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-06-12-58-27 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/06/us-news/aoc-gushes-about-schumer-following-his-retirement-news-after-shading-him-just-days-earlier/">AOC gushes about Schumer following his retirement news &#8212; after shading him just days earlier</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-06-12-43-25 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/06/us-news/aoc-gushes-about-schumer-following-his-retirement-news-after-shading-him-just-days-earlier/">AOC gushes about Schumer following his retirement news &#8212; after shading him just days earlier</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-06-12-43-25 +0000</span></div>
             </li>
         
 
@@ -430,20 +633,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.nytimes.com/live/2026/12/06/us/chuck-schumer-retiring/heres-the-latest">Here&#8217;s the latest.</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-06-12-05-16 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/live/2026/12/06/us/chuck-schumer-retiring/heres-the-latest">Here&#8217;s the latest.</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-06-12-05-16 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.startribune.com/we-both-cheated-can-we-build-a-trusting-relationship/601932752">We both cheated. Can we build a trusting relationship?</a>
             <div class='byline small text-muted'>
             startribune, 
@@ -455,34 +644,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             missionlocal, 
             <span class="datetime">2026-12-06-12-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html">Schumer Will Retire in 2028, Ending a Nearly Half-Century Run</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-06-11-56-57 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html">Schumer Will Retire in 2028, Ending a Nearly Half-Century Run</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-06-11-56-57 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss">Business secretary warns against laws to slow AI development</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-06-11-56-35 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss">Business secretary warns against laws to slow AI development</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-06-11-56-35 +0000</span></div>
             </li>
         
 
@@ -507,31 +668,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss">Criticism grows of potential BBC funding proposal as licence fee decision looms</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-06-11-11-29 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss">Two British men freed after 18 years in Dubai prison</a>
             <div class='byline small text-muted'>
             bbc, 
             <span class="datetime">2026-12-06-11-04-08 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html">Israel&#8217;s Eisenkot Makes Last Push to Form a Government as Deadline Looms</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-06-11-02-48 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html">Israel&#8217;s Eisenkot Makes Last Push to Form a Government as Deadline Looms</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-06-11-02-48 +0000</span></div>
             </li>
         
 
@@ -577,13 +717,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.startribune.com/a-prescribed-cocktail-of-drugs-then-years-of-civil-commitments-the-stain-endures/601515139">A prescribed cocktail of drugs, then years of civil commitments. The stain endures.</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-06-11-00-00 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.startribune.com/ice-mn-immigration-enforcement-deportations-truth-council-findings/601933791">Olson: Minnesota&#8217;s Truth Council report is more than a historical record</a>
             <div class='byline small text-muted'>
             startribune, 
@@ -619,13 +752,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.latimes.com/california/story/2026-12-06/4-years-late-billions-over-budget-lax-skylink-people-movers-opening-may-be-near">4 years late, LAX Skylink people mover opening may finally be near. 'Delays of this magnitude are not free'</a>
-            <div class='byline small text-muted'>
-            latimes, 
-            <span class="datetime">2026-12-06-11-00-00 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.latimes.com/science/story/2026-12-06/california-seabirds-starve-as-marine-heat-wave-el-nino-collide">Dead birds on beaches, pelicans far off course: Inside California's ocean heat crisis</a>
             <div class='byline small text-muted'>
             latimes, 
@@ -634,6 +760,13 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
         
 
             <li><a href="https://www.latimes.com/california/story/2026-12-06/noho-pasadena-rapid-bus-riders-drivers-eagle-rock">Lopez: On this L.A. boulevard, a big change is coming. Bus riders will love it. Drivers will fume</a>
+            <div class='byline small text-muted'>
+            latimes, 
+            <span class="datetime">2026-12-06-11-00-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.latimes.com/california/story/2026-12-06/4-years-late-billions-over-budget-lax-skylink-people-movers-opening-may-be-near">4 years late, LAX Skylink people mover opening may finally be near. 'Delays of this magnitude are not free'</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-06-11-00-00 +0000</span></div>
@@ -654,7 +787,7 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.washingtonpost.com/politics/2026/12/06/schumer-says-he-will-not-seek-re-election-2028/">Schumer says he will not seek reelection in 2028</a>
+            <li><a href="https://www.washingtonpost.com/politics/2026/12/06/schumer-says-he-will-not-seek-re-election-2028/">Schumer, who just fended off leadership challenge, won&#8217;t seek reelection in 2028</a>
             <div class='byline small text-muted'>
             wapo, 
             <span class="datetime">2026-12-06-10-59-46 +0000</span></div>
@@ -776,7 +909,7 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <li><a href="https://www.nytimes.com/2026/12/06/us/nantucket-christmas-stroll-weekend.html">Nantucket&#8217;s Christmas Stroll Can&#8217;t Pass a Sobriety Test</a>
             <div class='byline small text-muted'>
             nyt, 
-            <span class="datetime">2026-12-06-10-02-05 +0000</span></div>
+            <span class="datetime">2026-12-06-10-02-06 +0000</span></div>
             </li>
         
 
@@ -804,18 +937,18 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <li><a href="https://www.nytimes.com/2026/12/06/business/babylist-stores-media-momfluencers.html">Babylist Expands to Stores and Media to Compete in the Momfluencer Era</a>
             <div class='byline small text-muted'>
             nyt, 
-            <span class="datetime">2026-12-06-10-00-10 +0000</span></div>
+            <span class="datetime">2026-12-06-10-00-11 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.washingtonpost.com/business/2026/12/06/claiming-whats-yours-heres-how-recover-property-held-by-state/">Claiming what&#8217;s yours: Here&#8217;s how to recover property held by the state.</a>
+            <li><a href="https://www.washingtonpost.com/business/2026/12/06/they-chose-solo-motherhood-now-theyre-figuring-out-how-make-it-work/">They chose solo motherhood. Now they&#8217;re figuring out how to make it work.</a>
             <div class='byline small text-muted'>
             wapo, 
             <span class="datetime">2026-12-06-10-00-00 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.washingtonpost.com/business/2026/12/06/they-chose-solo-motherhood-now-theyre-figuring-out-how-make-it-work/">They chose solo motherhood. Now they&#8217;re figuring out how to make it work.</a>
+            <li><a href="https://www.washingtonpost.com/business/2026/12/06/claiming-whats-yours-heres-how-recover-property-held-by-state/">Claiming what&#8217;s yours: Here&#8217;s how to recover property held by the state.</a>
             <div class='byline small text-muted'>
             wapo, 
             <span class="datetime">2026-12-06-10-00-00 +0000</span></div>
@@ -861,6 +994,13 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             chitri, 
             <span class="datetime">2026-12-06-09-30-09 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.cbc.ca/news/world/canary-islands-migrant-influx-spanish-government-9.7449083?cmp=rss">Despite deadly route, Canary Islands overwhelmed by record migrant arrivals in November</a>
+            <div class='byline small text-muted'>
+            cbc, 
+            <span class="datetime">2026-12-06-09-00-00 +0000</span></div>
             </li>
         
 
@@ -1085,13 +1225,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             bbc, 
             <span class="datetime">2026-12-06-03-21-21 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss">Surfer dies in shark attack in eastern Australia</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-06-03-04-45 +0000</span></div>
             </li>
         
 
@@ -1708,13 +1841,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             wapo, 
             <span class="datetime">2026-12-05-20-15-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.startribune.com/luigi-mangione-says-hes-not-a-hero-apologizes-for-killing-unitedhealthcare-ceo/601937754">Luigi Mangione says he's 'not a hero,' apologizes for killing UnitedHealthcare CEO</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-05-20-10-04 +0000</span></div>
             </li>
         
 
@@ -2123,69 +2249,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <span class="datetime">2026-12-05-14-00-00 +0000</span></div>
             </li>
         
-
-            <li><a href="https://www.cbc.ca/news/world/mangione-sentence-unitedhealthcare-9.7449441?cmp=rss">Luigi Mangione asks U.S. judge for no more than 25-year sentence for UnitedHealthcare CEO killing</a>
-            <div class='byline small text-muted'>
-            cbc, 
-            <span class="datetime">2026-12-05-13-52-06 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/ckjwj1ew53x0o?at_medium=RSS&at_campaign=rss">After the Burnham bounce, is this week the government's first wobble?</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-05-13-30-12 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/05/world/africa/gambia-marbles-voting-election.html">Why Gambia&#8217;s Unique Marble Voting System Faces an Uncertain Future</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-05-13-23-06 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/05/world/africa/gambia-marbles-voting-election.html">Why Gambia&#8217;s Unique Marble Voting System Faces an Uncertain Future</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-05-13-23-06 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.cbc.ca/news/world/chinese-traffic-tunnel-fire-9.7449414?cmp=rss">Fire from truck tires in Chinese traffic tunnel kills 26</a>
-            <div class='byline small text-muted'>
-            cbc, 
-            <span class="datetime">2026-12-05-13-14-06 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/health/wellness/the-toll-of-caring-for-both-your-parents-and-children-ed67397d?mod=rss_markets_main">The Toll of Caring for Both Your Parents and Children</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-05-13-05-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.chicagotribune.com/2026/12/05/indiana-citizens-action-coalition-release-data-center-development-reports/">Indiana, Citizens Action Coalition release data center development reports</a>
-            <div class='byline small text-muted'>
-            chitri, 
-            <span class="datetime">2026-12-05-13-00-06 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.cbc.ca/news/canada/edmonton/premier-popularity-poll-wab-kinew-danielle-smith-9.7448873?cmp=rss">Manitoba premier polls as most popular in Canada; Alberta&#8217;s leader is least loved</a>
-            <div class='byline small text-muted'>
-            cbc, 
-            <span class="datetime">2026-12-05-13-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss">MI6 chief accuses Russia of sabotage, assassinations and cyber attacks</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-05-12-57-42 +0000</span></div>
-            </li>
-        
     </ul>
 </div>
 
@@ -2193,31 +2256,178 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
     <h2>All 7d</h2>
     <ul>
         
-            <li><a href="https://nypost.com/2026/12/06/us-news/aoc-gushes-about-schumer-following-his-retirement-news-after-shading-him-just-days-earlier/">AOC gushes about Schumer following his retirement news &#8212; after shading him just days earlier</a>
+            <li><a href="https://www.nytimes.com/live/2026/12/06/us/chuck-schumer-retiring/heres-the-latest">Here&#8217;s the latest.</a>
             <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-06-12-43-25 +0000</span></div>
+            nyt, 
+            <span class="datetime">2026-12-06-13-51-19 +0000</span></div>
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/06/us-news/aoc-gushes-about-schumer-following-his-retirement-news-after-shading-him-just-days-earlier/">AOC gushes about Schumer following his retirement news &#8212; after shading him just days earlier</a>
+            <li><a href="https://www.nytimes.com/live/2026/12/06/us/chuck-schumer-retiring/heres-the-latest">Here&#8217;s the latest.</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-06-13-51-19 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/06/world-news/surfer-killed-by-shark-australias-fifth-fatal-attack-in-2026/">Surfer killed in suspected shark attack &#8212; Australia&#8217;s fifth fatal encounter in 2026</a>
             <div class='byline small text-muted'>
             nypost, 
-            <span class="datetime">2026-12-06-12-43-25 +0000</span></div>
+            <span class="datetime">2026-12-06-13-49-22 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss">Business secretary warns against laws to slow AI development</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-06-13-49-15 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss">Business secretary warns against laws to slow AI development</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-06-13-49-15 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.startribune.com/senate-democratic-leader-schumer-will-retire-in-2028-ending-a-nearly-half-century-run/601938445">Senate Democratic leader Schumer will retire in 2028, ending a nearly half-century run</a>
+            <div class='byline small text-muted'>
+            startribune, 
+            <span class="datetime">2026-12-06-13-48-15 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html">Schumer Will Retire in 2028, Ending a Nearly Half-Century Run</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-06-13-38-04 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html">Schumer Will Retire in 2028, Ending a Nearly Half-Century Run</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-06-13-38-04 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.cbc.ca/news/world/search-for-missing-mh370-plane-resumes-9.7449971?cmp=rss">Families say search for missing MH370 plane resumes</a>
+            <div class='byline small text-muted'>
+            cbc, 
+            <span class="datetime">2026-12-06-13-35-13 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.cbc.ca/news/world/barrick-suspends-operations-at-pakistan-mining-project-9.7449976?cmp=rss">Barrick suspends operations at Pakistan mining project after militant attack</a>
+            <div class='byline small text-muted'>
+            cbc, 
+            <span class="datetime">2026-12-06-13-27-07 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss">Surfer dies in shark attack in eastern Australia</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-06-13-24-41 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.cbc.ca/news/world/hamas-leader-killed-gaza-strike-israeli-military-9.7449984?cmp=rss">Israeli military kills chief of Hamas's armed wing in Gaza strike</a>
+            <div class='byline small text-muted'>
+            cbc, 
+            <span class="datetime">2026-12-06-13-23-45 +0000</span></div>
             </li>
         
 
             <li><a href="https://www.wsj.com/politics/policy/schumer-wont-seek-re-election-in-2028-after-securing-majority-leader-role-c3b6ba2b?mod=rss_socialpoliticsfeed">Sen. Chuck Schumer won&#8217;t seek re-election in 2028 after more than four decades representing New York in Congress and the past 10 years as the top Senate Democrat.</a>
             <div class='byline small text-muted'>
             wsj, 
-            <span class="datetime">2026-12-06-12-42-00 +0000</span></div>
+            <span class="datetime">2026-12-06-13-23-00 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.startribune.com/sen-chuck-schumer-will-not-seek-reelection-in-2028-after-fending-off-a-bid-to-oust-him-as-the-senate-democratic-leader/601938426">Senate Democratic leader Chuck Schumer won't run in 2028, ending a career that's shaped his party</a>
+            <li><a href="https://www.startribune.com/a-prescribed-cocktail-of-drugs-then-years-of-civil-commitments-the-stain-endures/601515139">A prescribed cocktail of drugs, then years of civil commitments. The stain endures.</a>
             <div class='byline small text-muted'>
             startribune, 
-            <span class="datetime">2026-12-06-12-40-13 +0000</span></div>
+            <span class="datetime">2026-12-06-13-22-07 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.cbc.ca/news/world/chuck-schumer-retiring-2028-senate-democrats-9.7449986?cmp=rss">Chuck Schumer will not seek re-election in 2028 after bid to oust him as Senate Democratic leader</a>
+            <div class='byline small text-muted'>
+            cbc, 
+            <span class="datetime">2026-12-06-13-21-13 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss">Criticism grows of potential BBC funding proposal as licence fee decision looms</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-06-13-17-16 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html">Israel&#8217;s Eisenkot Pushes to Form a Government as Deadline Looms</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-06-13-05-48 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html">Israel&#8217;s Eisenkot Pushes to Form a Government as Deadline Looms</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-06-13-05-48 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss">One year on from Bondi Beach shooting, Australia remembers</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-06-13-04-25 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/06/science/fiji-ships-luxury-water-abroad-as-el-nino-keeps-locals-parched/">Fiji ships luxury water abroad &#8212; as El Ni&#241;o keeps locals parched</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-06-13-00-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.latimes.com/california/story/2026-12-06/ai-toys-parents-holidays">AI toys infiltrate holiday gifts, leading parents to ponder the future of childhood play</a>
+            <div class='byline small text-muted'>
+            latimes, 
+            <span class="datetime">2026-12-06-13-00-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss">Burnham's meetings with Man City to be published 'shortly', minister says</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-06-12-58-27 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss">Burnham's meetings with Man City to be published 'shortly', minister says</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-06-12-58-27 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/06/us-news/aoc-gushes-about-schumer-following-his-retirement-news-after-shading-him-just-days-earlier/">AOC gushes about Schumer following his retirement news &#8212; after shading him just days earlier</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-06-12-43-25 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/06/us-news/aoc-gushes-about-schumer-following-his-retirement-news-after-shading-him-just-days-earlier/">AOC gushes about Schumer following his retirement news &#8212; after shading him just days earlier</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-06-12-43-25 +0000</span></div>
             </li>
         
 
@@ -2256,20 +2466,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.nytimes.com/live/2026/12/06/us/chuck-schumer-retiring/heres-the-latest">Here&#8217;s the latest.</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-06-12-05-16 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/live/2026/12/06/us/chuck-schumer-retiring/heres-the-latest">Here&#8217;s the latest.</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-06-12-05-16 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.startribune.com/we-both-cheated-can-we-build-a-trusting-relationship/601932752">We both cheated. Can we build a trusting relationship?</a>
             <div class='byline small text-muted'>
             startribune, 
@@ -2281,34 +2477,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             missionlocal, 
             <span class="datetime">2026-12-06-12-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html">Schumer Will Retire in 2028, Ending a Nearly Half-Century Run</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-06-11-56-57 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html">Schumer Will Retire in 2028, Ending a Nearly Half-Century Run</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-06-11-56-57 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss">Business secretary warns against laws to slow AI development</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-06-11-56-35 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss">Business secretary warns against laws to slow AI development</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-06-11-56-35 +0000</span></div>
             </li>
         
 
@@ -2333,31 +2501,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss">Criticism grows of potential BBC funding proposal as licence fee decision looms</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-06-11-11-29 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss">Two British men freed after 18 years in Dubai prison</a>
             <div class='byline small text-muted'>
             bbc, 
             <span class="datetime">2026-12-06-11-04-08 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html">Israel&#8217;s Eisenkot Makes Last Push to Form a Government as Deadline Looms</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-06-11-02-48 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html">Israel&#8217;s Eisenkot Makes Last Push to Form a Government as Deadline Looms</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-06-11-02-48 +0000</span></div>
             </li>
         
 
@@ -2403,13 +2550,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.startribune.com/a-prescribed-cocktail-of-drugs-then-years-of-civil-commitments-the-stain-endures/601515139">A prescribed cocktail of drugs, then years of civil commitments. The stain endures.</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-06-11-00-00 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.startribune.com/ice-mn-immigration-enforcement-deportations-truth-council-findings/601933791">Olson: Minnesota&#8217;s Truth Council report is more than a historical record</a>
             <div class='byline small text-muted'>
             startribune, 
@@ -2445,13 +2585,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.latimes.com/california/story/2026-12-06/4-years-late-billions-over-budget-lax-skylink-people-movers-opening-may-be-near">4 years late, LAX Skylink people mover opening may finally be near. 'Delays of this magnitude are not free'</a>
-            <div class='byline small text-muted'>
-            latimes, 
-            <span class="datetime">2026-12-06-11-00-00 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.latimes.com/science/story/2026-12-06/california-seabirds-starve-as-marine-heat-wave-el-nino-collide">Dead birds on beaches, pelicans far off course: Inside California's ocean heat crisis</a>
             <div class='byline small text-muted'>
             latimes, 
@@ -2460,6 +2593,13 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
         
 
             <li><a href="https://www.latimes.com/california/story/2026-12-06/noho-pasadena-rapid-bus-riders-drivers-eagle-rock">Lopez: On this L.A. boulevard, a big change is coming. Bus riders will love it. Drivers will fume</a>
+            <div class='byline small text-muted'>
+            latimes, 
+            <span class="datetime">2026-12-06-11-00-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.latimes.com/california/story/2026-12-06/4-years-late-billions-over-budget-lax-skylink-people-movers-opening-may-be-near">4 years late, LAX Skylink people mover opening may finally be near. 'Delays of this magnitude are not free'</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-06-11-00-00 +0000</span></div>
@@ -2480,7 +2620,7 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.washingtonpost.com/politics/2026/12/06/schumer-says-he-will-not-seek-re-election-2028/">Schumer says he will not seek reelection in 2028</a>
+            <li><a href="https://www.washingtonpost.com/politics/2026/12/06/schumer-says-he-will-not-seek-re-election-2028/">Schumer, who just fended off leadership challenge, won&#8217;t seek reelection in 2028</a>
             <div class='byline small text-muted'>
             wapo, 
             <span class="datetime">2026-12-06-10-59-46 +0000</span></div>
@@ -2602,7 +2742,7 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <li><a href="https://www.nytimes.com/2026/12/06/us/nantucket-christmas-stroll-weekend.html">Nantucket&#8217;s Christmas Stroll Can&#8217;t Pass a Sobriety Test</a>
             <div class='byline small text-muted'>
             nyt, 
-            <span class="datetime">2026-12-06-10-02-05 +0000</span></div>
+            <span class="datetime">2026-12-06-10-02-06 +0000</span></div>
             </li>
         
 
@@ -2630,18 +2770,18 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <li><a href="https://www.nytimes.com/2026/12/06/business/babylist-stores-media-momfluencers.html">Babylist Expands to Stores and Media to Compete in the Momfluencer Era</a>
             <div class='byline small text-muted'>
             nyt, 
-            <span class="datetime">2026-12-06-10-00-10 +0000</span></div>
+            <span class="datetime">2026-12-06-10-00-11 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.washingtonpost.com/business/2026/12/06/claiming-whats-yours-heres-how-recover-property-held-by-state/">Claiming what&#8217;s yours: Here&#8217;s how to recover property held by the state.</a>
+            <li><a href="https://www.washingtonpost.com/business/2026/12/06/they-chose-solo-motherhood-now-theyre-figuring-out-how-make-it-work/">They chose solo motherhood. Now they&#8217;re figuring out how to make it work.</a>
             <div class='byline small text-muted'>
             wapo, 
             <span class="datetime">2026-12-06-10-00-00 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.washingtonpost.com/business/2026/12/06/they-chose-solo-motherhood-now-theyre-figuring-out-how-make-it-work/">They chose solo motherhood. Now they&#8217;re figuring out how to make it work.</a>
+            <li><a href="https://www.washingtonpost.com/business/2026/12/06/claiming-whats-yours-heres-how-recover-property-held-by-state/">Claiming what&#8217;s yours: Here&#8217;s how to recover property held by the state.</a>
             <div class='byline small text-muted'>
             wapo, 
             <span class="datetime">2026-12-06-10-00-00 +0000</span></div>
@@ -2687,6 +2827,13 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             chitri, 
             <span class="datetime">2026-12-06-09-30-09 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.cbc.ca/news/world/canary-islands-migrant-influx-spanish-government-9.7449083?cmp=rss">Despite deadly route, Canary Islands overwhelmed by record migrant arrivals in November</a>
+            <div class='byline small text-muted'>
+            cbc, 
+            <span class="datetime">2026-12-06-09-00-00 +0000</span></div>
             </li>
         
 
@@ -2911,13 +3058,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             bbc, 
             <span class="datetime">2026-12-06-03-21-21 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss">Surfer dies in shark attack in eastern Australia</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-06-03-04-45 +0000</span></div>
             </li>
         
 
@@ -3534,13 +3674,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             wapo, 
             <span class="datetime">2026-12-05-20-15-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.startribune.com/luigi-mangione-says-hes-not-a-hero-apologizes-for-killing-unitedhealthcare-ceo/601937754">Luigi Mangione says he's 'not a hero,' apologizes for killing UnitedHealthcare CEO</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-05-20-10-04 +0000</span></div>
             </li>
         
 
@@ -4027,13 +4160,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.startribune.com/minnesota-gop-klobuchar-taxes/601936918">Minnesota Republicans rally behind Klobuchar &#8212; at least on taxes</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-05-12-00-00 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.washingtonpost.com/business/2026/12/05/us-workforce-has-only-shrunk-handful-times-modern-history-always-during-recessions-or-their-recoveries/">U.S. economy is losing workers due to immigration restrictions, retirements</a>
             <div class='byline small text-muted'>
             wapo, 
@@ -4059,13 +4185,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nyt, 
             <span class="datetime">2026-12-05-11-46-18 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.startribune.com/three-trails-nearly-8000-miles-and-one-determined-young-minnesotan/601927641">Three trails, nearly 8,000 miles and one determined young Minnesotan</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-05-11-30-00 +0000</span></div>
             </li>
         
 
@@ -4146,14 +4265,14 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.latimes.com/politics/story/2026-12-05/nvidia-scandal-places-trumps-inner-circle-under-bipartisan-scrutiny">Nvidia scandal places Trump's inner circle under bipartisan scrutiny</a>
+            <li><a href="https://www.latimes.com/politics/story/2026-12-05/after-midterms-progressive-democrats-have-high-hopes-for-2028">After midterms, progressive Democrats have high hopes for 2028</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-05-11-00-00 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.latimes.com/politics/story/2026-12-05/after-midterms-progressive-democrats-have-high-hopes-for-2028">After midterms, progressive Democrats have high hopes for 2028</a>
+            <li><a href="https://www.latimes.com/politics/story/2026-12-05/nvidia-scandal-places-trumps-inner-circle-under-bipartisan-scrutiny">Nvidia scandal places Trump's inner circle under bipartisan scrutiny</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-05-11-00-00 +0000</span></div>
@@ -4174,14 +4293,14 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.latimes.com/california/story/2026-12-05/anti-immigrant-crimes-increased-sharply-in-la-county-last-year">Anti-immigrant crimes increased sharply in L.A. County last year</a>
+            <li><a href="https://www.latimes.com/california/story/2026-12-05/operation-dirty-pool-huntington-park-scandal-charges-2026">Arellano: I knew Huntington Park's latest scandal was inevitable</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-05-11-00-00 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.latimes.com/california/story/2026-12-05/operation-dirty-pool-huntington-park-scandal-charges-2026">Arellano: I knew Huntington Park's latest scandal was inevitable</a>
+            <li><a href="https://www.latimes.com/california/story/2026-12-05/anti-immigrant-crimes-increased-sharply-in-la-county-last-year">Anti-immigrant crimes increased sharply in L.A. County last year</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-05-11-00-00 +0000</span></div>
@@ -5035,13 +5154,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/videos/cq0l3jwkn12ro?at_medium=RSS&at_campaign=rss">Why are Cubans scavenging for goods on a beach?</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-04-23-00-13 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://nypost.com/2026/12/04/us-news/john-boltons-fate-behind-bars-could-be-in-todd-blanches-hands-as-lawyers-warn-of-revenge-and-iranian-death-threats/">Why John Bolton&#8217;s fate behind bars could be in Todd Blanche&#8217;s hands &#8212; as lawyers warn of revenge and Iranian death threats</a>
             <div class='byline small text-muted'>
             nypost, 
@@ -5371,13 +5483,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/04/world-news/canadian-pilot-flying-with-dog-drops-leaflets-over-havana-calling-for-free-elections/">Canadian pilot flying with dog drops leaflets over Cuba calling for free elections</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-04-21-04-39 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.chicagotribune.com/2026/12/04/the-new-congress-should-promptly-support-small-businesses/">The new Congress should promptly support small businesses</a>
             <div class='byline small text-muted'>
             chitri, 
@@ -5494,13 +5599,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nyt, 
             <span class="datetime">2026-12-04-20-17-51 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/04/world-news/benjamin-day-admits-to-murdering-woman-in-kill-room-inspired-by-dexter/">Psycho science student learns fate for butchering sex worker in &#8216;kill room&#8217; inspired by &#8216;Dexter&#8217;</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-04-20-15-23 +0000</span></div>
             </li>
         
 
@@ -6512,13 +6610,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.washingtonpost.com/nation/2026/12/04/democrats-have-now-won-260-house-seats-most-since-1990/">Democrats have now won 260 House seats &#8212; the most since 1990</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-04-13-50-00 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.bbc.co.uk/news/articles/c6jrezve7yw5o?at_medium=RSS&at_campaign=rss">Remains of another 21 infants found at former mother-and-baby home</a>
             <div class='byline small text-muted'>
             bbc, 
@@ -6540,24 +6631,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.washingtonpost.com/world/2026/12/04/edmundo-gonzlez-who-proved-he-beat-maduro-2024-vote-returns-venezuela/">Edmundo Gonz&#225;lez, who proved he beat Maduro in 2024 vote, returns to Venezuela</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-04-13-30-00 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss">Wall Street to launch all-night share trading</a>
             <div class='byline small text-muted'>
             bbc, 
             <span class="datetime">2026-12-04-13-26-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/world/2026/12/04/russia-threatens-retaliation-after-us-arrests-journalist-mikhail-akinchenko/">Moscow threatens retaliation after U.S. arrests Russian journalist</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-04-13-14-59 +0000</span></div>
             </li>
         
 
@@ -6813,14 +6890,14 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.latimes.com/california/story/2026-12-04/la-county-public-defender-long-beach-cases-staffing-crisis">L.A. County public defender to stop taking some Long Beach cases amid staffing crisis</a>
+            <li><a href="https://www.latimes.com/california/story/2026-12-04/toll-of-ventura-floods-two-fatalities-lost-crops-260-dead-animals">'Unprecedented' toll from Ventura floods: Two fatalities, fields of damaged crops, 260 dead animals</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-04-11-00-00 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.latimes.com/california/story/2026-12-04/toll-of-ventura-floods-two-fatalities-lost-crops-260-dead-animals">'Unprecedented' toll from Ventura floods: Two fatalities, fields of damaged crops, 260 dead animals</a>
+            <li><a href="https://www.latimes.com/california/story/2026-12-04/la-county-public-defender-long-beach-cases-staffing-crisis">L.A. County public defender to stop taking some Long Beach cases amid staffing crisis</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-04-11-00-00 +0000</span></div>
@@ -6866,13 +6943,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             bbc, 
             <span class="datetime">2026-12-04-10-09-32 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.cbc.ca/news/world/abby-choi-trial-guilty-former-in-laws-9.7447686?cmp=rss">Ex-husband and former in-laws of Hong Kong influencer Abby Choi found guilty of murder</a>
-            <div class='byline small text-muted'>
-            cbc, 
-            <span class="datetime">2026-12-04-10-01-43 +0000</span></div>
             </li>
         
 
@@ -6971,27 +7041,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-12-04-09-22-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.cbc.ca/sports/baseball/mlb/baseball-players-mlb-lockout-9.7445809?cmp=rss">How Major League Baseball players think the game can be improved without a salary cap</a>
-            <div class='byline small text-muted'>
-            cbc, 
-            <span class="datetime">2026-12-04-09-08-52 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.cbc.ca/radio/whitecoat/norway-mental-health-care-9.7442365?cmp=rss">Norway invests more in mental health than Canada. Here's what that looks like</a>
-            <div class='byline small text-muted'>
-            cbc, 
-            <span class="datetime">2026-12-04-09-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.cbc.ca/news/entertainment/catherine-ohara-auction-9.7445521?cmp=rss">Catherine O'Hara auction highlights fab fashion, quirky props from Schitt's Creek, Home Alone and Beetlejuice</a>
-            <div class='byline small text-muted'>
-            cbc, 
-            <span class="datetime">2026-12-04-09-00-00 +0000</span></div>
             </li>
         
 
@@ -7412,13 +7461,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-12-03-22-43-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.cbc.ca/news/world/winter-gaza-boy-dies-drowning-9.7446901?cmp=rss">'We've been destroyed': Family in Gaza mourns boy's drowning after heavy rains and flooding</a>
-            <div class='byline small text-muted'>
-            cbc, 
-            <span class="datetime">2026-12-03-22-24-47 +0000</span></div>
             </li>
         
 
@@ -8031,13 +8073,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.startribune.com/holiday-cookie-finder-more-than-100-recipes-to-use-this-holiday-season-and-all-year-long/601191163">Holiday Cookie Finder: Now updated with the 2026 winning recipes</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-03-16-09-58 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.nytimes.com/2026/12/03/business/media/hallmark-christmas-musical-jonathan-bennett.html">Hallmark Is Turning Its Christmas Show Empire Into a Stage Musical</a>
             <div class='byline small text-muted'>
             nyt, 
@@ -8458,7 +8493,14 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.latimes.com/environment/story/2026-12-03/rainwater-captured-los-angeles-storm">Over 3 billion gallons of water saved during L.A.'s torrential downpour, officials say</a>
+            <li><a href="https://www.latimes.com/california/story/2026-12-03/la-me-rent-program">L.A. takes first step toward rent subsidy program for older and disabled tenants</a>
+            <div class='byline small text-muted'>
+            latimes, 
+            <span class="datetime">2026-12-03-11-00-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.latimes.com/science/story/2026-12-03/southern-californias-great-sea-turtle-baby-boom-has-ended-for-now">Southern California's great sea turtle baby boom has ended &#8212; for now</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-03-11-00-00 +0000</span></div>
@@ -8472,14 +8514,7 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.latimes.com/california/story/2026-12-03/la-me-rent-program">L.A. takes first step toward rent subsidy program for older and disabled tenants</a>
-            <div class='byline small text-muted'>
-            latimes, 
-            <span class="datetime">2026-12-03-11-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.latimes.com/science/story/2026-12-03/southern-californias-great-sea-turtle-baby-boom-has-ended-for-now">Southern California's great sea turtle baby boom has ended &#8212; for now</a>
+            <li><a href="https://www.latimes.com/environment/story/2026-12-03/rainwater-captured-los-angeles-storm">Over 3 billion gallons of water saved during L.A.'s torrential downpour, officials say</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-03-11-00-00 +0000</span></div>
@@ -8525,13 +8560,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-12-03-10-30-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss">Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-03-10-18-30 +0000</span></div>
             </li>
         
 
@@ -8826,13 +8854,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             bbc, 
             <span class="datetime">2026-12-03-00-31-39 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss">Huang's Nvidia comeback sends troubling message to women, tech leaders say</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-03-00-31-07 +0000</span></div>
             </li>
         
 
@@ -9288,13 +9309,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-12-02-17-26-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/ckq6e0qpd28qo?at_medium=RSS&at_campaign=rss">Badenoch brands school plans 'evil' in angry clash with PM</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-02-17-21-15 +0000</span></div>
             </li>
         
 
@@ -10730,13 +10744,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             chitri, 
             <span class="datetime">2026-11-30-17-55-52 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.latimes.com/environment/story/2026-11-30/california-democrats-divided-over-sweeping-bill-to-speed-energy-projects-weaken-environmental-rules">California Democrats divided over sweeping U.S. bill to speed energy projects, weaken environmental rules</a>
-            <div class='byline small text-muted'>
-            latimes, 
-            <span class="datetime">2026-11-30-17-54-43 +0000</span></div>
             </li>
         
 
