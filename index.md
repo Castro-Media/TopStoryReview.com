@@ -19,7 +19,7 @@ title: World News
     </fieldset>
 </section>
 
-<div class="byline small text-muted">List updated <span class="datetime">2026-12-07 02:17 UTC</span>.</div>
+<div class="byline small text-muted">List updated <span class="datetime">2026-12-07 03:15 UTC</span>.</div>
 
 <p>Every aspect of this analysis and app are running in github and completely open source.
 Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> and
@@ -28,13 +28,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
     <h2>Top 1h</h2>
     <ul>
         
-            <li><a href="https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss">Will more budget airlines go bankrupt and ticket prices go up?</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-07-00-05-38 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://nypost.com/2026/12/06/us-news/trump-ready-willing-and-able-to-help-nyc-clean-up-crime/">Trump says admin &#8216;stands ready, willing, and able to help&#8217; NYC clean up crime after heinous subway killing of chef, recent attacks</a>
             <div class='byline small text-muted'>
             nypost, 
@@ -42,59 +35,17 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss">Dodging rounds and ditching impulse buys &#8211; three ways to save in December</a>
+            <li><a href="https://www.wsj.com/finance/commodities-futures/oil-flat-risk-off-tone-likely-weighing-on-sentiment-12ba90fe?mod=rss_markets_main">Oil Flat; Risk-Off Tone Likely Weighing on Sentiment</a>
             <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-07-00-05-33 +0000</span></div>
+            wsj, 
+            <span class="datetime">2026-12-07-00-55-00 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.startribune.com/minnesota-vikings-carolina-panthers-score-today-nfl-week-13-live-updates-channel-kirk-cousins-stats/601932070">Vikings offense dominates Panthers at home to finish off NFC South sweep</a>
+            <li><a href="https://www.wsj.com/finance/stocks/nikkei-rises-1-0-chip-stocks-lead-gains-e2c2048a?mod=rss_markets_main">Nikkei Rises 1.0%; Chip Stocks Lead Gains</a>
             <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-07-00-31-13 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/06/us/politics/trump-tiktok-settlement-dc-makeover.html">Trump Administration Used $300 Million TikTok Settlement to Fund D.C. Makeover</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-07-00-32-20 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/06/us-news/southern-california-coast-towns-brace-for-50-mph-santa-ana-winds/">Beloved California coast towns brace for dangerous new threat after being pulverized for weeks</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-07-00-13-59 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss">Fighter jet downed near Hormuz was 'friendly fire' incident, US military says</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-07-00-45-21 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://48hills.org/2026/12/the-dom-artist-dl-alvarezs-memoir-reconstructs-a-wild-queer-sf-underground/">The dom artist: DL Alvarez&#8217;s memoir reconstructs a wild queer SF underground</a>
-            <div class='byline small text-muted'>
-            48hills, 
-            <span class="datetime">2026-12-07-00-41-51 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://48hills.org/2026/12/preserving-whats-left-of-blue-collar-job-space-in-the-mission-against-the-ai-assault/">Preserving what&#8217;s left of blue-collar job space in the Mission against the AI assault &#8230;</a>
-            <div class='byline small text-muted'>
-            48hills, 
-            <span class="datetime">2026-12-07-00-08-58 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/06/us-news/body-of-man-found-at-oregon-beach-cove-near-where-longtime-friends-disappeared/">Body found near coastal spot where longtime friends mysteriously vanished</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-07-00-43-49 +0000</span></div>
+            wsj, 
+            <span class="datetime">2026-12-07-00-59-00 +0000</span></div>
             </li>
         
     </ul>
@@ -274,146 +225,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-12-07-00-55-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/finance/currencies/dollars-further-gains-face-a-higher-bar-7c412904?mod=rss_markets_main">Dollar&#8217;s Further Gains Face a Higher Bar</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-07-00-52-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.startribune.com/minnesota-vikings-offense-kirk-cousins-justin-jefferson-jordan-addison-stats-carolina-panthers/601932073">With Kirk Cousins in command, Vikings offense breaks out in big way vs. Panthers</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-07-00-48-36 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss">Fighter jet downed near Hormuz was 'friendly fire' incident, US military says</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-07-00-45-21 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/06/us-news/body-of-man-found-at-oregon-beach-cove-near-where-longtime-friends-disappeared/">Body found near coastal spot where longtime friends mysteriously vanished</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-07-00-43-49 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://48hills.org/2026/12/the-dom-artist-dl-alvarezs-memoir-reconstructs-a-wild-queer-sf-underground/">The dom artist: DL Alvarez&#8217;s memoir reconstructs a wild queer SF underground</a>
-            <div class='byline small text-muted'>
-            48hills, 
-            <span class="datetime">2026-12-07-00-41-51 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/nation/2026/12/06/howard-lutnick-draws-growing-scrutiny-nvidia-probe/">Trump&#8217;s commerce secretary draws growing scrutiny amid Nvidia probe</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-07-00-38-02 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/06/us/roscoes-house-chicken-waffles-closes.html">Roscoe&#8217;s House of Chicken &#8217;n Waffles Closes All Locations</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-07-00-32-34 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/06/us/politics/trump-tiktok-settlement-dc-makeover.html">Trump Administration Used $300 Million TikTok Settlement to Fund D.C. Makeover</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-07-00-32-20 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/06/us/politics/trump-tiktok-settlement-dc-makeover.html">Trump Administration Used $300 Million TikTok Settlement to Fund D.C. Makeover</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-07-00-32-20 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.startribune.com/minnesota-vikings-carolina-panthers-score-today-nfl-week-13-live-updates-channel-kirk-cousins-stats/601932070">Vikings offense dominates Panthers at home to finish off NFC South sweep</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-07-00-31-13 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/06/us-news/reefer-madness-in-ny-as-habitual-pot-smoking-surges-41/">It&#8217;s reefer madness in NY as &#8216;habitual&#8217; pot smoking surges 41% since legalization</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-07-00-30-24 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.startribune.com/eisenkot-has-until-midnight-to-form-a-new-israeli-government-and-unseat-netanyahu/601938419">Israel's Eisenkot says he has formed a new government for parliament approval</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-07-00-30-02 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/06/us-news/pacific-palisades-bounces-back-in-style-with-christmas-tree-lighting-party/">Pacific Palisades bounces back in style with Christmas extravaganza party</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-07-00-29-40 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss">India's chipmaking ambitions are taking off, but the real challenge is ahead</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-07-00-28-13 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/06/us-news/southern-california-coast-towns-brace-for-50-mph-santa-ana-winds/">Beloved California coast towns brace for dangerous new threat after being pulverized for weeks</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-07-00-13-59 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://48hills.org/2026/12/preserving-whats-left-of-blue-collar-job-space-in-the-mission-against-the-ai-assault/">Preserving what&#8217;s left of blue-collar job space in the Mission against the AI assault &#8230;</a>
-            <div class='byline small text-muted'>
-            48hills, 
-            <span class="datetime">2026-12-07-00-08-58 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss">Will more budget airlines go bankrupt and ticket prices go up?</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-07-00-05-38 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss">Will more budget airlines go bankrupt and ticket prices go up?</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-07-00-05-38 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss">Dodging rounds and ditching impulse buys &#8211; three ways to save in December</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-07-00-05-33 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss">Dodging rounds and ditching impulse buys &#8211; three ways to save in December</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-07-00-05-33 +0000</span></div>
             </li>
         
     </ul>
@@ -2359,48 +2170,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nypost, 
             <span class="datetime">2026-12-06-02-30-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://missionlocal.org/2026/12/san-francisco-bay-view-newspaper-50th-anniversary/">&#8216;A labor of love&#8217;: The Bayview&#8217;s oldest newspaper turns 50</a>
-            <div class='byline small text-muted'>
-            missionlocal, 
-            <span class="datetime">2026-12-06-01-30-03 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.latimes.com/california/story/2026-12-05/roscoes-house-of-chicken-n-waffles-shutting-down-chain-announces">Roscoe's House of Chicken 'n Waffles shutting down, chain announces</a>
-            <div class='byline small text-muted'>
-            latimes, 
-            <span class="datetime">2026-12-06-01-22-34 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/immigration/2026/12/05/ice-officer-san-antonio-fired-immigrant-fleeing-foot-witnesses-say/">Four witnesses raise questions about government account of ICE shooting</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-06-01-21-21 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss">Jensen Huang's Senate grilling may be just a preview for what big tech has coming</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-06-01-04-36 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss">Jensen Huang's Senate grilling may be just a preview for what big tech has coming</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-06-01-04-36 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss">Jensen Huang's Senate grilling may be just a preview for what big tech has coming</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-06-01-04-36 +0000</span></div>
             </li>
         
     </ul>
@@ -11213,13 +10982,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             bbc, 
             <span class="datetime">2026-11-30-02-00-50 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.chicagotribune.com/2026/11/29/kim-jong-un-to-visit-china/">Kim Jong Un to visit China at the invitation of President Xi Jinping</a>
-            <div class='byline small text-muted'>
-            chitri, 
-            <span class="datetime">2026-11-30-01-38-49 +0000</span></div>
             </li>
         
     </ul>
