@@ -1,350 +1,296 @@
 [
   {
-    "headline": "Here’s the latest.",
-    "link": "https://www.nytimes.com/live/2026/12/08/us/aoc-senate-2028-president/aoc-senate-2028-president",
+    "headline": "Supreme Court to Hear Challenge to Arizona Voter Registration Laws",
+    "link": "https://www.nytimes.com/2026/12/08/us/politics/supreme-court-arizona-voter-registration.html",
     "source": "nyt",
-    "pubdate": "2026-12-08-14-54-12 +0000"
+    "pubdate": "2026-12-08-16-53-44 +0000"
   },
   {
-    "headline": "Amazon Expands Same-Day Grocery Delivery to More Than 3,000 U.S. Cities",
-    "link": "https://www.wsj.com/business/retail/amazon-expands-same-day-delivery-to-more-than-3-000-u-s-cities-ae54e317?mod=pls_whats_news_us_business_f",
+    "headline": "CEO of company where 500-person fight club was busted sticks to the first rule of fight club — despite a fresh black eye",
+    "link": "https://nypost.com/2026/12/08/us-news/ceo-of-company-where-500-person-fight-club-was-busted-sticks-to-the-first-rule-of-fight-club-despite-a-fresh-black-eye/",
+    "source": "nypost",
+    "pubdate": "2026-12-08-16-52-12 +0000"
+  },
+  {
+    "headline": "Mamdani proposes tax hikes for NYC residents making more than $1 million",
+    "link": "https://www.washingtonpost.com/politics/2026/12/08/mamdani-proposes-tax-hikes-nyc-residents-making-more-than-1-million/",
+    "source": "wapo",
+    "pubdate": "2026-12-08-16-50-00 +0000"
+  },
+  {
+    "headline": "U.S. Accuses Megaspeed of Illegally Diverting Nvidia Technology to China",
+    "link": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
+    "source": "nyt",
+    "pubdate": "2026-12-08-16-46-23 +0000"
+  },
+  {
+    "headline": "U.S. Accuses Megaspeed of Illegally Diverting Nvidia Technology to China",
+    "link": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
+    "source": "nyt",
+    "pubdate": "2026-12-08-16-46-23 +0000"
+  },
+  {
+    "headline": "U.S. Accuses Megaspeed of Illegally Diverting Nvidia Technology to China",
+    "link": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
+    "source": "nyt",
+    "pubdate": "2026-12-08-16-46-23 +0000"
+  },
+  {
+    "headline": "U.S. Accuses Megaspeed of Illegally Diverting Nvidia Technology to China",
+    "link": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
+    "source": "nyt",
+    "pubdate": "2026-12-08-16-46-23 +0000"
+  },
+  {
+    "headline": "Unhinged woman who attacked Asian NYC nail salon worker’s chilling threat",
+    "link": "https://nypost.com/2026/12/08/us-news/unhinged-woman-who-attacked-asian-nyc-nail-salon-workers-chilling-threat/",
+    "source": "nypost",
+    "pubdate": "2026-12-08-16-45-54 +0000"
+  },
+  {
+    "headline": "Here’s the latest.",
+    "link": "https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship/heres-the-latest",
+    "source": "nyt",
+    "pubdate": "2026-12-08-16-45-30 +0000"
+  },
+  {
+    "headline": "Here’s the latest.",
+    "link": "https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship/heres-the-latest",
+    "source": "nyt",
+    "pubdate": "2026-12-08-16-45-30 +0000"
+  },
+  {
+    "headline": "Ethiopian athlete Frehiwot Gesese found killed at home",
+    "link": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
+    "source": "bbc",
+    "pubdate": "2026-12-08-16-42-33 +0000"
+  },
+  {
+    "headline": "Ethiopian athlete Frehiwot Gesese found killed at home",
+    "link": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
+    "source": "bbc",
+    "pubdate": "2026-12-08-16-42-33 +0000"
+  },
+  {
+    "headline": "Vikings lose Andrew Van Ginkel to season-ending injury. Who steps up now?",
+    "link": "https://www.startribune.com/andrew-van-ginkel-injury-minnesota-vikings-brian-flores-defense-stats-new-england-patriots-game/601940199",
+    "source": "startribune",
+    "pubdate": "2026-12-08-16-35-14 +0000"
+  },
+  {
+    "headline": "House of Singer James Taylor Destroyed by Fire in Massachusetts",
+    "link": "https://www.nytimes.com/2026/12/08/us/james-taylor-house-fire.html",
+    "source": "nyt",
+    "pubdate": "2026-12-08-16-32-29 +0000"
+  },
+  {
+    "headline": "Poilievre takes responsibility for disappointing byelection results — but vows to stay as leader",
+    "link": "https://www.cbc.ca/news/politics/poilievre-takes-responsibility-for-disappointing-byelection-results-but-vows-to-stay-as-leader-9.7452559?cmp=rss",
+    "source": "cbc",
+    "pubdate": "2026-12-08-16-32-22 +0000"
+  },
+  {
+    "headline": "Opinion | What Do We Learn From the Big Green Bust?",
+    "link": "https://www.wsj.com/opinion/what-do-we-learn-from-the-big-green-bust-8767a8fe?mod=rss_usnews",
     "source": "wsj",
-    "pubdate": "2026-12-08-14-54-00 +0000"
+    "pubdate": "2026-12-08-16-32-00 +0000"
   },
   {
-    "headline": "Executives at Nvidia Customer Were in Contact With China’s Spy Agency",
-    "link": "https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html",
-    "source": "nyt",
-    "pubdate": "2026-12-08-14-48-19 +0000"
+    "headline": "Trump rule allows private equity, crypto into 401(k)s, in victory for Wall Street",
+    "link": "https://www.washingtonpost.com/business/2026/12/08/critics-say-products-often-lack-transparency-are-riskier/",
+    "source": "wapo",
+    "pubdate": "2026-12-08-16-31-17 +0000"
   },
   {
-    "headline": "Executives at Nvidia Customer Were in Contact With China’s Spy Agency",
-    "link": "https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html",
-    "source": "nyt",
-    "pubdate": "2026-12-08-14-48-19 +0000"
+    "headline": "Trump rule allows private equity, crypto into 401(k)s, in victory for Wall Street",
+    "link": "https://www.washingtonpost.com/business/2026/12/08/critics-say-products-often-lack-transparency-are-riskier/",
+    "source": "wapo",
+    "pubdate": "2026-12-08-16-31-17 +0000"
   },
   {
-    "headline": "Here’s the latest.",
-    "link": "https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship/heres-the-latest",
-    "source": "nyt",
-    "pubdate": "2026-12-08-14-47-34 +0000"
+    "headline": "A Chinese chef's death in the US sparks online anger in China as Asian celebrities pay tribute",
+    "link": "https://www.startribune.com/a-chinese-chefs-death-in-the-us-sparks-online-anger-in-china-as-asian-celebrities-pay-tribute/601940074",
+    "source": "startribune",
+    "pubdate": "2026-12-08-16-30-02 +0000"
   },
   {
-    "headline": "Here’s the latest.",
-    "link": "https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship/heres-the-latest",
-    "source": "nyt",
-    "pubdate": "2026-12-08-14-47-34 +0000"
+    "headline": "Opinion | C-Suites Don’t Set the Laws",
+    "link": "https://www.wsj.com/opinion/c-suites-dont-set-the-laws-ae3321c3?mod=rss_worldnews",
+    "source": "wsj",
+    "pubdate": "2026-12-08-16-30-00 +0000"
   },
   {
-    "headline": "Melania Trump Goes for Gold at the Kennedy Center Honors",
-    "link": "https://www.nytimes.com/2026/12/08/style/melania-trump-gold-pantsuit-kennedy-center-honors.html",
-    "source": "nyt",
-    "pubdate": "2026-12-08-14-44-31 +0000"
+    "headline": "Opinion | C-Suites Don’t Set the Laws",
+    "link": "https://www.wsj.com/opinion/c-suites-dont-set-the-laws-ae3321c3?mod=pls_whats_news_us_business_f",
+    "source": "wsj",
+    "pubdate": "2026-12-08-16-30-00 +0000"
   },
   {
-    "headline": "Wild moment gunmen storm hospital in botched raid to free druglord dubbed ‘Pablo Escobar’",
-    "link": "https://nypost.com/2026/12/08/world-news/wild-moment-gunmen-storm-hospital-in-botched-raid-to-free-druglord-dubbed-pablo-escobar/",
+    "headline": "Opinion | Electricity Ended Chandlers",
+    "link": "https://www.wsj.com/opinion/electricity-ended-chandlers-ca9c79ed?mod=pls_whats_news_us_business_f",
+    "source": "wsj",
+    "pubdate": "2026-12-08-16-30-00 +0000"
+  },
+  {
+    "headline": "Grand Jury Indicts 17-Year-Old on Murder Charge in Subway Beating Death",
+    "link": "https://www.wsj.com/us-news/grand-jury-indicts-17-year-old-on-murder-charge-in-subway-beating-death-81266db1?mod=rss_usnews",
+    "source": "wsj",
+    "pubdate": "2026-12-08-16-30-00 +0000"
+  },
+  {
+    "headline": "Household levy being considered for BBC funding, minister confirms",
+    "link": "https://www.bbc.co.uk/news/articles/cj93r6y2gkgyo?at_medium=RSS&at_campaign=rss",
+    "source": "bbc",
+    "pubdate": "2026-12-08-16-29-45 +0000"
+  },
+  {
+    "headline": "Canada’s Antitrust Watchdog Eyes GFL Deal for Secure Waste",
+    "link": "https://www.wsj.com/world/americas/canadas-antitrust-watchdog-eyes-gfl-deal-for-secure-waste-2de467d1?mod=rss_worldnews",
+    "source": "wsj",
+    "pubdate": "2026-12-08-16-29-00 +0000"
+  },
+  {
+    "headline": "Small-town Minnesota mayor charged with assaulting boyfriend for accusing her of cheating",
+    "link": "https://nypost.com/2026/12/08/us-news/small-town-minnesota-mayor-charged-with-assaulting-boyfriend-for-accusing-her-of-cheating/",
     "source": "nypost",
-    "pubdate": "2026-12-08-14-44-18 +0000"
+    "pubdate": "2026-12-08-16-24-29 +0000"
   },
   {
-    "headline": "Inside AOC’s decision to run for Senate — despite polling as top contender for 2028 Dem presidential pick",
-    "link": "https://nypost.com/2026/12/08/us-news/inside-aocs-decision-to-run-for-senate-despite-polling-as-top-contender-for-2028-dem-presidential-pick/",
+    "headline": "What’s at Stake for Ukraine in Trump’s Battle With Democrats",
+    "link": "https://www.wsj.com/world/whats-at-stake-for-ukraine-in-trumps-battle-with-democrats-e337a74c?mod=rss_worldnews",
+    "source": "wsj",
+    "pubdate": "2026-12-08-16-23-00 +0000"
+  },
+  {
+    "headline": "Popular children’s snack poses deadly risk for tots, triggering FDA’s most serious classification",
+    "link": "https://nypost.com/2026/12/08/us-news/popular-childrens-snack-sold-in-california-recalled-after-deadly-risk/",
     "source": "nypost",
-    "pubdate": "2026-12-08-14-40-34 +0000"
+    "pubdate": "2026-12-08-16-22-49 +0000"
   },
   {
-    "headline": "Inside AOC’s decision to run for Senate — despite polling as top contender for 2028 Dem presidential pick",
-    "link": "https://nypost.com/2026/12/08/us-news/inside-aocs-decision-to-run-for-senate-despite-polling-as-top-contender-for-2028-dem-presidential-pick/",
-    "source": "nypost",
-    "pubdate": "2026-12-08-14-40-34 +0000"
-  },
-  {
-    "headline": "Noncitizen voting has become a fixation for Republicans, despite how rare it is.",
-    "link": "https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship/-scotus-arizona-politics",
+    "headline": "The Deadly Business of Fishing in Yemen",
+    "link": "https://www.nytimes.com/video/world/middleeast/100000011315286/war-yemen-fishing-industry.html",
     "source": "nyt",
-    "pubdate": "2026-12-08-14-39-30 +0000"
+    "pubdate": "2026-12-08-16-17-42 +0000"
   },
   {
-    "headline": "Noncitizen voting has become a fixation for Republicans, despite how rare it is.",
-    "link": "https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship/-scotus-arizona-politics",
+    "headline": "The Deadly Business of Fishing in Yemen",
+    "link": "https://www.nytimes.com/video/world/middleeast/100000011315286/war-yemen-fishing-industry.html",
     "source": "nyt",
-    "pubdate": "2026-12-08-14-39-30 +0000"
+    "pubdate": "2026-12-08-16-17-42 +0000"
   },
   {
-    "headline": "Live Updates: Far-Right Party to Govern Part of Germany for 1st Time Since 1945",
+    "headline": "AfD Takes Power in Part of Germany, a First for a Far-Right Party Since World War II",
+    "link": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-far-right-saxony-anhalt.html",
+    "source": "nyt",
+    "pubdate": "2026-12-08-16-16-40 +0000"
+  },
+  {
+    "headline": "AfD Takes Power in Part of Germany, a First for a Far-Right Party Since World War II",
+    "link": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-far-right-saxony-anhalt.html",
+    "source": "nyt",
+    "pubdate": "2026-12-08-16-16-40 +0000"
+  },
+  {
+    "headline": "Reform politician banned from Reddit",
+    "link": "https://www.bbc.co.uk/news/videos/cqdj17mmy8l8o?at_medium=RSS&at_campaign=rss",
+    "source": "bbc",
+    "pubdate": "2026-12-08-16-13-55 +0000"
+  },
+  {
+    "headline": "Far-Right Party to Govern Part of Germany for 1st Time Since 1945",
     "link": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right",
     "source": "nyt",
-    "pubdate": "2026-12-08-14-37-42 +0000"
+    "pubdate": "2026-12-08-16-11-25 +0000"
   },
   {
-    "headline": "U.S. Trade Deficit Spikes in October, Defying Trump’s Goals",
-    "link": "https://www.nytimes.com/2026/12/08/business/economy/us-trade-deficit-ai-chips.html",
+    "headline": "Far Right Takes Power in a German State for First Time Since 1945: What to Know",
+    "link": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-saxony-anhalt.html",
     "source": "nyt",
-    "pubdate": "2026-12-08-14-35-43 +0000"
+    "pubdate": "2026-12-08-16-11-22 +0000"
   },
   {
-    "headline": "U.S. Trade Deficit Spikes in October, Defying Trump’s Goals",
-    "link": "https://www.nytimes.com/2026/12/08/business/economy/us-trade-deficit-ai-chips.html",
+    "headline": "Far Right Takes Power in a German State for First Time Since 1945: What to Know",
+    "link": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-saxony-anhalt.html",
     "source": "nyt",
-    "pubdate": "2026-12-08-14-35-43 +0000"
+    "pubdate": "2026-12-08-16-11-22 +0000"
   },
   {
-    "headline": "Here’s the latest.",
-    "link": "https://www.nytimes.com/live/2026/12/08/us/aoc-senate-2028-president/aoc-senate-2028-president",
-    "source": "nyt",
-    "pubdate": "2026-12-08-14-34-51 +0000"
+    "headline": "Microsoft president joins industry calls for AI safety guardrails and urges ‘legal limits’",
+    "link": "https://www.chicagotribune.com/2026/12/08/microsoft-president-ai-safety-guardrails/",
+    "source": "chitri",
+    "pubdate": "2026-12-08-16-10-12 +0000"
   },
   {
-    "headline": "Huge fire breaks out in LA’s fashion district as more than 100 firefighters fight blaze",
-    "link": "https://nypost.com/2026/12/08/us-news/huge-fire-breaks-out-in-las-fashion-district-as-more-than-100-firefighters-fight-blaze/",
+    "headline": "The number of children receiving federal SNAP benefits dropped by nearly two million a year after federal food-stamp cuts went into effect, according to numbers compiled by The Wall Street Journal",
+    "link": "https://www.wsj.com/politics/policy/nearly-two-million-fewer-children-are-on-food-stamps-1a46e3f5?mod=rss_socialpoliticsfeed",
+    "source": "wsj",
+    "pubdate": "2026-12-08-16-10-00 +0000"
+  },
+  {
+    "headline": "Nearly Two Million Fewer Children Are on Food Stamps",
+    "link": "https://www.wsj.com/politics/policy/nearly-two-million-fewer-children-are-on-food-stamps-1a46e3f5?mod=rss_usnews",
+    "source": "wsj",
+    "pubdate": "2026-12-08-16-10-00 +0000"
+  },
+  {
+    "headline": "Wall Street regulator charges dozens of people worldwide, firms linked to China with fraud",
+    "link": "https://nypost.com/2026/12/08/business/sec-charges-dozens-of-people-worldwide-firms-linked-to-china-with-fraud/",
     "source": "nypost",
-    "pubdate": "2026-12-08-14-33-30 +0000"
+    "pubdate": "2026-12-08-16-07-11 +0000"
   },
   {
-    "headline": "Trump threatens to halt Ukraine aid and withdraw troops in event of shutdown",
-    "link": "https://www.washingtonpost.com/world/2026/12/08/trump-threatens-halt-ukraine-aid-withdraw-troops-case-shutdown/",
-    "source": "wapo",
-    "pubdate": "2026-12-08-14-32-06 +0000"
+    "headline": "Why Israel’s Emerging Government Appears Fragile",
+    "link": "https://www.nytimes.com/video/world/middleeast/100000011289970/israel-government-eisenkot-coalition.html",
+    "source": "nyt",
+    "pubdate": "2026-12-08-16-04-26 +0000"
   },
   {
-    "headline": "Trump threatens to halt Ukraine aid and withdraw troops in event of shutdown",
-    "link": "https://www.washingtonpost.com/world/2026/12/08/trump-threatens-halt-ukraine-aid-withdraw-troops-case-shutdown/",
-    "source": "wapo",
-    "pubdate": "2026-12-08-14-32-06 +0000"
+    "headline": "Why Israel’s Emerging Government Appears Fragile",
+    "link": "https://www.nytimes.com/video/world/middleeast/100000011289970/israel-government-eisenkot-coalition.html",
+    "source": "nyt",
+    "pubdate": "2026-12-08-16-04-26 +0000"
   },
   {
-    "headline": "Supreme Court showdown could upend states’ ability to prevent noncitizen voting, expert warns",
-    "link": "https://nypost.com/2026/12/08/us-news/supreme-court-showdown-could-upend-states-ability-to-prevent-noncitizen-voting-expert-warns/",
-    "source": "nypost",
-    "pubdate": "2026-12-08-14-31-20 +0000"
-  },
-  {
-    "headline": "New York City ​Mayor Zohran Mamdani released a plan to raise taxes on the city’s millionaires and corporations to generate $8 billion annually",
-    "link": "https://www.wsj.com/us-news/mamdani-seeks-tax-hikes-on-wealthy-new-yorkers-and-businesses-53d6cf84?mod=rss_socialpoliticsfeed",
+    "headline": "Canada’s Trade Surplus Narrows in October With Drop in Aircraft, Gold Shipments",
+    "link": "https://www.wsj.com/economy/trade/canada-goods-trade-surplus-narrows-in-october-bd3f1685?mod=rss_socialeconomyfeed",
     "source": "wsj",
-    "pubdate": "2026-12-08-14-29-00 +0000"
-  },
-  {
-    "headline": "Mamdani Seeks Tax Hikes on Wealthy New Yorkers and Businesses",
-    "link": "https://www.wsj.com/us-news/mamdani-seeks-tax-hikes-on-wealthy-new-yorkers-and-businesses-53d6cf84?mod=rss_usnews",
-    "source": "wsj",
-    "pubdate": "2026-12-08-14-29-00 +0000"
-  },
-  {
-    "headline": "Oligarchs 2.0: For San Francisco’s richest, what’s past is prologue",
-    "link": "https://missionlocal.org/2026/12/san-francisco-oligarchs/",
-    "source": "missionlocal",
-    "pubdate": "2026-12-08-14-24-38 +0000"
-  },
-  {
-    "headline": "Ukraine’s Zelensky says he doesn’t consider Trump to be his ‘friend’ — and accuses admin of giving preference to Russia",
-    "link": "https://nypost.com/2026/12/08/world-news/ukriaines-zelensky-says-he-doesnt-consider-trump-a-friend-and-accuses-admin-of-giving-preference-to-russia/",
-    "source": "nypost",
-    "pubdate": "2026-12-08-14-22-38 +0000"
-  },
-  {
-    "headline": "Ocasio-Cortez announces 2028 Senate campaign to replace Schumer, passing on a presidential run",
-    "link": "https://www.startribune.com/progressives-await-ocasio-cortezs-decision-after-schumer-says-he-will-retire-at-end-of-term/601939819",
-    "source": "startribune",
-    "pubdate": "2026-12-08-14-20-04 +0000"
-  },
-  {
-    "headline": "Democrats Want to Expand Medicaid. Here’s How Trump Made That Harder.",
-    "link": "https://www.nytimes.com/2026/12/08/us/democrats-state-medicaid-expansion-trump.html",
-    "source": "nyt",
-    "pubdate": "2026-12-08-14-19-38 +0000"
-  },
-  {
-    "headline": "The Secret Money Behind Trump’s D.C. Makeover",
-    "link": "https://www.nytimes.com/2026/12/08/podcasts/the-daily/trump-tiktok-settlement-dc-renovation.html",
-    "source": "nyt",
-    "pubdate": "2026-12-08-14-18-21 +0000"
-  },
-  {
-    "headline": "The Secret Money Behind Trump’s D.C. Makeover",
-    "link": "https://www.nytimes.com/2026/12/08/podcasts/the-daily/trump-tiktok-settlement-dc-renovation.html",
-    "source": "nyt",
-    "pubdate": "2026-12-08-14-18-21 +0000"
-  },
-  {
-    "headline": "AOC announces Senate run for Schumer’s seat, forgoing 2028 presidential run",
-    "link": "https://www.washingtonpost.com/politics/2026/12/08/aoc-announces-senate-run-schumers-seat-forgoing-2028-presidential-run/",
-    "source": "wapo",
-    "pubdate": "2026-12-08-14-18-03 +0000"
-  },
-  {
-    "headline": "What makes a politician successful on TikTok — and why some fall flat",
-    "link": "https://www.cbc.ca/news/world/politicians-on-tiktok-and-social-media-9.7446514?cmp=rss",
-    "source": "cbc",
-    "pubdate": "2026-12-08-14-17-34 +0000"
-  },
-  {
-    "headline": "Best High-Yield Savings Accounts of December 2026: Up to 5.00%",
-    "link": "https://www.wsj.com/buyside/personal-finance/banking/best-high-yield-savings-account?mod=rss_worldnews",
-    "source": "wsj",
-    "pubdate": "2026-12-08-14-16-00 +0000"
-  },
-  {
-    "headline": "11 of the Best Financial Advisor Companies: Well-Known Fiduciary Investment Firms to Consider",
-    "link": "https://www.wsj.com/buyside/personal-finance/financial-advisors/best-financial-advisors?mod=rss_markets_main",
-    "source": "wsj",
-    "pubdate": "2026-12-08-14-16-00 +0000"
-  },
-  {
-    "headline": "Seven states have passed laws since 2021 requiring proof of citizenship to register to vote.",
-    "link": "https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship/seven-states-have-passed-laws-since-2021-requiring-proof-of-citizenship-to-register-to-vote",
-    "source": "nyt",
-    "pubdate": "2026-12-08-14-15-04 +0000"
-  },
-  {
-    "headline": "Seven states have passed laws since 2021 requiring proof of citizenship to register to vote.",
-    "link": "https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship/seven-states-have-passed-laws-since-2021-requiring-proof-of-citizenship-to-register-to-vote",
-    "source": "nyt",
-    "pubdate": "2026-12-08-14-15-04 +0000"
-  },
-  {
-    "headline": "Beloved California fitness instructor and mom-of-two IDed as victim of murder suicide at OC gym",
-    "link": "https://nypost.com/2026/12/08/us-news/california-fitness-instructor-ided-as-orange-county-murder-suicide-victim/",
-    "source": "nypost",
-    "pubdate": "2026-12-08-14-14-42 +0000"
-  },
-  {
-    "headline": "San Antonio ICE Shooting Tests Texas Democrats on Immigration",
-    "link": "https://www.nytimes.com/2026/12/08/us/san-antonio-ice-shooting-texas-democrats.html",
-    "source": "nyt",
-    "pubdate": "2026-12-08-14-13-53 +0000"
-  },
-  {
-    "headline": "'Sexualised features' of AI chatbots will be regulated, says Lisa Nandy",
-    "link": "https://www.bbc.co.uk/news/videos/c52e82gx8ww1o?at_medium=RSS&at_campaign=rss",
-    "source": "bbc",
-    "pubdate": "2026-12-08-14-13-05 +0000"
-  },
-  {
-    "headline": "Why Eisenkot’s Future as an Israeli Leader Could Depend on Military Conscription Issue",
-    "link": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-israel-ultra-orthodox-utj-military-draft.html",
-    "source": "nyt",
-    "pubdate": "2026-12-08-14-12-05 +0000"
-  },
-  {
-    "headline": "Why Eisenkot’s Future as an Israeli Leader Could Depend on Military Conscription Issue",
-    "link": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-israel-ultra-orthodox-utj-military-draft.html",
-    "source": "nyt",
-    "pubdate": "2026-12-08-14-12-05 +0000"
-  },
-  {
-    "headline": "Oil Prices Rebound as Traders Weigh Middle East Shipping Risks, Supply Outlook",
-    "link": "https://www.wsj.com/business/energy-oil/oil-prices-slip-as-supply-surplus-concerns-outweigh-middle-east-shipping-risks-7cdc1dac?mod=rss_worldnews",
-    "source": "wsj",
-    "pubdate": "2026-12-08-14-12-00 +0000"
-  },
-  {
-    "headline": "Oil Prices Rebound as Traders Weigh Middle East Shipping Risks, Supply Outlook",
-    "link": "https://www.wsj.com/business/energy-oil/oil-prices-slip-as-supply-surplus-concerns-outweigh-middle-east-shipping-risks-7cdc1dac?mod=pls_whats_news_us_business_f",
-    "source": "wsj",
-    "pubdate": "2026-12-08-14-12-00 +0000"
-  },
-  {
-    "headline": "Alexandria Ocasio-Cortez to run for Senate in 2028",
-    "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
-    "source": "bbc",
-    "pubdate": "2026-12-08-14-10-15 +0000"
-  },
-  {
-    "headline": "Alexandria Ocasio-Cortez to run for Senate in 2028",
-    "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
-    "source": "bbc",
-    "pubdate": "2026-12-08-14-10-15 +0000"
+    "pubdate": "2026-12-08-16-04-00 +0000"
   },
   {
     "headline": "Progressive star Rep. Alexandria Ocasio-Cortez said she would run for U.S. Senate, immediately making her the front-runner for the job and ending speculation that she would seek the presidency",
     "link": "https://www.wsj.com/politics/aoc-says-she-is-running-for-senate-ending-presidential-run-speculation-eb65b103?mod=rss_socialpoliticsfeed",
     "source": "wsj",
-    "pubdate": "2026-12-08-14-10-00 +0000"
+    "pubdate": "2026-12-08-16-04-00 +0000"
   },
   {
-    "headline": "Eisenkot Said to Reach Coalition Deal in Israel With Key Ultra-Orthodox Party",
-    "link": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html",
+    "headline": "Elizabeth Warren Is Back and Ready to Take On Trump and Corporate America",
+    "link": "https://www.nytimes.com/2026/12/07/us/politics/elizabeth-warren-banking-committee-trump-huang.html",
     "source": "nyt",
-    "pubdate": "2026-12-08-14-09-41 +0000"
+    "pubdate": "2026-12-08-16-03-50 +0000"
   },
   {
-    "headline": "Eisenkot Said to Reach Coalition Deal in Israel With Key Ultra-Orthodox Party",
-    "link": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html",
+    "headline": "The challenge to Arizona’s law must grapple with a 2013 precedent.",
+    "link": "https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship/the-challenge-to-arizonas-law-must-grapple-with-a-2013-precedent",
     "source": "nyt",
-    "pubdate": "2026-12-08-14-09-41 +0000"
+    "pubdate": "2026-12-08-15-59-44 +0000"
   },
   {
-    "headline": "Here’s what the Supreme Court has said recently about other voting rules.",
-    "link": "https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship/heres-what-the-supreme-court-has-said-recently-about-other-voting-rules",
+    "headline": "The challenge to Arizona’s law must grapple with a 2013 precedent.",
+    "link": "https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship/the-challenge-to-arizonas-law-must-grapple-with-a-2013-precedent",
     "source": "nyt",
-    "pubdate": "2026-12-08-14-06-55 +0000"
+    "pubdate": "2026-12-08-15-59-44 +0000"
   },
   {
-    "headline": "Here’s what the Supreme Court has said recently about other voting rules.",
-    "link": "https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship/heres-what-the-supreme-court-has-said-recently-about-other-voting-rules",
-    "source": "nyt",
-    "pubdate": "2026-12-08-14-06-55 +0000"
-  },
-  {
-    "headline": "Qatar Blames Iran for LNG Tanker Attack as Gulf Shipping Risks Mount",
-    "link": "https://www.wsj.com/world/middle-east/qatar-blames-iran-for-lng-tanker-attack-as-gulf-shipping-risks-mount-1369036b?mod=rss_worldnews",
-    "source": "wsj",
-    "pubdate": "2026-12-08-14-05-00 +0000"
-  },
-  {
-    "headline": "Qatar Blames Iran for LNG Tanker Attack as Gulf Shipping Risks Mount",
-    "link": "https://www.wsj.com/world/middle-east/qatar-blames-iran-for-lng-tanker-attack-as-gulf-shipping-risks-mount-1369036b?mod=rss_markets_main",
-    "source": "wsj",
-    "pubdate": "2026-12-08-14-05-00 +0000"
-  },
-  {
-    "headline": "Target taps the ‘kidult’ trend with a holiday toy list for grown-ups",
-    "link": "https://www.startribune.com/target-taps-the-kidult-trend-with-a-holiday-toy-list-for-grown-ups/601939350",
-    "source": "startribune",
-    "pubdate": "2026-12-08-14-05-00 +0000"
-  },
-  {
-    "headline": "Ocasio-Cortez announces 2028 Senate campaign to replace Schumer, passing on presidential run",
-    "link": "https://www.cbc.ca/news/world/aoc-senate-run-bid-2028-9.7452271?cmp=rss",
-    "source": "cbc",
-    "pubdate": "2026-12-08-14-01-37 +0000"
-  },
-  {
-    "headline": "U.S. Trade Deficit Widens in October",
-    "link": "https://www.wsj.com/economy/trade/u-s-trade-deficit-widens-in-october-c369d215?mod=rss_socialeconomyfeed",
-    "source": "wsj",
-    "pubdate": "2026-12-08-14-01-00 +0000"
-  },
-  {
-    "headline": "The Far Right Took Power in Saxony-Anhalt. This Is Its Plan.",
-    "link": "https://www.nytimes.com/2026/12/08/world/europe/afd-saxony-anhalt-far-right-germany.html",
-    "source": "nyt",
-    "pubdate": "2026-12-08-14-00-12 +0000"
-  },
-  {
-    "headline": "The Far Right Took Power in Saxony-Anhalt. This Is Its Plan.",
-    "link": "https://www.nytimes.com/2026/12/08/world/europe/afd-saxony-anhalt-far-right-germany.html",
-    "source": "nyt",
-    "pubdate": "2026-12-08-14-00-12 +0000"
-  },
-  {
-    "headline": "Bridge of size",
-    "link": "https://missionlocal.org/2026/12/bridge-of-size/",
-    "source": "missionlocal",
-    "pubdate": "2026-12-08-14-00-00 +0000"
-  },
-  {
-    "headline": "‘Yellowjackets’ and ‘Heated Rivalry’ Star Sophie Nélisse’s 5 Favorite Places in Montreal",
-    "link": "https://www.nytimes.com/2026/12/08/travel/sophie-nelisse-yellowjackets-heated-rivalry-montreal.html",
-    "source": "nyt",
-    "pubdate": "2026-12-08-13-57-18 +0000"
-  },
-  {
-    "headline": "'Don't go without', says council in festive food offer",
-    "link": "https://www.bbc.co.uk/news/articles/cmx27142y534o?at_medium=RSS&at_campaign=rss",
+    "headline": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+    "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
     "source": "bbc",
-    "pubdate": "2026-12-08-13-56-50 +0000"
+    "pubdate": "2026-12-08-15-59-24 +0000"
+  },
+  {
+    "headline": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+    "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+    "source": "bbc",
+    "pubdate": "2026-12-08-15-59-24 +0000"
   }
 ]
