@@ -1,9 +1,933 @@
 [
   {
+    "headline": "Families of Trans Children and Teens Adrift Amid Shifting Landscape",
+    "link": "https://www.nytimes.com/2026/12/09/us/transgender-children-teens-medical-treatment.html",
+    "source": "nyt",
+    "pubdate": "2026-12-09-14-54-56 +0000"
+  },
+  {
+    "headline": "How Russia’s Oil Outpost in India Is Sending Fuel Back Home",
+    "link": "https://www.nytimes.com/2026/12/09/business/india-russia-oil-nayara.html",
+    "source": "nyt",
+    "pubdate": "2026-12-09-14-54-08 +0000"
+  },
+  {
+    "headline": "How Russia’s Oil Outpost in India Is Sending Fuel Back Home",
+    "link": "https://www.nytimes.com/2026/12/09/business/india-russia-oil-nayara.html",
+    "source": "nyt",
+    "pubdate": "2026-12-09-14-54-08 +0000"
+  },
+  {
+    "headline": "Here’s the latest.",
+    "link": "https://www.nytimes.com/live/2026/12/09/us/supreme-court-deportation-3rd-country/heres-the-latest",
+    "source": "nyt",
+    "pubdate": "2026-12-09-14-53-45 +0000"
+  },
+  {
+    "headline": "Here’s the latest.",
+    "link": "https://www.nytimes.com/live/2026/12/09/us/supreme-court-deportation-3rd-country/heres-the-latest",
+    "source": "nyt",
+    "pubdate": "2026-12-09-14-53-45 +0000"
+  },
+  {
+    "headline": "Melrose Industries Considering $11.44 Billion Takeover Proposal From Advent",
+    "link": "https://www.wsj.com/business/melrose-considering-11-44-billion-takeover-proposal-from-advent-4ae9ae18?mod=pls_whats_news_us_business_f",
+    "source": "wsj",
+    "pubdate": "2026-12-09-14-52-00 +0000"
+  },
+  {
+    "headline": "Melrose Industries Considering $11.44 Billion Takeover Proposal From Advent",
+    "link": "https://www.wsj.com/business/melrose-considering-11-44-billion-takeover-proposal-from-advent-4ae9ae18?mod=rss_markets_main",
+    "source": "wsj",
+    "pubdate": "2026-12-09-14-52-00 +0000"
+  },
+  {
+    "headline": "Screen Grabs: Spilling the ‘Ink’ on Rupert Murdoch’s sleazy empire",
+    "link": "https://48hills.org/2026/12/screen-grabs-spilling-the-ink-on-rupert-murdochs-sleazy-empire/",
+    "source": "48hills",
+    "pubdate": "2026-12-09-14-50-39 +0000"
+  },
+  {
+    "headline": "Rory McIlroy-Backed Golf-Course Operator Strikes Nearly $2 Billion Deal",
+    "link": "https://www.wsj.com/business/deals/rory-mcilroy-backed-golf-course-operator-strikes-nearly-2-billion-deal-8efc6744?mod=pls_whats_news_us_business_f",
+    "source": "wsj",
+    "pubdate": "2026-12-09-14-49-00 +0000"
+  },
+  {
+    "headline": "Rory McIlroy-Backed Golf-Course Operator Strikes Nearly $2 Billion Deal",
+    "link": "https://www.wsj.com/business/deals/rory-mcilroy-backed-golf-course-operator-strikes-nearly-2-billion-deal-8efc6744?mod=rss_markets_main",
+    "source": "wsj",
+    "pubdate": "2026-12-09-14-49-00 +0000"
+  },
+  {
+    "headline": "Oil Little Changed Amid Gulf Shipping Risks, Resilient Exports",
+    "link": "https://www.wsj.com/business/energy-oil/oil-little-changed-amid-gulf-shipping-risks-resilient-exports-72af0849?mod=rss_worldnews",
+    "source": "wsj",
+    "pubdate": "2026-12-09-14-47-00 +0000"
+  },
+  {
+    "headline": "Oil Little Changed Amid Gulf Shipping Risks, Resilient Exports",
+    "link": "https://www.wsj.com/business/energy-oil/oil-little-changed-amid-gulf-shipping-risks-resilient-exports-72af0849?mod=pls_whats_news_us_business_f",
+    "source": "wsj",
+    "pubdate": "2026-12-09-14-47-00 +0000"
+  },
+  {
+    "headline": "More Than 190,000 Children Had a Parent Deported in First 18 Months of Trump’s Second Term, Researchers Estimate",
+    "link": "https://www.nytimes.com/2026/12/09/us/immigration-parents-deported-children-trump.html",
+    "source": "nyt",
+    "pubdate": "2026-12-09-14-45-22 +0000"
+  },
+  {
+    "headline": "Megaspeed Denies Authorizing Chinese Executive to Divert Nvidia Chips to China",
+    "link": "https://www.wsj.com/tech/megaspeed-denies-authorizing-chinese-executive-to-divert-nvidia-chips-to-china-6f3945ba?mod=rss_worldnews",
+    "source": "wsj",
+    "pubdate": "2026-12-09-14-45-00 +0000"
+  },
+  {
+    "headline": "AI Has Put Tech on the Defensive",
+    "link": "https://www.wsj.com/cmo-today/ai-has-put-tech-on-the-defensive-dec1b766?mod=pls_whats_news_us_business_f",
+    "source": "wsj",
+    "pubdate": "2026-12-09-14-45-00 +0000"
+  },
+  {
+    "headline": "Megaspeed Denies Authorizing Chinese Executive to Divert Nvidia Chips to China",
+    "link": "https://www.wsj.com/tech/megaspeed-denies-authorizing-chinese-executive-to-divert-nvidia-chips-to-china-6f3945ba?mod=pls_whats_news_us_business_f",
+    "source": "wsj",
+    "pubdate": "2026-12-09-14-45-00 +0000"
+  },
+  {
+    "headline": "White House nods to ‘The Apprentice’ in display about Trump’s successor",
+    "link": "https://www.washingtonpost.com/politics/2026/12/09/white-house-nods-apprentice-display-about-trumps-successor/",
+    "source": "wapo",
+    "pubdate": "2026-12-09-14-45-00 +0000"
+  },
+  {
+    "headline": "Why the Man City scandal's been met by a wall of silence in Abu Dhabi",
+    "link": "https://www.bbc.co.uk/news/articles/c5rmgpnkwr4xo?at_medium=RSS&at_campaign=rss",
+    "source": "bbc",
+    "pubdate": "2026-12-09-14-44-10 +0000"
+  },
+  {
+    "headline": "System failures delay or cancel over 100 domestic flights across Japan",
+    "link": "https://nypost.com/2026/12/09/world-news/system-failures-delay-or-cancel-over-100-domestic-flights-across-japan/",
+    "source": "nypost",
+    "pubdate": "2026-12-09-14-40-40 +0000"
+  },
+  {
+    "headline": "Popeyes worker, a grandma of 5, shot dead by customer in spat over free sauce",
+    "link": "https://nypost.com/2026/12/09/us-news/popeyes-worker-a-grandma-of-5-shot-dead-by-customer-in-spat-over-free-sauce/",
+    "source": "nypost",
+    "pubdate": "2026-12-09-14-38-35 +0000"
+  },
+  {
+    "headline": "Deportees claim they face abuse in South Sudan and elsewhere.",
+    "link": "https://www.nytimes.com/live/2026/12/09/us/supreme-court-deportation-3rd-country/deportees-claim-they-face-abuse-in-south-sudan-and-elsewhere",
+    "source": "nyt",
+    "pubdate": "2026-12-09-14-38-24 +0000"
+  },
+  {
+    "headline": "Deportees claim they face abuse in South Sudan and elsewhere.",
+    "link": "https://www.nytimes.com/live/2026/12/09/us/supreme-court-deportation-3rd-country/deportees-claim-they-face-abuse-in-south-sudan-and-elsewhere",
+    "source": "nyt",
+    "pubdate": "2026-12-09-14-38-24 +0000"
+  },
+  {
+    "headline": "UK says Iranian state actors likely carried out July cyberattack that disrupted a British company",
+    "link": "https://www.chicagotribune.com/2026/12/09/iran-cyberattack/",
+    "source": "chitri",
+    "pubdate": "2026-12-09-14-37-10 +0000"
+  },
+  {
+    "headline": "Alleged scheme to bring S. Korean man into Minnesota foiled near Canadian border",
+    "link": "https://www.startribune.com/alleged-scheme-to-smuggle-s-korean-man-into-us-foiled-in-minnesota-near-canadian-border/601940136",
+    "source": "startribune",
+    "pubdate": "2026-12-09-14-34-07 +0000"
+  },
+  {
+    "headline": "NYPD Commish Jessica Tisch slams ‘maddening’ soft-on-crime policies making subways unsafe",
+    "link": "https://nypost.com/2026/12/09/us-news/nypd-commish-jessica-tisch-slams-maddening-soft-on-crime-policies-making-subways-unsafe/",
+    "source": "nypost",
+    "pubdate": "2026-12-09-14-31-33 +0000"
+  },
+  {
+    "headline": "JCB has questions to answer over claims it sold diggers to Russia, says No 10",
+    "link": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
+    "source": "bbc",
+    "pubdate": "2026-12-09-14-31-30 +0000"
+  },
+  {
+    "headline": "JCB has questions to answer over claims it sold diggers to Russia, says No 10",
+    "link": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
+    "source": "bbc",
+    "pubdate": "2026-12-09-14-31-30 +0000"
+  },
+  {
+    "headline": "3 people missing, 1 hospitalized after boat capsizes off coast of San Francisco",
+    "link": "https://nypost.com/2026/12/09/us-news/3-missing-after-boat-capsizes-off-san-francisco-coast/",
+    "source": "nypost",
+    "pubdate": "2026-12-09-14-30-05 +0000"
+  },
+  {
+    "headline": "California will pay you $5,000 to live in picturesque state park — but there’s a catch",
+    "link": "https://nypost.com/2026/12/09/us-news/california-will-pay-you-5k-to-live-in-state-park-but-with-a-catch/",
+    "source": "nypost",
+    "pubdate": "2026-12-09-14-30-00 +0000"
+  },
+  {
+    "headline": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
+    "link": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
+    "source": "nyt",
+    "pubdate": "2026-12-09-14-26-59 +0000"
+  },
+  {
+    "headline": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
+    "link": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
+    "source": "nyt",
+    "pubdate": "2026-12-09-14-26-59 +0000"
+  },
+  {
+    "headline": "These Documents Are Missing From the Epstein Files",
+    "link": "https://www.nytimes.com/2026/12/09/us/epstein-files-missing-documents.html",
+    "source": "nyt",
+    "pubdate": "2026-12-09-14-26-36 +0000"
+  },
+  {
+    "headline": "These Documents Are Missing From the Epstein Files",
+    "link": "https://www.nytimes.com/2026/12/09/us/epstein-files-missing-documents.html",
+    "source": "nyt",
+    "pubdate": "2026-12-09-14-26-36 +0000"
+  },
+  {
+    "headline": "These Documents Are Missing From the Epstein Files",
+    "link": "https://www.nytimes.com/2026/12/09/us/epstein-files-missing-documents.html",
+    "source": "nyt",
+    "pubdate": "2026-12-09-14-26-36 +0000"
+  },
+  {
+    "headline": "Man Who Posed as Pilot for 245 Free Flights Gets 6 Months in Prison",
+    "link": "https://www.nytimes.com/2026/12/08/us/flight-attendant-sentence-fraud-canada-us-airlines.html",
+    "source": "nyt",
+    "pubdate": "2026-12-09-14-25-49 +0000"
+  },
+  {
+    "headline": "Man Who Posed as Pilot for 245 Free Flights Gets 6 Months in Prison",
+    "link": "https://www.nytimes.com/2026/12/08/us/flight-attendant-sentence-fraud-canada-us-airlines.html",
+    "source": "nyt",
+    "pubdate": "2026-12-09-14-25-49 +0000"
+  },
+  {
+    "headline": "How AOC Decided to Run for Senate Instead of for President",
+    "link": "https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-president-decision-2028.html",
+    "source": "nyt",
+    "pubdate": "2026-12-09-14-25-47 +0000"
+  },
+  {
+    "headline": "How AOC Decided to Run for Senate Instead of for President",
+    "link": "https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-president-decision-2028.html",
+    "source": "nyt",
+    "pubdate": "2026-12-09-14-25-47 +0000"
+  },
+  {
+    "headline": "Minister rejects calls to ban new homes on flood-risk land",
+    "link": "https://www.bbc.co.uk/news/articles/cj20q2y6qze5o?at_medium=RSS&at_campaign=rss",
+    "source": "bbc",
+    "pubdate": "2026-12-09-14-19-12 +0000"
+  },
+  {
+    "headline": "Trump’s Immigration Agenda Dominates the Supreme Court’s Term",
+    "link": "https://www.nytimes.com/2026/12/09/us/politics/trumps-immigration-agenda-supreme-court.html",
+    "source": "nyt",
+    "pubdate": "2026-12-09-14-17-37 +0000"
+  },
+  {
+    "headline": "Trump’s Immigration Agenda Dominates the Supreme Court’s Term",
+    "link": "https://www.nytimes.com/2026/12/09/us/politics/trumps-immigration-agenda-supreme-court.html",
+    "source": "nyt",
+    "pubdate": "2026-12-09-14-17-37 +0000"
+  },
+  {
+    "headline": "Apollo Global Names John Zito Asset Management CEO, Overhauls Executive Pay",
+    "link": "https://www.wsj.com/finance/investing/apollo-global-names-john-zito-asset-management-ceo-overhauls-executive-pay-fd6502c9?mod=pls_whats_news_us_business_f",
+    "source": "wsj",
+    "pubdate": "2026-12-09-14-17-00 +0000"
+  },
+  {
+    "headline": "Apollo Global Names John Zito Asset Management CEO, Overhauls Executive Pay",
+    "link": "https://www.wsj.com/finance/investing/apollo-global-names-john-zito-asset-management-ceo-overhauls-executive-pay-fd6502c9?mod=rss_markets_main",
+    "source": "wsj",
+    "pubdate": "2026-12-09-14-17-00 +0000"
+  },
+  {
+    "headline": "Ultra-Orthodox party joins Eisenkot’s coalition a day before vote to oust Netanyahu",
+    "link": "https://www.washingtonpost.com/world/2026/12/09/ultra-orthodox-party-joins-eisenkots-coalition-day-before-vote-oust-netanyahu/",
+    "source": "wapo",
+    "pubdate": "2026-12-09-14-15-00 +0000"
+  },
+  {
+    "headline": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
+    "link": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
+    "source": "bbc",
+    "pubdate": "2026-12-09-14-14-29 +0000"
+  },
+  {
+    "headline": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
+    "link": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
+    "source": "bbc",
+    "pubdate": "2026-12-09-14-14-29 +0000"
+  },
+  {
+    "headline": "What Can Democrats Do to Make Raising a Family More Affordable?",
+    "link": "https://www.nytimes.com/2026/12/09/upshot/family-policies-affordable-democrats.html",
+    "source": "nyt",
+    "pubdate": "2026-12-09-14-05-05 +0000"
+  },
+  {
+    "headline": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+    "link": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+    "source": "bbc",
+    "pubdate": "2026-12-09-14-04-52 +0000"
+  },
+  {
+    "headline": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+    "link": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+    "source": "bbc",
+    "pubdate": "2026-12-09-14-04-52 +0000"
+  },
+  {
+    "headline": "Congress rejects Trump’s ‘Department of War’ rebrand in Pentagon policy bill",
+    "link": "https://www.washingtonpost.com/national-security/2026/12/08/congress-rejects-trumps-department-war-rebrand-pentagon-policy-bill/",
+    "source": "wapo",
+    "pubdate": "2026-12-09-14-04-38 +0000"
+  },
+  {
+    "headline": "Congress rejects Trump’s ‘Department of War’ rebrand in Pentagon policy bill",
+    "link": "https://www.washingtonpost.com/national-security/2026/12/08/congress-rejects-trumps-department-war-rebrand-pentagon-policy-bill/",
+    "source": "wapo",
+    "pubdate": "2026-12-09-14-04-38 +0000"
+  },
+  {
+    "headline": "Congress rejects Trump’s ‘Department of War’ rebrand in Pentagon policy bill",
+    "link": "https://www.washingtonpost.com/national-security/2026/12/08/congress-rejects-trumps-department-war-rebrand-pentagon-policy-bill/",
+    "source": "wapo",
+    "pubdate": "2026-12-09-14-04-38 +0000"
+  },
+  {
+    "headline": "Bitcoin Jumps as ETF Investors Buy the Dip",
+    "link": "https://www.wsj.com/finance/currencies/dollar-gains-appear-limited-ahead-of-fed-21c2e5c4?mod=rss_markets_main",
+    "source": "wsj",
+    "pubdate": "2026-12-09-14-00-00 +0000"
+  },
+  {
+    "headline": "Starling of the show",
+    "link": "https://missionlocal.org/2026/12/starling-of-the-show/",
+    "source": "missionlocal",
+    "pubdate": "2026-12-09-14-00-00 +0000"
+  },
+  {
+    "headline": "‘Bad Santa’ burglary suspect arrested after getting stuck in chimney at California home — after making outrageous excuse",
+    "link": "https://nypost.com/2026/12/09/us-news/burglary-suspect-stuck-in-santa-clara-county-chimney-rescued-arrested/",
+    "source": "nypost",
+    "pubdate": "2026-12-09-14-00-00 +0000"
+  },
+  {
+    "headline": "Best High-Yield Savings Accounts of December 2026: Up to 5.00%",
+    "link": "https://www.wsj.com/buyside/personal-finance/banking/best-high-yield-savings-account?mod=rss_worldnews",
+    "source": "wsj",
+    "pubdate": "2026-12-09-13-59-00 +0000"
+  },
+  {
+    "headline": "11 of the Best Financial Advisor Companies: Well-Known Fiduciary Investment Firms to Consider",
+    "link": "https://www.wsj.com/buyside/personal-finance/financial-advisors/best-financial-advisors?mod=rss_markets_main",
+    "source": "wsj",
+    "pubdate": "2026-12-09-13-59-00 +0000"
+  },
+  {
+    "headline": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
+    "link": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
+    "source": "nyt",
+    "pubdate": "2026-12-09-13-54-25 +0000"
+  },
+  {
+    "headline": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
+    "link": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
+    "source": "nyt",
+    "pubdate": "2026-12-09-13-54-25 +0000"
+  },
+  {
+    "headline": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
+    "link": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
+    "source": "nyt",
+    "pubdate": "2026-12-09-13-54-25 +0000"
+  },
+  {
+    "headline": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
+    "link": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
+    "source": "nyt",
+    "pubdate": "2026-12-09-13-54-25 +0000"
+  },
+  {
+    "headline": "Iranian man denies spying on UK Foreign Office staff",
+    "link": "https://www.bbc.co.uk/news/articles/cq5y1e6x3dzxo?at_medium=RSS&at_campaign=rss",
+    "source": "bbc",
+    "pubdate": "2026-12-09-13-50-03 +0000"
+  },
+  {
+    "headline": "Campbell’s Says Its Turnaround Is Starting to Take Hold",
+    "link": "https://www.wsj.com/business/retail/campbells-says-turnaround-is-taking-hold-despite-lower-sales-3d8af24b?mod=pls_whats_news_us_business_f",
+    "source": "wsj",
+    "pubdate": "2026-12-09-13-45-00 +0000"
+  },
+  {
+    "headline": "Rare twin tropical cyclones in the Indian Ocean",
+    "link": "https://www.bbc.co.uk/weather/videos/c65y1eem8r75o?at_medium=RSS&at_campaign=rss",
+    "source": "bbc",
+    "pubdate": "2026-12-09-13-41-24 +0000"
+  },
+  {
+    "headline": "Burnham refuses to rule out options including household levy to fund BBC",
+    "link": "https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss",
+    "source": "bbc",
+    "pubdate": "2026-12-09-13-41-20 +0000"
+  },
+  {
+    "headline": "Eisenkot Moves to Set Vote on New Government in Israel That Would Remove Netanyahu",
+    "link": "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html",
+    "source": "nyt",
+    "pubdate": "2026-12-09-13-38-03 +0000"
+  },
+  {
+    "headline": "Eisenkot Moves to Set Vote on New Government in Israel That Would Remove Netanyahu",
+    "link": "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html",
+    "source": "nyt",
+    "pubdate": "2026-12-09-13-38-03 +0000"
+  },
+  {
+    "headline": "Man of the people Mamdani sells $16 popcorn at his hyped ‘Tax the Rich’ rally",
+    "link": "https://nypost.com/2026/12/09/us-news/man-of-the-people-mamdani-sells-15-popcorn-at-nyc-tax-the-rich-rally/",
+    "source": "nypost",
+    "pubdate": "2026-12-09-13-35-01 +0000"
+  },
+  {
+    "headline": "Europe Readies ‘Kill Switch’ to Counter Chinese Imports",
+    "link": "https://www.wsj.com/world/europe/europe-readies-kill-switch-to-counter-chinese-imports-60854304?mod=rss_worldnews",
+    "source": "wsj",
+    "pubdate": "2026-12-09-13-35-00 +0000"
+  },
+  {
+    "headline": "Anand unveils new foreign policy that will be Canada's 'guiding light' for global engagement",
+    "link": "https://www.cbc.ca/news/politics/anita-anand-north-star-foreign-policy-9.7453837?cmp=rss",
+    "source": "cbc",
+    "pubdate": "2026-12-09-13-34-33 +0000"
+  },
+  {
+    "headline": "‘Officer is fighting’: 911 logs reveal chase before police chief was killed",
+    "link": "https://www.startribune.com/craig-bell-emergency-call/601940247",
+    "source": "startribune",
+    "pubdate": "2026-12-09-13-30-41 +0000"
+  },
+  {
+    "headline": "Andrew Clyde elected chair of House Freedom Caucus",
+    "link": "https://www.washingtonpost.com/politics/2026/12/09/andrew-clyde-elected-chair-house-freedom-caucus/",
+    "source": "wapo",
+    "pubdate": "2026-12-09-13-10-00 +0000"
+  },
+  {
+    "headline": "Stock Futures Slide With Nvidia Filing, Fed in Focus",
+    "link": "https://www.wsj.com/finance/stocks/stock-futures-slide-with-nvidia-filing-fed-in-focus-d9903b71?mod=rss_markets_main",
+    "source": "wsj",
+    "pubdate": "2026-12-09-13-09-00 +0000"
+  },
+  {
+    "headline": "U.S. Supreme Court takes up Trump administration's controversial 3rd-country deportations",
+    "link": "https://www.cbc.ca/news/world/us-scotus-third-country-deportation-case-9.7453786?cmp=rss",
+    "source": "cbc",
+    "pubdate": "2026-12-09-13-08-35 +0000"
+  },
+  {
+    "headline": "Anthropic tries to block Claude AI from being used to crack security systems",
+    "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+    "source": "bbc",
+    "pubdate": "2026-12-09-13-08-04 +0000"
+  },
+  {
+    "headline": "Anthropic tries to block Claude AI from being used to crack security systems",
+    "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+    "source": "bbc",
+    "pubdate": "2026-12-09-13-08-04 +0000"
+  },
+  {
+    "headline": "Anthropic tries to block Claude AI from being used to crack security systems",
+    "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+    "source": "bbc",
+    "pubdate": "2026-12-09-13-08-04 +0000"
+  },
+  {
+    "headline": "Mom arrested by Colorado cop in viral video calls for officer to be fired for leaving daughter traumatized",
+    "link": "https://nypost.com/2026/12/09/us-news/mom-arrested-by-colorado-cop-in-viral-video-calls-for-officer-to-be-fired-for-leaving-daughter-traumatized/",
+    "source": "nypost",
+    "pubdate": "2026-12-09-13-05-54 +0000"
+  },
+  {
+    "headline": "Gavin Newsom’s bid for presidential run soars on the back of AOC’s — cashing in as WH decision looms",
+    "link": "https://nypost.com/2026/12/09/us-news/gavin-newsom-sends-aoc-fundraising-email-for-his-own-pac/",
+    "source": "nypost",
+    "pubdate": "2026-12-09-13-00-00 +0000"
+  },
+  {
+    "headline": "Gavin Newsom’s bid for presidential run soars on the back of AOC’s — cashing in as WH decision looms",
+    "link": "https://nypost.com/2026/12/09/us-news/gavin-newsom-sends-aoc-fundraising-email-for-his-own-pac/",
+    "source": "nypost",
+    "pubdate": "2026-12-09-13-00-00 +0000"
+  },
+  {
+    "headline": "How Zaporizhzhia is racing to fortify itself against Russian strikes",
+    "link": "https://www.cbc.ca/player/play/9.7452962?cmp=rss",
+    "source": "cbc",
+    "pubdate": "2026-12-09-12-54-04 +0000"
+  },
+  {
+    "headline": "On Israeli right, political vitriol intensifies as loss of power looms",
+    "link": "https://www.washingtonpost.com/world/2026/12/09/israeli-right-political-vitriol-intensifies-loss-power-looms/",
+    "source": "wapo",
+    "pubdate": "2026-12-09-12-53-01 +0000"
+  },
+  {
+    "headline": "Lowe’s Targets Market Share Gains, Technology-Driven Cost Savings",
+    "link": "https://www.wsj.com/business/retail/lowes-targets-market-share-gains-technology-driven-cost-savings-5e8bf356?mod=pls_whats_news_us_business_f",
+    "source": "wsj",
+    "pubdate": "2026-12-09-12-51-00 +0000"
+  },
+  {
+    "headline": "Chewy Sales Grow on Strength of Core Business, New Growth Areas",
+    "link": "https://www.wsj.com/business/retail/chewy-sales-grow-on-strength-of-core-business-new-growth-areas-b085927a?mod=pls_whats_news_us_business_f",
+    "source": "wsj",
+    "pubdate": "2026-12-09-12-50-00 +0000"
+  },
+  {
+    "headline": "Former USC president calls boycotting, divesting from Israeli institutions ‘a betrayal of our values’",
+    "link": "https://nypost.com/2026/12/09/us-news/former-usc-president-calls-for-rule-enforcement-to-pull-american-higher-education-out-of-sudden-collapse/",
+    "source": "nypost",
+    "pubdate": "2026-12-09-12-49-49 +0000"
+  },
+  {
+    "headline": "Iran in public shutdown over flu outbreak and gas shortages",
+    "link": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+    "source": "bbc",
+    "pubdate": "2026-12-09-12-49-43 +0000"
+  },
+  {
+    "headline": "China, Spies and A.I.",
+    "link": "https://www.nytimes.com/2026/12/09/business/dealbook/china-spies-and-ai.html",
+    "source": "nyt",
+    "pubdate": "2026-12-09-12-49-43 +0000"
+  },
+  {
+    "headline": "Iran in public shutdown over flu outbreak and gas shortages",
+    "link": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+    "source": "bbc",
+    "pubdate": "2026-12-09-12-49-43 +0000"
+  },
+  {
+    "headline": "Missing Indiana girl, 6, aunt found dead in river years after another relative drowned",
+    "link": "https://nypost.com/2026/12/09/us-news/missing-indiana-girl-6-aunt-found-dead-in-river-years-after-another-relative-drowned/",
+    "source": "nypost",
+    "pubdate": "2026-12-09-12-45-02 +0000"
+  },
+  {
+    "headline": "Iran negotiator says he ordered US warship strike amid high-stakes peace negotiations with JD Vance",
+    "link": "https://nypost.com/2026/12/09/us-news/iran-negotiator-says-he-ordered-us-warship-strike-amid-jd-vance-talks-target-immediately/",
+    "source": "nypost",
+    "pubdate": "2026-12-09-12-39-52 +0000"
+  },
+  {
+    "headline": "Defense Tech Start-Up Strikes Deal With Army to Re-Engineer Military Parts",
+    "link": "https://www.nytimes.com/2026/12/09/business/dealbook/defense-tech-amca-fundraise.html",
+    "source": "nyt",
+    "pubdate": "2026-12-09-12-30-03 +0000"
+  },
+  {
+    "headline": "Gallup poll: Majority of Americans oppose license plate camera networks",
+    "link": "https://www.washingtonpost.com/nation/2026/12/09/gallup-poll-majority-americans-oppose-license-plate-camera-networks/",
+    "source": "wapo",
+    "pubdate": "2026-12-09-12-30-00 +0000"
+  },
+  {
+    "headline": "The Wide Lens of The Times’s First Black Photographer",
+    "link": "https://www.nytimes.com/2026/12/09/us/nyt-first-black-photographer-don-hogan-charles.html",
+    "source": "nyt",
+    "pubdate": "2026-12-09-12-18-56 +0000"
+  },
+  {
+    "headline": "A 99-story skyscraper is struck as Houthis attack symbol of Saudi power",
+    "link": "https://www.washingtonpost.com/world/2026/12/09/riyadh-landmark-kingdom-tower-damaged-houthi-attack/",
+    "source": "wapo",
+    "pubdate": "2026-12-09-12-17-52 +0000"
+  },
+  {
+    "headline": "Trump Insists Putin Wants Peace. Europe Isn’t Buying It.",
+    "link": "https://www.nytimes.com/2026/12/09/world/europe/europe-ukraine-trump-kushner.html",
+    "source": "nyt",
+    "pubdate": "2026-12-09-12-17-18 +0000"
+  },
+  {
+    "headline": "Trump Insists Putin Wants Peace. Europe Isn’t Buying It.",
+    "link": "https://www.nytimes.com/2026/12/09/world/europe/europe-ukraine-trump-kushner.html",
+    "source": "nyt",
+    "pubdate": "2026-12-09-12-17-18 +0000"
+  },
+  {
+    "headline": "President Donald Trump pressures Federal Reserve to lower interest rates ahead of meeting",
+    "link": "https://www.chicagotribune.com/2026/12/09/donald-trump-federal-reserve-meeting-interest-rates/",
+    "source": "chitri",
+    "pubdate": "2026-12-09-12-17-01 +0000"
+  },
+  {
+    "headline": "They exposed alleged corruption, now two Nigerian journalists face prison",
+    "link": "https://www.bbc.co.uk/news/articles/c6grepy1xyxxo?at_medium=RSS&at_campaign=rss",
+    "source": "bbc",
+    "pubdate": "2026-12-09-12-16-54 +0000"
+  },
+  {
+    "headline": "They exposed alleged corruption, now two Nigerian journalists face prison",
+    "link": "https://www.bbc.co.uk/news/articles/c6grepy1xyxxo?at_medium=RSS&at_campaign=rss",
+    "source": "bbc",
+    "pubdate": "2026-12-09-12-16-54 +0000"
+  },
+  {
+    "headline": "Iran Shuts Down to Contend With Flu and Energy Crisis",
+    "link": "https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html",
+    "source": "nyt",
+    "pubdate": "2026-12-09-12-11-27 +0000"
+  },
+  {
+    "headline": "Iran Shuts Down to Contend With Flu and Energy Crisis",
+    "link": "https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html",
+    "source": "nyt",
+    "pubdate": "2026-12-09-12-11-27 +0000"
+  },
+  {
+    "headline": "Nscale Cans Planned Purchase of AI-Software Startup Anyscale",
+    "link": "https://www.wsj.com/business/deals/nscale-cans-planned-purchase-of-ai-software-startup-anyscale-83719acf?mod=pls_whats_news_us_business_f",
+    "source": "wsj",
+    "pubdate": "2026-12-09-12-11-00 +0000"
+  },
+  {
+    "headline": "Trump pressures the Federal Reserve to lower interest rates ahead of its meeting",
+    "link": "https://www.startribune.com/trump-reportedly-emails-federal-reserve-governors-directly-to-press-for-lower-interest-rates/601940834",
+    "source": "startribune",
+    "pubdate": "2026-12-09-12-10-02 +0000"
+  },
+  {
+    "headline": "Energy & Utilities Roundup: Market Talk",
+    "link": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-c640c8db?mod=pls_whats_news_us_business_f",
+    "source": "wsj",
+    "pubdate": "2026-12-09-12-05-00 +0000"
+  },
+  {
+    "headline": "Energy & Utilities Roundup: Market Talk",
+    "link": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-c640c8db?mod=rss_markets_main",
+    "source": "wsj",
+    "pubdate": "2026-12-09-12-05-00 +0000"
+  },
+  {
+    "headline": "Chefs and clubs and homes, oh my! San Francisco’s new AI rich go shopping.",
+    "link": "https://missionlocal.org/2026/12/san-francisco-millionaires-luxury-anthropic-ipo/",
+    "source": "missionlocal",
+    "pubdate": "2026-12-09-12-05-00 +0000"
+  },
+  {
+    "headline": "Oracle’s CEO on Its Big AI Bet: ‘The Industry’s in a Bit of an Arms Race’",
+    "link": "https://www.wsj.com/cfo-journal/oracles-ceo-on-its-big-ai-bet-the-industrys-in-a-bit-of-an-arms-race-e34d9b4c?mod=pls_whats_news_us_business_f",
+    "source": "wsj",
+    "pubdate": "2026-12-09-12-03-00 +0000"
+  },
+  {
+    "headline": "After losing governor’s race, Lisa Demuth keeps her options open",
+    "link": "https://www.startribune.com/whats-next-lisa-demuth-mn-governor-candidate/601930668",
+    "source": "startribune",
+    "pubdate": "2026-12-09-12-00-00 +0000"
+  },
+  {
+    "headline": "8 bars and restaurants for holiday cocktails and festive nights out",
+    "link": "https://www.startribune.com/8-bars-and-restaurants-for-holiday-cocktails-and-festive-nights-out/601923388",
+    "source": "startribune",
+    "pubdate": "2026-12-09-12-00-00 +0000"
+  },
+  {
+    "headline": "Housing nonprofit sues St. Cloud over denial of 40-unit project",
+    "link": "https://www.startribune.com/housing-nonprofit-center-city-sues-st-cloud-after-denial/601936904",
+    "source": "startribune",
+    "pubdate": "2026-12-09-12-00-00 +0000"
+  },
+  {
+    "headline": "Why Math & Science track star Mckaylen Lewis signed with Stanford",
+    "link": "https://www.startribune.com/why-math-science-track-star-mckaylen-lewis-signed-with-stanford/601937193",
+    "source": "startribune",
+    "pubdate": "2026-12-09-12-00-00 +0000"
+  },
+  {
+    "headline": "AOC’s iffy ‘Bronx girl’ claims resurface after Senate run reveal — as critics say it’s time to embrace suburban upbringing",
+    "link": "https://nypost.com/2026/12/09/us-news/aocs-iffy-bronx-girl-claims-resurface-after-senate-run-reveal/",
+    "source": "nypost",
+    "pubdate": "2026-12-09-12-00-00 +0000"
+  },
+  {
+    "headline": "AOC made her move. Who will be next? Read more in today’s WSJ Politics newsletter:",
+    "link": "https://www.wsj.com/politics/aoc-makes-her-move-who-will-be-next-bf1dc419?mod=rss_socialpoliticsfeed",
+    "source": "wsj",
+    "pubdate": "2026-12-09-11-56-00 +0000"
+  },
+  {
+    "headline": "Health Care Roundup: Market Talk",
+    "link": "https://www.wsj.com/business/health-care-roundup-market-talk-62a79198?mod=pls_whats_news_us_business_f",
+    "source": "wsj",
+    "pubdate": "2026-12-09-11-55-00 +0000"
+  },
+  {
+    "headline": "Wing Delays Drag on Boeing’s 737 Max Output",
+    "link": "https://www.wsj.com/logistics-report/wing-delays-drag-on-boeings-737-max-output-4281b84f?mod=pls_whats_news_us_business_f",
+    "source": "wsj",
+    "pubdate": "2026-12-09-11-54-00 +0000"
+  },
+  {
+    "headline": "Basic Materials Roundup: Market Talk",
+    "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-8c4e4899?mod=rss_markets_main",
+    "source": "wsj",
+    "pubdate": "2026-12-09-11-51-00 +0000"
+  },
+  {
+    "headline": "Shakedowns and Threats: A Revived Hamas Tries to Show Who’s Boss",
+    "link": "https://www.nytimes.com/2026/12/09/world/middleeast/gaza-hamas-control-intimidation.html",
+    "source": "nyt",
+    "pubdate": "2026-12-09-11-47-26 +0000"
+  },
+  {
+    "headline": "Shakedowns and Threats: A Revived Hamas Tries to Show Who’s Boss",
+    "link": "https://www.nytimes.com/2026/12/09/world/middleeast/gaza-hamas-control-intimidation.html",
+    "source": "nyt",
+    "pubdate": "2026-12-09-11-47-26 +0000"
+  },
+  {
+    "headline": "Auto & Transport Roundup: Market Talk",
+    "link": "https://www.wsj.com/business/auto-transport-roundup-market-talk-e53f8d57?mod=pls_whats_news_us_business_f",
+    "source": "wsj",
+    "pubdate": "2026-12-09-11-46-00 +0000"
+  },
+  {
+    "headline": "Auto & Transport Roundup: Market Talk",
+    "link": "https://www.wsj.com/business/auto-transport-roundup-market-talk-e53f8d57?mod=rss_markets_main",
+    "source": "wsj",
+    "pubdate": "2026-12-09-11-46-00 +0000"
+  },
+  {
+    "headline": "Protests in Lebanon Block Roads as Hezbollah Supporters Intensify Standoff With Government",
+    "link": "https://www.nytimes.com/2026/12/09/world/middleeast/hezbollah-lebanon-protests-beirut.html",
+    "source": "nyt",
+    "pubdate": "2026-12-09-11-45-43 +0000"
+  },
+  {
+    "headline": "Protests in Lebanon Block Roads as Hezbollah Supporters Intensify Standoff With Government",
+    "link": "https://www.nytimes.com/2026/12/09/world/middleeast/hezbollah-lebanon-protests-beirut.html",
+    "source": "nyt",
+    "pubdate": "2026-12-09-11-45-43 +0000"
+  },
+  {
+    "headline": "Solange Alexandre, Rare Woman to Lead French Resistance Unit, Dies at 104",
+    "link": "https://www.nytimes.com/2026/12/08/world/europe/solange-alexandre-dead.html",
+    "source": "nyt",
+    "pubdate": "2026-12-09-11-42-49 +0000"
+  },
+  {
+    "headline": "Solange Alexandre, Rare Woman to Lead French Resistance Unit, Dies at 104",
+    "link": "https://www.nytimes.com/2026/12/08/world/europe/solange-alexandre-dead.html",
+    "source": "nyt",
+    "pubdate": "2026-12-09-11-42-49 +0000"
+  },
+  {
+    "headline": "A top aide to President Trump emailed the Federal Reserve’s board of governors with a message from the president calling for lower interest rates ahead of this week’s policy meeting",
+    "link": "https://www.wsj.com/economy/central-banking/interest-rates-trump-federal-reserve-062cecb1?mod=rss_socialeconomyfeed",
+    "source": "wsj",
+    "pubdate": "2026-12-09-11-41-00 +0000"
+  },
+  {
+    "headline": "DC pipe bomb suspect fights to toss confession as prosecutors play FBI interview",
+    "link": "https://nypost.com/2026/12/09/us-news/dc-pipe-bomb-suspect-brian-cole-jr-wants-confession-tossed-as-prosecutors-show-fbi-interview/",
+    "source": "nypost",
+    "pubdate": "2026-12-09-11-38-36 +0000"
+  },
+  {
+    "headline": "Seeking Clues in the Projections of Central-Bank Officials",
+    "link": "https://www.wsj.com/finance/investing/seeking-clues-in-the-projections-of-central-bank-officials-519071dd?mod=rss_markets_main",
+    "source": "wsj",
+    "pubdate": "2026-12-09-11-31-00 +0000"
+  },
+  {
+    "headline": "The Post’s 225 icons: Die-hard Knicks fan Spike Lee is a modern-day Gotham mascot",
+    "link": "https://nypost.com/2026/12/09/us-news/the-posts-225-icons-spike-lee-is-a-modern-day-nyc-mascot/",
+    "source": "nypost",
+    "pubdate": "2026-12-09-11-30-00 +0000"
+  },
+  {
+    "headline": "Inside Trump’s DOJ, judges describe threats, orders to lie, pressure to deport",
+    "link": "https://www.washingtonpost.com/nation/2026/12/09/inside-trumps-doj-judges-describe-threats-orders-lie-pressure-deport/",
+    "source": "wapo",
+    "pubdate": "2026-12-09-11-30-00 +0000"
+  },
+  {
+    "headline": "This Successful Index Is Due for Another Run",
+    "link": "https://www.wsj.com/finance/stocks/this-successful-index-is-due-for-another-run-1bdecd87?mod=rss_markets_main",
+    "source": "wsj",
+    "pubdate": "2026-12-09-11-28-00 +0000"
+  },
+  {
+    "headline": "L&G confirms it will lose more than 300 staff",
+    "link": "https://www.bbc.co.uk/news/articles/cqly4prvdv36o?at_medium=RSS&at_campaign=rss",
+    "source": "bbc",
+    "pubdate": "2026-12-09-11-17-27 +0000"
+  },
+  {
+    "headline": "How Oracle’s Leadership Triumvirate Shares Power",
+    "link": "https://www.wsj.com/business/how-oracles-leadership-triumvirate-shares-power-a2742914?mod=pls_whats_news_us_business_f",
+    "source": "wsj",
+    "pubdate": "2026-12-09-11-03-00 +0000"
+  },
+  {
+    "headline": "Investors Are Fleeing the Hottest AI Stocks—and the Selloff Is Getting Worse",
+    "link": "https://www.wsj.com/business/investors-are-fleeing-the-hottest-ai-stocksand-the-selloff-is-getting-worse-6ca1a19f?mod=pls_whats_news_us_business_f",
+    "source": "wsj",
+    "pubdate": "2026-12-09-11-02-00 +0000"
+  },
+  {
+    "headline": "Investors Are Fleeing the Hottest AI Stocks—and the Selloff Is Getting Worse",
+    "link": "https://www.wsj.com/business/investors-are-fleeing-the-hottest-ai-stocksand-the-selloff-is-getting-worse-6ca1a19f?mod=rss_markets_main",
+    "source": "wsj",
+    "pubdate": "2026-12-09-11-02-00 +0000"
+  },
+  {
+    "headline": "TikTok first company to be fined under Australia's social media ban",
+    "link": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
+    "source": "bbc",
+    "pubdate": "2026-12-09-11-01-36 +0000"
+  },
+  {
+    "headline": "TikTok first company to be fined under Australia's social media ban",
+    "link": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
+    "source": "bbc",
+    "pubdate": "2026-12-09-11-01-36 +0000"
+  },
+  {
+    "headline": "Chicago Media Report: CBS 2 Donlon’s buyout, Connor Onion’s roots and Fox Weather blows into town",
+    "link": "https://www.chicagotribune.com/2026/12/09/chicago-media-report-joe-donlon-fox-weather/",
+    "source": "chitri",
+    "pubdate": "2026-12-09-11-00-30 +0000"
+  },
+  {
+    "headline": "Inside the Freakout Over Encryption",
+    "link": "https://www.nytimes.com/2026/12/09/podcasts/the-daily/encryption-cybersecurity-ai-nsa.html",
+    "source": "nyt",
+    "pubdate": "2026-12-09-11-00-10 +0000"
+  },
+  {
+    "headline": "Inside the Freakout Over Encryption",
+    "link": "https://www.nytimes.com/2026/12/09/podcasts/the-daily/encryption-cybersecurity-ai-nsa.html",
+    "source": "nyt",
+    "pubdate": "2026-12-09-11-00-10 +0000"
+  },
+  {
+    "headline": "Supreme Court to hear arguments on Trump’s ‘third country’ deportations",
+    "link": "https://www.washingtonpost.com/politics/2026/12/09/supreme-court-hear-arguments-trumps-third-country-deportations/",
+    "source": "wapo",
+    "pubdate": "2026-12-09-11-00-01 +0000"
+  },
+  {
+    "headline": "Supreme Court to hear arguments on Trump’s ‘third country’ deportations",
+    "link": "https://www.washingtonpost.com/politics/2026/12/09/supreme-court-hear-arguments-trumps-third-country-deportations/",
+    "source": "wapo",
+    "pubdate": "2026-12-09-11-00-01 +0000"
+  },
+  {
+    "headline": "Burcum: Minnesota’s Legacy Amendment deserves a fresh look, not rushed renewal",
+    "link": "https://www.startribune.com/minnesota-natural-resources-recreation-park-trails-arts-funding/601937201",
+    "source": "startribune",
+    "pubdate": "2026-12-09-11-00-00 +0000"
+  },
+  {
+    "headline": "News Analysis: Netanyahu, on verge of ouster, leaves trail of political wreckage in U.S.",
+    "link": "https://www.latimes.com/politics/story/2026-12-09/netanyahu-on-verge-of-ouster-leaves-trail-of-political-wreckage-in-u-s",
+    "source": "latimes",
+    "pubdate": "2026-12-09-11-00-00 +0000"
+  },
+  {
+    "headline": "Sen. Elizabeth Warren (D., Mass) is set to argue in a speech Wednesday that the Jensen Huang saga highlights the dangers of allowing tech companies to self-regulate",
+    "link": "https://www.wsj.com/politics/policy/elizabeth-warrens-next-target-ai-companies-e7e9ce4f?mod=rss_socialpoliticsfeed",
+    "source": "wsj",
+    "pubdate": "2026-12-09-11-00-00 +0000"
+  },
+  {
+    "headline": "Newt Gingrich reveals ‘most formidable’ Democrat of 2028 contenders — and why Vance and Rubio shouldn’t run as a duo",
+    "link": "https://nypost.com/2026/12/09/us-news/newt-gingrich-reveals-most-formidable-2028-democrat-and-why-vance-rubio-shouldnt-be-a-ticket/",
+    "source": "nypost",
+    "pubdate": "2026-12-09-11-00-00 +0000"
+  },
+  {
+    "headline": "Biologists brace for mass animal deaths along the California coast: 'Not going to be pretty'",
+    "link": "https://www.latimes.com/environment/story/2026-12-09/record-ocean-heat-wave-sparks-fear-of-california-sea-lion-die-off",
+    "source": "latimes",
+    "pubdate": "2026-12-09-11-00-00 +0000"
+  },
+  {
+    "headline": "As he leaves office, Blumenfield pushes new vision for the abandoned Reseda Theatre",
+    "link": "https://www.latimes.com/california/story/2026-12-09/as-he-leaves-office-blumenfield-pushes-new-vision-for-abandoned-reseda-theatre",
+    "source": "latimes",
+    "pubdate": "2026-12-09-11-00-00 +0000"
+  },
+  {
+    "headline": "LAPD received more than 4,300 complaints last year — but few officers were punished",
+    "link": "https://www.latimes.com/california/story/2026-12-09/lapd-complaints-police-commission-report",
+    "source": "latimes",
+    "pubdate": "2026-12-09-11-00-00 +0000"
+  },
+  {
+    "headline": "Man in red found stuck in chimney of California home: 'Bad Santa'",
+    "link": "https://www.latimes.com/california/story/2026-12-09/man-in-red-found-stuck-in-chimney-of-california-home-bad-santa",
+    "source": "latimes",
+    "pubdate": "2026-12-09-11-00-00 +0000"
+  },
+  {
+    "headline": "An Invasive Weed Is Choking Lake Austin and Costing Homeowners Thousands",
+    "link": "https://www.wsj.com/real-estate/luxury-homes/lake-austin-hydrilla-1a5d847a?mod=rss_usnews",
+    "source": "wsj",
+    "pubdate": "2026-12-09-11-00-00 +0000"
+  },
+  {
+    "headline": "Family of glam designer who died in Montauk yacht mystery get thrown for legal loop in $50M lawsuit",
+    "link": "https://nypost.com/2026/12/09/us-news/family-of-glam-designer-who-died-in-montauk-yacht-mystery-get-thrown-for-legal-loop-in-50m-lawsuit/",
+    "source": "nypost",
+    "pubdate": "2026-12-09-11-00-00 +0000"
+  },
+  {
+    "headline": "Newt Gingrich reveals ‘most formidable’ Democrat of 2028 contenders — and why Vance and Rubio shouldn’t run as a duo",
+    "link": "https://nypost.com/2026/12/09/us-news/newt-gingrich-reveals-most-formidable-2028-democrat-and-why-vance-rubio-shouldnt-be-a-ticket/",
+    "source": "nypost",
+    "pubdate": "2026-12-09-11-00-00 +0000"
+  },
+  {
+    "headline": "Trump berates Fed governors ahead of likely interest-rate hike",
+    "link": "https://www.washingtonpost.com/politics/2026/12/09/trump-berates-fed-governors-ahead-likely-interest-rate-hike/",
+    "source": "wapo",
+    "pubdate": "2026-12-09-10-55-49 +0000"
+  },
+  {
     "headline": "Burnham to hold cross-party talks on social care ahead of review",
     "link": "https://www.bbc.co.uk/news/articles/cm4gn8j4j1pvo?at_medium=RSS&at_campaign=rss",
     "source": "bbc",
     "pubdate": "2026-12-09-10-55-20 +0000"
+  },
+  {
+    "headline": "TUI Shares Surge on Higher Earnings Outlook Despite Rising Fuel Costs",
+    "link": "https://www.wsj.com/business/earnings/tui-forecasts-higher-earnings-despite-challenging-geopolitical-landscape-190ec689?mod=pls_whats_news_us_business_f",
+    "source": "wsj",
+    "pubdate": "2026-12-09-10-55-00 +0000"
   },
   {
     "headline": "FBI seizes nearly $17B in historic crackdown on global scam networks targeting Americans",
@@ -30,40 +954,22 @@
     "pubdate": "2026-12-09-10-46-22 +0000"
   },
   {
+    "headline": "Reusse: Wild and Vikings can win it all now. Let’s stop talking about the future.",
+    "link": "https://www.startribune.com/minnesota-wild-stanley-cup-odds-quinn-hughes-mn-vikings-super-bowl-2027-kirk-cousins-patrick-reusse/601936848",
+    "source": "startribune",
+    "pubdate": "2026-12-09-10-45-00 +0000"
+  },
+  {
     "headline": "Louisiana pastor who went viral for alleged attack on neighbor’s son scores huge victory but could still end up behind bars",
     "link": "https://nypost.com/2026/12/09/us-news/tony-spell-the-louisiana-pastor-who-went-viral-for-alleged-attack-on-neighbors-son-scores-legal-victory/",
     "source": "nypost",
     "pubdate": "2026-12-09-10-43-43 +0000"
   },
   {
-    "headline": "How Russia’s Oil Outpost in India Is Sending Fuel Back Home",
-    "link": "https://www.nytimes.com/2026/12/09/business/india-russia-oil-nayara.html",
-    "source": "nyt",
-    "pubdate": "2026-12-09-10-36-45 +0000"
-  },
-  {
-    "headline": "How Russia’s Oil Outpost in India Is Sending Fuel Back Home",
-    "link": "https://www.nytimes.com/2026/12/09/business/india-russia-oil-nayara.html",
-    "source": "nyt",
-    "pubdate": "2026-12-09-10-36-45 +0000"
-  },
-  {
     "headline": "SEB Appoints Jonas Ahlstrom as CEO",
     "link": "https://www.wsj.com/business/c-suite/seb-appoints-jonas-ahlstrom-as-ceo-ff47d055?mod=pls_whats_news_us_business_f",
     "source": "wsj",
     "pubdate": "2026-12-09-10-36-00 +0000"
-  },
-  {
-    "headline": "Eisenkot Moves to Set Vote on New Government in Israel That Would Remove Netanyahu",
-    "link": "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html",
-    "source": "nyt",
-    "pubdate": "2026-12-09-10-34-34 +0000"
-  },
-  {
-    "headline": "Eisenkot Moves to Set Vote on New Government in Israel That Would Remove Netanyahu",
-    "link": "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html",
-    "source": "nyt",
-    "pubdate": "2026-12-09-10-34-34 +0000"
   },
   {
     "headline": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
@@ -80,18 +986,6 @@
   {
     "headline": "Spare Tires Are Disappearing From Cars. Too Bad Drivers Don’t Know It.",
     "link": "https://www.wsj.com/business/autos/spare-tires-are-disappearing-from-cars-too-bad-drivers-dont-know-it-76340ef8?mod=pls_whats_news_us_business_f",
-    "source": "wsj",
-    "pubdate": "2026-12-09-10-30-00 +0000"
-  },
-  {
-    "headline": "Rory McIlroy-Backed Golf-Course Operator Strikes Nearly $2 Billion Deal",
-    "link": "https://www.wsj.com/business/deals/rory-mcilroy-backed-golf-course-operator-strikes-nearly-2-billion-deal-8efc6744?mod=pls_whats_news_us_business_f",
-    "source": "wsj",
-    "pubdate": "2026-12-09-10-30-00 +0000"
-  },
-  {
-    "headline": "Rory McIlroy-Backed Golf-Course Operator Strikes Nearly $2 Billion Deal",
-    "link": "https://www.wsj.com/business/deals/rory-mcilroy-backed-golf-course-operator-strikes-nearly-2-billion-deal-8efc6744?mod=rss_markets_main",
     "source": "wsj",
     "pubdate": "2026-12-09-10-30-00 +0000"
   },
@@ -114,19 +1008,7 @@
     "pubdate": "2026-12-09-10-14-52 +0000"
   },
   {
-    "headline": "Melrose Industries Gets $11.44 Billion Takeover Offer From Advent",
-    "link": "https://www.wsj.com/business/deals/melrose-industries-gets-11-44-billion-takeover-offer-from-advent-4ae9ae18?mod=pls_whats_news_us_business_f",
-    "source": "wsj",
-    "pubdate": "2026-12-09-10-12-00 +0000"
-  },
-  {
-    "headline": "Melrose Industries Gets $11.44 Billion Takeover Offer From Advent",
-    "link": "https://www.wsj.com/business/deals/melrose-industries-gets-11-44-billion-takeover-offer-from-advent-4ae9ae18?mod=rss_markets_main",
-    "source": "wsj",
-    "pubdate": "2026-12-09-10-12-00 +0000"
-  },
-  {
-    "headline": "Stock Market Today: Tech Stocks Under Pressure Again Ahead of Fed Decision",
+    "headline": "Fed Meeting Today: Investors Await Rate Decision, With Focus on 2027 Path",
     "link": "https://www.wsj.com/livecoverage/fed-meeting-interest-rates-12-09-2026?mod=rss_markets_main",
     "source": "wsj",
     "pubdate": "2026-12-09-10-11-52 +0000"
@@ -144,12 +1026,6 @@
     "pubdate": "2026-12-09-10-09-29 +0000"
   },
   {
-    "headline": "Oil Little Changed Amid Gulf Shipping Risks, Resilient Exports",
-    "link": "https://www.wsj.com/business/energy-oil/oil-little-changed-amid-gulf-shipping-risks-resilient-exports-72af0849?mod=pls_whats_news_us_business_f",
-    "source": "wsj",
-    "pubdate": "2026-12-09-10-06-00 +0000"
-  },
-  {
     "headline": "Thousands of Christmas Lights Go Missing, and Squirrels Are the Suspects",
     "link": "https://www.nytimes.com/2026/12/09/world/canada/christmas-lights-missing-squirrels-canada-alberta.html",
     "source": "nyt",
@@ -165,13 +1041,13 @@
     "headline": "Ocasio-Cortez’s Senate Bid Caps Her Arc From Insurgent to Insider",
     "link": "https://www.nytimes.com/2026/12/09/us/politics/ocasio-cortez-senate-congressional-career.html",
     "source": "nyt",
-    "pubdate": "2026-12-09-10-05-11 +0000"
+    "pubdate": "2026-12-09-10-05-12 +0000"
   },
   {
     "headline": "Ocasio-Cortez’s Senate Bid Caps Her Arc From Insurgent to Insider",
     "link": "https://www.nytimes.com/2026/12/09/us/politics/ocasio-cortez-senate-congressional-career.html",
     "source": "nyt",
-    "pubdate": "2026-12-09-10-05-11 +0000"
+    "pubdate": "2026-12-09-10-05-12 +0000"
   },
   {
     "headline": "Ocasio-Cortez Won’t Run for President in 2028. Which Women Will?",
@@ -189,13 +1065,13 @@
     "headline": "‘No Clear Choice’: With Ocasio-Cortez Out, the Left Ponders Its 2028 Options",
     "link": "https://www.nytimes.com/2026/12/09/us/politics/left-wing-candidates-2028-election-aoc-senate.html",
     "source": "nyt",
-    "pubdate": "2026-12-09-10-04-05 +0000"
+    "pubdate": "2026-12-09-10-04-06 +0000"
   },
   {
     "headline": "‘No Clear Choice’: With Ocasio-Cortez Out, the Left Ponders Its 2028 Options",
     "link": "https://www.nytimes.com/2026/12/09/us/politics/left-wing-candidates-2028-election-aoc-senate.html",
     "source": "nyt",
-    "pubdate": "2026-12-09-10-04-05 +0000"
+    "pubdate": "2026-12-09-10-04-06 +0000"
   },
   {
     "headline": "What to Watch at the Federal Reserve’s December Meeting",
@@ -204,24 +1080,6 @@
     "pubdate": "2026-12-09-10-03-53 +0000"
   },
   {
-    "headline": "These Documents Are Missing From the Epstein Files",
-    "link": "https://www.nytimes.com/2026/12/09/us/epstein-files-missing-documents.html",
-    "source": "nyt",
-    "pubdate": "2026-12-09-10-03-50 +0000"
-  },
-  {
-    "headline": "These Documents Are Missing From the Epstein Files",
-    "link": "https://www.nytimes.com/2026/12/09/us/epstein-files-missing-documents.html",
-    "source": "nyt",
-    "pubdate": "2026-12-09-10-03-50 +0000"
-  },
-  {
-    "headline": "These Documents Are Missing From the Epstein Files",
-    "link": "https://www.nytimes.com/2026/12/09/us/epstein-files-missing-documents.html",
-    "source": "nyt",
-    "pubdate": "2026-12-09-10-03-50 +0000"
-  },
-  {
     "headline": "Supreme Court to Hear Challenge to Rapid Third-Country Deportations",
     "link": "https://www.nytimes.com/2026/12/09/us/politics/supreme-court-third-country-deportations.html",
     "source": "nyt",
@@ -232,12 +1090,6 @@
     "link": "https://www.nytimes.com/2026/12/09/us/politics/supreme-court-third-country-deportations.html",
     "source": "nyt",
     "pubdate": "2026-12-09-10-03-31 +0000"
-  },
-  {
-    "headline": "The Wide Lens of The Times’s First Black Photographer",
-    "link": "https://www.nytimes.com/2026/12/09/us/nyt-first-black-photographer-don-hogan-charles.html",
-    "source": "nyt",
-    "pubdate": "2026-12-09-10-02-57 +0000"
   },
   {
     "headline": "Are You Thinking About Retiring? We Want to Hear From You.",
@@ -252,12 +1104,6 @@
     "pubdate": "2026-12-09-10-01-47 +0000"
   },
   {
-    "headline": "What Can Democrats Do to Make Raising a Family More Affordable?",
-    "link": "https://www.nytimes.com/2026/12/09/upshot/family-policies-affordable-democrats.html",
-    "source": "nyt",
-    "pubdate": "2026-12-09-10-01-25 +0000"
-  },
-  {
     "headline": "What to Know About Trump’s Third-Country Deportations",
     "link": "https://www.nytimes.com/2026/12/09/us/politics/trump-third-country-deportations-what-to-know.html",
     "source": "nyt",
@@ -268,12 +1114,6 @@
     "link": "https://www.nytimes.com/2026/12/09/us/politics/trump-third-country-deportations-what-to-know.html",
     "source": "nyt",
     "pubdate": "2026-12-09-10-01-14 +0000"
-  },
-  {
-    "headline": "More Than 190,000 Children Had a Parent Deported in First 18 Months of Trump’s Second Term, Researchers Estimate",
-    "link": "https://www.nytimes.com/2026/12/09/us/immigration-parents-deported-children-trump.html",
-    "source": "nyt",
-    "pubdate": "2026-12-09-10-01-08 +0000"
   },
   {
     "headline": "He Invited Neighbors Over to Pray. Now It’s a Supreme Court Case.",
@@ -292,12 +1132,6 @@
     "link": "https://www.nytimes.com/2026/12/09/travel/lake-atitlan-guatemala-things-to-do.html",
     "source": "nyt",
     "pubdate": "2026-12-09-10-00-24 +0000"
-  },
-  {
-    "headline": "Families of Trans Children and Teens Adrift Amid Shifting Landscape",
-    "link": "https://www.nytimes.com/2026/12/09/us/transgender-children-teens-medical-treatment.html",
-    "source": "nyt",
-    "pubdate": "2026-12-09-10-00-12 +0000"
   },
   {
     "headline": "Thousands are dying on sea routes to Europe. Migration by boat is surging anyway.",
@@ -336,12 +1170,6 @@
     "pubdate": "2026-12-09-09-57-07 +0000"
   },
   {
-    "headline": "Stock Futures Slide With Nvidia Filing, Fed in Focus",
-    "link": "https://www.wsj.com/finance/stocks/stock-futures-slide-with-nvidia-filing-fed-in-focus-d9903b71?mod=rss_markets_main",
-    "source": "wsj",
-    "pubdate": "2026-12-09-09-56-00 +0000"
-  },
-  {
     "headline": "British-Iranian national charged with spying on UK Foreign Office staff",
     "link": "https://nypost.com/2026/12/09/world-news/british-iranian-national-siavash-rastinifard-charged-with-spying-on-uk-foreign-office-staff/",
     "source": "nypost",
@@ -352,42 +1180,6 @@
     "link": "https://nypost.com/2026/12/09/world-news/afghanistan-says-it-struck-pakistan-in-retaliation-for-deadly-airstrikes/",
     "source": "nypost",
     "pubdate": "2026-12-09-09-50-28 +0000"
-  },
-  {
-    "headline": "Anthropic tries to block Claude AI from being used to crack security systems",
-    "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
-    "source": "bbc",
-    "pubdate": "2026-12-09-09-49-37 +0000"
-  },
-  {
-    "headline": "Anthropic tries to block Claude AI from being used to crack security systems",
-    "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
-    "source": "bbc",
-    "pubdate": "2026-12-09-09-49-37 +0000"
-  },
-  {
-    "headline": "Anthropic tries to block Claude AI from being used to crack security systems",
-    "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
-    "source": "bbc",
-    "pubdate": "2026-12-09-09-49-37 +0000"
-  },
-  {
-    "headline": "Euro Could Strengthen After Fed Rate Decision",
-    "link": "https://www.wsj.com/finance/currencies/dollar-gains-appear-limited-ahead-of-fed-21c2e5c4?mod=rss_markets_main",
-    "source": "wsj",
-    "pubdate": "2026-12-09-09-49-00 +0000"
-  },
-  {
-    "headline": "Trump Insists Putin Wants Peace. Europe Isn’t Buying It.",
-    "link": "https://www.nytimes.com/2026/12/09/world/europe/europe-ukraine-trump-kushner.html",
-    "source": "nyt",
-    "pubdate": "2026-12-09-09-47-27 +0000"
-  },
-  {
-    "headline": "Trump Insists Putin Wants Peace. Europe Isn’t Buying It.",
-    "link": "https://www.nytimes.com/2026/12/09/world/europe/europe-ukraine-trump-kushner.html",
-    "source": "nyt",
-    "pubdate": "2026-12-09-09-47-27 +0000"
   },
   {
     "headline": "Houthis Strike Landmark Skyscraper in Saudi Arabia, Wounding 13",
@@ -450,12 +1242,6 @@
     "pubdate": "2026-12-09-09-28-32 +0000"
   },
   {
-    "headline": "Gold Little Changed, With All Eyes on Fed Guidance",
-    "link": "https://www.wsj.com/finance/investing/gold-prices-fall-ahead-of-fed-decision-8525bc87?mod=rss_markets_main",
-    "source": "wsj",
-    "pubdate": "2026-12-09-09-27-00 +0000"
-  },
-  {
     "headline": "Volkswagen Offers Cash Bonuses to Tempt Workers to Quit",
     "link": "https://www.wsj.com/business/autos/volkswagen-offers-cash-bonuses-to-tempt-workers-to-quit-359ab892?mod=pls_whats_news_us_business_f",
     "source": "wsj",
@@ -484,18 +1270,6 @@
     "link": "https://nypost.com/2026/12/09/us-news/texas-police-arrest-suspect-boyd-baire-after-he-allegedly-hurled-firebombs-at-deputies/",
     "source": "nypost",
     "pubdate": "2026-12-09-09-05-15 +0000"
-  },
-  {
-    "headline": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
-    "link": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
-    "source": "nyt",
-    "pubdate": "2026-12-09-09-04-33 +0000"
-  },
-  {
-    "headline": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
-    "link": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
-    "source": "nyt",
-    "pubdate": "2026-12-09-09-04-33 +0000"
   },
   {
     "headline": "Porter Airlines told of fake pilot's fraud scheme 4 years before arrest, emails show",
@@ -549,31 +1323,19 @@
     "headline": "Cyberattack Takes Australia’s Biggest Supermarket Offline",
     "link": "https://www.nytimes.com/2026/12/09/world/australia/woolworths-supermarket-cyberattack.html",
     "source": "nyt",
-    "pubdate": "2026-12-09-08-11-57 +0000"
+    "pubdate": "2026-12-09-08-11-58 +0000"
   },
   {
     "headline": "Cyberattack Takes Australia’s Biggest Supermarket Offline",
     "link": "https://www.nytimes.com/2026/12/09/world/australia/woolworths-supermarket-cyberattack.html",
     "source": "nyt",
-    "pubdate": "2026-12-09-08-11-57 +0000"
+    "pubdate": "2026-12-09-08-11-58 +0000"
   },
   {
     "headline": "German Exports Decline as Industrial Momentum Shows Signs of Slowing",
     "link": "https://www.wsj.com/economy/trade/german-exports-decline-as-industrial-momentum-shows-signs-of-slowing-8d1a97f9?mod=rss_socialeconomyfeed",
     "source": "wsj",
     "pubdate": "2026-12-09-08-05-00 +0000"
-  },
-  {
-    "headline": "Iran in public shutdown over flu outbreak and gas shortages",
-    "link": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
-    "source": "bbc",
-    "pubdate": "2026-12-09-07-55-55 +0000"
-  },
-  {
-    "headline": "Iran in public shutdown over flu outbreak and gas shortages",
-    "link": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
-    "source": "bbc",
-    "pubdate": "2026-12-09-07-55-55 +0000"
   },
   {
     "headline": "Living wage campaign sets higher rate for 2027",
@@ -586,36 +1348,6 @@
     "link": "https://www.bbc.co.uk/news/articles/cmx2xl14p1kpo?at_medium=RSS&at_campaign=rss",
     "source": "bbc",
     "pubdate": "2026-12-09-07-50-31 +0000"
-  },
-  {
-    "headline": "JCB boss called before MPs over claims its diggers are being sold to Russia",
-    "link": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
-    "source": "bbc",
-    "pubdate": "2026-12-09-07-34-38 +0000"
-  },
-  {
-    "headline": "Utah judge throws out murder case against a man who spent decades on death row",
-    "link": "https://nypost.com/2026/12/09/us-news/utah-judge-throws-out-murder-case-against-a-man-who-spent-decades-on-death-row/",
-    "source": "nypost",
-    "pubdate": "2026-12-09-07-22-01 +0000"
-  },
-  {
-    "headline": "‘Nauseous’ Delta airline captain apologizes to flight passengers stranded by 17-hour delay",
-    "link": "https://nypost.com/2026/12/09/us-news/nauseous-delta-airline-captain-apologizes-to-flight-passengers-stranded-by-17-hour-delay/",
-    "source": "nypost",
-    "pubdate": "2026-12-09-07-19-33 +0000"
-  },
-  {
-    "headline": "TUI Forecasts Higher Earnings Despite Challenging Geopolitical Landscape",
-    "link": "https://www.wsj.com/business/earnings/tui-forecasts-higher-earnings-despite-challenging-geopolitical-landscape-190ec689?mod=pls_whats_news_us_business_f",
-    "source": "wsj",
-    "pubdate": "2026-12-09-07-15-00 +0000"
-  },
-  {
-    "headline": "Newlywed Arkansas socialite, 70, disappeared after attending gala",
-    "link": "https://nypost.com/2026/12/09/us-news/arkansas-socialite-linda-beall-missing-after-attending-gala-with-newlywed-husband/",
-    "source": "nypost",
-    "pubdate": "2026-12-09-07-03-04 +0000"
   },
   {
     "headline": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on Riyadh landmark",
@@ -636,6 +1368,12 @@
     "pubdate": "2026-12-09-06-25-53 +0000"
   },
   {
+    "headline": "'No timeline' for return of online shopping at Australia's largest supermarket after cyber-attack",
+    "link": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
+    "source": "bbc",
+    "pubdate": "2026-12-09-06-25-30 +0000"
+  },
+  {
     "headline": "Toy swap event cuts Christmas costs and waste",
     "link": "https://www.bbc.co.uk/news/articles/cwvg2z40dzllo?at_medium=RSS&at_campaign=rss",
     "source": "bbc",
@@ -648,7 +1386,7 @@
     "pubdate": "2026-12-09-06-17-01 +0000"
   },
   {
-    "headline": "Conservatives to Hold Symbolic Vote on Licence Fee Plans",
+    "headline": "Conservatives to Hold Vote on Licence Fee Plans",
     "link": "https://www.bbc.co.uk/iplayer/episode/l00596xw?at_medium=RSS&at_campaign=rss",
     "source": "bbc",
     "pubdate": "2026-12-09-06-11-59 +0000"
@@ -664,18 +1402,6 @@
     "link": "https://www.bbc.co.uk/news/articles/cwdr105045xno?at_medium=RSS&at_campaign=rss",
     "source": "bbc",
     "pubdate": "2026-12-09-06-08-25 +0000"
-  },
-  {
-    "headline": "NYC ferry collides with tugboat near Staten Island",
-    "link": "https://nypost.com/2026/12/09/us-news/nyc-ferry-collides-with-tugboat-near-staten-island/",
-    "source": "nypost",
-    "pubdate": "2026-12-09-06-03-30 +0000"
-  },
-  {
-    "headline": "Mamdani skips mention of deadly Brooklyn subway attack on chef Jacky Liang at NYC ‘Tax the Rich’ rally",
-    "link": "https://nypost.com/2026/12/09/us-news/mamdani-skips-mention-of-deadly-brooklyn-subway-attack-on-chef-jacky-liang-at-nyc-tax-the-rich-rally/",
-    "source": "nypost",
-    "pubdate": "2026-12-09-06-03-13 +0000"
   },
   {
     "headline": "DHS silent after video shows bystander kicking ICE agent in face during South L.A. clash",
@@ -714,34 +1440,10 @@
     "pubdate": "2026-12-09-05-38-48 +0000"
   },
   {
-    "headline": "Massive 2,200 pound white shark clinches title of largest tagged male just off coast of North Carolina",
-    "link": "https://nypost.com/2026/12/09/us-news/great-white-shark-magnus-breaks-record-as-largest-tagged-male-off-north-carolina-beating-out-contender/",
-    "source": "nypost",
-    "pubdate": "2026-12-09-05-31-07 +0000"
-  },
-  {
-    "headline": "Mega Millions ticket holder in Illinois wins $781 million jackpot",
-    "link": "https://nypost.com/2026/12/09/us-news/mega-millions-781-million-jackpot-won-in-illinois-results-drawing/",
-    "source": "nypost",
-    "pubdate": "2026-12-09-05-18-36 +0000"
-  },
-  {
-    "headline": "Career criminal, 58, shot dead by cops after gunning down woman on NYC street: NYPD",
-    "link": "https://nypost.com/2026/12/09/us-news/man-58-shot-dead-by-cops-after-gunning-down-woman-on-nyc-street-sources/",
-    "source": "nypost",
-    "pubdate": "2026-12-09-05-10-51 +0000"
-  },
-  {
     "headline": "Morgan Stanley Trims Oil Forecasts on Expected Surplus",
     "link": "https://www.wsj.com/finance/commodities-futures/oil-flat-middle-east-flows-seem-resilient-6b2bddab?mod=rss_markets_main",
     "source": "wsj",
     "pubdate": "2026-12-09-04-51-00 +0000"
-  },
-  {
-    "headline": "Gavin Newsom sparks fury with truly horrific comment about top Trump aide",
-    "link": "https://nypost.com/2026/12/08/us-news/gavin-newsom-sparks-fury-with-truly-horrific-comment-about-top-trump-aide/",
-    "source": "nypost",
-    "pubdate": "2026-12-09-04-47-20 +0000"
   },
   {
     "headline": "Nancy Pelosi talks children, America’s future and threat of AI in farewell speech",
@@ -762,18 +1464,6 @@
     "pubdate": "2026-12-09-04-33-21 +0000"
   },
   {
-    "headline": "Nightmare flight to nowhere for California passengers after emergency forces Alaska detour",
-    "link": "https://nypost.com/2026/12/08/us-news/united-flight-diverts-to-alaska-sends-tokyo-passengers-back-to-san-francisco/",
-    "source": "nypost",
-    "pubdate": "2026-12-09-04-29-41 +0000"
-  },
-  {
-    "headline": "LA’s top federal prosecutor goes nuclear on SoCal sheriff for blocking ICE agents: ‘Sides with the lunatics’",
-    "link": "https://nypost.com/2026/12/08/us-news/federal-prosecutor-bill-essayli-blasts-oc-sheriff-don-barnes-over-santa-ana-jail-ice-clash/",
-    "source": "nypost",
-    "pubdate": "2026-12-09-04-28-59 +0000"
-  },
-  {
     "headline": "China’s Inflationary Momentum Fades as Domestic Demand Stays Subdued",
     "link": "https://www.wsj.com/economy/chinas-inflationary-momentum-fades-as-domestic-demand-stays-subdued-4fba88d6?mod=rss_socialeconomyfeed",
     "source": "wsj",
@@ -792,12 +1482,6 @@
     "pubdate": "2026-12-09-04-23-09 +0000"
   },
   {
-    "headline": "NYC chef Jacky Liang was planning to visit family in China days after he was killed in horiffic subway attack: coworker",
-    "link": "https://nypost.com/2026/12/08/us-news/nyc-chef-jacky-liang-was-planning-to-visit-family-in-china-days-after-he-was-killed-in-horiffic-subway-attack-coworker/",
-    "source": "nypost",
-    "pubdate": "2026-12-09-04-15-26 +0000"
-  },
-  {
     "headline": "Plan for Biden Presidential Center Meets Pushback From Wilmington Library",
     "link": "https://www.nytimes.com/2026/12/08/us/politics/biden-presidential-library-wilmington.html",
     "source": "nyt",
@@ -814,12 +1498,6 @@
     "link": "https://www.nytimes.com/2026/12/08/business/trump-wrote-directly-to-fed-officials-to-push-for-lower-rates.html",
     "source": "nyt",
     "pubdate": "2026-12-09-03-57-22 +0000"
-  },
-  {
-    "headline": "NYC driver racks up 1,159 speeding tickets — accumulated over $71,000 in fines bankrolled by his parents: officials",
-    "link": "https://nypost.com/2026/12/08/us-news/nyc-driver-racks-up-1159-speeding-tickets-accumulated-over-71000-in-fines-officials/",
-    "source": "nypost",
-    "pubdate": "2026-12-09-03-47-56 +0000"
   },
   {
     "headline": "Russia Poses a Threat to All of Europe, Polish Leader Tells Beijing",
@@ -864,18 +1542,6 @@
     "pubdate": "2026-12-09-03-18-46 +0000"
   },
   {
-    "headline": "Nancy Pelosi warns of potential AI ‘dangers’ and jokes she’s excited to see House Dems ‘throw a few punches’ in farewell speech",
-    "link": "https://nypost.com/2026/12/08/us-news/nancy-pelosi-warns-of-potential-ai-dangers-and-jokes-shes-excited-to-see-house-dems-throw-a-few-punches-in-farewell-speech/",
-    "source": "nypost",
-    "pubdate": "2026-12-09-03-18-46 +0000"
-  },
-  {
-    "headline": "Solange Alexandre, Rare Woman to Lead French Resistance Unit, Dies at 104",
-    "link": "https://www.nytimes.com/2026/12/08/world/solange-alexandre-dead.html",
-    "source": "nyt",
-    "pubdate": "2026-12-09-03-01-38 +0000"
-  },
-  {
     "headline": "WSJ Got a Rare Look at Southern Lebanon’s Scorched Earth",
     "link": "https://www.wsj.com/world/middle-east/wsj-got-a-rare-look-at-southern-lebanons-scorched-earth-d3a0c3ba?mod=rss_worldnews",
     "source": "wsj",
@@ -900,16 +1566,16 @@
     "pubdate": "2026-12-09-03-00-00 +0000"
   },
   {
+    "headline": "The $220,000 VIP Service Offering Exclusive Access at Sporting Events and Concerts",
+    "link": "https://www.wsj.com/business/media/the-220-000-vip-service-offering-exclusive-access-at-sporting-events-and-concerts-9665002a?mod=pls_whats_news_us_business_f",
+    "source": "wsj",
+    "pubdate": "2026-12-09-03-00-00 +0000"
+  },
+  {
     "headline": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges",
     "link": "https://www.chicagotribune.com/2026/12/08/megaspeed-nvidia-indictment/",
     "source": "chitri",
     "pubdate": "2026-12-09-02-59-38 +0000"
-  },
-  {
-    "headline": "Rare venomous sea snakes keep washing up on SoCal beaches as El Niño intensifies",
-    "link": "https://nypost.com/2026/12/08/us-news/venomous-sea-snake-found-on-san-diegos-mission-beach-amid-el-nino-conditions/",
-    "source": "nypost",
-    "pubdate": "2026-12-09-02-57-46 +0000"
   },
   {
     "headline": "Alexandria Ocasio-Cortez to run for Senate in 2028",
@@ -922,30 +1588,6 @@
     "link": "https://www.chicagotribune.com/2026/12/08/chicago-bears-player-jeffery-simmons-buys-2-9m-northbrook-mansion-and-lists-his-tennessee-home-for-sale/",
     "source": "chitri",
     "pubdate": "2026-12-09-02-53-03 +0000"
-  },
-  {
-    "headline": "Congress rejects Trump’s ‘Department of War’ rebrand in Pentagon policy bill",
-    "link": "https://www.washingtonpost.com/national-security/2026/12/08/congress-rejects-trumps-department-war-rebrand-pentagon-policy-bill/",
-    "source": "wapo",
-    "pubdate": "2026-12-09-02-48-13 +0000"
-  },
-  {
-    "headline": "Congress rejects Trump’s ‘Department of War’ rebrand in Pentagon policy bill",
-    "link": "https://www.washingtonpost.com/national-security/2026/12/08/congress-rejects-trumps-department-war-rebrand-pentagon-policy-bill/",
-    "source": "wapo",
-    "pubdate": "2026-12-09-02-48-13 +0000"
-  },
-  {
-    "headline": "Congress rejects Trump’s ‘Department of War’ rebrand in Pentagon policy bill",
-    "link": "https://www.washingtonpost.com/national-security/2026/12/08/congress-rejects-trumps-department-war-rebrand-pentagon-policy-bill/",
-    "source": "wapo",
-    "pubdate": "2026-12-09-02-48-13 +0000"
-  },
-  {
-    "headline": "California moves closer to first-in-nation ban on Flock cameras and other automated plate readers",
-    "link": "https://nypost.com/2026/12/08/us-news/california-considers-first-in-nation-ban-on-flock-cameras/",
-    "source": "nypost",
-    "pubdate": "2026-12-09-02-45-32 +0000"
   },
   {
     "headline": "Vietnam, Seeking a Trade Deal, Unveils Plans for $919 Million Trump Tower",
@@ -994,18 +1636,6 @@
     "link": "https://www.washingtonpost.com/politics/2026/12/08/pelosi-bids-farewell-congress-after-nearly-40-years-house/",
     "source": "wapo",
     "pubdate": "2026-12-09-02-07-05 +0000"
-  },
-  {
-    "headline": "How AOC Decided to Run for Senate Instead of for President",
-    "link": "https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-president-decision-2028.html",
-    "source": "nyt",
-    "pubdate": "2026-12-09-02-04-06 +0000"
-  },
-  {
-    "headline": "How AOC Decided to Run for Senate Instead of for President",
-    "link": "https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-president-decision-2028.html",
-    "source": "nyt",
-    "pubdate": "2026-12-09-02-04-06 +0000"
   },
   {
     "headline": "CIA meddled in Havana syndrome inquiry and mocked victims, US House panel finds",
@@ -1086,7 +1716,7 @@
     "pubdate": "2026-12-09-01-36-40 +0000"
   },
   {
-    "headline": "Man found guilty of murdering Mafia-linked Canadian hair stylist in case of mistaken identity",
+    "headline": "Hitman found guilty of murdering Mafia-linked Canadian hair stylist in case of mistaken identity",
     "link": "https://nypost.com/2026/12/08/world-news/man-found-guilty-of-murdering-mafia-linked-canadian-hair-stylist-in-case-of-mistaken-identity/",
     "source": "nypost",
     "pubdate": "2026-12-09-01-32-32 +0000"
@@ -1102,18 +1732,6 @@
     "link": "https://www.nytimes.com/2026/12/08/us/politics/prosecutors-rescind-subpoenas-trump-grand-conspiracy-case.html",
     "source": "nyt",
     "pubdate": "2026-12-09-01-30-41 +0000"
-  },
-  {
-    "headline": "Man Who Posed as Pilot for 245 Free Flights Gets 6 Months in Prison",
-    "link": "https://www.nytimes.com/2026/12/08/us/flight-attendant-sentence-fraud-canada-us-airlines.html",
-    "source": "nyt",
-    "pubdate": "2026-12-09-01-29-23 +0000"
-  },
-  {
-    "headline": "Man Who Posed as Pilot for 245 Free Flights Gets 6 Months in Prison",
-    "link": "https://www.nytimes.com/2026/12/08/us/flight-attendant-sentence-fraud-canada-us-airlines.html",
-    "source": "nyt",
-    "pubdate": "2026-12-09-01-29-23 +0000"
   },
   {
     "headline": "Trump declares Nidal Hasan’s Fort Hood rampage ‘act of terrorism’ — 16 years after Obama admin called it ‘workplace violence’",
@@ -1152,6 +1770,12 @@
     "pubdate": "2026-12-09-01-00-00 +0000"
   },
   {
+    "headline": "Why Boeing Can’t Make Wings Fast Enough to Keep Up With 737 MAX Orders",
+    "link": "https://www.wsj.com/business/airlines/why-boeing-cant-make-wings-fast-enough-to-keep-up-with-737-max-orders-cbcd3550?mod=pls_whats_news_us_business_f",
+    "source": "wsj",
+    "pubdate": "2026-12-09-01-00-00 +0000"
+  },
+  {
     "headline": "Nvidia’s Auditor, PwC, Now Holds the Real Power Over Jensen Huang",
     "link": "https://www.wsj.com/finance/nvidias-auditor-pwc-now-holds-the-real-power-over-jensen-huang-2eb072e6?mod=rss_markets_main",
     "source": "wsj",
@@ -1176,7 +1800,7 @@
     "pubdate": "2026-12-09-00-47-30 +0000"
   },
   {
-    "headline": "Instead of a gas tax, California motorists could pay for each mile they drive. What you need to know",
+    "headline": "California motorists could pay for each mile they drive",
     "link": "https://www.latimes.com/california/story/2026-12-08/california-gas-tax-alternative-drivers-pay-for-each-mile-they-drive",
     "source": "latimes",
     "pubdate": "2026-12-09-00-34-31 +0000"
@@ -1308,18 +1932,6 @@
     "pubdate": "2026-12-08-23-30-37 +0000"
   },
   {
-    "headline": "Wild schooled by Oilers in nationally televised showdown for first place in West",
-    "link": "https://www.startribune.com/minnesota-wild-edmonton-oilers-score-today-kirill-kaprizov-connor-mcdavid-stats-how-to-watch-nhl-tnt/601918911",
-    "source": "startribune",
-    "pubdate": "2026-12-08-23-30-00 +0000"
-  },
-  {
-    "headline": "Homeland Security, Hennepin County at odds over suspect in police chief’s killing",
-    "link": "https://www.startribune.com/murder-suspect-deportation/601940186",
-    "source": "startribune",
-    "pubdate": "2026-12-08-23-29-50 +0000"
-  },
-  {
     "headline": "Chinese CEO worked with Megaspeed to smuggle Nvidia chips, Justice Dept. alleges",
     "link": "https://www.washingtonpost.com/national-security/2026/12/08/chinese-ceo-helped-smuggle-nvidia-technology-china-doj-alleges/",
     "source": "wapo",
@@ -1434,12 +2046,6 @@
     "pubdate": "2026-12-08-23-05-11 +0000"
   },
   {
-    "headline": "House of Singer James Taylor Destroyed by Fire in Massachusetts",
-    "link": "https://www.nytimes.com/2026/12/08/us/james-taylor-house-fire.html",
-    "source": "nyt",
-    "pubdate": "2026-12-08-23-01-47 +0000"
-  },
-  {
     "headline": "Civil rights watchdog votes to stop tracking data on race and sex",
     "link": "https://www.washingtonpost.com/nation/2026/12/08/civil-rights-watchdog-stop-tracking-data-race-sex/",
     "source": "wapo",
@@ -1462,12 +2068,6 @@
     "link": "https://www.wsj.com/finance/currencies/aussie-dollar-down-but-not-out-as-rba-looms-f47bd335?mod=rss_markets_main",
     "source": "wsj",
     "pubdate": "2026-12-08-22-57-00 +0000"
-  },
-  {
-    "headline": "911 call: Elko New Market police chief chased, fought suspect before shooting",
-    "link": "https://www.startribune.com/craig-bell-emergency-call/601940247",
-    "source": "startribune",
-    "pubdate": "2026-12-08-22-48-57 +0000"
   },
   {
     "headline": "Opinion | A Lame-Duck Farm Bill Fiasco",
@@ -1528,30 +2128,6 @@
     "link": "https://www.wsj.com/opinion/aoc-2028-senate-race-new-york-e05b7497?mod=rss_usnews",
     "source": "wsj",
     "pubdate": "2026-12-08-22-42-00 +0000"
-  },
-  {
-    "headline": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
-    "link": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
-    "source": "nyt",
-    "pubdate": "2026-12-08-22-41-31 +0000"
-  },
-  {
-    "headline": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
-    "link": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
-    "source": "nyt",
-    "pubdate": "2026-12-08-22-41-31 +0000"
-  },
-  {
-    "headline": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
-    "link": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
-    "source": "nyt",
-    "pubdate": "2026-12-08-22-41-31 +0000"
-  },
-  {
-    "headline": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
-    "link": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
-    "source": "nyt",
-    "pubdate": "2026-12-08-22-41-31 +0000"
   },
   {
     "headline": "Opinion | The Ukraine-Iran Shutdown Hostage Game",
@@ -1734,12 +2310,6 @@
     "pubdate": "2026-12-08-22-00-00 +0000"
   },
   {
-    "headline": "Petco Expects Full-Year Sales Decline Amid Industry Headwinds",
-    "link": "https://www.wsj.com/business/earnings/petco-expects-full-year-sales-decline-amid-industry-headwinds-ae07f6a6?mod=pls_whats_news_us_business_f",
-    "source": "wsj",
-    "pubdate": "2026-12-08-21-57-00 +0000"
-  },
-  {
     "headline": "Sidewalk scooter concerns spark aldermen to delay Divvy contract vote",
     "link": "https://www.chicagotribune.com/2026/12/08/sidewalk-scooter-divvy-contract-vote/",
     "source": "chitri",
@@ -1776,12 +2346,6 @@
     "pubdate": "2026-12-08-21-53-00 +0000"
   },
   {
-    "headline": "U.S. Treasury Yields Rise Ahead of Fed Decision; Eurozone Bond Yields Fall",
-    "link": "https://www.wsj.com/economy/central-banking/u-s-treasury-yields-little-changed-as-market-ponders-feds-rate-path-beyond-expected-hike-2eca4ee6?mod=rss_markets_main",
-    "source": "wsj",
-    "pubdate": "2026-12-08-21-53-00 +0000"
-  },
-  {
     "headline": "Federal Agency Scraps Company Race and Sex Reporting Rules",
     "link": "https://www.wsj.com/business/eeoc-scraps-company-race-and-sex-reporting-rules-76d6e57f?mod=pls_whats_news_us_business_f",
     "source": "wsj",
@@ -1804,12 +2368,6 @@
     "link": "https://www.nytimes.com/2026/12/08/arts/music/la-scala-otello-blackface.html",
     "source": "nyt",
     "pubdate": "2026-12-08-21-49-37 +0000"
-  },
-  {
-    "headline": "U.S. Stocks Up Ahead of Fed Decision",
-    "link": "https://www.wsj.com/finance/stocks/u-s-stocks-up-ahead-of-fed-decision-d6270cb5?mod=rss_markets_main",
-    "source": "wsj",
-    "pubdate": "2026-12-08-21-46-00 +0000"
   },
   {
     "headline": "Elderly scuba-diving tourist came eye-to-eye with crocodile that bit off his finger at Mexico beach",
@@ -1932,18 +2490,6 @@
     "pubdate": "2026-12-08-21-08-22 +0000"
   },
   {
-    "headline": "Here’s the latest.",
-    "link": "https://www.nytimes.com/live/2026/12/08/us/aoc-senate-2028-president/aoc-senate-2028-president",
-    "source": "nyt",
-    "pubdate": "2026-12-08-21-04-25 +0000"
-  },
-  {
-    "headline": "Here’s the latest.",
-    "link": "https://www.nytimes.com/live/2026/12/08/us/aoc-senate-2028-president/aoc-senate-2028-president",
-    "source": "nyt",
-    "pubdate": "2026-12-08-21-04-25 +0000"
-  },
-  {
     "headline": "ICE faces scrutiny from Texas Democrats after witnesses say an officer shot a fleeing man",
     "link": "https://www.chicagotribune.com/2026/12/08/ice-texas-shot-man/",
     "source": "chitri",
@@ -1976,12 +2522,6 @@
   {
     "headline": "Buyer of Bankrupt Hospitals Lands in Bankruptcy Itself",
     "link": "https://www.wsj.com/pro/bankruptcy/buyer-of-bankrupt-hospitals-lands-in-bankruptcy-itself-7256e0a1?mod=rss_markets_main",
-    "source": "wsj",
-    "pubdate": "2026-12-08-20-58-00 +0000"
-  },
-  {
-    "headline": "Steven Cheung, President Trump’s pugnacious longtime adviser and communications director, is leaving the White House at the start of the new year",
-    "link": "https://www.wsj.com/politics/trump-communications-director-steven-cheung-701d2794?mod=rss_socialpoliticsfeed",
     "source": "wsj",
     "pubdate": "2026-12-08-20-58-00 +0000"
   },
@@ -2050,12 +2590,6 @@
     "link": "https://nypost.com/2026/12/08/media/cnbcs-jim-cramer-has-on-air-meltdown-over-jensen-huang-testimony/",
     "source": "nypost",
     "pubdate": "2026-12-08-20-44-07 +0000"
-  },
-  {
-    "headline": "Minnesota’s deer harvest hits milestone while Wisconsin’s rebounds after slow start",
-    "link": "https://www.startribune.com/minnesotas-deer-harvest-hits-milestone-while-wisconsins-rebounds-after-slow-start/601933754",
-    "source": "startribune",
-    "pubdate": "2026-12-08-20-41-54 +0000"
   },
   {
     "headline": "One Family’s Story, Reported 2,000 Miles Apart",
@@ -2142,18 +2676,6 @@
     "pubdate": "2026-12-08-20-03-35 +0000"
   },
   {
-    "headline": "Megaspeed, an Nvidia Customer, Had Multiple Contacts With China’s Spy Agency",
-    "link": "https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html",
-    "source": "nyt",
-    "pubdate": "2026-12-08-20-01-35 +0000"
-  },
-  {
-    "headline": "Megaspeed, an Nvidia Customer, Had Multiple Contacts With China’s Spy Agency",
-    "link": "https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html",
-    "source": "nyt",
-    "pubdate": "2026-12-08-20-01-35 +0000"
-  },
-  {
     "headline": "Dana White: Barack Obama gave me ‘presidential slapping’ after Josh Hokit’s Michelle comment",
     "link": "https://nypost.com/2026/12/08/sports/dana-white-obama-gave-me-presidential-slapping-after-josh-hokits-michelle-comment/",
     "source": "nypost",
@@ -2214,7 +2736,7 @@
     "pubdate": "2026-12-08-19-48-27 +0000"
   },
   {
-    "headline": "Joe Biden’s presidential library to be hosted by Delaware facility — but venue says it ‘has not agreed’ to plans",
+    "headline": "Joe Biden’s presidential library to take over historic Delaware facility — but venue says it ‘has not agreed’ to plans",
     "link": "https://nypost.com/2026/12/08/us-news/joe-biden-presidential-library-to-be-hosted-by-delaware-facility-after-donations-dry-up/",
     "source": "nypost",
     "pubdate": "2026-12-08-19-48-02 +0000"
@@ -2224,12 +2746,6 @@
     "link": "https://www.cbc.ca/news/politics/guilbeault-says-progressives-feel-abandoned-by-liberals-9.7453058?cmp=rss",
     "source": "cbc",
     "pubdate": "2026-12-08-19-44-59 +0000"
-  },
-  {
-    "headline": "Stocks Gain as Tesla Continues Slide",
-    "link": "https://www.wsj.com/finance/stocks/nasdaq-futures-rise-as-ai-trade-steadies-9c00a546?mod=rss_markets_main",
-    "source": "wsj",
-    "pubdate": "2026-12-08-19-43-00 +0000"
   },
   {
     "headline": "‘The war is not over’ : annexed Park Forest residents seek disconnection",
@@ -2292,12 +2808,6 @@
     "pubdate": "2026-12-08-19-27-46 +0000"
   },
   {
-    "headline": "Amazon Expands Same-Day Grocery Delivery to More Than 3,000 U.S. Cities",
-    "link": "https://www.wsj.com/business/retail/amazon-expands-same-day-delivery-to-more-than-3-000-u-s-cities-ae54e317?mod=pls_whats_news_us_business_f",
-    "source": "wsj",
-    "pubdate": "2026-12-08-19-27-00 +0000"
-  },
-  {
     "headline": "NYC AI startup Zo raises $20M, credits city for fostering tech innovation over San Francisco",
     "link": "https://nypost.com/2026/12/08/business/nyc-ai-startup-zo-raises-20m/",
     "source": "nypost",
@@ -2314,12 +2824,6 @@
     "link": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
     "source": "bbc",
     "pubdate": "2026-12-08-19-15-56 +0000"
-  },
-  {
-    "headline": "How Zaporizhzhia is racing to fortify itself against Russian strikes",
-    "link": "https://www.cbc.ca/player/play/9.7452962?cmp=rss",
-    "source": "cbc",
-    "pubdate": "2026-12-08-19-13-48 +0000"
   },
   {
     "headline": "Cuba demands federal government address incident where Canadian pilot flew over Havana",
@@ -2448,12 +2952,6 @@
     "pubdate": "2026-12-08-18-40-00 +0000"
   },
   {
-    "headline": "St. Paul clears one of two remaining homeless camps",
-    "link": "https://www.startribune.com/st-paul-encampment-trout-brook/601927527",
-    "source": "startribune",
-    "pubdate": "2026-12-08-18-34-46 +0000"
-  },
-  {
     "headline": "Nvidia general counsel surprised CEO Jensen Huang brought personal cell to China: ‘I don’t know what Jensen was thinking’",
     "link": "https://nypost.com/2026/12/08/business/nvidia-general-counsel-surprised-ceo-jensen-huang-brought-personal-cell-to-china/",
     "source": "nypost",
@@ -2494,12 +2992,6 @@
     "link": "https://nypost.com/2026/12/08/us-news/trump-skewers-nyc-mayor-zohran-mamdanis-tax-agenda/",
     "source": "nypost",
     "pubdate": "2026-12-08-18-13-57 +0000"
-  },
-  {
-    "headline": "Vikings lose Andrew Van Ginkel to season-ending injury. Who steps up now?",
-    "link": "https://www.startribune.com/andrew-van-ginkel-injury-minnesota-vikings-brian-flores-defense-stats-new-england-patriots-game/601940199",
-    "source": "startribune",
-    "pubdate": "2026-12-08-18-11-50 +0000"
   },
   {
     "headline": "Volkswagen Trims 2026 Sales View, Sees Job Cuts Weighing on Margin",
@@ -2604,7 +3096,7 @@
     "pubdate": "2026-12-08-17-42-15 +0000"
   },
   {
-    "headline": "How does the 4% rule work and should you follow it?",
+    "headline": "How does the 4% rule work, and should you follow it?",
     "link": "https://www.washingtonpost.com/business/2026/12/08/how-does-4-rule-work-should-you-follow-it/",
     "source": "wapo",
     "pubdate": "2026-12-08-17-40-00 +0000"
@@ -2620,12 +3112,6 @@
     "link": "https://www.bbc.co.uk/news/articles/cjg46p5vzpgyo?at_medium=RSS&at_campaign=rss",
     "source": "bbc",
     "pubdate": "2026-12-08-17-30-38 +0000"
-  },
-  {
-    "headline": "Bessent vows Tehran won’t be able to sell oil due to US blockade: ‘USA: 2 billion; Iran: Zero’",
-    "link": "https://nypost.com/2026/12/08/us-news/bessent-vows-tehran-wont-be-able-to-sell-oil-due-to-us-blockade-usa-2-billion-iran-zero/",
-    "source": "nypost",
-    "pubdate": "2026-12-08-17-26-47 +0000"
   },
   {
     "headline": "Newly empowered Democrats could repeal the Arizona laws at the center of the case.",
@@ -2646,18 +3132,6 @@
     "pubdate": "2026-12-08-17-21-37 +0000"
   },
   {
-    "headline": "Here’s the latest.",
-    "link": "https://www.nytimes.com/2026/12/08/us/politics/heres-the-latest.html",
-    "source": "nyt",
-    "pubdate": "2026-12-08-17-21-11 +0000"
-  },
-  {
-    "headline": "Here’s the latest.",
-    "link": "https://www.nytimes.com/2026/12/08/us/politics/heres-the-latest.html",
-    "source": "nyt",
-    "pubdate": "2026-12-08-17-21-11 +0000"
-  },
-  {
     "headline": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
     "link": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
     "source": "bbc",
@@ -2682,7 +3156,7 @@
     "pubdate": "2026-12-08-17-18-32 +0000"
   },
   {
-    "headline": "Wheaton cancels hearing on proposed mosque expansion due to large turnout",
+    "headline": "Large crowd forces Wheaton to cancel mosque expansion plan hearing",
     "link": "https://www.chicagotribune.com/2026/12/08/wheaton-mosque-proposal/",
     "source": "chitri",
     "pubdate": "2026-12-08-17-17-25 +0000"
@@ -2728,12 +3202,6 @@
     "link": "https://www.wsj.com/world/i-went-to-the-high-arctic-as-russias-war-with-ukraine-hits-the-region-09b4bad2?mod=rss_worldnews",
     "source": "wsj",
     "pubdate": "2026-12-08-17-01-00 +0000"
-  },
-  {
-    "headline": "Trump admin announces seizure of $500M of meth ingredients in major blow to Mexican cartels",
-    "link": "https://nypost.com/2026/12/08/us-news/trump-admin-to-announce-seizure-of-500m-of-meth-ingredients-in-major-blow-to-mexican-cartels/",
-    "source": "nypost",
-    "pubdate": "2026-12-08-17-00-00 +0000"
   },
   {
     "headline": "RCMP watchdog condemns 'likely unlawful' operations by B.C. unit",
@@ -2962,521 +3430,5 @@
     "link": "https://nypost.com/2026/12/08/world-news/cocaine-carrying-american-airlines-pilot-who-showed-up-to-airport-drunk-sentenced-by-uk-judge/",
     "source": "nypost",
     "pubdate": "2026-12-08-15-55-02 +0000"
-  },
-  {
-    "headline": "‘Josephine’ director Beth de Araújo on gripping tale of violence witnessed in Golden Gate Park",
-    "link": "https://48hills.org/2026/12/josephine-director-beth-de-araujo-on-gripping-tale-of-violence-witnessed-in-golden-gate-park/",
-    "source": "48hills",
-    "pubdate": "2026-12-08-15-47-30 +0000"
-  },
-  {
-    "headline": "Call to speed up botched insulation repairs over fears it could take 10 years",
-    "link": "https://www.bbc.co.uk/news/articles/c699ekxd7kpzo?at_medium=RSS&at_campaign=rss",
-    "source": "bbc",
-    "pubdate": "2026-12-08-15-47-05 +0000"
-  },
-  {
-    "headline": "Mother of Henry Nowak's killer detained after early prison sentence release",
-    "link": "https://www.bbc.co.uk/news/articles/cr0jx2pd6yy8o?at_medium=RSS&at_campaign=rss",
-    "source": "bbc",
-    "pubdate": "2026-12-08-15-46-32 +0000"
-  },
-  {
-    "headline": "Millions nationwide likely don’t have proof of citizenship readily available.",
-    "link": "https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship/millions-nationwide-likely-dont-have-proof-of-citizenship-readily-available",
-    "source": "nyt",
-    "pubdate": "2026-12-08-15-43-55 +0000"
-  },
-  {
-    "headline": "Millions nationwide likely don’t have proof of citizenship readily available.",
-    "link": "https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship/millions-nationwide-likely-dont-have-proof-of-citizenship-readily-available",
-    "source": "nyt",
-    "pubdate": "2026-12-08-15-43-55 +0000"
-  },
-  {
-    "headline": "N.Y. Times sues AI unit at Musk’s SpaceX over alleged copyright violations",
-    "link": "https://www.washingtonpost.com/business/2026/12/08/ny-times-sues-ai-unit-musks-spacex-over-alleged-copyright-violations/",
-    "source": "wapo",
-    "pubdate": "2026-12-08-15-37-16 +0000"
-  },
-  {
-    "headline": "N.Y. Times sues AI unit at Musk’s SpaceX over alleged copyright violations",
-    "link": "https://www.washingtonpost.com/business/2026/12/08/ny-times-sues-ai-unit-musks-spacex-over-alleged-copyright-violations/",
-    "source": "wapo",
-    "pubdate": "2026-12-08-15-37-16 +0000"
-  },
-  {
-    "headline": "Post cereal recall includes Aldi, Walmart and other store brands",
-    "link": "https://www.chicagotribune.com/2026/12/08/post-breakfast-cereal-recall/",
-    "source": "chitri",
-    "pubdate": "2026-12-08-15-34-13 +0000"
-  },
-  {
-    "headline": "The Far Right Took Power in Saxony-Anhalt. This Is Its Plan.",
-    "link": "https://www.nytimes.com/2026/12/08/world/europe/afd-saxony-anhalt-far-right-germany.html",
-    "source": "nyt",
-    "pubdate": "2026-12-08-15-32-12 +0000"
-  },
-  {
-    "headline": "The Far Right Took Power in Saxony-Anhalt. This Is Its Plan.",
-    "link": "https://www.nytimes.com/2026/12/08/world/europe/afd-saxony-anhalt-far-right-germany.html",
-    "source": "nyt",
-    "pubdate": "2026-12-08-15-32-12 +0000"
-  },
-  {
-    "headline": "Reform politician's Reddit account was banned for hateful content",
-    "link": "https://www.bbc.co.uk/news/articles/c6n4k330g5wko?at_medium=RSS&at_campaign=rss",
-    "source": "bbc",
-    "pubdate": "2026-12-08-15-30-07 +0000"
-  },
-  {
-    "headline": "Iran Will Soon Be Unable to Sell Any Oil Because of Blockade, U.S. Officials Say",
-    "link": "https://www.wsj.com/world/middle-east/iran-will-soon-be-unable-to-sell-any-oil-because-of-blockade-u-s-officials-say-068b6884?mod=rss_worldnews",
-    "source": "wsj",
-    "pubdate": "2026-12-08-15-30-00 +0000"
-  },
-  {
-    "headline": "A German State Has a Far-Right Government for the First Time Since World War II",
-    "link": "https://www.wsj.com/world/europe/a-german-state-has-a-far-right-government-for-the-first-time-since-world-war-ii-aabdf360?mod=rss_worldnews",
-    "source": "wsj",
-    "pubdate": "2026-12-08-15-28-00 +0000"
-  },
-  {
-    "headline": "US government plane travels to Russia for second time in three days",
-    "link": "https://nypost.com/2026/12/08/us-news/us-government-plane-travels-to-russia-for-second-time-in-three-days/",
-    "source": "nypost",
-    "pubdate": "2026-12-08-15-25-35 +0000"
-  },
-  {
-    "headline": "Gold Fields Walks Away From $25 Billion Northern Star Bid After Being Rebuffed",
-    "link": "https://www.wsj.com/business/deals/northern-star-rejects-latest-25-billion-bid-by-gold-fields-declines-to-talk-a9473396?mod=pls_whats_news_us_business_f",
-    "source": "wsj",
-    "pubdate": "2026-12-08-15-23-00 +0000"
-  },
-  {
-    "headline": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
-    "link": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss",
-    "source": "bbc",
-    "pubdate": "2026-12-08-15-16-32 +0000"
-  },
-  {
-    "headline": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
-    "link": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss",
-    "source": "bbc",
-    "pubdate": "2026-12-08-15-16-32 +0000"
-  },
-  {
-    "headline": "U.S. fails to monitor deportees languishing in ‘third countries,’ report says",
-    "link": "https://www.washingtonpost.com/politics/2026/12/08/us-fails-monitor-deportees-languishing-third-countries-report-says/",
-    "source": "wapo",
-    "pubdate": "2026-12-08-15-15-34 +0000"
-  },
-  {
-    "headline": "Arizona has a long and complicated history with proof of citizenship.",
-    "link": "https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship/arizona-history-amendment-proof-of-citizenship",
-    "source": "nyt",
-    "pubdate": "2026-12-08-15-08-13 +0000"
-  },
-  {
-    "headline": "Arizona has a long and complicated history with proof of citizenship.",
-    "link": "https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship/arizona-history-amendment-proof-of-citizenship",
-    "source": "nyt",
-    "pubdate": "2026-12-08-15-08-13 +0000"
-  },
-  {
-    "headline": "A stoner ekphrasis: Rolling with ‘Dazed and Confused,’ minute by minute",
-    "link": "https://48hills.org/2026/12/a-stoner-ekphrasis-rolling-with-dazed-and-confused-minute-by-minute/",
-    "source": "48hills",
-    "pubdate": "2026-12-08-15-04-34 +0000"
-  },
-  {
-    "headline": "Who will argue the Arizona voting case?",
-    "link": "https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship/who-will-argue-the-arizona-voting-case",
-    "source": "nyt",
-    "pubdate": "2026-12-08-15-01-04 +0000"
-  },
-  {
-    "headline": "Who will argue the Arizona voting case?",
-    "link": "https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship/who-will-argue-the-arizona-voting-case",
-    "source": "nyt",
-    "pubdate": "2026-12-08-15-01-04 +0000"
-  },
-  {
-    "headline": "Convicted murderer escapes Belgian prison after swapping clothes with daughter",
-    "link": "https://www.washingtonpost.com/world/2026/12/08/convicted-murderer-escapes-belgian-prison-after-swapping-clothes-with-daughter/",
-    "source": "wapo",
-    "pubdate": "2026-12-08-14-59-34 +0000"
-  },
-  {
-    "headline": "New Images of Attack Satellite Highlight China’s Rapid Space Advances",
-    "link": "https://www.nytimes.com/2026/12/08/us/politics/china-attack-satellite-space.html",
-    "source": "nyt",
-    "pubdate": "2026-12-08-14-59-05 +0000"
-  },
-  {
-    "headline": "New Images of Attack Satellite Highlight China’s Rapid Space Advances",
-    "link": "https://www.nytimes.com/2026/12/08/us/politics/china-attack-satellite-space.html",
-    "source": "nyt",
-    "pubdate": "2026-12-08-14-59-05 +0000"
-  },
-  {
-    "headline": "U.S. Plans to Oust Canadian Military From Key American-Led Exercises",
-    "link": "https://www.nytimes.com/2026/12/07/world/canada/hegseth-military-exercises.html",
-    "source": "nyt",
-    "pubdate": "2026-12-08-14-57-26 +0000"
-  },
-  {
-    "headline": "U.S. Plans to Oust Canadian Military From Key American-Led Exercises",
-    "link": "https://www.nytimes.com/2026/12/07/world/canada/hegseth-military-exercises.html",
-    "source": "nyt",
-    "pubdate": "2026-12-08-14-57-26 +0000"
-  },
-  {
-    "headline": "Why Jim Collins Says Business Leaders Are Asking the Wrong First Question on AI",
-    "link": "https://www.wsj.com/cmo-today/why-jim-collins-says-business-leaders-are-asking-the-wrong-first-question-on-ai-6d9a2340?mod=pls_whats_news_us_business_f",
-    "source": "wsj",
-    "pubdate": "2026-12-08-14-56-00 +0000"
-  },
-  {
-    "headline": "Melania Trump Goes for Gold at the Kennedy Center Honors",
-    "link": "https://www.nytimes.com/2026/12/08/style/melania-trump-gold-pantsuit-kennedy-center-honors.html",
-    "source": "nyt",
-    "pubdate": "2026-12-08-14-44-31 +0000"
-  },
-  {
-    "headline": "Wild moment gunmen storm hospital in botched raid to free drug lord dubbed ‘Pablo Escobar’",
-    "link": "https://nypost.com/2026/12/08/world-news/wild-moment-gunmen-storm-hospital-in-botched-raid-to-free-druglord-dubbed-pablo-escobar/",
-    "source": "nypost",
-    "pubdate": "2026-12-08-14-44-18 +0000"
-  },
-  {
-    "headline": "Noncitizen voting has become a fixation for Republicans, despite how rare it is.",
-    "link": "https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship/-scotus-arizona-politics",
-    "source": "nyt",
-    "pubdate": "2026-12-08-14-39-30 +0000"
-  },
-  {
-    "headline": "Noncitizen voting has become a fixation for Republicans, despite how rare it is.",
-    "link": "https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship/-scotus-arizona-politics",
-    "source": "nyt",
-    "pubdate": "2026-12-08-14-39-30 +0000"
-  },
-  {
-    "headline": "Trump threatens to halt Ukraine aid and withdraw troops in event of shutdown",
-    "link": "https://www.washingtonpost.com/world/2026/12/08/trump-threatens-halt-ukraine-aid-withdraw-troops-case-shutdown/",
-    "source": "wapo",
-    "pubdate": "2026-12-08-14-32-06 +0000"
-  },
-  {
-    "headline": "Trump threatens to halt Ukraine aid and withdraw troops in event of shutdown",
-    "link": "https://www.washingtonpost.com/world/2026/12/08/trump-threatens-halt-ukraine-aid-withdraw-troops-case-shutdown/",
-    "source": "wapo",
-    "pubdate": "2026-12-08-14-32-06 +0000"
-  },
-  {
-    "headline": "Oligarchs 2.0: For San Francisco’s richest, what’s past is prologue",
-    "link": "https://missionlocal.org/2026/12/san-francisco-oligarchs/",
-    "source": "missionlocal",
-    "pubdate": "2026-12-08-14-24-38 +0000"
-  },
-  {
-    "headline": "Ukraine’s Zelensky says he doesn’t consider Trump to be his ‘friend’ — and accuses admin of giving preference to Russia",
-    "link": "https://nypost.com/2026/12/08/world-news/ukriaines-zelensky-says-he-doesnt-consider-trump-a-friend-and-accuses-admin-of-giving-preference-to-russia/",
-    "source": "nypost",
-    "pubdate": "2026-12-08-14-22-38 +0000"
-  },
-  {
-    "headline": "The Secret Money Behind Trump’s D.C. Makeover",
-    "link": "https://www.nytimes.com/2026/12/08/podcasts/the-daily/trump-tiktok-settlement-dc-renovation.html",
-    "source": "nyt",
-    "pubdate": "2026-12-08-14-18-22 +0000"
-  },
-  {
-    "headline": "The Secret Money Behind Trump’s D.C. Makeover",
-    "link": "https://www.nytimes.com/2026/12/08/podcasts/the-daily/trump-tiktok-settlement-dc-renovation.html",
-    "source": "nyt",
-    "pubdate": "2026-12-08-14-18-22 +0000"
-  },
-  {
-    "headline": "What makes a politician successful on TikTok — and why some fall flat",
-    "link": "https://www.cbc.ca/news/world/politicians-on-tiktok-and-social-media-9.7446514?cmp=rss",
-    "source": "cbc",
-    "pubdate": "2026-12-08-14-17-34 +0000"
-  },
-  {
-    "headline": "What makes a politician successful on TikTok — and why some fall flat",
-    "link": "https://www.cbc.ca/news/world/politicians-on-tiktok-and-social-media-9.7446514?cmp=rss",
-    "source": "cbc",
-    "pubdate": "2026-12-08-14-17-34 +0000"
-  },
-  {
-    "headline": "Best High-Yield Savings Accounts of December 2026: Up to 5.00%",
-    "link": "https://www.wsj.com/buyside/personal-finance/banking/best-high-yield-savings-account?mod=rss_worldnews",
-    "source": "wsj",
-    "pubdate": "2026-12-08-14-16-00 +0000"
-  },
-  {
-    "headline": "11 of the Best Financial Advisor Companies: Well-Known Fiduciary Investment Firms to Consider",
-    "link": "https://www.wsj.com/buyside/personal-finance/financial-advisors/best-financial-advisors?mod=rss_markets_main",
-    "source": "wsj",
-    "pubdate": "2026-12-08-14-16-00 +0000"
-  },
-  {
-    "headline": "Seven states have passed laws since 2021 requiring proof of citizenship to register to vote.",
-    "link": "https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship/seven-states-have-passed-laws-since-2021-requiring-proof-of-citizenship-to-register-to-vote",
-    "source": "nyt",
-    "pubdate": "2026-12-08-14-15-04 +0000"
-  },
-  {
-    "headline": "Seven states have passed laws since 2021 requiring proof of citizenship to register to vote.",
-    "link": "https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship/seven-states-have-passed-laws-since-2021-requiring-proof-of-citizenship-to-register-to-vote",
-    "source": "nyt",
-    "pubdate": "2026-12-08-14-15-04 +0000"
-  },
-  {
-    "headline": "'Sexualised features' of AI chatbots will be regulated, says Lisa Nandy",
-    "link": "https://www.bbc.co.uk/news/videos/c52e82gx8ww1o?at_medium=RSS&at_campaign=rss",
-    "source": "bbc",
-    "pubdate": "2026-12-08-14-13-05 +0000"
-  },
-  {
-    "headline": "Oil Prices Rebound as Traders Weigh Middle East Shipping Risks, Supply Outlook",
-    "link": "https://www.wsj.com/business/energy-oil/oil-prices-slip-as-supply-surplus-concerns-outweigh-middle-east-shipping-risks-7cdc1dac?mod=rss_worldnews",
-    "source": "wsj",
-    "pubdate": "2026-12-08-14-12-00 +0000"
-  },
-  {
-    "headline": "Oil Prices Rebound as Traders Weigh Middle East Shipping Risks, Supply Outlook",
-    "link": "https://www.wsj.com/business/energy-oil/oil-prices-slip-as-supply-surplus-concerns-outweigh-middle-east-shipping-risks-7cdc1dac?mod=pls_whats_news_us_business_f",
-    "source": "wsj",
-    "pubdate": "2026-12-08-14-12-00 +0000"
-  },
-  {
-    "headline": "Here’s what the Supreme Court has said recently about other voting rules.",
-    "link": "https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship/heres-what-the-supreme-court-has-said-recently-about-other-voting-rules",
-    "source": "nyt",
-    "pubdate": "2026-12-08-14-06-55 +0000"
-  },
-  {
-    "headline": "Here’s what the Supreme Court has said recently about other voting rules.",
-    "link": "https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship/heres-what-the-supreme-court-has-said-recently-about-other-voting-rules",
-    "source": "nyt",
-    "pubdate": "2026-12-08-14-06-55 +0000"
-  },
-  {
-    "headline": "Qatar Blames Iran for LNG Tanker Attack as Gulf Shipping Risks Mount",
-    "link": "https://www.wsj.com/world/middle-east/qatar-blames-iran-for-lng-tanker-attack-as-gulf-shipping-risks-mount-1369036b?mod=rss_worldnews",
-    "source": "wsj",
-    "pubdate": "2026-12-08-14-05-00 +0000"
-  },
-  {
-    "headline": "Qatar Blames Iran for LNG Tanker Attack as Gulf Shipping Risks Mount",
-    "link": "https://www.wsj.com/world/middle-east/qatar-blames-iran-for-lng-tanker-attack-as-gulf-shipping-risks-mount-1369036b?mod=rss_markets_main",
-    "source": "wsj",
-    "pubdate": "2026-12-08-14-05-00 +0000"
-  },
-  {
-    "headline": "Ocasio-Cortez announces 2028 Senate campaign to replace Schumer, passing on presidential run",
-    "link": "https://www.cbc.ca/news/world/aoc-senate-run-bid-2028-9.7452271?cmp=rss",
-    "source": "cbc",
-    "pubdate": "2026-12-08-14-01-37 +0000"
-  },
-  {
-    "headline": "U.S. Trade Deficit Widens in October",
-    "link": "https://www.wsj.com/economy/trade/u-s-trade-deficit-widens-in-october-c369d215?mod=rss_socialeconomyfeed",
-    "source": "wsj",
-    "pubdate": "2026-12-08-14-01-00 +0000"
-  },
-  {
-    "headline": "Bridge of size",
-    "link": "https://missionlocal.org/2026/12/bridge-of-size/",
-    "source": "missionlocal",
-    "pubdate": "2026-12-08-14-00-00 +0000"
-  },
-  {
-    "headline": "‘Yellowjackets’ and ‘Heated Rivalry’ Star Sophie Nélisse’s 5 Favorite Places in Montreal",
-    "link": "https://www.nytimes.com/2026/12/08/travel/sophie-nelisse-yellowjackets-heated-rivalry-montreal.html",
-    "source": "nyt",
-    "pubdate": "2026-12-08-13-57-18 +0000"
-  },
-  {
-    "headline": "Ocasio-Cortez to run for Senate in 2028, a decision that shapes presidential primary",
-    "link": "https://www.latimes.com/politics/story/2026-12-08/alexandria-ocasio-cortez-says-she-will-run-for-senate-in-2028-to-replace-schumer",
-    "source": "latimes",
-    "pubdate": "2026-12-08-13-47-09 +0000"
-  },
-  {
-    "headline": "As Mussolini’s soccer-playing descendant scores, fans make apparent fascist salutes",
-    "link": "https://www.washingtonpost.com/world/2026/12/08/mussolinis-soccer-playing-descendant-scores-fans-make-apparent-fascist-salutes/",
-    "source": "wapo",
-    "pubdate": "2026-12-08-13-45-00 +0000"
-  },
-  {
-    "headline": "Here’s the latest.",
-    "link": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right/heres-the-latest",
-    "source": "nyt",
-    "pubdate": "2026-12-08-13-40-50 +0000"
-  },
-  {
-    "headline": "Here’s the latest.",
-    "link": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right/heres-the-latest",
-    "source": "nyt",
-    "pubdate": "2026-12-08-13-40-50 +0000"
-  },
-  {
-    "headline": "'Knock louder!' - Parcel delivery firms may face stricter rules",
-    "link": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
-    "source": "bbc",
-    "pubdate": "2026-12-08-13-37-16 +0000"
-  },
-  {
-    "headline": "What Did Jensen Huang Know, and When?",
-    "link": "https://www.nytimes.com/2026/12/08/business/dealbook/nvidia-divisions-huang-teter.html",
-    "source": "nyt",
-    "pubdate": "2026-12-08-13-12-14 +0000"
-  },
-  {
-    "headline": "IRS Pays More Than $310 Million in Largest-Ever Whistleblower Award",
-    "link": "https://www.wsj.com/politics/policy/irs-pays-more-than-310-million-in-largest-ever-whistleblower-award-5754aad4?mod=rss_markets_main",
-    "source": "wsj",
-    "pubdate": "2026-12-08-13-00-00 +0000"
-  },
-  {
-    "headline": "IRS awards $300 million to whistleblowers in tax evasion scheme",
-    "link": "https://www.washingtonpost.com/business/2026/12/08/irs-awards-300-million-whistleblowers-tax-evasion-scheme/",
-    "source": "wapo",
-    "pubdate": "2026-12-08-13-00-00 +0000"
-  },
-  {
-    "headline": "The IRS recently paid more than $310 million to three whistleblowers, marking the government’s largest-ever such award",
-    "link": "https://www.wsj.com/politics/policy/irs-pays-more-than-310-million-in-largest-ever-whistleblower-award-5754aad4?mod=rss_socialpoliticsfeed",
-    "source": "wsj",
-    "pubdate": "2026-12-08-13-00-00 +0000"
-  },
-  {
-    "headline": "IRS Pays More Than $310 Million in Largest-Ever Whistleblower Award",
-    "link": "https://www.wsj.com/politics/policy/irs-pays-more-than-310-million-in-largest-ever-whistleblower-award-5754aad4?mod=rss_usnews",
-    "source": "wsj",
-    "pubdate": "2026-12-08-13-00-00 +0000"
-  },
-  {
-    "headline": "IRS awards $300 million to whistleblowers in tax evasion scheme",
-    "link": "https://www.washingtonpost.com/business/2026/12/08/irs-awards-300-million-whistleblowers-tax-evasion-scheme/",
-    "source": "wapo",
-    "pubdate": "2026-12-08-13-00-00 +0000"
-  },
-  {
-    "headline": "Trump given NBA championship ring",
-    "link": "https://www.bbc.co.uk/sport/basketball/videos/c5742rxjwj7ko?at_medium=RSS&at_campaign=rss",
-    "source": "bbc",
-    "pubdate": "2026-12-08-12-59-47 +0000"
-  },
-  {
-    "headline": "Germany's far-right AfD party to govern for first time, in Saxony-Anhalt state",
-    "link": "https://www.cbc.ca/news/world/germany-saxony-anhalt-afd-siegmund-9.7452177?cmp=rss",
-    "source": "cbc",
-    "pubdate": "2026-12-08-12-50-13 +0000"
-  },
-  {
-    "headline": "AutoZone Profit Fueled by DIY Business as Same-Store Sales Climb",
-    "link": "https://www.wsj.com/business/earnings/autozone-profit-fueled-by-diy-business-as-same-store-sales-climb-1a9d13d6?mod=pls_whats_news_us_business_f",
-    "source": "wsj",
-    "pubdate": "2026-12-08-12-47-00 +0000"
-  },
-  {
-    "headline": "Tories pledge to scrap stamp duty on shares for most companies",
-    "link": "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo?at_medium=RSS&at_campaign=rss",
-    "source": "bbc",
-    "pubdate": "2026-12-08-12-40-14 +0000"
-  },
-  {
-    "headline": "Tories pledge to scrap stamp duty on shares for most companies",
-    "link": "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo?at_medium=RSS&at_campaign=rss",
-    "source": "bbc",
-    "pubdate": "2026-12-08-12-40-14 +0000"
-  },
-  {
-    "headline": "Cough Into This iPad and A.I. Will Tell You if You Have TB",
-    "link": "https://www.nytimes.com/2026/12/08/health/tb-ai-diagnostics-nigeria.html",
-    "source": "nyt",
-    "pubdate": "2026-12-08-12-38-46 +0000"
-  },
-  {
-    "headline": "United Natural Foods Swings to Profit Despite Lower Sales",
-    "link": "https://www.wsj.com/business/earnings/united-natural-foods-swings-to-profit-despite-lower-sales-4571f87b?mod=pls_whats_news_us_business_f",
-    "source": "wsj",
-    "pubdate": "2026-12-08-12-35-00 +0000"
-  },
-  {
-    "headline": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
-    "link": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o?at_medium=RSS&at_campaign=rss",
-    "source": "bbc",
-    "pubdate": "2026-12-08-12-34-08 +0000"
-  },
-  {
-    "headline": "Trump administration ready to halt Ukraine intelligence support, move troops from Europe if shutdown occurs",
-    "link": "https://www.cbc.ca/news/world/us-defence-memo-shutdown-ukraine-war-9.7452167?cmp=rss",
-    "source": "cbc",
-    "pubdate": "2026-12-08-12-30-11 +0000"
-  },
-  {
-    "headline": "Texas’ new Democratic attorney general names first Latina to key job",
-    "link": "https://www.washingtonpost.com/nation/2026/12/08/texas-new-democratic-attorney-general-names-first-latina-key-job/",
-    "source": "wapo",
-    "pubdate": "2026-12-08-12-30-00 +0000"
-  },
-  {
-    "headline": "Thor Industries Logs Lower Sales as RV Market Remains Pressured",
-    "link": "https://www.wsj.com/business/earnings/thor-industries-logs-lower-sales-as-rv-market-remains-pressured-c20e5c99?mod=pls_whats_news_us_business_f",
-    "source": "wsj",
-    "pubdate": "2026-12-08-12-25-00 +0000"
-  },
-  {
-    "headline": "How Regulators and Rules Standard Bearers Are Navigating the AI Economy",
-    "link": "https://www.wsj.com/cfo-journal/how-regulators-and-rules-standard-bearers-are-navigating-the-ai-economy-cc3d7564?mod=pls_whats_news_us_business_f",
-    "source": "wsj",
-    "pubdate": "2026-12-08-12-21-00 +0000"
-  },
-  {
-    "headline": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-    "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
-    "source": "bbc",
-    "pubdate": "2026-12-08-12-18-11 +0000"
-  },
-  {
-    "headline": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-    "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
-    "source": "bbc",
-    "pubdate": "2026-12-08-12-18-11 +0000"
-  },
-  {
-    "headline": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-    "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
-    "source": "bbc",
-    "pubdate": "2026-12-08-12-18-11 +0000"
-  },
-  {
-    "headline": "The Morning Risk Report: Nvidia’s Top Lawyer Faces Congress",
-    "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-nvidias-top-lawyer-faces-congress-4665d154?mod=pls_whats_news_us_business_f",
-    "source": "wsj",
-    "pubdate": "2026-12-08-12-15-00 +0000"
-  },
-  {
-    "headline": "‘Spectacularly unsnowy’: A record-setting December upends winter routines",
-    "link": "https://www.startribune.com/spectacularly-unsnowy-a-record-setting-december-upends-winter-routines/601935053",
-    "source": "startribune",
-    "pubdate": "2026-12-08-12-00-00 +0000"
-  },
-  {
-    "headline": "Tolkkinen: A tragedy that could have happened to us — or any farm family",
-    "link": "https://www.startribune.com/child-death-farm-tractor/601938900",
-    "source": "startribune",
-    "pubdate": "2026-12-08-12-00-00 +0000"
-  },
-  {
-    "headline": "New Chip Shortage Looms Over Automakers",
-    "link": "https://www.wsj.com/logistics-report/new-chip-shortage-looms-over-automakers-6197e86a?mod=pls_whats_news_us_business_f",
-    "source": "wsj",
-    "pubdate": "2026-12-08-11-59-00 +0000"
   }
 ]
