@@ -19,7 +19,7 @@ title: World News
     </fieldset>
 </section>
 
-<div class="byline small text-muted">List updated <span class="datetime">2026-12-10 06:23 UTC</span>.</div>
+<div class="byline small text-muted">List updated <span class="datetime">2026-12-10 07:15 UTC</span>.</div>
 
 <p>Every aspect of this analysis and app are running in github and completely open source.
 Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> and
@@ -27,61 +27,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
 <div id="top1h" class="col-12">
     <h2>Top 1h</h2>
     <ul>
-        
-            <li><a href="https://nypost.com/2026/12/09/us-news/trump-threatens-to-strip-california-of-coastal-protections-in-battle-over-offshore-oil-spacex/">Trump goes scorched earth over California coastal protections in showdown over oil drilling, SpaceX</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-10-04-40-36 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/09/us-news/jd-vance-self-described-procrastinator-says-he-has-plenty-of-time-to-decide-on-2028-run/">JD Vance &#8211; self-described &#8216;procrastinator&#8217; &#8211; says he has plenty of time to decide on 2028 run</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-10-04-20-56 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss">Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-10-03-59-52 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.startribune.com/man-shot-and-killed-at-normandale-community-college-in-bloomington/601941771">Man shot and killed at Normandale Community College in Bloomington</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-10-04-52-51 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.latimes.com/california/story/2026-12-09/fire-at-billionaire-developer-rick-caruso-brentwood-home">Fire breaks out at Rick Caruso's Brentwood home</a>
-            <div class='byline small text-muted'>
-            latimes, 
-            <span class="datetime">2026-12-10-04-17-47 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/business/autos/honda-motor-names-new-chief-eb625642?mod=pls_whats_news_us_business_f">Honda Motor Names New Chief</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-10-04-29-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/09/us-news/trump-threatens-to-strip-california-of-coastal-protections-in-battle-over-offshore-oil-spacex/">Trump goes scorched earth over California coastal protections in showdown over oil drilling, SpaceX</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-10-04-40-36 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/09/us-news/jd-vance-self-described-procrastinator-says-he-has-plenty-of-time-to-decide-on-2028-run/">JD Vance &#8211; self-described &#8216;procrastinator&#8217; &#8211; says he has plenty of time to decide on 2028 run</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-10-04-20-56 +0000</span></div>
-            </li>
         
     </ul>
 </div>
@@ -241,61 +186,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
 <div id="all1h" class="col-12">
     <h2>All 1h</h2>
     <ul>
-        
-            <li><a href="https://www.startribune.com/man-shot-and-killed-at-normandale-community-college-in-bloomington/601941771">Man shot and killed at Normandale Community College in Bloomington</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-10-04-52-51 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/09/us-news/trump-threatens-to-strip-california-of-coastal-protections-in-battle-over-offshore-oil-spacex/">Trump goes scorched earth over California coastal protections in showdown over oil drilling, SpaceX</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-10-04-40-36 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/09/us-news/trump-threatens-to-strip-california-of-coastal-protections-in-battle-over-offshore-oil-spacex/">Trump goes scorched earth over California coastal protections in showdown over oil drilling, SpaceX</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-10-04-40-36 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/business/autos/honda-motor-names-new-chief-eb625642?mod=pls_whats_news_us_business_f">Honda Motor Names New Chief</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-10-04-29-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/09/us-news/jd-vance-self-described-procrastinator-says-he-has-plenty-of-time-to-decide-on-2028-run/">JD Vance &#8211; self-described &#8216;procrastinator&#8217; &#8211; says he has plenty of time to decide on 2028 run</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-10-04-20-56 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/09/us-news/jd-vance-self-described-procrastinator-says-he-has-plenty-of-time-to-decide-on-2028-run/">JD Vance &#8211; self-described &#8216;procrastinator&#8217; &#8211; says he has plenty of time to decide on 2028 run</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-10-04-20-56 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.latimes.com/california/story/2026-12-09/fire-at-billionaire-developer-rick-caruso-brentwood-home">Fire breaks out at Rick Caruso's Brentwood home</a>
-            <div class='byline small text-muted'>
-            latimes, 
-            <span class="datetime">2026-12-10-04-17-47 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss">Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-10-03-59-52 +0000</span></div>
-            </li>
         
     </ul>
 </div>
@@ -4305,20 +4195,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-12-09-05-56-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss">Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-09-05-54-58 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/08/world/ai-encryption-germany-aoc.html">A.I. Encryption Alarm Bells</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-09-05-38-48 +0000</span></div>
             </li>
         
     </ul>
