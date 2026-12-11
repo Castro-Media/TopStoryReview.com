@@ -19,7 +19,7 @@ title: World News
     </fieldset>
 </section>
 
-<div class="byline small text-muted">List updated <span class="datetime">2026-12-11 08:17 UTC</span>.</div>
+<div class="byline small text-muted">List updated <span class="datetime">2026-12-11 09:14 UTC</span>.</div>
 
 <p>Every aspect of this analysis and app are running in github and completely open source.
 Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> and
@@ -27,75 +27,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
 <div id="top1h" class="col-12">
     <h2>Top 1h</h2>
     <ul>
-        
-            <li><a href="https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html">Australia Under Siege as Cyberattacks Spread to Banking, Retail and Government</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-11-06-29-27 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/11/us-news/salman-rushdie-attacker-hadi-matar-praised-hezbollah-before-ny-federal-prison-sentencing/">Salman Rushdie&#8217;s attacker praises for Hezbollah before 10 extra years tacked onto prison sentence</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-11-06-32-38 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/finance/stocks/asian-markets-slide-as-tech-selloff-fed-concerns-weigh-f11019a0?mod=rss_markets_main">Asian Markets Slide as Tech Selloff, Fed Concerns Weigh</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-11-06-10-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.startribune.com/minnesota-timberwolves-sacramento-kings-score-today-live-ayo-dosunmu-stats-lamelo-ball-injury-update/601931333">Wolves crumble down the stretch in road loss to last-place Kings</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-11-06-37-24 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/economy/fitch-lifts-global-growth-outlook-on-ai-boom-2dabcee6?mod=rss_socialeconomyfeed">Fitch Lifts Global Growth Outlook on AI Boom</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-11-06-10-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cvkg50y01w5ko?at_medium=RSS&at_campaign=rss">Mice destroy &#163;10k of donated toys before Christmas</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-11-06-19-42 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/finance/currencies/japan-might-tap-fed-facility-to-defend-yen-e9c942d6?mod=rss_markets_main">Fundamentals in Driving Seat for Dollar</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-11-06-54-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cm62pr935z04o?at_medium=RSS&at_campaign=rss">What GWR renationalisation means for passengers</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-11-06-20-05 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cq99elnd2e7lo?at_medium=RSS&at_campaign=rss">Christmas gifts donated for 1,400 children</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-11-06-15-25 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html">Australia Under Siege as Cyberattacks Spread to Banking, Retail and Government</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-11-06-29-27 +0000</span></div>
-            </li>
         
     </ul>
 </div>
@@ -132,10 +63,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/10/business/anthropic-ceo-dario-amodei-is-times-person-of-the-year/">Anthropic CEO Dario Amodei named Time&#8217;s &#8216;Person of the Year&#8217; &#8212; citing historic AI moves</a>
+            <li><a href="https://www.chicagotribune.com/2026/12/10/dario-amodei/">Anthropic&#8217;s Dario Amodei named Time&#8217;s Person of the Year for 2026 amid AI uncertainty</a>
             <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-10-15-00-40 +0000</span></div>
+            chitri, 
+            <span class="datetime">2026-12-10-19-25-20 +0000</span></div>
             </li>
         
 
@@ -160,10 +91,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html">Flaunting Nuclear Might, Putin Warns Europe of Risks of Wider War</a>
+            <li><a href="https://www.nytimes.com/2026/12/11/world/europe/italy-meloni-abascal-le-pen.html">Italy&#8217;s Meloni Rebuilds Far-Right Ties as Western Europe Drifts Her Way</a>
             <div class='byline small text-muted'>
             nyt, 
-            <span class="datetime">2026-12-10-20-40-48 +0000</span></div>
+            <span class="datetime">2026-12-11-05-01-08 +0000</span></div>
             </li>
         
 
@@ -255,75 +186,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
 <div id="all1h" class="col-12">
     <h2>All 1h</h2>
     <ul>
-        
-            <li><a href="https://www.wsj.com/finance/currencies/japan-might-tap-fed-facility-to-defend-yen-e9c942d6?mod=rss_markets_main">Fundamentals in Driving Seat for Dollar</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-11-06-54-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.startribune.com/minnesota-timberwolves-sacramento-kings-score-today-live-ayo-dosunmu-stats-lamelo-ball-injury-update/601931333">Wolves crumble down the stretch in road loss to last-place Kings</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-11-06-37-24 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/11/us-news/salman-rushdie-attacker-hadi-matar-praised-hezbollah-before-ny-federal-prison-sentencing/">Salman Rushdie&#8217;s attacker praises for Hezbollah before 10 extra years tacked onto prison sentence</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-11-06-32-38 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html">Australia Under Siege as Cyberattacks Spread to Banking, Retail and Government</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-11-06-29-27 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html">Australia Under Siege as Cyberattacks Spread to Banking, Retail and Government</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-11-06-29-27 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cm62pr935z04o?at_medium=RSS&at_campaign=rss">What GWR renationalisation means for passengers</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-11-06-20-05 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cvkg50y01w5ko?at_medium=RSS&at_campaign=rss">Mice destroy &#163;10k of donated toys before Christmas</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-11-06-19-42 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cq99elnd2e7lo?at_medium=RSS&at_campaign=rss">Christmas gifts donated for 1,400 children</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-11-06-15-25 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/economy/fitch-lifts-global-growth-outlook-on-ai-boom-2dabcee6?mod=rss_socialeconomyfeed">Fitch Lifts Global Growth Outlook on AI Boom</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-11-06-10-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/finance/stocks/asian-markets-slide-as-tech-selloff-fed-concerns-weigh-f11019a0?mod=rss_markets_main">Asian Markets Slide as Tech Selloff, Fed Concerns Weigh</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-11-06-10-00 +0000</span></div>
-            </li>
         
     </ul>
 </div>
@@ -4725,27 +4587,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             bbc, 
             <span class="datetime">2026-12-10-08-18-07 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/videos/c5742ymzkpyxo?at_medium=RSS&at_campaign=rss">What Jensen Huang's $1 Nvidia salary actually means</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-10-07-44-17 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/ck3rg25wd155o?at_medium=RSS&at_campaign=rss">Labour MP reinstated after Covid loan probe</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-10-07-20-17 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cm5y1zrpzre8o?at_medium=RSS&at_campaign=rss">Indian state races to fight spread of deadly Nipah virus</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-10-07-08-53 +0000</span></div>
             </li>
         
     </ul>
