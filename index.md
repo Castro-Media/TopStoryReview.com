@@ -19,7 +19,7 @@ title: World News
     </fieldset>
 </section>
 
-<div class="byline small text-muted">List updated <span class="datetime">2026-12-11 02:18 UTC</span>.</div>
+<div class="byline small text-muted">List updated <span class="datetime">2026-12-11 03:16 UTC</span>.</div>
 
 <p>Every aspect of this analysis and app are running in github and completely open source.
 Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> and
@@ -28,45 +28,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
     <h2>Top 1h</h2>
     <ul>
         
-            <li><a href="https://nypost.com/2026/12/10/us-news/gavin-newsoms-shameful-ex-chief-of-staff-may-not-survive-2-years-in-prison-lawyer-warns/">Wild claims about what will happen to Gavin Newsom&#8217;s ex-chief of staff behind bars</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-11-00-14-44 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/immigration/2026/12/10/federal-appeals-court-hears-challenge-firing-immigration-judges/">Appeals court seems skeptical Trump&#8217;s DOJ can fire immigration judges without cause</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-11-00-14-03 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/10/business/in-n-out-expands-to-new-mexico-with-two-albuquerque-sites/">New frontier for In-N-Out as California chain breaks ground on expansion to new state</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-11-00-08-01 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/10/us/politics/biden-amtrak-train.html">Of All the Trains on the Northeast Corridor, Joe Biden Walked Onto Mine</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-11-00-42-50 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.nytimes.com/2026/12/10/us/politics/rafael-grossi-iran-war-nuclear-weapons.html">Head of Nuclear Watchdog Calls War With Iran a &#8216;Waste of Time&#8217;</a>
             <div class='byline small text-muted'>
             nyt, 
             <span class="datetime">2026-12-11-01-00-16 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/10/world/asia/china-trump-north-korea-seismologist-trial.html">China Secretly Tried U.S. Seismologist Before Trump-Xi Meeting, Wife Says</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-11-00-11-36 +0000</span></div>
             </li>
         
 
@@ -77,24 +42,24 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/10/world-news/what-happens-to-netanyahus-corruption-charges/">What happens to Netanyahu&#8217;s corruption charges after being ousted as Israel&#8217;s prime minister?</a>
+            <li><a href="https://www.wsj.com/health/clavicular-looksmaxxing-profile-824f2f5a?mod=pls_whats_news_us_business_f">Behind the Risky World of &#8216;Looksmaxxing&#8217; Is a 20-Year-Old Facing Criminal Charges</a>
             <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-11-00-18-47 +0000</span></div>
+            wsj, 
+            <span class="datetime">2026-12-11-01-00-00 +0000</span></div>
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/10/us-news/rallies-planned-in-california-after-jacky-liangs-killing/">Massive show of force planned across California after horrific subway stomping death of Jacky Liang</a>
+            <li><a href="https://www.bbc.co.uk/news/articles/cmregl3w379wo?at_medium=RSS&at_campaign=rss">Don McLean, singer of American Pie, dies at 81</a>
             <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-11-00-20-33 +0000</span></div>
+            bbc, 
+            <span class="datetime">2026-12-11-01-06-31 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2026/12/10/us/israel-eisenkot-american-jews-reaction.html">For American Jews, New Israeli Government Brings Both Relief and Dismay</a>
+            <li><a href="https://www.nytimes.com/2026/12/10/us/politics/rafael-grossi-iran-war-nuclear-weapons.html">Head of Nuclear Watchdog Calls War With Iran a &#8216;Waste of Time&#8217;</a>
             <div class='byline small text-muted'>
             nyt, 
-            <span class="datetime">2026-12-11-00-42-01 +0000</span></div>
+            <span class="datetime">2026-12-11-01-00-16 +0000</span></div>
             </li>
         
     </ul>
@@ -132,10 +97,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.washingtonpost.com/business/2026/12/10/senate-moves-avoid-government-shutdown/">Senate will take up House bill to fund government before shutdown deadline</a>
+            <li><a href="https://nypost.com/2026/12/10/us-news/sen-rand-paul-tells-post-fauci-looks-guilty-as-hell-after-he-and-foot-loose-aide-pleaded-fifth/">Rand Paul tells Post Fauci looks &#8216;guilty as hell&#8217; after he and &#8216;foot&#8217;-loose aide pleaded Fifth before Senate panel</a>
             <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-10-21-23-08 +0000</span></div>
+            nypost, 
+            <span class="datetime">2026-12-10-18-21-08 +0000</span></div>
             </li>
         
 
@@ -160,17 +125,17 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/10/world-news/colombia-president-says-he-was-target-in-attack-which-killed-one-person/">Colombia president says he was target in attack which killed 1 person</a>
+            <li><a href="https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/here-are-some-of-the-challenges-eisenkots-minority-government-will-face">Here are some of the challenges Eisenkot&#8217;s minority government will face.</a>
             <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-10-14-46-04 +0000</span></div>
+            nyt, 
+            <span class="datetime">2026-12-10-22-02-04 +0000</span></div>
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/10/world-news/how-gadi-eisenkot-will-change-israels-stance-on-iran-the-us-and-gaza/">How Gadi Eisenkot will change Israel&#8217;s stance on Iran, the US and Gaza after Benjamin Netanyahu&#8217;s ouster</a>
+            <li><a href="https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss">Colombian president says his helicopter was targeted in drone attack that killed woman</a>
             <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-10-20-38-53 +0000</span></div>
+            bbc, 
+            <span class="datetime">2026-12-10-06-07-39 +0000</span></div>
             </li>
         
     </ul>
@@ -208,17 +173,17 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
+            <li><a href="https://www.wsj.com/politics/policy/fed-signals-a-longer-inflation-fight-with-another-rate-hike-cfb29070?mod=rss_socialeconomyfeed">The Fed signaled a longer inflation fight with another rate hike, and the American Bar Association was stripped of its authority to accredit law schools. Read more in today&#8217;s What&#8217;s News newsletter:</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-10-15-50-00 +0000</span></div>
+            </li>
+        
+
             <li><a href="https://www.chicagotribune.com/2026/12/08/megaspeed-nvidia-indictment/">Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges</a>
             <div class='byline small text-muted'>
             chitri, 
             <span class="datetime">2026-12-09-02-59-38 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/politics/policy/fed-signals-a-longer-inflation-fight-with-another-rate-hike-cfb29070?mod=rss_socialpoliticsfeed">The Fed signaled a longer inflation fight with another rate hike, and the American Bar Association was stripped of its authority to accredit law schools. Read more in today&#8217;s What&#8217;s News newsletter:</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-10-15-50-00 +0000</span></div>
             </li>
         
 
@@ -229,10 +194,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.wsj.com/politics/policy/mamdani-and-nyc-council-agree-on-bill-set-to-upend-amazon-delivery-business-12eed28b?mod=rss_socialpoliticsfeed">Mayor Zohran Mamdani and the New York City Council have reached an agreement on a bill that stands to upend Amazon&#8217;s delivery business in the city</a>
+            <li><a href="https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss">New York City Mayor Mamdani apologised for response to subway attack, community leaders say</a>
             <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-10-05-40-00 +0000</span></div>
+            bbc, 
+            <span class="datetime">2026-12-10-17-31-39 +0000</span></div>
             </li>
         
 
@@ -288,174 +253,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-12-11-01-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government">Live Updates: Eisenkot Topples Netanyahu in Landmark Israeli Vote</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-11-00-51-06 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/us-news/seconds-on-a-subway-platform-and-a-painful-reckoning-for-new-york-city-d37002e3?mod=rss_usnews">Seconds on a Subway Platform and a Painful Reckoning for New York City</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-11-00-51-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&at_campaign=rss">What to know about the new US ban on popular hemp products</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-11-00-50-27 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.startribune.com/minnesota-wild-columbus-blue-jackets-score-today-jonas-brodin-injury-update-filip-gustavsson-stats/601918912">Live: Wild in an early hole on the road against Blue Jackets</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-11-00-49-45 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/10/us/politics/biden-amtrak-train.html">Of All the Trains on the Northeast Corridor, Joe Biden Walked Onto Mine</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-11-00-42-50 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/10/us/politics/biden-amtrak-train.html">Of All the Trains on the Northeast Corridor, Joe Biden Walked Onto Mine</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-11-00-42-50 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/10/us/israel-eisenkot-american-jews-reaction.html">For American Jews, New Israeli Government Brings Both Relief and Dismay</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-11-00-42-01 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html">Owl Attacks Persist Outside Boston, Despite Capture of Top Suspect</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-11-00-38-09 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.chicagotribune.com/2026/12/10/hate-has-no-home-here-leaders-condemn-anti-muslim-rhetoric-in-wheaton-tuesday/">&#8216;Hate has no home here&#8217;: Leaders condemn anti-Muslim rhetoric in Wheaton Tuesday</a>
-            <div class='byline small text-muted'>
-            chitri, 
-            <span class="datetime">2026-12-11-00-37-05 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/10/us-news/california-plunges-in-new-top-schools-ranking-despite-huge-spending/">California plunges in national school ranking &#8212; despite spending $20K per student</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-11-00-31-15 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/10/us-news/mystery-animal-near-clovis-school-sparks-chupacabra-rumors/">Mysterious creature spotted near California school sends locals into guessing frenzy</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-11-00-25-34 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/10/us-news/rallies-planned-in-california-after-jacky-liangs-killing/">Massive show of force planned across California after horrific subway stomping death of Jacky Liang</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-11-00-20-33 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.chicagotribune.com/2026/12/10/holiday-crunch-time-approaches-the-busiest-days-gas-projections-and-more/">Holiday crunch time approaches: The busiest days, gas projections and more</a>
-            <div class='byline small text-muted'>
-            chitri, 
-            <span class="datetime">2026-12-11-00-19-10 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/finance/stocks/nikkei-falls-3-3-dragged-by-chip-related-stocks-c1877d56?mod=rss_markets_main">Nikkei Falls 3.3%, Dragged by Chip-Related Stocks</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-11-00-19-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/10/world-news/what-happens-to-netanyahus-corruption-charges/">What happens to Netanyahu&#8217;s corruption charges after being ousted as Israel&#8217;s prime minister?</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-11-00-18-47 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/10/us-news/gavin-newsoms-shameful-ex-chief-of-staff-may-not-survive-2-years-in-prison-lawyer-warns/">Wild claims about what will happen to Gavin Newsom&#8217;s ex-chief of staff behind bars</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-11-00-14-44 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/10/us-news/gavin-newsoms-shameful-ex-chief-of-staff-may-not-survive-2-years-in-prison-lawyer-warns/">Wild claims about what will happen to Gavin Newsom&#8217;s ex-chief of staff behind bars</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-11-00-14-44 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/immigration/2026/12/10/federal-appeals-court-hears-challenge-firing-immigration-judges/">Appeals court seems skeptical Trump&#8217;s DOJ can fire immigration judges without cause</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-11-00-14-03 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/immigration/2026/12/10/federal-appeals-court-hears-challenge-firing-immigration-judges/">Appeals court appears skeptical that Trump&#8217;s DOJ can fire immigration judges without cause</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-11-00-14-03 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/10/world/asia/china-trump-north-korea-seismologist-trial.html">China Secretly Tried U.S. Seismologist Before Trump-Xi Meeting, Wife Says</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-11-00-11-36 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/10/world/asia/china-trump-north-korea-seismologist-trial.html">China Secretly Tried U.S. Seismologist Before Trump-Xi Meeting, Wife Says</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-11-00-11-36 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss">Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-11-00-11-25 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/10/us/mike-miles-houston-schools-superintendent.html">Houston Schools Consider Resignation of Superintendent Mike Miles</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-11-00-08-53 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/10/business/in-n-out-expands-to-new-mexico-with-two-albuquerque-sites/">New frontier for In-N-Out as California chain breaks ground on expansion to new state</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-11-00-08-01 +0000</span></div>
             </li>
         
     </ul>
@@ -4683,83 +4480,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-10-01-56-45 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.latimes.com/environment/story/2026-12-09/trump-administration-final-czma-evaluation-will-strip-california-coastal-protections">Trump administration threatens California's coastal authority in clash over oil drilling and SpaceX</a>
-            <div class='byline small text-muted'>
-            latimes, 
-            <span class="datetime">2026-12-10-01-49-06 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.chicagotribune.com/2026/12/09/ed-burke-southwest-side-home-sale/">Former Chicago Ald. Edward Burke sells Southwest Side home for $850,000</a>
-            <div class='byline small text-muted'>
-            chitri, 
-            <span class="datetime">2026-12-10-01-35-04 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/09/us/arkansas-bar-exam-lawyers.html">Arkansas Used Faulty Data to Flag Lawyers in Bar Exam Scandal, Group Says</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-10-01-30-51 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/business/2026/12/09/house-votes-avert-shutdown-senate-still-pursuing-separate-plan/">Shutdown looms as Senate plan stalls, even as House passes funding package</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-10-01-30-38 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/business/2026/12/09/house-votes-avert-shutdown-senate-still-pursuing-separate-plan/">Shutdown looms as Senate plan stalls, even as House passes funding package</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-10-01-30-38 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/us-news/education/american-bar-association-stripped-of-ability-to-accredit-law-schools-7b13da4f?mod=rss_usnews">American Bar Association Stripped of Ability to Accredit Law Schools</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-10-01-29-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/us-news/education/american-bar-association-stripped-of-ability-to-accredit-law-schools-7b13da4f?mod=rss_usnews">American Bar Association Stripped of Ability to Accredit Law Schools</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-10-01-29-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/09/world-news/elderly-florida-woman-dies-while-tubing-on-celebrity-cruises-excursion-in-caribbean-islands/">Elderly Florida woman dies while tubing on Celebrity Cruises excursion in Caribbean</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-10-01-27-08 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/09/us/politics/house-stock-trading-government-officials.html">House Passes Bill Limiting Stock Trades Across the Government</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-10-01-23-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/09/us/politics/house-stock-trading-government-officials.html">House Passes Bill Limiting Stock Trades Across the Government</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-10-01-23-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/politics/2026/12/09/house-democrats-vote-limit-committee-chairs-terms-nod-new-generation/">Democrats vote to limit committee chairs&#8217; terms in nod to new generation</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-10-01-21-13 +0000</span></div>
             </li>
         
     </ul>
@@ -14237,20 +13957,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-12-04-02-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.chicagotribune.com/2026/12/03/jensen-huang-senate-hearing-takeaways/">Takeaways from a combative Senate hearing for Nvidia CEO Jensen Huang</a>
-            <div class='byline small text-muted'>
-            chitri, 
-            <span class="datetime">2026-12-04-01-50-03 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.chicagotribune.com/2026/12/03/us-gaza-troop-deployments/">US general says 500 troops could deploy to Gaza within 60 days</a>
-            <div class='byline small text-muted'>
-            chitri, 
-            <span class="datetime">2026-12-04-01-18-33 +0000</span></div>
             </li>
         
     </ul>
