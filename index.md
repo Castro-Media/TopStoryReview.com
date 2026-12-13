@@ -19,7 +19,7 @@ title: World News
     </fieldset>
 </section>
 
-<div class="byline small text-muted">List updated <span class="datetime">2026-12-13 05:12 UTC</span>.</div>
+<div class="byline small text-muted">List updated <span class="datetime">2026-12-13 06:20 UTC</span>.</div>
 
 <p>Every aspect of this analysis and app are running in github and completely open source.
 Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> and
@@ -27,75 +27,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
 <div id="top1h" class="col-12">
     <h2>Top 1h</h2>
     <ul>
-        
-            <li><a href="https://nypost.com/2026/12/12/us-news/republicans-win-pair-of-house-seats-in-louisiana-runoff-elections-following-midterms-shellacking/">Republicans win pair of House seats in Louisiana runoff elections following midterms shellacking</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-13-03-46-01 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/12/us-news/traci-park-tapped-to-oversee-nithya-ramans-vacant-la-city-council-seat/">Nithya Raman city council replacement revealed as DSA mayor-elect gets ready to be sworn in</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-13-03-32-43 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/12/us-news/pa-mom-arrested-after-disabled-daughters-skeletal-remains-found-in-storage-unit-cops/">PA mom allegedly stashed disabled daughter&#8217;s skeletal remains in storage unit</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-13-03-47-26 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/12/us/politics/12pol-louisiana-5th-district-runoff.html">Midterms End With Republican Victories in Louisiana House Runoffs</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-13-03-52-16 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/12/us/volunteer-security-guard-bystander-mosque-shooting.html">Mosque&#8217;s Volunteer Security Guard Was Latest Bystander to Stop a Shooting</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-13-03-05-41 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.latimes.com/california/story/2026-12-12/1-person-3-dogs-died-in-sylmar-fire-saturday-2-others-injured">1 person, 3 dogs died in Sylmar fire Saturday; 2 others injured</a>
-            <div class='byline small text-muted'>
-            latimes, 
-            <span class="datetime">2026-12-13-03-35-46 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/world/china/behind-xis-purge-of-shanghai-boss-clashes-over-ai-policy-91450d8a?mod=rss_worldnews">Behind Xi&#8217;s Purge of Shanghai Boss: Clashes Over AI Policy</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-13-03-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cm5y14z7rdp5o?at_medium=RSS&at_campaign=rss">Burnham says plan will address 'social vandalism' of austerity</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-13-03-07-27 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/c6wy4erev2rxo?at_medium=RSS&at_campaign=rss">Nigeria passport breach - Could your identity be at risk?</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-13-03-53-39 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/12/us-news/porn-star-chantal-danielle-dead-at-31/">Porn star Chantal Danielle dead at 31: report</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-13-03-44-13 +0000</span></div>
-            </li>
         
     </ul>
 </div>
@@ -139,24 +70,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.latimes.com/california/story/2026-12-11/pasadena-police-will-use-ai-to-audit-body-cam-footage-after-officer-on-officer-horseplay-shooting">Pasadena police will use AI to audit body-cam footage after officer-on-officer 'horseplay' shooting</a>
-            <div class='byline small text-muted'>
-            latimes, 
-            <span class="datetime">2026-12-12-04-09-25 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html">Iran War Could Usher in a New Energy World Order</a>
             <div class='byline small text-muted'>
             nyt, 
             <span class="datetime">2026-12-12-10-01-04 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/12/world/europe/belgium-prime-minister-bart-de-dewever-resigns.html">Belgian Prime Minister Resigns as Budget Woes Topple Government</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-12-17-38-54 +0000</span></div>
             </li>
         
 
@@ -167,10 +84,24 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
+            <li><a href="https://www.nytimes.com/2026/12/12/world/europe/belgium-prime-minister-bart-de-dewever-resigns.html">Belgian Prime Minister Resigns as Budget Woes Topple Government</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-12-17-38-54 +0000</span></div>
+            </li>
+        
+
             <li><a href="https://nypost.com/2026/12/12/business/ssa-cuts-off-some-computer-connections-from-states-amid-cyberattacks/">Social Security Administration cuts off some computer connections from states amid cyberattacks &#8212; what it means for claimants</a>
             <div class='byline small text-muted'>
             nypost, 
             <span class="datetime">2026-12-13-00-10-20 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.chicagotribune.com/2026/12/12/gaza-baby-delivered-alive-mother-killed-israeli-airstrike/">A baby in Gaza is delivered alive but in critical condition after an Israeli strike kills his mother</a>
+            <div class='byline small text-muted'>
+            chitri, 
+            <span class="datetime">2026-12-12-19-08-19 +0000</span></div>
             </li>
         
     </ul>
@@ -255,89 +186,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
 <div id="all1h" class="col-12">
     <h2>All 1h</h2>
     <ul>
-        
-            <li><a href="https://www.bbc.co.uk/news/articles/c6wy4erev2rxo?at_medium=RSS&at_campaign=rss">Nigeria passport breach - Could your identity be at risk?</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-13-03-53-39 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/12/us/politics/12pol-louisiana-5th-district-runoff.html">Midterms End With Republican Victories in Louisiana House Runoffs</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-13-03-52-16 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/12/us/politics/12pol-louisiana-5th-district-runoff.html">Midterms End With Republican Victories in Louisiana House Runoffs</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-13-03-52-16 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/12/us-news/pa-mom-arrested-after-disabled-daughters-skeletal-remains-found-in-storage-unit-cops/">PA mom allegedly stashed disabled daughter&#8217;s skeletal remains in storage unit</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-13-03-47-26 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/12/us-news/republicans-win-pair-of-house-seats-in-louisiana-runoff-elections-following-midterms-shellacking/">Republicans win pair of House seats in Louisiana runoff elections following midterms shellacking</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-13-03-46-01 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/12/us-news/republicans-win-pair-of-house-seats-in-louisiana-runoff-elections-following-midterms-shellacking/">Republicans win pair of House seats in Louisiana runoff elections following midterms shellacking</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-13-03-46-01 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/12/us-news/porn-star-chantal-danielle-dead-at-31/">Porn star Chantal Danielle dead at 31: report</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-13-03-44-13 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.latimes.com/california/story/2026-12-12/1-person-3-dogs-died-in-sylmar-fire-saturday-2-others-injured">1 person, 3 dogs died in Sylmar fire Saturday; 2 others injured</a>
-            <div class='byline small text-muted'>
-            latimes, 
-            <span class="datetime">2026-12-13-03-35-46 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/12/us-news/traci-park-tapped-to-oversee-nithya-ramans-vacant-la-city-council-seat/">Nithya Raman city council replacement revealed as DSA mayor-elect gets ready to be sworn in</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-13-03-32-43 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cm5y14z7rdp5o?at_medium=RSS&at_campaign=rss">Burnham says plan will address 'social vandalism' of austerity</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-13-03-07-27 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/12/us/volunteer-security-guard-bystander-mosque-shooting.html">Mosque&#8217;s Volunteer Security Guard Was Latest Bystander to Stop a Shooting</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-13-03-05-41 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/world/china/behind-xis-purge-of-shanghai-boss-clashes-over-ai-policy-91450d8a?mod=rss_worldnews">Behind Xi&#8217;s Purge of Shanghai Boss: Clashes Over AI Policy</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-13-03-00-00 +0000</span></div>
-            </li>
         
     </ul>
 </div>
@@ -2387,48 +2235,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nyt, 
             <span class="datetime">2026-12-12-05-01-08 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/tech/softbank-sold-data-center-startup-over-possible-alice-huang-link-17683e1e?mod=pls_whats_news_us_business_f">SoftBank Sold Data-Center Startup Over Possible Alice Huang Link</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-12-04-39-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/tech/softbank-sold-data-center-startup-over-possible-alice-huang-link-17683e1e?mod=pls_whats_news_us_business_f">SoftBank Sold Data-Center Startup Over Possible Alice Huang Link</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-12-04-39-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://missionlocal.org/2026/12/off-duty-cbp-officer-shoots-kills-person-in-san-francisco/">Off-duty border officer shoots, kills person in San Francisco</a>
-            <div class='byline small text-muted'>
-            missionlocal, 
-            <span class="datetime">2026-12-12-04-34-50 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.latimes.com/california/story/2026-12-11/pasadena-police-will-use-ai-to-audit-body-cam-footage-after-officer-on-officer-horseplay-shooting">Pasadena police will use AI to audit body-cam footage after officer-on-officer 'horseplay' shooting</a>
-            <div class='byline small text-muted'>
-            latimes, 
-            <span class="datetime">2026-12-12-04-09-25 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://missionlocal.org/2026/12/san-francisco-haight-ashbury-fire-three-critical/">1 dead, 2 critically injured in Haight-Ashbury hostage standoff and fire</a>
-            <div class='byline small text-muted'>
-            missionlocal, 
-            <span class="datetime">2026-12-12-04-09-14 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/11/us-news/ex-state-dept-official-charged-with-stealing-from-governments-visa-and-passport-database/">Ex-State Dept. official charged with stealing from government&#8217;s visa and passport database</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-12-04-06-46 +0000</span></div>
             </li>
         
     </ul>
