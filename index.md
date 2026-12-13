@@ -19,7 +19,7 @@ title: World News
     </fieldset>
 </section>
 
-<div class="byline small text-muted">List updated <span class="datetime">2026-12-13 13:10 UTC</span>.</div>
+<div class="byline small text-muted">List updated <span class="datetime">2026-12-13 14:12 UTC</span>.</div>
 
 <p>Every aspect of this analysis and app are running in github and completely open source.
 Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> and
@@ -28,6 +28,75 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
     <h2>Top 1h</h2>
     <ul>
         
+            <li><a href="https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html">Pope Leo XIV To Make Ronald A. Hicks of New York a Cardinal</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-13-12-36-45 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html">How Ukrainians Seized Professor Molchanov, a Russian Research Vessel</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-13-12-24-10 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/13/us-news/florida-woman-who-used-tiktok-to-molest-underage-boys-gets-plea-deal/">Perv Florida woman who used TikTok to molest underage boys gets plea deal after victims refused to testify</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-13-12-50-29 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/c60rkd0dej45o?at_medium=RSS&at_campaign=rss">Chris Mason: Burnham's Manchester City dealings are about much more than football</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-13-12-13-30 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/13/world/middleeast/eisenkot-israel-protests.html">Eisenkot Gets to Work in Israel Even as Protests Erupt</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-13-12-20-51 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.startribune.com/anderson-whether-klobuchars-pick-to-lead-dnr-has-a-conservation-backbone-well-see/601940467">Anderson: Whether Klobuchar&#8217;s pick to lead DNR has a conservation backbone, we&#8217;ll see</a>
+            <div class='byline small text-muted'>
+            startribune, 
+            <span class="datetime">2026-12-13-12-00-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.startribune.com/were-all-in-tears-milwaukee-muslims-mourn-after-attack-on-mosque/601944109">&#8216;We&#8217;re all in tears&#8217;: Milwaukee Muslims mourn after attack on mosque</a>
+            <div class='byline small text-muted'>
+            startribune, 
+            <span class="datetime">2026-12-13-12-36-10 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.startribune.com/3m-tree-marks-60-years-of-holiday-glow/600234552">What&#8217;s the story behind the 3M &#8216;Christmas tree&#8217; in office window lights?</a>
+            <div class='byline small text-muted'>
+            startribune, 
+            <span class="datetime">2026-12-13-12-00-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/13/insider/svalbard-worlds-last-seeds.html">Me, Svalbard and the World&#8217;s Last Seeds</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-13-12-25-34 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.startribune.com/the-10-best-new-restaurants-of-2026/601903529">The 10 best new restaurants of 2026</a>
+            <div class='byline small text-muted'>
+            startribune, 
+            <span class="datetime">2026-12-13-12-00-00 +0000</span></div>
+            </li>
+        
     </ul>
 </div>
 
@@ -35,17 +104,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
     <h2>Top 24h</h2>
     <ul>
         
-            <li><a href="https://nypost.com/2026/12/13/us-news/federal-judge-blocks-trump-washington-dc-golf-course-renovation/">Judge blocks Trump&#8217;s DC golf course redo in latest setback for president&#8217;s Washington revamp</a>
+            <li><a href="https://nypost.com/2026/12/12/world-news/trump-to-sign-vietnam-trade-deal-at-miami-g20-summit-after-trump-tower-announcement/">Trump to sign Vietnam trade deal days after $919M Trump Tower unveiled in Hanoi</a>
             <div class='byline small text-muted'>
             nypost, 
-            <span class="datetime">2026-12-13-06-17-19 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss">One person killed in 'targeted attack on Muslim community' at Milwaukee mosque</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-12-14-21-38 +0000</span></div>
+            <span class="datetime">2026-12-12-20-43-02 +0000</span></div>
             </li>
         
 
@@ -56,10 +118,17 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2026/12/12/world/europe/serbia-explosion-student-movement-deciding-government.html">Deadly Explosion Comes as Serbia Awaits a New Government</a>
+            <li><a href="https://www.washingtonpost.com/world/2026/12/12/ron-prosor-tapped-new-israeli-ambassador-us-by-gadi-eisenkot/">New Israeli leader picks a new ambassador to Washington</a>
             <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-12-14-18-43 +0000</span></div>
+            wapo, 
+            <span class="datetime">2026-12-12-20-15-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss">One person killed in 'targeted attack on Muslim community' at Milwaukee mosque</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-12-14-21-38 +0000</span></div>
             </li>
         
 
@@ -70,24 +139,24 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html">Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds</a>
+            <li><a href="https://www.washingtonpost.com/world/2026/12/12/blast-explosives-factory-serbia-kills-11-injures-1600/">Blast at explosives factory in Serbia kills at least 11, injures more than 1,700</a>
+            <div class='byline small text-muted'>
+            wapo, 
+            <span class="datetime">2026-12-12-22-16-07 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/12/world/europe/belgium-prime-minister-bart-de-dewever-resigns.html">Belgian Prime Minister Resigns as Budget Woes Topple Government</a>
             <div class='byline small text-muted'>
             nyt, 
-            <span class="datetime">2026-12-12-19-41-31 +0000</span></div>
+            <span class="datetime">2026-12-12-17-38-54 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.chicagotribune.com/2026/12/12/gaza-baby-delivered-alive-mother-killed-israeli-airstrike/">A baby in Gaza is delivered alive but in critical condition after an Israeli strike kills his mother</a>
-            <div class='byline small text-muted'>
-            chitri, 
-            <span class="datetime">2026-12-12-19-08-19 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/12/business/ssa-cuts-off-some-computer-connections-from-states-amid-cyberattacks/">Social Security Administration cuts off some computer connections from states amid cyberattacks &#8212; what it means for claimants</a>
+            <li><a href="https://nypost.com/2026/12/13/us-news/federal-judge-blocks-trump-washington-dc-golf-course-renovation/">Judge blocks Trump&#8217;s DC golf course redo in latest setback for president&#8217;s Washington revamp</a>
             <div class='byline small text-muted'>
             nypost, 
-            <span class="datetime">2026-12-13-00-10-20 +0000</span></div>
+            <span class="datetime">2026-12-13-06-17-19 +0000</span></div>
             </li>
         
 
@@ -98,10 +167,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss">The hunt for missing flight MH370 is back on - but will finding it solve the mystery?</a>
+            <li><a href="https://nypost.com/2026/12/12/business/ssa-cuts-off-some-computer-connections-from-states-amid-cyberattacks/">Social Security Administration cuts off some computer connections from states amid cyberattacks &#8212; what it means for claimants</a>
             <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-13-00-27-57 +0000</span></div>
+            nypost, 
+            <span class="datetime">2026-12-13-00-10-20 +0000</span></div>
             </li>
         
     </ul>
@@ -132,13 +201,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.latimes.com/business/story/2026-12-10/california-economic-forecasts-2027-ucla-chapman-ai-jobs-hollywood">AI boom expected to boost California and U.S. economies next year, but uncertainty looms</a>
-            <div class='byline small text-muted'>
-            latimes, 
-            <span class="datetime">2026-12-10-11-00-00 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html">Netanyahu Vows to Fight Israel&#8217;s New Government. It Might Be His Last Stand.</a>
             <div class='byline small text-muted'>
             nyt, 
@@ -150,6 +212,13 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-12-11-02-00-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.latimes.com/business/story/2026-12-10/california-economic-forecasts-2027-ucla-chapman-ai-jobs-hollywood">AI boom expected to boost California and U.S. economies next year, but uncertainty looms</a>
+            <div class='byline small text-muted'>
+            latimes, 
+            <span class="datetime">2026-12-10-11-00-00 +0000</span></div>
             </li>
         
 
@@ -174,10 +243,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.washingtonpost.com/nation/2026/12/12/mosque-shooting-victim-was-his-first-day-volunteer-security-guard/">Mosque shooting victim was working his first day as a volunteer security guard</a>
+            <li><a href="https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss">Fed raises interest rates as Trump demands a cut - here's what it means</a>
             <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-12-23-17-52 +0000</span></div>
+            bbc, 
+            <span class="datetime">2026-12-09-21-05-59 +0000</span></div>
             </li>
         
     </ul>
@@ -187,6 +256,124 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
     <h2>All 1h</h2>
     <ul>
         
+            <li><a href="https://nypost.com/2026/12/13/us-news/florida-woman-who-used-tiktok-to-molest-underage-boys-gets-plea-deal/">Perv Florida woman who used TikTok to molest underage boys gets plea deal after victims refused to testify</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-13-12-50-29 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html">Pope Leo XIV To Make Ronald A. Hicks of New York a Cardinal</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-13-12-36-45 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html">Pope Leo XIV To Make Ronald A. Hicks of New York a Cardinal</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-13-12-36-45 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html">Pope Leo XIV To Make Ronald A. Hicks of New York a Cardinal</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-13-12-36-45 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.startribune.com/were-all-in-tears-milwaukee-muslims-mourn-after-attack-on-mosque/601944109">&#8216;We&#8217;re all in tears&#8217;: Milwaukee Muslims mourn after attack on mosque</a>
+            <div class='byline small text-muted'>
+            startribune, 
+            <span class="datetime">2026-12-13-12-36-10 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/13/insider/svalbard-worlds-last-seeds.html">Me, Svalbard and the World&#8217;s Last Seeds</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-13-12-25-34 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html">How Ukrainians Seized Professor Molchanov, a Russian Research Vessel</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-13-12-24-10 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html">How Ukrainians Seized Professor Molchanov, a Russian Research Vessel</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-13-12-24-10 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html">How Ukrainians Seized Professor Molchanov, a Russian Research Vessel</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-13-12-24-10 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/13/world/middleeast/eisenkot-israel-protests.html">Eisenkot Gets to Work in Israel Even as Protests Erupt</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-13-12-20-51 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/13/world/middleeast/eisenkot-israel-protests.html">Eisenkot Gets to Work in Israel Even as Protests Erupt</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-13-12-20-51 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/c60rkd0dej45o?at_medium=RSS&at_campaign=rss">Chris Mason: Burnham's Manchester City dealings are about much more than football</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-13-12-13-30 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/c60rkd0dej45o?at_medium=RSS&at_campaign=rss">Chris Mason: Burnham's Manchester City dealings are about much more than football</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-13-12-13-30 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.startribune.com/the-10-best-new-restaurants-of-2026/601903529">The 10 best new restaurants of 2026</a>
+            <div class='byline small text-muted'>
+            startribune, 
+            <span class="datetime">2026-12-13-12-00-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.startribune.com/3m-tree-marks-60-years-of-holiday-glow/600234552">What&#8217;s the story behind the 3M &#8216;Christmas tree&#8217; in office window lights?</a>
+            <div class='byline small text-muted'>
+            startribune, 
+            <span class="datetime">2026-12-13-12-00-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.startribune.com/anderson-whether-klobuchars-pick-to-lead-dnr-has-a-conservation-backbone-well-see/601940467">Anderson: Whether Klobuchar&#8217;s pick to lead DNR has a conservation backbone, we&#8217;ll see</a>
+            <div class='byline small text-muted'>
+            startribune, 
+            <span class="datetime">2026-12-13-12-00-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://missionlocal.org/2026/12/human-path/">Human path</a>
+            <div class='byline small text-muted'>
+            missionlocal, 
+            <span class="datetime">2026-12-13-12-00-00 +0000</span></div>
+            </li>
+        
     </ul>
 </div>
 
@@ -194,6 +381,244 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
     <h2>All 24h</h2>
     <ul>
         
+            <li><a href="https://nypost.com/2026/12/13/us-news/florida-woman-who-used-tiktok-to-molest-underage-boys-gets-plea-deal/">Perv Florida woman who used TikTok to molest underage boys gets plea deal after victims refused to testify</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-13-12-50-29 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html">Pope Leo XIV To Make Ronald A. Hicks of New York a Cardinal</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-13-12-36-45 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html">Pope Leo XIV To Make Ronald A. Hicks of New York a Cardinal</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-13-12-36-45 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html">Pope Leo XIV To Make Ronald A. Hicks of New York a Cardinal</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-13-12-36-45 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.startribune.com/were-all-in-tears-milwaukee-muslims-mourn-after-attack-on-mosque/601944109">&#8216;We&#8217;re all in tears&#8217;: Milwaukee Muslims mourn after attack on mosque</a>
+            <div class='byline small text-muted'>
+            startribune, 
+            <span class="datetime">2026-12-13-12-36-10 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/13/insider/svalbard-worlds-last-seeds.html">Me, Svalbard and the World&#8217;s Last Seeds</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-13-12-25-34 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html">How Ukrainians Seized Professor Molchanov, a Russian Research Vessel</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-13-12-24-10 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html">How Ukrainians Seized Professor Molchanov, a Russian Research Vessel</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-13-12-24-10 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html">How Ukrainians Seized Professor Molchanov, a Russian Research Vessel</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-13-12-24-10 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/13/world/middleeast/eisenkot-israel-protests.html">Eisenkot Gets to Work in Israel Even as Protests Erupt</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-13-12-20-51 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/13/world/middleeast/eisenkot-israel-protests.html">Eisenkot Gets to Work in Israel Even as Protests Erupt</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-13-12-20-51 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/c60rkd0dej45o?at_medium=RSS&at_campaign=rss">Chris Mason: Burnham's Manchester City dealings are about much more than football</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-13-12-13-30 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/c60rkd0dej45o?at_medium=RSS&at_campaign=rss">Chris Mason: Burnham's Manchester City dealings are about much more than football</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-13-12-13-30 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.startribune.com/the-10-best-new-restaurants-of-2026/601903529">The 10 best new restaurants of 2026</a>
+            <div class='byline small text-muted'>
+            startribune, 
+            <span class="datetime">2026-12-13-12-00-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.startribune.com/3m-tree-marks-60-years-of-holiday-glow/600234552">What&#8217;s the story behind the 3M &#8216;Christmas tree&#8217; in office window lights?</a>
+            <div class='byline small text-muted'>
+            startribune, 
+            <span class="datetime">2026-12-13-12-00-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.startribune.com/anderson-whether-klobuchars-pick-to-lead-dnr-has-a-conservation-backbone-well-see/601940467">Anderson: Whether Klobuchar&#8217;s pick to lead DNR has a conservation backbone, we&#8217;ll see</a>
+            <div class='byline small text-muted'>
+            startribune, 
+            <span class="datetime">2026-12-13-12-00-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://missionlocal.org/2026/12/human-path/">Human path</a>
+            <div class='byline small text-muted'>
+            missionlocal, 
+            <span class="datetime">2026-12-13-12-00-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/13/us-news/the-posts-225-icons-dapper-dans-swagger-paved-the-way-for-nycs-hip-hop-fashion-scene/">The Post&#8217;s 225 icons: Dapper Dan&#8217;s swagger paved the way for NYC&#8217;s hip-hop fashion scene</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-13-11-51-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss">Republicans win last two House seats of midterms following Louisiana runoffs</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-13-11-33-40 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss">Republicans win last two House seats of midterms following Louisiana runoffs</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-13-11-33-40 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.chicagotribune.com/2026/12/13/oprf-healthcare-career-roundtable/">Oak Park and River Forest High School students get &#8216;authentic sense&#8217; of healthcare careers</a>
+            <div class='byline small text-muted'>
+            chitri, 
+            <span class="datetime">2026-12-13-11-05-50 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/12/world/europe/russia-kaliningrad-putin.html">How Kaliningrad, a Russian Exclave on the Baltic Sea, Became a Flashpoint With Europe</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-13-11-03-41 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/12/world/europe/russia-kaliningrad-putin.html">How Kaliningrad, a Russian Exclave on the Baltic Sea, Became a Flashpoint With Europe</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-13-11-03-41 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.chicagotribune.com/2026/12/13/dick-durbin-senate-retirement/">Retiring Illinois Sen. Dick Durbin sticks with bipartisanship as fellow Democrats demand a fight with Trump</a>
+            <div class='byline small text-muted'>
+            chitri, 
+            <span class="datetime">2026-12-13-11-00-15 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.washingtonpost.com/obituaries/2026/12/13/father-who-taught-his-son-sail-without-him-other-lives-weve-lost/">A father who taught his son to sail without him, and other lives we&#8217;ve lost</a>
+            <div class='byline small text-muted'>
+            wapo, 
+            <span class="datetime">2026-12-13-11-00-01 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.startribune.com/minneapolis-schools-enrollment-transformation/601893339">Minneapolis parents fought off school closings. Now the district wants their help.</a>
+            <div class='byline small text-muted'>
+            startribune, 
+            <span class="datetime">2026-12-13-11-00-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.startribune.com/minnesota-governor-tim-walz-leaving-office-exit-interview/601942135">Olson: A freewheeling exit interview with Walz</a>
+            <div class='byline small text-muted'>
+            startribune, 
+            <span class="datetime">2026-12-13-11-00-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.latimes.com/politics/story/2026-12-13/trump-defying-corruption-concerns-to-host-g-20-at-his-private-club">Trump, defying corruption concerns, to host G-20 at his private club</a>
+            <div class='byline small text-muted'>
+            latimes, 
+            <span class="datetime">2026-12-13-11-00-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.washingtonpost.com/national-security/2026/12/13/justice-dept-taps-non-immigration-attorneys-help-with-immigration-case-surge/">Justice Dept. taps antitrust attorneys to help with immigration cases</a>
+            <div class='byline small text-muted'>
+            wapo, 
+            <span class="datetime">2026-12-13-11-00-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.washingtonpost.com/politics/2026/12/13/nancy-pelosi-exits-congress-titan-with-message-her-party/">Nancy Pelosi exits Congress as a titan with a message for her party</a>
+            <div class='byline small text-muted'>
+            wapo, 
+            <span class="datetime">2026-12-13-11-00-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.latimes.com/california/story/2026-12-13/raman">Raman to shake up City Hall as she tackles homelessness, housing and the Olympics</a>
+            <div class='byline small text-muted'>
+            latimes, 
+            <span class="datetime">2026-12-13-11-00-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.washingtonpost.com/nation/2026/12/13/mother-braces-ai-doomsday-can-she-prepare-her-kids/">A mother braces for AI doomsday. Can she prepare her kids?</a>
+            <div class='byline small text-muted'>
+            wapo, 
+            <span class="datetime">2026-12-13-11-00-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-what-to-know.html">Death Toll Rises to 13 in Serbia Explosions</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-13-10-59-29 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-what-to-know.html">Death Toll Rises to 13 in Serbia Explosions</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-13-10-59-29 +0000</span></div>
+            </li>
+        
+
             <li><a href="https://www.bbc.co.uk/news/articles/cm5y14z7rdp5o?at_medium=RSS&at_campaign=rss">Burnham says plan will address 'social vandalism' of austerity</a>
             <div class='byline small text-muted'>
             bbc, 
@@ -205,6 +630,13 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nypost, 
             <span class="datetime">2026-12-13-10-45-37 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss">Smoke rises from site of Serbia blast as cause remains unclear</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-13-10-38-08 +0000</span></div>
             </li>
         
 
@@ -320,13 +752,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2026/12/13/insider/svalbard-worlds-last-seeds.html">Me, Svalbard and the World&#8217;s Last Seeds</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-13-10-00-41 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.nytimes.com/2026/12/13/business/thats-ai-teens.html">Teens&#8217; Retort to All Things Untrue or Uncool: &#8216;That&#8217;s A.I.&#8217;</a>
             <div class='byline small text-muted'>
             nyt, 
@@ -345,27 +770,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nyt, 
             <span class="datetime">2026-12-13-10-00-29 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html">How Ukrainians Seized Professor Molchanov, a Russian Research Vessel</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-13-10-00-15 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html">How Ukrainians Seized Professor Molchanov, a Russian Research Vessel</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-13-10-00-15 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html">How Ukrainians Seized Professor Molchanov, a Russian Research Vessel</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-13-10-00-15 +0000</span></div>
             </li>
         
 
@@ -408,20 +812,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nypost, 
             <span class="datetime">2026-12-13-09-58-22 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-what-to-know.html">At Least 11 Killed in Serbia Explosions: What to Know</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-13-09-56-21 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-what-to-know.html">At Least 11 Killed in Serbia Explosions: What to Know</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-13-09-56-21 +0000</span></div>
             </li>
         
 
@@ -478,6 +868,13 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nyt, 
             <span class="datetime">2026-12-13-08-20-03 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/c95y1e7zzxdeo?at_medium=RSS&at_campaign=rss">I'm choosing Christmas for my son over fixing my tooth pain - I can't afford both</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-13-07-13-08 +0000</span></div>
             </li>
         
 
@@ -691,6 +1088,13 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
+            <li><a href="https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss">Canada and India will cut or eliminate most bilateral tariffs, Carney says</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-13-03-36-30 +0000</span></div>
+            </li>
+        
+
             <li><a href="https://www.latimes.com/california/story/2026-12-12/1-person-3-dogs-died-in-sylmar-fire-saturday-2-others-injured">1 person, 3 dogs died in Sylmar fire Saturday; 2 others injured</a>
             <div class='byline small text-muted'>
             latimes, 
@@ -761,24 +1165,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/12/us-news/retired-engineer-wins-jensen-huang-look-alike-contest-in-san-francisco-as-impersonators-roast-nvidia-drama/">Jensen Huang look-alike contest draws leather-clad chips off the old block</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-13-02-32-53 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss">Escaped tiger recaptured alive in India after a week on loose</a>
             <div class='byline small text-muted'>
             bbc, 
             <span class="datetime">2026-12-13-02-25-54 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/12/us-news/nithya-raman-slammed-over-plan-to-expand-taxpayer-funded-deportation-defense-in-la/">Nithya Raman&#8217;s vow to defend immigrants with taxpayer money slammed as &#8216;patronizing gesture&#8217;</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-13-02-22-36 +0000</span></div>
             </li>
         
 
@@ -971,6 +1361,13 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
+            <li><a href="https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss">A &#163;22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-13-00-03-30 +0000</span></div>
+            </li>
+        
+
             <li><a href="https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss">Volunteers give mattresses and food to those displaced by Serbian blast</a>
             <div class='byline small text-muted'>
             bbc, 
@@ -1003,13 +1400,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-12-13-00-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.startribune.com/minnesota-gophers-football-quarterbacks-coach-tanner-morgan-pj-fleck-staff-2027-transfer-portal-qb/601944166">P.J. Fleck hires familiar face as Gophers quarterbacks coach to find next starter</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-12-23-58-33 +0000</span></div>
             </li>
         
 
@@ -1146,13 +1536,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.startribune.com/in-a-win-for-moderates-alec-beck-elected-leader-of-minnesota-republicans/601943450">In a win for moderates, Alec Beck elected leader of Minnesota Republicans</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-12-22-21-27 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://nypost.com/2026/12/12/us-news/mamdani-rejects-menins-plea-to-hire-more-nypd-cops-following-murder-of-jacky-liang-as-nyc-estimates-7-5b-more-in-tax-revenue-than-expected/">Mamdani rejects Menin&#8217;s plea to hire more NYPD cops following murder of Jacky Liang</a>
             <div class='byline small text-muted'>
             nypost, 
@@ -1206,13 +1589,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             chitri, 
             <span class="datetime">2026-12-12-21-30-47 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.startribune.com/twin-cities-record-snowless-streak-comes-to-an-end/601944004">Twin Cities' record snowless streak comes to an end</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-12-21-30-01 +0000</span></div>
             </li>
         
 
@@ -1405,24 +1781,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.startribune.com/fatal-shooting-minneapolis-off-duty-police-officer-funeral/601942092">Opinion | Minnesota&#8217;s public safety status quo cost me a dear friend</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-12-19-29-00 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.wsj.com/us-news/what-we-know-about-the-fatal-new-york-subway-attack-9b5c503d?mod=rss_usnews">What We Know About the Fatal New York Subway Attack</a>
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-12-12-19-23-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.startribune.com/ice-claims-authority-to-investigate-its-own-shootings/601943953">ICE claims authority to investigate its own shootings</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-12-19-08-43 +0000</span></div>
             </li>
         
 
@@ -1727,13 +2089,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.startribune.com/minneapolis-city-council-budget/601941227">What finally united the Minneapolis City Council? Property taxes.</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-12-15-41-56 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.cbc.ca/news/world/world-oldest-person-ethel-caterham-obit-9.7459072?cmp=rss">World's oldest person, British supercentenarian Ethel Caterham, dies at 117</a>
             <div class='byline small text-muted'>
             cbc, 
@@ -1888,20 +2243,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2026/12/12/world/europe/russia-kaliningrad-putin.html">How Kaliningrad, a Russian Exclave on the Baltic Sea, Became a Flashpoint With Europe</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-12-13-38-58 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/12/world/europe/russia-kaliningrad-putin.html">How Kaliningrad, a Russian Exclave on the Baltic Sea, Became a Flashpoint With Europe</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-12-13-38-58 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://nypost.com/2026/12/12/us-news/nyc-dsa-boss-gustavo-gordillo-gets-endorsement-from-aoc/">Lying silver-spoon NYC DSA boss Gustavo Gordillo gets coveted endorsement from AOC</a>
             <div class='byline small text-muted'>
             nypost, 
@@ -1941,83 +2282,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-12-13-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/12/world-news/american-teen-and-mexican-born-sibling-found-dead-in-mexico/">Missing US teen, sister found buried beneath concrete in Mexico after vanishing on ATV trip</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-12-12-45-43 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss">Gaza doctors save baby delivered from mother killed in Israeli air strike</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-12-12-44-39 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss">Gaza doctors save baby delivered from mother killed in Israeli air strike</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-12-12-44-39 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/c60rkd0dej45o?at_medium=RSS&at_campaign=rss">Chris Mason: Burnham's Manchester City dealings are about much more than football</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-12-12-37-23 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/c60rkd0dej45o?at_medium=RSS&at_campaign=rss">Chris Mason: Burnham's Manchester City dealings are about much more than football</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-12-12-37-23 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.cbc.ca/sports/olympics/summer/boxing/tyson-fury-anthony-joshua-9.7458960?cmp=rss">Anthony Joshua beats rival Tyson Fury in lacklustre bout to become 3-time heavyweight champion</a>
-            <div class='byline small text-muted'>
-            cbc, 
-            <span class="datetime">2026-12-12-12-20-13 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/articles/vance-warns-of-revolution-if-gop-rejects-populism-07e37327?mod=rss_worldnews">Vance Warns of &#8216;Revolution&#8217; if GOP Rejects Populism</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-12-12-02-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.startribune.com/hosts-ask-but-i-dont-want-to-take-off-my-shoes-at-parties-must-i/601933079">Hosts ask, but I don&#8217;t want to take off my shoes at parties. Must I?</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-12-12-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.latimes.com/california/story/2026-12-12/off-duty-federal-agent-suspected-in-fatal-san-francisco-road-rage-shooting">Off-duty federal agent suspected in fatal San Francisco road-rage shooting, police say</a>
-            <div class='byline small text-muted'>
-            latimes, 
-            <span class="datetime">2026-12-12-12-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://missionlocal.org/2026/12/grow-jobs/">Grow jobs!</a>
-            <div class='byline small text-muted'>
-            missionlocal, 
-            <span class="datetime">2026-12-12-12-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/12/world-news/punch-the-monkey-mourned-by-fans-leaving-flowers-and-fruit-at-japan-zoo-memorial/">Punch the Monkey mourned by fans leaving flowers and fruit at Japan zoo memorial</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-12-11-55-59 +0000</span></div>
             </li>
         
     </ul>
@@ -2027,6 +2291,244 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
     <h2>All 7d</h2>
     <ul>
         
+            <li><a href="https://nypost.com/2026/12/13/us-news/florida-woman-who-used-tiktok-to-molest-underage-boys-gets-plea-deal/">Perv Florida woman who used TikTok to molest underage boys gets plea deal after victims refused to testify</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-13-12-50-29 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html">Pope Leo XIV To Make Ronald A. Hicks of New York a Cardinal</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-13-12-36-45 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html">Pope Leo XIV To Make Ronald A. Hicks of New York a Cardinal</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-13-12-36-45 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html">Pope Leo XIV To Make Ronald A. Hicks of New York a Cardinal</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-13-12-36-45 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.startribune.com/were-all-in-tears-milwaukee-muslims-mourn-after-attack-on-mosque/601944109">&#8216;We&#8217;re all in tears&#8217;: Milwaukee Muslims mourn after attack on mosque</a>
+            <div class='byline small text-muted'>
+            startribune, 
+            <span class="datetime">2026-12-13-12-36-10 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/13/insider/svalbard-worlds-last-seeds.html">Me, Svalbard and the World&#8217;s Last Seeds</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-13-12-25-34 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html">How Ukrainians Seized Professor Molchanov, a Russian Research Vessel</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-13-12-24-10 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html">How Ukrainians Seized Professor Molchanov, a Russian Research Vessel</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-13-12-24-10 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html">How Ukrainians Seized Professor Molchanov, a Russian Research Vessel</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-13-12-24-10 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/13/world/middleeast/eisenkot-israel-protests.html">Eisenkot Gets to Work in Israel Even as Protests Erupt</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-13-12-20-51 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/13/world/middleeast/eisenkot-israel-protests.html">Eisenkot Gets to Work in Israel Even as Protests Erupt</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-13-12-20-51 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/c60rkd0dej45o?at_medium=RSS&at_campaign=rss">Chris Mason: Burnham's Manchester City dealings are about much more than football</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-13-12-13-30 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/c60rkd0dej45o?at_medium=RSS&at_campaign=rss">Chris Mason: Burnham's Manchester City dealings are about much more than football</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-13-12-13-30 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.startribune.com/the-10-best-new-restaurants-of-2026/601903529">The 10 best new restaurants of 2026</a>
+            <div class='byline small text-muted'>
+            startribune, 
+            <span class="datetime">2026-12-13-12-00-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.startribune.com/3m-tree-marks-60-years-of-holiday-glow/600234552">What&#8217;s the story behind the 3M &#8216;Christmas tree&#8217; in office window lights?</a>
+            <div class='byline small text-muted'>
+            startribune, 
+            <span class="datetime">2026-12-13-12-00-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.startribune.com/anderson-whether-klobuchars-pick-to-lead-dnr-has-a-conservation-backbone-well-see/601940467">Anderson: Whether Klobuchar&#8217;s pick to lead DNR has a conservation backbone, we&#8217;ll see</a>
+            <div class='byline small text-muted'>
+            startribune, 
+            <span class="datetime">2026-12-13-12-00-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://missionlocal.org/2026/12/human-path/">Human path</a>
+            <div class='byline small text-muted'>
+            missionlocal, 
+            <span class="datetime">2026-12-13-12-00-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/13/us-news/the-posts-225-icons-dapper-dans-swagger-paved-the-way-for-nycs-hip-hop-fashion-scene/">The Post&#8217;s 225 icons: Dapper Dan&#8217;s swagger paved the way for NYC&#8217;s hip-hop fashion scene</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-13-11-51-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss">Republicans win last two House seats of midterms following Louisiana runoffs</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-13-11-33-40 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss">Republicans win last two House seats of midterms following Louisiana runoffs</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-13-11-33-40 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.chicagotribune.com/2026/12/13/oprf-healthcare-career-roundtable/">Oak Park and River Forest High School students get &#8216;authentic sense&#8217; of healthcare careers</a>
+            <div class='byline small text-muted'>
+            chitri, 
+            <span class="datetime">2026-12-13-11-05-50 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/12/world/europe/russia-kaliningrad-putin.html">How Kaliningrad, a Russian Exclave on the Baltic Sea, Became a Flashpoint With Europe</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-13-11-03-41 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/12/world/europe/russia-kaliningrad-putin.html">How Kaliningrad, a Russian Exclave on the Baltic Sea, Became a Flashpoint With Europe</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-13-11-03-41 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.chicagotribune.com/2026/12/13/dick-durbin-senate-retirement/">Retiring Illinois Sen. Dick Durbin sticks with bipartisanship as fellow Democrats demand a fight with Trump</a>
+            <div class='byline small text-muted'>
+            chitri, 
+            <span class="datetime">2026-12-13-11-00-15 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.washingtonpost.com/obituaries/2026/12/13/father-who-taught-his-son-sail-without-him-other-lives-weve-lost/">A father who taught his son to sail without him, and other lives we&#8217;ve lost</a>
+            <div class='byline small text-muted'>
+            wapo, 
+            <span class="datetime">2026-12-13-11-00-01 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.startribune.com/minneapolis-schools-enrollment-transformation/601893339">Minneapolis parents fought off school closings. Now the district wants their help.</a>
+            <div class='byline small text-muted'>
+            startribune, 
+            <span class="datetime">2026-12-13-11-00-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.startribune.com/minnesota-governor-tim-walz-leaving-office-exit-interview/601942135">Olson: A freewheeling exit interview with Walz</a>
+            <div class='byline small text-muted'>
+            startribune, 
+            <span class="datetime">2026-12-13-11-00-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.latimes.com/politics/story/2026-12-13/trump-defying-corruption-concerns-to-host-g-20-at-his-private-club">Trump, defying corruption concerns, to host G-20 at his private club</a>
+            <div class='byline small text-muted'>
+            latimes, 
+            <span class="datetime">2026-12-13-11-00-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.washingtonpost.com/national-security/2026/12/13/justice-dept-taps-non-immigration-attorneys-help-with-immigration-case-surge/">Justice Dept. taps antitrust attorneys to help with immigration cases</a>
+            <div class='byline small text-muted'>
+            wapo, 
+            <span class="datetime">2026-12-13-11-00-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.washingtonpost.com/politics/2026/12/13/nancy-pelosi-exits-congress-titan-with-message-her-party/">Nancy Pelosi exits Congress as a titan with a message for her party</a>
+            <div class='byline small text-muted'>
+            wapo, 
+            <span class="datetime">2026-12-13-11-00-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.latimes.com/california/story/2026-12-13/raman">Raman to shake up City Hall as she tackles homelessness, housing and the Olympics</a>
+            <div class='byline small text-muted'>
+            latimes, 
+            <span class="datetime">2026-12-13-11-00-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.washingtonpost.com/nation/2026/12/13/mother-braces-ai-doomsday-can-she-prepare-her-kids/">A mother braces for AI doomsday. Can she prepare her kids?</a>
+            <div class='byline small text-muted'>
+            wapo, 
+            <span class="datetime">2026-12-13-11-00-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-what-to-know.html">Death Toll Rises to 13 in Serbia Explosions</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-13-10-59-29 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-what-to-know.html">Death Toll Rises to 13 in Serbia Explosions</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-13-10-59-29 +0000</span></div>
+            </li>
+        
+
             <li><a href="https://www.bbc.co.uk/news/articles/cm5y14z7rdp5o?at_medium=RSS&at_campaign=rss">Burnham says plan will address 'social vandalism' of austerity</a>
             <div class='byline small text-muted'>
             bbc, 
@@ -2038,6 +2540,13 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nypost, 
             <span class="datetime">2026-12-13-10-45-37 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss">Smoke rises from site of Serbia blast as cause remains unclear</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-13-10-38-08 +0000</span></div>
             </li>
         
 
@@ -2153,13 +2662,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2026/12/13/insider/svalbard-worlds-last-seeds.html">Me, Svalbard and the World&#8217;s Last Seeds</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-13-10-00-41 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.nytimes.com/2026/12/13/business/thats-ai-teens.html">Teens&#8217; Retort to All Things Untrue or Uncool: &#8216;That&#8217;s A.I.&#8217;</a>
             <div class='byline small text-muted'>
             nyt, 
@@ -2178,27 +2680,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nyt, 
             <span class="datetime">2026-12-13-10-00-29 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html">How Ukrainians Seized Professor Molchanov, a Russian Research Vessel</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-13-10-00-15 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html">How Ukrainians Seized Professor Molchanov, a Russian Research Vessel</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-13-10-00-15 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html">How Ukrainians Seized Professor Molchanov, a Russian Research Vessel</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-13-10-00-15 +0000</span></div>
             </li>
         
 
@@ -2241,20 +2722,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nypost, 
             <span class="datetime">2026-12-13-09-58-22 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-what-to-know.html">At Least 11 Killed in Serbia Explosions: What to Know</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-13-09-56-21 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-what-to-know.html">At Least 11 Killed in Serbia Explosions: What to Know</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-13-09-56-21 +0000</span></div>
             </li>
         
 
@@ -2311,6 +2778,13 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nyt, 
             <span class="datetime">2026-12-13-08-20-03 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/c95y1e7zzxdeo?at_medium=RSS&at_campaign=rss">I'm choosing Christmas for my son over fixing my tooth pain - I can't afford both</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-13-07-13-08 +0000</span></div>
             </li>
         
 
@@ -2524,6 +2998,13 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
+            <li><a href="https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss">Canada and India will cut or eliminate most bilateral tariffs, Carney says</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-13-03-36-30 +0000</span></div>
+            </li>
+        
+
             <li><a href="https://www.latimes.com/california/story/2026-12-12/1-person-3-dogs-died-in-sylmar-fire-saturday-2-others-injured">1 person, 3 dogs died in Sylmar fire Saturday; 2 others injured</a>
             <div class='byline small text-muted'>
             latimes, 
@@ -2594,24 +3075,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/12/us-news/retired-engineer-wins-jensen-huang-look-alike-contest-in-san-francisco-as-impersonators-roast-nvidia-drama/">Jensen Huang look-alike contest draws leather-clad chips off the old block</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-13-02-32-53 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss">Escaped tiger recaptured alive in India after a week on loose</a>
             <div class='byline small text-muted'>
             bbc, 
             <span class="datetime">2026-12-13-02-25-54 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/12/us-news/nithya-raman-slammed-over-plan-to-expand-taxpayer-funded-deportation-defense-in-la/">Nithya Raman&#8217;s vow to defend immigrants with taxpayer money slammed as &#8216;patronizing gesture&#8217;</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-13-02-22-36 +0000</span></div>
             </li>
         
 
@@ -2804,6 +3271,13 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
+            <li><a href="https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss">A &#163;22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-13-00-03-30 +0000</span></div>
+            </li>
+        
+
             <li><a href="https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss">Volunteers give mattresses and food to those displaced by Serbian blast</a>
             <div class='byline small text-muted'>
             bbc, 
@@ -2836,13 +3310,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-12-13-00-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.startribune.com/minnesota-gophers-football-quarterbacks-coach-tanner-morgan-pj-fleck-staff-2027-transfer-portal-qb/601944166">P.J. Fleck hires familiar face as Gophers quarterbacks coach to find next starter</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-12-23-58-33 +0000</span></div>
             </li>
         
 
@@ -2979,13 +3446,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.startribune.com/in-a-win-for-moderates-alec-beck-elected-leader-of-minnesota-republicans/601943450">In a win for moderates, Alec Beck elected leader of Minnesota Republicans</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-12-22-21-27 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://nypost.com/2026/12/12/us-news/mamdani-rejects-menins-plea-to-hire-more-nypd-cops-following-murder-of-jacky-liang-as-nyc-estimates-7-5b-more-in-tax-revenue-than-expected/">Mamdani rejects Menin&#8217;s plea to hire more NYPD cops following murder of Jacky Liang</a>
             <div class='byline small text-muted'>
             nypost, 
@@ -3039,13 +3499,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             chitri, 
             <span class="datetime">2026-12-12-21-30-47 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.startribune.com/twin-cities-record-snowless-streak-comes-to-an-end/601944004">Twin Cities' record snowless streak comes to an end</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-12-21-30-01 +0000</span></div>
             </li>
         
 
@@ -3238,24 +3691,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.startribune.com/fatal-shooting-minneapolis-off-duty-police-officer-funeral/601942092">Opinion | Minnesota&#8217;s public safety status quo cost me a dear friend</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-12-19-29-00 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.wsj.com/us-news/what-we-know-about-the-fatal-new-york-subway-attack-9b5c503d?mod=rss_usnews">What We Know About the Fatal New York Subway Attack</a>
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-12-12-19-23-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.startribune.com/ice-claims-authority-to-investigate-its-own-shootings/601943953">ICE claims authority to investigate its own shootings</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-12-19-08-43 +0000</span></div>
             </li>
         
 
@@ -3560,13 +3999,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.startribune.com/minneapolis-city-council-budget/601941227">What finally united the Minneapolis City Council? Property taxes.</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-12-15-41-56 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.cbc.ca/news/world/world-oldest-person-ethel-caterham-obit-9.7459072?cmp=rss">World's oldest person, British supercentenarian Ethel Caterham, dies at 117</a>
             <div class='byline small text-muted'>
             cbc, 
@@ -3721,20 +4153,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2026/12/12/world/europe/russia-kaliningrad-putin.html">How Kaliningrad, a Russian Exclave on the Baltic Sea, Became a Flashpoint With Europe</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-12-13-38-58 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/12/world/europe/russia-kaliningrad-putin.html">How Kaliningrad, a Russian Exclave on the Baltic Sea, Became a Flashpoint With Europe</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-12-13-38-58 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://nypost.com/2026/12/12/us-news/nyc-dsa-boss-gustavo-gordillo-gets-endorsement-from-aoc/">Lying silver-spoon NYC DSA boss Gustavo Gordillo gets coveted endorsement from AOC</a>
             <div class='byline small text-muted'>
             nypost, 
@@ -3798,20 +4216,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/c60rkd0dej45o?at_medium=RSS&at_campaign=rss">Chris Mason: Burnham's Manchester City dealings are about much more than football</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-12-12-37-23 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/c60rkd0dej45o?at_medium=RSS&at_campaign=rss">Chris Mason: Burnham's Manchester City dealings are about much more than football</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-12-12-37-23 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.cbc.ca/sports/olympics/summer/boxing/tyson-fury-anthony-joshua-9.7458960?cmp=rss">Anthony Joshua beats rival Tyson Fury in lacklustre bout to become 3-time heavyweight champion</a>
             <div class='byline small text-muted'>
             cbc, 
@@ -3823,13 +4227,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-12-12-12-02-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.startribune.com/hosts-ask-but-i-dont-want-to-take-off-my-shoes-at-parties-must-i/601933079">Hosts ask, but I don&#8217;t want to take off my shoes at parties. Must I?</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-12-12-00-00 +0000</span></div>
             </li>
         
 
@@ -3938,14 +4335,14 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.latimes.com/business/story/2026-12-12/uber-accused-of-inflating-driver-insurance-costs-in-class-action-lawsuit">Uber accused of inflating driver insurance costs in class-action lawsuit</a>
+            <li><a href="https://www.latimes.com/business/story/2026-12-12/in-ais-promised-land-california-catholics-wrestle-with-popes-call-to-resist">California's Catholics huddle in the shadow of Silicon Valley to ponder pope's AI manifesto</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-12-11-00-00 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.latimes.com/business/story/2026-12-12/in-ais-promised-land-california-catholics-wrestle-with-popes-call-to-resist">California's Catholics huddle in the shadow of Silicon Valley to ponder pope's AI manifesto</a>
+            <li><a href="https://www.latimes.com/business/story/2026-12-12/uber-accused-of-inflating-driver-insurance-costs-in-class-action-lawsuit">Uber accused of inflating driver insurance costs in class-action lawsuit</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-12-11-00-00 +0000</span></div>
@@ -3955,13 +4352,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <li><a href="https://www.wsj.com/us-news/news-quiz-for-dec-12-2026-b8ed08e0?mod=pls_whats_news_us_business_f">News Quiz for Dec. 12, 2026</a>
             <div class='byline small text-muted'>
             wsj, 
-            <span class="datetime">2026-12-12-11-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.startribune.com/car-wash-sota-shine-brooklyn-park-longest-tunnel-mister-tidal-wave/601928343">Take that, Texas: A Twin Cities suburb now boasts the world&#8217;s longest car wash</a>
-            <div class='byline small text-muted'>
-            startribune, 
             <span class="datetime">2026-12-12-11-00-00 +0000</span></div>
             </li>
         
@@ -4404,13 +4794,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nypost, 
             <span class="datetime">2026-12-12-07-16-59 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/c65y1zlv5l9eo?at_medium=RSS&at_campaign=rss">Recycling centre looking to make Christmas more affordable</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-12-07-05-58 +0000</span></div>
             </li>
         
 
@@ -5681,13 +6064,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss">Eritrea threatens UK with 'reciprocal measures' over visa ban</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-11-19-32-10 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.washingtonpost.com/politics/2026/12/11/letitia-james-says-she-wont-run-senate-democrats-clear-way-aoc/">Letitia James says she won&#8217;t run for Senate as Democrats clear way for AOC</a>
             <div class='byline small text-muted'>
             wapo, 
@@ -5727,13 +6103,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             wapo, 
             <span class="datetime">2026-12-11-19-16-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/10/world/middleeast/israel-eisenkot-new-prime-minister-netanyahu.html">Gadi Eisenkot Replaces Benjamin Netanyahu as Israel&#8217;s Prime Minister</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-11-19-06-10 +0000</span></div>
             </li>
         
 
@@ -5989,13 +6358,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o?at_medium=RSS&at_campaign=rss">Napoleon sword sells for &#8364;3.16m but must remain permanently in France</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-11-17-48-41 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss">England drawn with Morocco for 2027 Women's World Cup</a>
             <div class='byline small text-muted'>
             bbc, 
@@ -6063,13 +6425,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             cbc, 
             <span class="datetime">2026-12-11-17-14-27 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss">Cyclone lashes Maldives after triggering floods in Sri Lanka</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-11-17-03-26 +0000</span></div>
             </li>
         
 
@@ -6280,13 +6635,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             cbc, 
             <span class="datetime">2026-12-11-15-32-43 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss">Children allowed to keep gold jewellery worth &#8364;28,000 found in German woods</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-11-15-11-21 +0000</span></div>
             </li>
         
 
@@ -6563,24 +6911,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss">Punch, the internet-famous monkey, dies aged one at Japanese zoo</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-11-12-32-25 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.bbc.co.uk/news/videos/ck24ey0rz4l0o?at_medium=RSS&at_campaign=rss">We are championing 'overlooked' independent businesses</a>
             <div class='byline small text-muted'>
             bbc, 
             <span class="datetime">2026-12-11-12-29-12 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/world/2026/12/11/punch-monkey-who-captured-hearts-around-world-dies-japan/">Punch the monkey, who captured hearts around the world, dies in Japan</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-11-12-24-21 +0000</span></div>
             </li>
         
 
@@ -6661,13 +6995,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.washingtonpost.com/politics/2026/12/11/cook-political-report-says-2027-governor-races-red-states-are-competitive/">Next year&#8217;s gubernatorial races may be more competitive than expected</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-11-12-00-00 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://missionlocal.org/2026/12/a-bikers-best-friend/">A biker&#8217;s best friend</a>
             <div class='byline small text-muted'>
             missionlocal, 
@@ -6700,13 +7027,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-12-11-11-43-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/religion/2026/12/11/another-shaker-has-died-leaving-just-two-world/">Another Shaker has died, leaving just two in the world</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-11-11-41-18 +0000</span></div>
             </li>
         
 
@@ -6794,13 +7114,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.washingtonpost.com/obituaries/2026/12/11/onetime-wunderkind-aide-democrats-capitol-hill-is-dead-45/">A former wunderkind aide to congressional Democrats is dead at 45</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-11-11-00-01 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.latimes.com/business/story/2026-12-11/bitcoin-has-often-been-declared-dead-this-time-it-may-be-for-real">Hiltzik: Bitcoin has often been declared dead. This time is it for real?</a>
             <div class='byline small text-muted'>
             latimes, 
@@ -6829,13 +7142,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.latimes.com/politics/story/2026-12-11/women-can-win-but-in-2028-presidential-primaries-few-may-run">As electability question persists, few women may run in the 2028 presidential primaries</a>
-            <div class='byline small text-muted'>
-            latimes, 
-            <span class="datetime">2026-12-11-11-00-00 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.latimes.com/politics/story/2026-12-11/los-angeles-election-data-mayor-nithya-raman-strongholds">Precinct data show Nithya Raman's strongholds &#8212; and where she has work to do</a>
             <div class='byline small text-muted'>
             latimes, 
@@ -6843,9 +7149,9 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.washingtonpost.com/politics/2026/12/11/americans-want-compromise-2027-especially-trump-poll-finds/">Americans want compromise in 2027, especially from Trump, poll finds</a>
+            <li><a href="https://www.latimes.com/politics/story/2026-12-11/women-can-win-but-in-2028-presidential-primaries-few-may-run">As electability question persists, few women may run in the 2028 presidential primaries</a>
             <div class='byline small text-muted'>
-            wapo, 
+            latimes, 
             <span class="datetime">2026-12-11-11-00-00 +0000</span></div>
             </li>
         
@@ -6864,14 +7170,14 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.latimes.com/california/story/2026-12-11/on-trial-usc-is-accused-of-misleading-students-with-manipulated-college-rankings">On trial, USC is accused of misleading students with manipulated college rankings</a>
+            <li><a href="https://www.latimes.com/politics/story/2026-12-11/los-angeles-election-data-mayor-nithya-raman-strongholds">Precinct data show Nithya Raman's strongholds &#8212; and where she has work to do</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-11-11-00-00 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.latimes.com/politics/story/2026-12-11/los-angeles-election-data-mayor-nithya-raman-strongholds">Precinct data show Nithya Raman's strongholds &#8212; and where she has work to do</a>
+            <li><a href="https://www.latimes.com/california/story/2026-12-11/on-trial-usc-is-accused-of-misleading-students-with-manipulated-college-rankings">On trial, USC is accused of misleading students with manipulated college rankings</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-11-11-00-00 +0000</span></div>
@@ -7319,13 +7625,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss">India-Bangladesh water treaty set to expire with no deal in sight</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-11-00-42-04 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.chicagotribune.com/2026/12/10/hate-has-no-home-here-leaders-condemn-anti-muslim-rhetoric-in-wheaton-tuesday/">&#8216;Hate has no home here&#8217;: Illinois leaders condemn anti-Muslim rhetoric in Wheaton</a>
             <div class='byline small text-muted'>
             chitri, 
@@ -7515,13 +7814,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2026/12/10/world/europe/ursula-von-der-leyen-key-eu.html">Ursula von der Leyen, Key European Union Leader, Won&#8217;t Seek a Third Term</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-10-22-42-00 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.wsj.com/opinion/hasan-akbar-awaits-his-execution-date-f5335875?mod=rss_worldnews">Opinion | Hasan Akbar Awaits His Execution Date</a>
             <div class='byline small text-muted'>
             wsj, 
@@ -7582,13 +7874,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-12-10-22-14-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.startribune.com/chinese-mandarin-language-immersion-schools-mn/601932801">Yuen: My mom was sure this teen learned Mandarin in China. Try Minnetonka.</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-10-22-13-39 +0000</span></div>
             </li>
         
 
@@ -8593,14 +8878,14 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.latimes.com/business/story/2026-12-10/major-fresno-employer-to-close-poultry-plant-lay-off-about-1000">Foster Farms, a major Fresno employer, to close poultry plant and lay off about 1,000 workers</a>
+            <li><a href="https://www.latimes.com/business/story/2026-12-10/with-democrats-in-control-congress-could-finally-pass-this-most-effective-fix-for-social-security">Hiltzik: With Democrats in control, Congress could finally pass this nifty fix for Social Security</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-10-11-00-00 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.latimes.com/business/story/2026-12-10/with-democrats-in-control-congress-could-finally-pass-this-most-effective-fix-for-social-security">Hiltzik: With Democrats in control, Congress could finally pass this nifty fix for Social Security</a>
+            <li><a href="https://www.latimes.com/business/story/2026-12-10/major-fresno-employer-to-close-poultry-plant-lay-off-about-1000">Foster Farms, a major Fresno employer, to close poultry plant and lay off about 1,000 workers</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-10-11-00-00 +0000</span></div>
@@ -8821,13 +9106,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             bbc, 
             <span class="datetime">2026-12-10-06-07-39 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/10/world/asia/russia-japan-jailed-journalist.html">Russian Court Extends Japanese Journalist&#8217;s Detention by 3 Months</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-10-05-45-50 +0000</span></div>
             </li>
         
 
@@ -10357,13 +10635,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://missionlocal.org/2026/12/bridge-of-size/">Bridge of size</a>
-            <div class='byline small text-muted'>
-            missionlocal, 
-            <span class="datetime">2026-12-08-14-00-00 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.latimes.com/politics/story/2026-12-08/alexandria-ocasio-cortez-says-she-will-run-for-senate-in-2028-to-replace-schumer">Ocasio-Cortez to run for Senate in 2028, a decision that shapes presidential primary</a>
             <div class='byline small text-muted'>
             latimes, 
@@ -10585,13 +10856,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nyt, 
             <span class="datetime">2026-12-08-00-52-05 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.latimes.com/environment/story/2026-12-07/el-nino-sea-level-rise-buyout-rentback-new-bill-california-legislature">As waves shatter piers and seawalls, California revisits a novel buyout plan for retreating from the sea</a>
-            <div class='byline small text-muted'>
-            latimes, 
-            <span class="datetime">2026-12-07-23-56-46 +0000</span></div>
             </li>
         
 
@@ -11162,24 +11426,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html">Israel&#8217;s Eisenkot Pushes to Form a Government as Deadline Looms</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-06-15-05-08 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.chicagotribune.com/2026/12/06/gadi-eisenkot-form-new-israeli-government/">Israel&#8217;s Gadi Eisenkot says he has formed a new government for parliament approval</a>
             <div class='byline small text-muted'>
             chitri, 
             <span class="datetime">2026-12-06-14-52-18 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss">Hamas military chief killed in overnight Gaza strike</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-06-12-17-02 +0000</span></div>
             </li>
         
     </ul>
