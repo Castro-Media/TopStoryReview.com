@@ -19,7 +19,7 @@ title: World News
     </fieldset>
 </section>
 
-<div class="byline small text-muted">List updated <span class="datetime">2026-12-14 10:13 UTC</span>.</div>
+<div class="byline small text-muted">List updated <span class="datetime">2026-12-14 11:13 UTC</span>.</div>
 
 <p>Every aspect of this analysis and app are running in github and completely open source.
 Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> and
@@ -27,75 +27,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
 <div id="top1h" class="col-12">
     <h2>Top 1h</h2>
     <ul>
-        
-            <li><a href="https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss">Burnham will call out Putin if he joins G20 via video</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-14-08-13-56 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/finance/commodities-futures/european-gas-prices-fall-on-easing-supply-fears-64cedc44?mod=rss_markets_main">European Gas Prices Fall on Easing Supply Fears</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-14-08-15-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/13/world/europe/serbia-explosive-factory-survivors.html">Visions of Apocalypse for Neighbors of Explosives Plant That Blew Up</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-14-08-35-40 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/14/world-news/iran-claims-drone-attack-on-kuwaits-ali-al-salem-airbase-used-by-the-us-military/">Iran claims drone attack on Kuwait&#8217;s Ali Al Salem airbase used by the US military</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-14-08-09-25 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-what-to-know.html">Death Toll Rises to 13 in Serbia Explosions</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-14-08-35-50 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/finance/stocks/carlsberg-launches-ipo-of-india-business-0ad2dd93?mod=rss_markets_main">Carlsberg Launches IPO of India Business</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-14-08-12-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/business/rio-tinto-expects-higher-output-of-iron-ore-copper-in-2027-343bd5ec?mod=rss_markets_main">Rio Tinto Expects to Raise Iron Ore, Copper Output Next Year</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-14-08-03-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/finance/stocks/nikkei-rises-2-0-tech-stocks-advance-843d0509?mod=rss_markets_main">European Indexes Start Busy Central Bank Rate Decision Week Mostly Higher</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-14-08-35-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss">BP agrees $3.6bn deal to exit North Sea after 60 years</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-14-08-45-52 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/finance/jgbs-fall-as-risk-on-sentiment-weighs-fe273555?mod=rss_markets_main">Eurozone Bond Yields Little Changed in Directionless Trade</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-14-08-26-00 +0000</span></div>
-            </li>
         
     </ul>
 </div>
@@ -118,17 +49,17 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/13/us-news/nithya-raman-outlines-her-top-priorities-for-los-angeles-as-she-takes-over-as-mayor/">Nithya Raman outlines her top priorities for Los Angeles as she takes over as mayor</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-14-01-25-26 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://nypost.com/2026/12/14/us-news/texas-sen-elect-james-talarico-claims-ice-would-lock-up-baby-jesus-if-holy-family-came-to-america/">James Talarico claims ICE would lock up Baby Jesus in Texas if the Holy Family came to America today</a>
             <div class='byline small text-muted'>
             nypost, 
             <span class="datetime">2026-12-14-07-30-58 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/13/us-news/nithya-raman-outlines-her-top-priorities-for-los-angeles-as-she-takes-over-as-mayor/">Nithya Raman outlines her top priorities for Los Angeles as she takes over as mayor</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-14-01-25-26 +0000</span></div>
             </li>
         
 
@@ -160,17 +91,17 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
+            <li><a href="https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss">Burnham will call out Putin if he joins G20 via video</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-14-08-13-56 +0000</span></div>
+            </li>
+        
+
             <li><a href="https://www.washingtonpost.com/world/2026/12/13/canada-carney-hails-historic-trade-deal-with-india/">Canada and India reach trade deal to eliminate almost all tariffs</a>
             <div class='byline small text-muted'>
             wapo, 
             <span class="datetime">2026-12-13-15-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss">Family of chef killed in NYC subway attack calls for unity as rallies honour him across US</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-13-19-22-18 +0000</span></div>
             </li>
         
     </ul>
@@ -255,131 +186,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
 <div id="all1h" class="col-12">
     <h2>All 1h</h2>
     <ul>
-        
-            <li><a href="https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss">BP agrees $3.6bn deal to exit North Sea after 60 years</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-14-08-45-52 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/world/2026/12/14/deadly-earthquake-kills-least-61-northwest-china/">Deadly earthquake kills at least 61 in northwest China</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-14-08-42-08 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/tech/microsoft-azure-outage-disrupts-cloud-storage-prompts-flight-cancellations-b78b512a?mod=pls_whats_news_us_business_f">Meta, Microsoft Suffer Outages Across Services</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-14-08-37-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-what-to-know.html">Death Toll Rises to 13 in Serbia Explosions</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-14-08-35-50 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-what-to-know.html">Death Toll Rises to 13 in Serbia Explosions</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-14-08-35-50 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/13/world/europe/serbia-explosive-factory-survivors.html">Visions of Apocalypse for Neighbors of Explosives Plant That Blew Up</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-14-08-35-40 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/13/world/europe/serbia-explosive-factory-survivors.html">Visions of Apocalypse for Neighbors of Explosives Plant That Blew Up</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-14-08-35-40 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/finance/stocks/nikkei-rises-2-0-tech-stocks-advance-843d0509?mod=rss_markets_main">European Indexes Start Busy Central Bank Rate Decision Week Mostly Higher</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-14-08-35-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/finance/jgbs-fall-as-risk-on-sentiment-weighs-fe273555?mod=rss_markets_main">Eurozone Bond Yields Little Changed in Directionless Trade</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-14-08-26-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/finance/commodities-futures/european-gas-prices-fall-on-easing-supply-fears-64cedc44?mod=pls_whats_news_us_business_f">European Gas Prices Fall on Easing Supply Fears</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-14-08-15-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/finance/commodities-futures/european-gas-prices-fall-on-easing-supply-fears-64cedc44?mod=rss_markets_main">European Gas Prices Fall on Easing Supply Fears</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-14-08-15-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss">Burnham will call out Putin if he joins G20 via video</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-14-08-13-56 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss">Burnham will call out Putin if he joins G20 via video</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-14-08-13-56 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss">Burnham will call out Putin if he joins G20 via video</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-14-08-13-56 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/finance/stocks/carlsberg-launches-ipo-of-india-business-0ad2dd93?mod=pls_whats_news_us_business_f">Carlsberg Launches IPO of India Business</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-14-08-12-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/finance/stocks/carlsberg-launches-ipo-of-india-business-0ad2dd93?mod=rss_markets_main">Carlsberg Launches IPO of India Business</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-14-08-12-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/14/world-news/iran-claims-drone-attack-on-kuwaits-ali-al-salem-airbase-used-by-the-us-military/">Iran claims drone attack on Kuwait&#8217;s Ali Al Salem airbase used by the US military</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-14-08-09-25 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/business/rio-tinto-expects-higher-output-of-iron-ore-copper-in-2027-343bd5ec?mod=rss_markets_main">Rio Tinto Expects to Raise Iron Ore, Copper Output Next Year</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-14-08-03-00 +0000</span></div>
-            </li>
         
     </ul>
 </div>
@@ -2345,55 +2151,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nypost, 
             <span class="datetime">2026-12-13-09-58-22 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/13/world-news/serbia-investigating-cause-of-explosives-factory-blast-that-killed-11-injured-1700/">Serbia still investigating cause of blasts at factory explosive plant that killed 13, injured 1,700</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-13-09-52-22 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://missionlocal.org/2026/12/haight-ashbury-hostage-2nd-person-dies-san-francisco/">2nd victim dies after Haight-Ashbury hostage attack</a>
-            <div class='byline small text-muted'>
-            missionlocal, 
-            <span class="datetime">2026-12-13-09-40-01 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.chicagotribune.com/2026/12/13/today-in-history-saddam-hussein/">Today in History: Saddam Hussein captured</a>
-            <div class='byline small text-muted'>
-            chitri, 
-            <span class="datetime">2026-12-13-09-30-28 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://missionlocal.org/2026/12/vigil-olivia-kim-quinn-san-francisco-cbp-shooting/">Vigil mourns Olivia Kim Quinn, educator killed by off-duty CBP officer</a>
-            <div class='byline small text-muted'>
-            missionlocal, 
-            <span class="datetime">2026-12-13-09-15-08 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.cbc.ca/news/world/duterte-drug-war-victim-father-brother-killed-icc-trial-9.7456387?cmp=rss">Her father and brother were killed in Duterte's drug war. She went to the ICC to see him face justice</a>
-            <div class='byline small text-muted'>
-            cbc, 
-            <span class="datetime">2026-12-13-09-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.cbc.ca/news/world/prince-harry-royal-security-year-in-review-christmas-9.7457637?cmp=rss">Prince Harry and the 'perpetual questions' of how to keep the royals safe</a>
-            <div class='byline small text-muted'>
-            cbc, 
-            <span class="datetime">2026-12-13-09-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.cbc.ca/news/politics/g20-carney-u-s-trade-talks-9.7459045?cmp=rss">Carney heads to Trump's G20 meeting, with low expectations for a U.S. trade deal</a>
-            <div class='byline small text-muted'>
-            cbc, 
-            <span class="datetime">2026-12-13-09-00-00 +0000</span></div>
             </li>
         
     </ul>
@@ -11395,13 +11152,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-12-07-10-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.chicagotribune.com/2026/12/07/today-in-history-notre-dame-cathedral-reopened/">Today in History: Notre Dame Cathedral reopened</a>
-            <div class='byline small text-muted'>
-            chitri, 
-            <span class="datetime">2026-12-07-09-30-35 +0000</span></div>
             </li>
         
     </ul>
