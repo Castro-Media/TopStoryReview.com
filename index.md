@@ -19,7 +19,7 @@ title: World News
     </fieldset>
 </section>
 
-<div class="byline small text-muted">List updated <span class="datetime">2026-12-14 02:19 UTC</span>.</div>
+<div class="byline small text-muted">List updated <span class="datetime">2026-12-14 03:17 UTC</span>.</div>
 
 <p>Every aspect of this analysis and app are running in github and completely open source.
 Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> and
@@ -35,31 +35,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss">Canada's former Prime Minister Paul Martin dies aged 88</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-14-01-08-02 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/economy/the-g-20-is-pumping-up-the-newest-u-s-epicenter-for-wealth-and-power-41dc7041?mod=rss_markets_main">The G-20 Is Pumping Up the Newest U.S. Epicenter for Wealth and Power</a>
+            <li><a href="https://www.wsj.com/economy/the-g-20-is-pumping-up-the-newest-u-s-epicenter-for-wealth-and-power-41dc7041?mod=rss_usnews">The G-20 Is Pumping Up the Newest U.S. Epicenter for Wealth and Power</a>
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-12-14-01-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/13/us/politics/trump-xi-china-denuclearization.html">Trump and China at Odds Over Nuclear Arms Control Ahead of G20</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-14-00-44-35 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.latimes.com/california/story/2026-12-13/nithya-raman-is-sworn-in-as-los-angeles-mayor">Raman tells Angelenos to expect 'real results' as she is sworn in as L.A.'s 44th mayor</a>
-            <div class='byline small text-muted'>
-            latimes, 
-            <span class="datetime">2026-12-14-00-12-31 +0000</span></div>
             </li>
         
 
@@ -77,24 +56,17 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2026/12/13/us/milwaukee-mosque-shooting-vigil.html">&#8216;Hate Don&#8217;t Win&#8217;: Milwaukee Muslims Call for Shift in Political Rhetoric</a>
+            <li><a href="https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss">Canada's former Prime Minister Paul Martin dies aged 88</a>
             <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-14-00-49-20 +0000</span></div>
+            bbc, 
+            <span class="datetime">2026-12-14-01-08-02 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2026/12/13/us/indiana-college-mall-shooting-bloomington.html">One Dead in Shooting at Indiana Mall, Police Say</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-14-00-42-58 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/finance/stocks/nikkei-rises-2-0-tech-stocks-advance-843d0509?mod=rss_markets_main">Nikkei Rises 2.0%; Tech Stocks Advance</a>
+            <li><a href="https://www.wsj.com/economy/the-g-20-is-pumping-up-the-newest-u-s-epicenter-for-wealth-and-power-41dc7041?mod=rss_markets_main">The G-20 Is Pumping Up the Newest U.S. Epicenter for Wealth and Power</a>
             <div class='byline small text-muted'>
             wsj, 
-            <span class="datetime">2026-12-14-00-30-00 +0000</span></div>
+            <span class="datetime">2026-12-14-01-00-00 +0000</span></div>
             </li>
         
     </ul>
@@ -153,10 +125,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/13/us-news/fellow-dem-blasts-mamdanis-double-standard-for-calling-out-gop-on-mosque-shooting/">Mamdani rips GOP response to deadly Milwaukee mosque shooting &#8212; when he took days to address Jacky Liang beating</a>
+            <li><a href="https://nypost.com/2026/12/13/us-news/nj-gov-mikie-sherrill-says-shell-be-furious-if-2028-dem-field-is-all-straight-white-guys/">NJ Gov. Mikie Sherrill says she&#8217;ll be &#8216;furious&#8217; if 2028 Dem prez field is all straight white guys &#8212; while dodging key question herself</a>
             <div class='byline small text-muted'>
             nypost, 
-            <span class="datetime">2026-12-13-22-00-00 +0000</span></div>
+            <span class="datetime">2026-12-13-21-09-47 +0000</span></div>
             </li>
         
 
@@ -167,10 +139,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/13/us-news/nj-gov-mikie-sherrill-says-shell-be-furious-if-2028-dem-field-is-all-straight-white-guys/">NJ Gov. Mikie Sherrill says she&#8217;ll be &#8216;furious&#8217; if 2028 Dem prez field is all straight white guys &#8212; while dodging key question herself</a>
+            <li><a href="https://nypost.com/2026/12/13/world-news/telltale-sign-xi-jinping-is-uneasy-ai-is-growing-too-powerful-in-china-report/">China&#8217;s Xi fretting over AI&#8217;s rapid growth, nervous tech could be too powerful to control: report</a>
             <div class='byline small text-muted'>
             nypost, 
-            <span class="datetime">2026-12-13-21-09-47 +0000</span></div>
+            <span class="datetime">2026-12-13-22-52-21 +0000</span></div>
             </li>
         
     </ul>
@@ -295,69 +267,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-12-14-01-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/13/us/milwaukee-mosque-shooting-vigil.html">&#8216;Hate Don&#8217;t Win&#8217;: Milwaukee Muslims Call for Shift in Political Rhetoric</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-14-00-49-20 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/13/us/raman-mayor-los-angeles.html">A New L.A. Mayor Is Sworn In to Face the Same Thorny Challenges</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-14-00-48-39 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/13/us/politics/trump-xi-china-denuclearization.html">Trump and China at Odds Over Nuclear Arms Control Ahead of G20</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-14-00-44-35 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/13/us/politics/trump-xi-china-denuclearization.html">Trump and China at Odds Over Nuclear Arms Control Ahead of G20</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-14-00-44-35 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/13/us/indiana-college-mall-shooting-bloomington.html">One Dead in Shooting at Indiana Mall, Police Say</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-14-00-42-58 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/13/obituaries/paul-martin-dead.html">Paul Martin, Canadian Prime Minister in the 2000s, Dies at 88</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-14-00-39-37 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/13/obituaries/paul-martin-dead.html">Paul Martin, Canadian Prime Minister in the 2000s, Dies at 88</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-14-00-39-37 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/finance/stocks/nikkei-rises-2-0-tech-stocks-advance-843d0509?mod=rss_markets_main">Nikkei Rises 2.0%; Tech Stocks Advance</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-14-00-30-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.latimes.com/california/story/2026-12-13/nithya-raman-is-sworn-in-as-los-angeles-mayor">Raman tells Angelenos to expect 'real results' as she is sworn in as L.A.'s 44th mayor</a>
-            <div class='byline small text-muted'>
-            latimes, 
-            <span class="datetime">2026-12-14-00-12-31 +0000</span></div>
             </li>
         
     </ul>
@@ -2226,34 +2135,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-12-13-02-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/12/business/mamdanis-tax-hikes-and-lax-crime-policies-arent-working-nyc-business-leaders-are-fed-up/">Mamdani&#8217;s tax hikes and lax crime policies aren&#8217;t working &#8212; NYC business leaders are fed up</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-13-01-53-41 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/12/us/milwaukee-shooting-islamic-dawah-center-grief.html">Milwaukee Muslims Mourn After Shooting at Mosque</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-13-01-38-21 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cm8x028v5l2yo?at_medium=RSS&at_campaign=rss">How to keep your parcels safe from thieves ahead of Christmas</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-13-01-30-35 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/12/business/dealbook/the-lavish-company-holiday-party-is-back-20000-tuna-anyone.html">The Lavish Company Holiday Party Is Back. $20,000 Tuna Anyone?</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-13-01-22-05 +0000</span></div>
             </li>
         
     </ul>
@@ -11297,20 +11178,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             chitri, 
             <span class="datetime">2026-12-07-01-59-41 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.chicagotribune.com/2026/12/06/us-military-kills-2-in-strike-caribbean-drug-boat/">US military kills 2 in strike on alleged drug boat in Caribbean</a>
-            <div class='byline small text-muted'>
-            chitri, 
-            <span class="datetime">2026-12-07-01-34-59 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.latimes.com/entertainment-arts/music/story/2026-12-06/drakes-virtual-concert-sets-new-fortnite-record">Drake's virtual concert sets new Fortnite record, with more than 19 million players</a>
-            <div class='byline small text-muted'>
-            latimes, 
-            <span class="datetime">2026-12-07-01-24-14 +0000</span></div>
             </li>
         
     </ul>
