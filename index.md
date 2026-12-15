@@ -19,7 +19,7 @@ title: World News
     </fieldset>
 </section>
 
-<div class="byline small text-muted">List updated <span class="datetime">2026-12-15 08:17 UTC</span>.</div>
+<div class="byline small text-muted">List updated <span class="datetime">2026-12-15 09:14 UTC</span>.</div>
 
 <p>Every aspect of this analysis and app are running in github and completely open source.
 Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> and
@@ -28,45 +28,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
     <h2>Top 1h</h2>
     <ul>
         
-            <li><a href="https://nypost.com/2026/12/15/us-news/hammer-wielding-nutjob-bashes-2-strangers-in-the-head-including-inside-nyc-subway-station-cops/">Hammer-wielding nutjob bashes 2 strangers in the head, including inside NYC subway station: cops</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-15-06-39-44 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/politics/2026/12/15/justice-dept-asks-appeals-court-allow-trumps-arch-citing-risks-harm-death/">Justice Dept. asks appeals court to allow Trump&#8217;s arch, citing &#8216;risks of harm and death&#8217;</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-15-06-30-46 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.latimes.com/california/story/2026-12-14/dave-keuning-says-wife-broke-both-feet-break-in-new-details">Dave Keuning says wife broke both feet in leap from window to protect infant during break-in</a>
-            <div class='byline small text-muted'>
-            latimes, 
-            <span class="datetime">2026-12-15-06-09-02 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/finance/stocks/la-times-owners-fintech-firm-gets-nod-for-first-blockchain-venue-for-u-s-stocks-bb096e22?mod=rss_markets_main">LA Times Owner&#8217;s Fintech Firm Gets Nod for First Blockchain Venue for U.S. Stocks</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-15-06-28-00 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.wsj.com/economy/central-banking/reserve-bank-of-australia-sells-nearly-half-of-its-gold-reserves-316bca0a?mod=rss_socialeconomyfeed">Reserve Bank of Australia Sells Nearly Half of Its Gold Reserves</a>
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-12-15-07-01-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cwlym708gdgxo?at_medium=RSS&at_campaign=rss">Africa orphanage trip 'heart-warming', say students</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-15-06-10-14 +0000</span></div>
             </li>
         
     </ul>
@@ -118,17 +83,17 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/14/business/hackers-exploit-microsoft-vulnerability-use-ai-to-breach-80-government-agencies/">Hackers exploit Microsoft vulnerability, use AI to breach 80 government agencies, alarming data shows</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-14-17-53-23 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.bbc.co.uk/news/articles/c893rvrl5n29o?at_medium=RSS&at_campaign=rss">Judge throws out classified leak case against former FBI boss James Comey</a>
             <div class='byline small text-muted'>
             bbc, 
             <span class="datetime">2026-12-15-02-06-56 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/14/business/hackers-exploit-microsoft-vulnerability-use-ai-to-breach-80-government-agencies/">Hackers exploit Microsoft vulnerability, use AI to breach 80 government agencies, alarming data shows</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-14-17-53-23 +0000</span></div>
             </li>
         
 
@@ -232,41 +197,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-12-15-07-01-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/15/us-news/hammer-wielding-nutjob-bashes-2-strangers-in-the-head-including-inside-nyc-subway-station-cops/">Hammer-wielding nutjob bashes 2 strangers in the head, including inside NYC subway station: cops</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-15-06-39-44 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/politics/2026/12/15/justice-dept-asks-appeals-court-allow-trumps-arch-citing-risks-harm-death/">Justice Dept. asks appeals court to allow Trump&#8217;s arch, citing &#8216;risks of harm and death&#8217;</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-15-06-30-46 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/finance/stocks/la-times-owners-fintech-firm-gets-nod-for-first-blockchain-venue-for-u-s-stocks-bb096e22?mod=rss_markets_main">LA Times Owner&#8217;s Fintech Firm Gets Nod for First Blockchain Venue for U.S. Stocks</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-15-06-28-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cwlym708gdgxo?at_medium=RSS&at_campaign=rss">Africa orphanage trip 'heart-warming', say students</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-15-06-10-14 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.latimes.com/california/story/2026-12-14/dave-keuning-says-wife-broke-both-feet-break-in-new-details">Dave Keuning says wife broke both feet in leap from window to protect infant during break-in</a>
-            <div class='byline small text-muted'>
-            latimes, 
-            <span class="datetime">2026-12-15-06-09-02 +0000</span></div>
             </li>
         
     </ul>
@@ -1081,7 +1011,7 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://48hills.org/2026/12/screen-grabs-tune-in-turn-on-drop-out-watch-dune-3/">Screen Grabs: Tune in, turn on, drop out&#8230; watch &#8216;Dune 3&#8217;?</a>
+            <li><a href="https://48hills.org/2026/12/screen-grabs-tune-in-turn-on-drop-out-watch-dune-3/">Screen Grabs: Turn on, tune in, drop out&#8230; watch &#8216;Dune 3&#8217;?</a>
             <div class='byline small text-muted'>
             48hills, 
             <span class="datetime">2026-12-15-00-22-00 +0000</span></div>
@@ -4055,27 +3985,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <span class="datetime">2026-12-14-08-09-25 +0000</span></div>
             </li>
         
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&at_campaign=rss">India's biggest airline cancels more than 200 flights after Microsoft outage</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-14-07-54-07 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&at_campaign=rss">India's biggest airline cancels more than 200 flights after Microsoft outage</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-14-07-54-07 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/pro/central-banking/ecb-and-boe-expected-to-match-feds-hike-but-not-its-guidance-d0a2c83e?mod=rss_worldnews">ECB And BOE Expected to Match Fed&#8217;s Hike, But Not Its Guidance</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-14-07-20-00 +0000</span></div>
-            </li>
-        
     </ul>
 </div>
 
@@ -4888,7 +4797,7 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://48hills.org/2026/12/screen-grabs-tune-in-turn-on-drop-out-watch-dune-3/">Screen Grabs: Tune in, turn on, drop out&#8230; watch &#8216;Dune 3&#8217;?</a>
+            <li><a href="https://48hills.org/2026/12/screen-grabs-tune-in-turn-on-drop-out-watch-dune-3/">Screen Grabs: Turn on, tune in, drop out&#8230; watch &#8216;Dune 3&#8217;?</a>
             <div class='byline small text-muted'>
             48hills, 
             <span class="datetime">2026-12-15-00-22-00 +0000</span></div>
