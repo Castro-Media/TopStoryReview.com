@@ -19,7 +19,7 @@ title: World News
     </fieldset>
 </section>
 
-<div class="byline small text-muted">List updated <span class="datetime">2026-12-15 05:15 UTC</span>.</div>
+<div class="byline small text-muted">List updated <span class="datetime">2026-12-15 06:22 UTC</span>.</div>
 
 <p>Every aspect of this analysis and app are running in github and completely open source.
 Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> and
@@ -28,73 +28,73 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
     <h2>Top 1h</h2>
     <ul>
         
+            <li><a href="https://www.wsj.com/world/americas/colombia-severs-diplomatic-ties-with-cuba-and-nicaragua-caa1f09a?mod=rss_socialpoliticsfeed">Colombian President Abelardo de la Espriella said Monday that he was cutting diplomatic ties with Cuba and Nicaragua, pointing to human-rights abuses in Latin America&#8217;s two left-wing dictatorships</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-15-04-30-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/14/us-news/trump-thanks-desantis-for-clearing-florida-highway-for-g20-travel/">Trump thanks DeSantis for G20 highway closures for world leaders to travel to Mar-a-Lago</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-15-04-16-14 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss">US signs trade deals with Vietnam and India at G20</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-15-04-05-57 +0000</span></div>
+            </li>
+        
+
             <li><a href="https://www.washingtonpost.com/nation/2026/12/14/california-supreme-court-weighs-legality-newsoms-death-row-commutations/">California&#8217;s high court says it may reject Newsom&#8217;s death row mass commutation</a>
             <div class='byline small text-muted'>
             wapo, 
-            <span class="datetime">2026-12-15-02-58-12 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/14/us/politics/melania-trump-g20-nuclear-technology.html">On G20 Sidelines, Melania Trump Adopts New Cause: Nuclear Technology Education</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-15-03-10-54 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/14/world/asia/thailand-drugs-precursors.html">From Perfume to Meth: How Traffickers Are Using Chemicals Too Common to Ban</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-15-03-00-19 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/14/us-news/portos-bakery-takes-aim-at-pastry-resellers-cashing-in-on-its-popular-treats/">LA&#8217;s favorite bakery chain battles black market pastry dealers selling treats out of car trunks</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-15-03-42-50 +0000</span></div>
+            <span class="datetime">2026-12-15-04-50-11 +0000</span></div>
             </li>
         
 
             <li><a href="https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit">G20 Live Updates: Divisions Over War in Ukraine Show as Putin Addresses Summit</a>
             <div class='byline small text-muted'>
             nyt, 
-            <span class="datetime">2026-12-15-03-45-24 +0000</span></div>
+            <span class="datetime">2026-12-15-04-54-14 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.latimes.com/california/story/2026-12-14/person-critically-injured-in-shooting-on-10-freeway-lane-closures-back-up-traffic-for-miles">Person critically injured in shooting on 10 Freeway; lane closures back up traffic for miles</a>
+            <li><a href="https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss">'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94</a>
             <div class='byline small text-muted'>
-            latimes, 
-            <span class="datetime">2026-12-15-03-29-12 +0000</span></div>
+            bbc, 
+            <span class="datetime">2026-12-15-04-14-31 +0000</span></div>
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/14/us-news/dave-keunings-wife-broke-both-feet-escaping-la-home-break-in/">Rock star shares video of burglars ransacking $17M LA mansion after wife leapt from window with baby</a>
+            <li><a href="https://www.startribune.com/minnesota-timberwolves-utah-jazz-score-today-live-lamelo-ball-return-injury-ayo-dosunmu-stats/601938949">Live: Wolves survive late surge to win in Utah as LaMelo Ball returns</a>
             <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-15-03-00-01 +0000</span></div>
+            startribune, 
+            <span class="datetime">2026-12-15-04-25-48 +0000</span></div>
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/14/world-news/us-officials-warn-tourists-popular-island-hot-spot-barbados-carries-new-safety-warning/">US officials warn tourists popular island hot spot Barbados carries new safety warning</a>
+            <li><a href="https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-may-be-weighed-by-fed-rate-hike-expectations-7276e2d8?mod=rss_markets_main">Yen Edges Higher Against Dollar as Intervention Risks Loom</a>
             <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-15-03-56-23 +0000</span></div>
+            wsj, 
+            <span class="datetime">2026-12-15-04-38-00 +0000</span></div>
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/14/us-news/13-year-old-speedster-leads-police-on-90-mph-chase-in-moms-stolen-car-cops/">13-year-old speedster leads police on 90 mph chase in mom&#8217;s stolen car: cops</a>
+            <li><a href="https://www.wsj.com/world/china/chinas-economy-sputters-further-leaving-exports-as-the-only-plus-eeb3710f?mod=rss_worldnews">China&#8217;s Economy Sputters Further, Leaving Exports as the Only Plus</a>
             <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-15-03-40-03 +0000</span></div>
+            wsj, 
+            <span class="datetime">2026-12-15-04-12-00 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2026/12/14/business/warren-buffett-will-beneficiaries.html">Warren Buffett Didn&#8217;t Forget Employees, Journalists and a Bridge Partner in His Will</a>
+            <li><a href="https://www.startribune.com/fema-disaster-aid-halt-minnesota-tim-walz-donald-trump/601945587">Trump administration freezes FEMA aid to Minnesota</a>
             <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-15-03-32-34 +0000</span></div>
+            startribune, 
+            <span class="datetime">2026-12-15-04-07-55 +0000</span></div>
             </li>
         
     </ul>
@@ -132,10 +132,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.wsj.com/business/energy-oil/bp-agrees-to-sell-u-k-north-sea-business-for-up-to-3-6-billion-c7a3f933?mod=pls_whats_news_us_business_f">BP Agrees to Sell U.K. North Sea Business for Up to $3.6 Billion</a>
+            <li><a href="https://www.nytimes.com/2026/12/14/business/gm-ford-electric-vehicles-batteries.html">G.M. and Ford Race to Try to Catch Up to China on Batteries</a>
             <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-14-05-10-00 +0000</span></div>
+            nyt, 
+            <span class="datetime">2026-12-14-15-49-50 +0000</span></div>
             </li>
         
 
@@ -146,6 +146,13 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
+            <li><a href="https://www.nytimes.com/2026/12/14/business/bp-north-sea-serica-energy.html">BP Strikes $3.6 Billion Deal to Sell Its Last North Sea Business</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-14-14-02-51 +0000</span></div>
+            </li>
+        
+
             <li><a href="https://nypost.com/2026/12/14/business/hackers-exploit-microsoft-vulnerability-use-ai-to-breach-80-government-agencies/">Hackers exploit Microsoft vulnerability, use AI to breach 80 government agencies, alarming data shows</a>
             <div class='byline small text-muted'>
             nypost, 
@@ -153,24 +160,17 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
+            <li><a href="https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss">US signs trade deals with Vietnam and India at G20</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-15-04-05-57 +0000</span></div>
+            </li>
+        
+
             <li><a href="https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss">Teenager pleads not guilty to murder of Liang Jie Cai in New York subway attack</a>
             <div class='byline small text-muted'>
             bbc, 
             <span class="datetime">2026-12-14-22-25-15 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/14/world/asia/china-europe-g20-trade-tensions-tariffs.html">Xi Warns Europe Not to Try to Cut China Out</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-14-12-40-46 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.chicagotribune.com/2026/12/14/supreme-court-ten-commandments-schools/">Supreme Court leaves in place laws in 2 states requiring Ten Commandments in public schools</a>
-            <div class='byline small text-muted'>
-            chitri, 
-            <span class="datetime">2026-12-14-17-58-19 +0000</span></div>
             </li>
         
     </ul>
@@ -194,17 +194,17 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/14/us-news/cali-supremes-block-most-gavin-newsom-death-row-reprieves/">Gavin Newsom&#8217;s death row plan set to be blown out of the water in shock Supreme Court decision</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-15-01-37-10 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.cbc.ca/news/politics/livestory/india-prime-minister-narendra-modi-visit-canada-toronto-rally-live-updates-9.7456812?cmp=rss">Trade deal between Canada and India taking 'final shape,' Modi tells Toronto rally</a>
             <div class='byline small text-muted'>
             cbc, 
             <span class="datetime">2026-12-11-18-00-13 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/14/us-news/cali-supremes-block-most-gavin-newsom-death-row-reprieves/">Gavin Newsom&#8217;s death row plan set to be blown out of the water in shock Supreme Court decision</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-15-01-37-10 +0000</span></div>
             </li>
         
 
@@ -256,150 +256,136 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
     <h2>All 1h</h2>
     <ul>
         
-            <li><a href="https://nypost.com/2026/12/14/world-news/us-officials-warn-tourists-popular-island-hot-spot-barbados-carries-new-safety-warning/">US officials warn tourists popular island hot spot Barbados carries new safety warning</a>
+            <li><a href="https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit">G20 Live Updates: Divisions Over War in Ukraine Show as Putin Addresses Summit</a>
             <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-15-03-56-23 +0000</span></div>
+            nyt, 
+            <span class="datetime">2026-12-15-04-54-14 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.washingtonpost.com/nation/2026/12/14/california-supreme-court-weighs-legality-newsoms-death-row-commutations/">California&#8217;s high court says it may reject Newsom&#8217;s death row mass commutation</a>
+            <div class='byline small text-muted'>
+            wapo, 
+            <span class="datetime">2026-12-15-04-50-11 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.washingtonpost.com/nation/2026/12/14/california-supreme-court-weighs-legality-newsoms-death-row-commutations/">California&#8217;s high court says it may reject Newsom&#8217;s death row mass commutation</a>
+            <div class='byline small text-muted'>
+            wapo, 
+            <span class="datetime">2026-12-15-04-50-11 +0000</span></div>
             </li>
         
 
             <li><a href="https://www.startribune.com/trumps-florida-g20-summit-will-have-a-mar-a-lago-dinner-party-but-some-missing-leaders/601944918">G20 summit opens with leaders split on AI governance, trade and Ukraine</a>
             <div class='byline small text-muted'>
             startribune, 
-            <span class="datetime">2026-12-15-03-55-02 +0000</span></div>
+            <span class="datetime">2026-12-15-04-45-03 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.startribune.com/minnesota-timberwolves-utah-jazz-score-today-live-lamelo-ball-return-injury-ayo-dosunmu-stats/601938949">Live: Wolves lead Utah late with LaMelo Ball back from injury</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-15-03-53-19 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit">G20 Live Updates: Divisions Over War in Ukraine Show as Putin Addresses Summit</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-15-03-45-24 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/14/us-news/portos-bakery-takes-aim-at-pastry-resellers-cashing-in-on-its-popular-treats/">LA&#8217;s favorite bakery chain battles black market pastry dealers selling treats out of car trunks</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-15-03-42-50 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/14/us-news/13-year-old-speedster-leads-police-on-90-mph-chase-in-moms-stolen-car-cops/">13-year-old speedster leads police on 90 mph chase in mom&#8217;s stolen car: cops</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-15-03-40-03 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/14/us/newsom-death-row-california-supreme-court.html">California Supreme Court Poised to Block Newsom&#8217;s Death Row Commutations</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-15-03-36-39 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/14/business/warren-buffett-will-beneficiaries.html">Warren Buffett Didn&#8217;t Forget Employees, Journalists and a Bridge Partner in His Will</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-15-03-32-34 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.latimes.com/california/story/2026-12-14/person-critically-injured-in-shooting-on-10-freeway-lane-closures-back-up-traffic-for-miles">Person critically injured in shooting on 10 Freeway; lane closures back up traffic for miles</a>
-            <div class='byline small text-muted'>
-            latimes, 
-            <span class="datetime">2026-12-15-03-29-12 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/politics/2026/12/14/trump-holds-g-20-dinner-mar-a-lago-snarling-florida-traffic/">Trump hosts world leaders for lavish G-20 dinner, snarling Florida traffic</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-15-03-12-08 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/14/us/politics/melania-trump-g20-nuclear-technology.html">On G20 Sidelines, Melania Trump Adopts New Cause: Nuclear Technology Education</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-15-03-10-54 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/14/us/politics/melania-trump-g20-nuclear-technology.html">On G20 Sidelines, Melania Trump Adopts New Cause: Nuclear Technology Education</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-15-03-10-54 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/world/2026/12/14/venezuelas-acting-president-announces-sweeping-pardon-more-than-1000-people/">Venezuela&#8217;s acting president announces sweeping pardon of more than 1,000 people</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-15-03-06-49 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/14/us-news/off-duty-philly-firefighter-fatally-shot-after-accidentally-entering-wrong-home/">Off-duty Philly firefighter fatally shot after accidentally entering wrong home</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-15-03-06-18 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/14/world/asia/thailand-drugs-precursors.html">From Perfume to Meth: How Traffickers Are Using Chemicals Too Common to Ban</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-15-03-00-19 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/14/world/asia/thailand-drugs-precursors.html">From Perfume to Meth: How Traffickers Are Using Chemicals Too Common to Ban</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-15-03-00-19 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/14/us-news/dave-keunings-wife-broke-both-feet-escaping-la-home-break-in/">Rock star shares video of burglars ransacking $17M LA mansion after wife leapt from window with baby</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-15-03-00-01 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/world/china/on-the-edge-of-a-remote-desert-china-expands-a-laboratory-for-drone-warfare-5c62871c?mod=rss_worldnews">On the Edge of a Remote Desert, China Expands a Laboratory for Drone Warfare</a>
+            <li><a href="https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-may-be-weighed-by-fed-rate-hike-expectations-7276e2d8?mod=rss_markets_main">Yen Edges Higher Against Dollar as Intervention Risks Loom</a>
             <div class='byline small text-muted'>
             wsj, 
-            <span class="datetime">2026-12-15-03-00-00 +0000</span></div>
+            <span class="datetime">2026-12-15-04-38-00 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.startribune.com/beyond-the-pail-this-minnesota-made-bucket-is-bluesky-viral/601945533">Beyond the pail: This Minnesota-made bucket is Bluesky viral</a>
+            <li><a href="https://www.wsj.com/world/americas/colombia-severs-diplomatic-ties-with-cuba-and-nicaragua-caa1f09a?mod=rss_worldnews">Colombia Severs Diplomatic Ties with Cuba and Nicaragua</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-15-04-30-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/world/americas/colombia-severs-diplomatic-ties-with-cuba-and-nicaragua-caa1f09a?mod=rss_socialpoliticsfeed">Colombian President Abelardo de la Espriella said Monday that he was cutting diplomatic ties with Cuba and Nicaragua, pointing to human-rights abuses in Latin America&#8217;s two left-wing dictatorships</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-15-04-30-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.startribune.com/minnesota-timberwolves-utah-jazz-score-today-live-lamelo-ball-return-injury-ayo-dosunmu-stats/601938949">Live: Wolves survive late surge to win in Utah as LaMelo Ball returns</a>
             <div class='byline small text-muted'>
             startribune, 
-            <span class="datetime">2026-12-15-02-58-22 +0000</span></div>
+            <span class="datetime">2026-12-15-04-25-48 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.washingtonpost.com/nation/2026/12/14/california-supreme-court-weighs-legality-newsoms-death-row-commutations/">California&#8217;s high court says it may reject Newsom&#8217;s death row mass commutation</a>
+            <li><a href="https://nypost.com/2026/12/14/us-news/trump-thanks-desantis-for-clearing-florida-highway-for-g20-travel/">Trump thanks DeSantis for G20 highway closures for world leaders to travel to Mar-a-Lago</a>
             <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-15-02-58-12 +0000</span></div>
+            nypost, 
+            <span class="datetime">2026-12-15-04-16-14 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.washingtonpost.com/nation/2026/12/14/california-supreme-court-weighs-legality-newsoms-death-row-commutations/">California&#8217;s high court says it may reject Newsom&#8217;s death row mass commutation</a>
+            <li><a href="https://nypost.com/2026/12/14/us-news/trump-thanks-desantis-for-clearing-florida-highway-for-g20-travel/">Trump thanks DeSantis for G20 highway closures for world leaders to travel to Mar-a-Lago</a>
             <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-15-02-58-12 +0000</span></div>
+            nypost, 
+            <span class="datetime">2026-12-15-04-16-14 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss">Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-15-04-15-13 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss">'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-15-04-14-31 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss">'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-15-04-14-31 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/world/china/chinas-economy-sputters-further-leaving-exports-as-the-only-plus-eeb3710f?mod=rss_worldnews">China&#8217;s Economy Sputters Further, Leaving Exports as the Only Plus</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-15-04-12-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.startribune.com/fema-disaster-aid-halt-minnesota-tim-walz-donald-trump/601945587">Trump administration freezes FEMA aid to Minnesota</a>
+            <div class='byline small text-muted'>
+            startribune, 
+            <span class="datetime">2026-12-15-04-07-55 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss">US signs trade deals with Vietnam and India at G20</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-15-04-05-57 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss">US signs trade deals with Vietnam and India at G20</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-15-04-05-57 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss">US signs trade deals with Vietnam and India at G20</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-15-04-05-57 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss">US signs trade deals with Vietnam and India at G20</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-15-04-05-57 +0000</span></div>
             </li>
         
     </ul>
@@ -409,6 +395,139 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
     <h2>All 24h</h2>
     <ul>
         
+            <li><a href="https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit">G20 Live Updates: Divisions Over War in Ukraine Show as Putin Addresses Summit</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-15-04-54-14 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.washingtonpost.com/nation/2026/12/14/california-supreme-court-weighs-legality-newsoms-death-row-commutations/">California&#8217;s high court says it may reject Newsom&#8217;s death row mass commutation</a>
+            <div class='byline small text-muted'>
+            wapo, 
+            <span class="datetime">2026-12-15-04-50-11 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.washingtonpost.com/nation/2026/12/14/california-supreme-court-weighs-legality-newsoms-death-row-commutations/">California&#8217;s high court says it may reject Newsom&#8217;s death row mass commutation</a>
+            <div class='byline small text-muted'>
+            wapo, 
+            <span class="datetime">2026-12-15-04-50-11 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.startribune.com/trumps-florida-g20-summit-will-have-a-mar-a-lago-dinner-party-but-some-missing-leaders/601944918">G20 summit opens with leaders split on AI governance, trade and Ukraine</a>
+            <div class='byline small text-muted'>
+            startribune, 
+            <span class="datetime">2026-12-15-04-45-03 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-may-be-weighed-by-fed-rate-hike-expectations-7276e2d8?mod=rss_markets_main">Yen Edges Higher Against Dollar as Intervention Risks Loom</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-15-04-38-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/world/americas/colombia-severs-diplomatic-ties-with-cuba-and-nicaragua-caa1f09a?mod=rss_worldnews">Colombia Severs Diplomatic Ties with Cuba and Nicaragua</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-15-04-30-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/world/americas/colombia-severs-diplomatic-ties-with-cuba-and-nicaragua-caa1f09a?mod=rss_socialpoliticsfeed">Colombian President Abelardo de la Espriella said Monday that he was cutting diplomatic ties with Cuba and Nicaragua, pointing to human-rights abuses in Latin America&#8217;s two left-wing dictatorships</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-15-04-30-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.startribune.com/minnesota-timberwolves-utah-jazz-score-today-live-lamelo-ball-return-injury-ayo-dosunmu-stats/601938949">Live: Wolves survive late surge to win in Utah as LaMelo Ball returns</a>
+            <div class='byline small text-muted'>
+            startribune, 
+            <span class="datetime">2026-12-15-04-25-48 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/14/us-news/trump-thanks-desantis-for-clearing-florida-highway-for-g20-travel/">Trump thanks DeSantis for G20 highway closures for world leaders to travel to Mar-a-Lago</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-15-04-16-14 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/14/us-news/trump-thanks-desantis-for-clearing-florida-highway-for-g20-travel/">Trump thanks DeSantis for G20 highway closures for world leaders to travel to Mar-a-Lago</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-15-04-16-14 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss">Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-15-04-15-13 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss">'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-15-04-14-31 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss">'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-15-04-14-31 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/world/china/chinas-economy-sputters-further-leaving-exports-as-the-only-plus-eeb3710f?mod=rss_worldnews">China&#8217;s Economy Sputters Further, Leaving Exports as the Only Plus</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-15-04-12-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.startribune.com/fema-disaster-aid-halt-minnesota-tim-walz-donald-trump/601945587">Trump administration freezes FEMA aid to Minnesota</a>
+            <div class='byline small text-muted'>
+            startribune, 
+            <span class="datetime">2026-12-15-04-07-55 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss">US signs trade deals with Vietnam and India at G20</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-15-04-05-57 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss">US signs trade deals with Vietnam and India at G20</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-15-04-05-57 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss">US signs trade deals with Vietnam and India at G20</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-15-04-05-57 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss">US signs trade deals with Vietnam and India at G20</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-15-04-05-57 +0000</span></div>
+            </li>
+        
+
             <li><a href="https://nypost.com/2026/12/14/world-news/us-officials-warn-tourists-popular-island-hot-spot-barbados-carries-new-safety-warning/">US officials warn tourists popular island hot spot Barbados carries new safety warning</a>
             <div class='byline small text-muted'>
             nypost, 
@@ -416,24 +535,17 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.startribune.com/trumps-florida-g20-summit-will-have-a-mar-a-lago-dinner-party-but-some-missing-leaders/601944918">G20 summit opens with leaders split on AI governance, trade and Ukraine</a>
+            <li><a href="https://www.washingtonpost.com/politics/2026/12/14/trump-holds-g-20-dinner-mar-a-lago-snarling-florida-traffic/">Trump hosts world leaders for lavish G-20 dinner, snarling Florida traffic</a>
             <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-15-03-55-02 +0000</span></div>
+            wapo, 
+            <span class="datetime">2026-12-15-03-56-22 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.startribune.com/minnesota-timberwolves-utah-jazz-score-today-live-lamelo-ball-return-injury-ayo-dosunmu-stats/601938949">Live: Wolves lead Utah late with LaMelo Ball back from injury</a>
+            <li><a href="https://www.startribune.com/bob-lessard-longtime-lawmaker-legendary-conservation-advocate-dies-at-95/601945367">Bob Lessard, longtime lawmaker, legendary conservation advocate, dies at 95</a>
             <div class='byline small text-muted'>
             startribune, 
-            <span class="datetime">2026-12-15-03-53-19 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit">G20 Live Updates: Divisions Over War in Ukraine Show as Putin Addresses Summit</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-15-03-45-24 +0000</span></div>
+            <span class="datetime">2026-12-15-03-50-02 +0000</span></div>
             </li>
         
 
@@ -469,13 +581,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-15-03-29-12 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/politics/2026/12/14/trump-holds-g-20-dinner-mar-a-lago-snarling-florida-traffic/">Trump hosts world leaders for lavish G-20 dinner, snarling Florida traffic</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-15-03-12-08 +0000</span></div>
             </li>
         
 
@@ -539,27 +644,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             startribune, 
             <span class="datetime">2026-12-15-02-58-22 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/nation/2026/12/14/california-supreme-court-weighs-legality-newsoms-death-row-commutations/">California&#8217;s high court says it may reject Newsom&#8217;s death row mass commutation</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-15-02-58-12 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/nation/2026/12/14/california-supreme-court-weighs-legality-newsoms-death-row-commutations/">California&#8217;s high court says it may reject Newsom&#8217;s death row mass commutation</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-15-02-58-12 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-may-be-weighed-by-fed-rate-hike-expectations-7276e2d8?mod=rss_markets_main">Asian Currencies Mostly Weaken on Risk-Off Sentiment</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-15-02-55-00 +0000</span></div>
             </li>
         
 
@@ -654,14 +738,14 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss">First major redesign of Euro banknotes revealed</a>
+            <li><a href="https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss">First major redesign of euro banknotes revealed</a>
             <div class='byline small text-muted'>
             bbc, 
             <span class="datetime">2026-12-15-02-21-05 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss">First major redesign of Euro banknotes revealed</a>
+            <li><a href="https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss">First major redesign of euro banknotes revealed</a>
             <div class='byline small text-muted'>
             bbc, 
             <span class="datetime">2026-12-15-02-21-05 +0000</span></div>
@@ -700,6 +784,13 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-15-02-06-59 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/c893rvrl5n29o?at_medium=RSS&at_campaign=rss">Judge throws out classified leak case against former FBI boss James Comey</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-15-02-06-56 +0000</span></div>
             </li>
         
 
@@ -763,13 +854,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nypost, 
             <span class="datetime">2026-12-15-01-37-10 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.startribune.com/fema-disaster-aid-halt-minnesota-tim-walz-donald-trump/601945587">Trump administration freezes FEMA aid to Minnesota</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-15-01-36-21 +0000</span></div>
             </li>
         
 
@@ -840,13 +924,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nyt, 
             <span class="datetime">2026-12-15-01-00-11 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss">Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-15-00-57-29 +0000</span></div>
             </li>
         
 
@@ -973,6 +1050,13 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             chitri, 
             <span class="datetime">2026-12-15-00-22-15 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://48hills.org/2026/12/screen-grabs-tune-in-turn-on-drop-out-watch-dune-3/">Screen Grabs: Tune in, turn on, drop out&#8230; watch &#8216;Dune 3&#8217;?</a>
+            <div class='byline small text-muted'>
+            48hills, 
+            <span class="datetime">2026-12-15-00-22-00 +0000</span></div>
             </li>
         
 
@@ -1120,13 +1204,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nyt, 
             <span class="datetime">2026-12-14-23-50-01 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/14/us-news/hochul-signs-law-allowing-ny-judges-to-set-sentences-lower-than-the-mandatory-minimum/">Hochul signs law allowing NY judges to set sentences lower than the mandatory minimum</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-14-23-45-41 +0000</span></div>
             </li>
         
 
@@ -3216,13 +3293,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/14/us-news/trump-adds-arch-to-his-doral-golf-course-to-greet-world-leaders-arriving-for-g20/">Trump adds arch to his Doral golf course to greet world leaders arriving for G20</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-14-14-10-23 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.wsj.com/buyside/personal-finance/banking/best-high-yield-savings-account?mod=rss_worldnews">Best High-Yield Savings Accounts of December 2026: Up to 5.00%</a>
             <div class='byline small text-muted'>
             wsj, 
@@ -3657,14 +3727,14 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.latimes.com/california/story/2026-12-14/jake-reiner-interview-rob-reiner-nick-reiner-no-argument-conan-obrien-party">Jake Reiner speaks out on parents' deaths, says there was 'no argument' at Conan O'Brien party</a>
+            <li><a href="https://www.latimes.com/california/story/2026-12-14/food-trucks-family-union-station-after-party-enliven-ramans-inauguration">Food trucks, family and a Union Station after-party enliven Raman's inauguration</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-14-11-00-00 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.latimes.com/california/story/2026-12-14/food-trucks-family-union-station-after-party-enliven-ramans-inauguration">Food trucks, family and a Union Station after-party enliven Raman's inauguration</a>
+            <li><a href="https://www.latimes.com/california/story/2026-12-14/jake-reiner-interview-rob-reiner-nick-reiner-no-argument-conan-obrien-party">Jake Reiner speaks out on parents' deaths, says there was 'no argument' at Conan O'Brien party</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-14-11-00-00 +0000</span></div>
@@ -4090,34 +4160,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <span class="datetime">2026-12-14-05-10-00 +0000</span></div>
             </li>
         
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss">Anthropic boss says 'we don't know how' AI models work</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-14-04-45-19 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss">Anthropic boss says 'we don't know how' AI models work</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-14-04-45-19 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.chicagotribune.com/2026/12/13/bulls-ayo-dosumnu-wicker-park/">Former Chicago Bulls player Ayo Dosumnu sells Wicker Park home for nearly $2M</a>
-            <div class='byline small text-muted'>
-            chitri, 
-            <span class="datetime">2026-12-14-04-27-28 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.chicagotribune.com/2026/12/13/matt-forte-chicago-bears-river-north/">Former Bears player Matt Forte lists River North mansion for $4.8M</a>
-            <div class='byline small text-muted'>
-            chitri, 
-            <span class="datetime">2026-12-14-03-58-44 +0000</span></div>
-            </li>
-        
     </ul>
 </div>
 
@@ -4125,6 +4167,139 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
     <h2>All 7d</h2>
     <ul>
         
+            <li><a href="https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit">G20 Live Updates: Divisions Over War in Ukraine Show as Putin Addresses Summit</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-15-04-54-14 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.washingtonpost.com/nation/2026/12/14/california-supreme-court-weighs-legality-newsoms-death-row-commutations/">California&#8217;s high court says it may reject Newsom&#8217;s death row mass commutation</a>
+            <div class='byline small text-muted'>
+            wapo, 
+            <span class="datetime">2026-12-15-04-50-11 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.washingtonpost.com/nation/2026/12/14/california-supreme-court-weighs-legality-newsoms-death-row-commutations/">California&#8217;s high court says it may reject Newsom&#8217;s death row mass commutation</a>
+            <div class='byline small text-muted'>
+            wapo, 
+            <span class="datetime">2026-12-15-04-50-11 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.startribune.com/trumps-florida-g20-summit-will-have-a-mar-a-lago-dinner-party-but-some-missing-leaders/601944918">G20 summit opens with leaders split on AI governance, trade and Ukraine</a>
+            <div class='byline small text-muted'>
+            startribune, 
+            <span class="datetime">2026-12-15-04-45-03 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-may-be-weighed-by-fed-rate-hike-expectations-7276e2d8?mod=rss_markets_main">Yen Edges Higher Against Dollar as Intervention Risks Loom</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-15-04-38-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/world/americas/colombia-severs-diplomatic-ties-with-cuba-and-nicaragua-caa1f09a?mod=rss_worldnews">Colombia Severs Diplomatic Ties with Cuba and Nicaragua</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-15-04-30-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/world/americas/colombia-severs-diplomatic-ties-with-cuba-and-nicaragua-caa1f09a?mod=rss_socialpoliticsfeed">Colombian President Abelardo de la Espriella said Monday that he was cutting diplomatic ties with Cuba and Nicaragua, pointing to human-rights abuses in Latin America&#8217;s two left-wing dictatorships</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-15-04-30-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.startribune.com/minnesota-timberwolves-utah-jazz-score-today-live-lamelo-ball-return-injury-ayo-dosunmu-stats/601938949">Live: Wolves survive late surge to win in Utah as LaMelo Ball returns</a>
+            <div class='byline small text-muted'>
+            startribune, 
+            <span class="datetime">2026-12-15-04-25-48 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/14/us-news/trump-thanks-desantis-for-clearing-florida-highway-for-g20-travel/">Trump thanks DeSantis for G20 highway closures for world leaders to travel to Mar-a-Lago</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-15-04-16-14 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/14/us-news/trump-thanks-desantis-for-clearing-florida-highway-for-g20-travel/">Trump thanks DeSantis for G20 highway closures for world leaders to travel to Mar-a-Lago</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-15-04-16-14 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss">Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-15-04-15-13 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss">'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-15-04-14-31 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss">'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-15-04-14-31 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/world/china/chinas-economy-sputters-further-leaving-exports-as-the-only-plus-eeb3710f?mod=rss_worldnews">China&#8217;s Economy Sputters Further, Leaving Exports as the Only Plus</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-15-04-12-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.startribune.com/fema-disaster-aid-halt-minnesota-tim-walz-donald-trump/601945587">Trump administration freezes FEMA aid to Minnesota</a>
+            <div class='byline small text-muted'>
+            startribune, 
+            <span class="datetime">2026-12-15-04-07-55 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss">US signs trade deals with Vietnam and India at G20</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-15-04-05-57 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss">US signs trade deals with Vietnam and India at G20</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-15-04-05-57 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss">US signs trade deals with Vietnam and India at G20</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-15-04-05-57 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss">US signs trade deals with Vietnam and India at G20</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-15-04-05-57 +0000</span></div>
+            </li>
+        
+
             <li><a href="https://nypost.com/2026/12/14/world-news/us-officials-warn-tourists-popular-island-hot-spot-barbados-carries-new-safety-warning/">US officials warn tourists popular island hot spot Barbados carries new safety warning</a>
             <div class='byline small text-muted'>
             nypost, 
@@ -4132,24 +4307,17 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.startribune.com/trumps-florida-g20-summit-will-have-a-mar-a-lago-dinner-party-but-some-missing-leaders/601944918">G20 summit opens with leaders split on AI governance, trade and Ukraine</a>
+            <li><a href="https://www.washingtonpost.com/politics/2026/12/14/trump-holds-g-20-dinner-mar-a-lago-snarling-florida-traffic/">Trump hosts world leaders for lavish G-20 dinner, snarling Florida traffic</a>
             <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-15-03-55-02 +0000</span></div>
+            wapo, 
+            <span class="datetime">2026-12-15-03-56-22 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.startribune.com/minnesota-timberwolves-utah-jazz-score-today-live-lamelo-ball-return-injury-ayo-dosunmu-stats/601938949">Live: Wolves lead Utah late with LaMelo Ball back from injury</a>
+            <li><a href="https://www.startribune.com/bob-lessard-longtime-lawmaker-legendary-conservation-advocate-dies-at-95/601945367">Bob Lessard, longtime lawmaker, legendary conservation advocate, dies at 95</a>
             <div class='byline small text-muted'>
             startribune, 
-            <span class="datetime">2026-12-15-03-53-19 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit">G20 Live Updates: Divisions Over War in Ukraine Show as Putin Addresses Summit</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-15-03-45-24 +0000</span></div>
+            <span class="datetime">2026-12-15-03-50-02 +0000</span></div>
             </li>
         
 
@@ -4185,13 +4353,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-15-03-29-12 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/politics/2026/12/14/trump-holds-g-20-dinner-mar-a-lago-snarling-florida-traffic/">Trump hosts world leaders for lavish G-20 dinner, snarling Florida traffic</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-15-03-12-08 +0000</span></div>
             </li>
         
 
@@ -4255,27 +4416,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             startribune, 
             <span class="datetime">2026-12-15-02-58-22 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/nation/2026/12/14/california-supreme-court-weighs-legality-newsoms-death-row-commutations/">California&#8217;s high court says it may reject Newsom&#8217;s death row mass commutation</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-15-02-58-12 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/nation/2026/12/14/california-supreme-court-weighs-legality-newsoms-death-row-commutations/">California&#8217;s high court says it may reject Newsom&#8217;s death row mass commutation</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-15-02-58-12 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-may-be-weighed-by-fed-rate-hike-expectations-7276e2d8?mod=rss_markets_main">Asian Currencies Mostly Weaken on Risk-Off Sentiment</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-15-02-55-00 +0000</span></div>
             </li>
         
 
@@ -4370,14 +4510,14 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss">First major redesign of Euro banknotes revealed</a>
+            <li><a href="https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss">First major redesign of euro banknotes revealed</a>
             <div class='byline small text-muted'>
             bbc, 
             <span class="datetime">2026-12-15-02-21-05 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss">First major redesign of Euro banknotes revealed</a>
+            <li><a href="https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss">First major redesign of euro banknotes revealed</a>
             <div class='byline small text-muted'>
             bbc, 
             <span class="datetime">2026-12-15-02-21-05 +0000</span></div>
@@ -4416,6 +4556,13 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-15-02-06-59 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/c893rvrl5n29o?at_medium=RSS&at_campaign=rss">Judge throws out classified leak case against former FBI boss James Comey</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-15-02-06-56 +0000</span></div>
             </li>
         
 
@@ -4479,13 +4626,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nypost, 
             <span class="datetime">2026-12-15-01-37-10 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.startribune.com/fema-disaster-aid-halt-minnesota-tim-walz-donald-trump/601945587">Trump administration freezes FEMA aid to Minnesota</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-15-01-36-21 +0000</span></div>
             </li>
         
 
@@ -4556,13 +4696,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nyt, 
             <span class="datetime">2026-12-15-01-00-11 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss">Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-15-00-57-29 +0000</span></div>
             </li>
         
 
@@ -4689,6 +4822,13 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             chitri, 
             <span class="datetime">2026-12-15-00-22-15 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://48hills.org/2026/12/screen-grabs-tune-in-turn-on-drop-out-watch-dune-3/">Screen Grabs: Tune in, turn on, drop out&#8230; watch &#8216;Dune 3&#8217;?</a>
+            <div class='byline small text-muted'>
+            48hills, 
+            <span class="datetime">2026-12-15-00-22-00 +0000</span></div>
             </li>
         
 
@@ -4836,13 +4976,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nyt, 
             <span class="datetime">2026-12-14-23-50-01 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/14/us-news/hochul-signs-law-allowing-ny-judges-to-set-sentences-lower-than-the-mandatory-minimum/">Hochul signs law allowing NY judges to set sentences lower than the mandatory minimum</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-14-23-45-41 +0000</span></div>
             </li>
         
 
@@ -6932,13 +7065,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/14/us-news/trump-adds-arch-to-his-doral-golf-course-to-greet-world-leaders-arriving-for-g20/">Trump adds arch to his Doral golf course to greet world leaders arriving for G20</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-14-14-10-23 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.wsj.com/buyside/personal-finance/banking/best-high-yield-savings-account?mod=rss_worldnews">Best High-Yield Savings Accounts of December 2026: Up to 5.00%</a>
             <div class='byline small text-muted'>
             wsj, 
@@ -7373,14 +7499,14 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.latimes.com/california/story/2026-12-14/jake-reiner-interview-rob-reiner-nick-reiner-no-argument-conan-obrien-party">Jake Reiner speaks out on parents' deaths, says there was 'no argument' at Conan O'Brien party</a>
+            <li><a href="https://www.latimes.com/california/story/2026-12-14/food-trucks-family-union-station-after-party-enliven-ramans-inauguration">Food trucks, family and a Union Station after-party enliven Raman's inauguration</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-14-11-00-00 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.latimes.com/california/story/2026-12-14/food-trucks-family-union-station-after-party-enliven-ramans-inauguration">Food trucks, family and a Union Station after-party enliven Raman's inauguration</a>
+            <li><a href="https://www.latimes.com/california/story/2026-12-14/jake-reiner-interview-rob-reiner-nick-reiner-no-argument-conan-obrien-party">Jake Reiner speaks out on parents' deaths, says there was 'no argument' at Conan O'Brien party</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-14-11-00-00 +0000</span></div>
@@ -9445,13 +9571,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.wsj.com/articles/vance-warns-of-revolution-if-gop-rejects-populism-07e37327?mod=rss_worldnews">Vance Warns of &#8216;Revolution&#8217; if GOP Rejects Populism</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-12-12-02-00 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.latimes.com/california/story/2026-12-12/off-duty-federal-agent-suspected-in-fatal-san-francisco-road-rage-shooting">Off-duty federal agent suspected in fatal San Francisco road-rage shooting, police say</a>
             <div class='byline small text-muted'>
             latimes, 
@@ -9543,13 +9662,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.latimes.com/california/story/2026-12-12/lapd-special-operations-division">Inside the shadowy LAPD unit that sends officers deep undercover to bust fellow cops</a>
-            <div class='byline small text-muted'>
-            latimes, 
-            <span class="datetime">2026-12-12-11-00-00 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.latimes.com/california/story/2026-12-12/worth-girvan-returns-to-la-city-hall-as-council-member-for-west-san-fernando-valley">Worth Girvan returns to L.A. City Hall as council member for West San Fernando Valley</a>
             <div class='byline small text-muted'>
             latimes, 
@@ -9558,6 +9670,13 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
         
 
             <li><a href="https://www.latimes.com/california/story/2026-12-12/jose-ugarte-brings-oaxacan-roots-south-central-upbringing-to-la-city-hall">Jose Ugarte brings Oaxacan roots, South Central upbringing to L.A. City Hall</a>
+            <div class='byline small text-muted'>
+            latimes, 
+            <span class="datetime">2026-12-12-11-00-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.latimes.com/california/story/2026-12-12/lapd-special-operations-division">Inside the shadowy LAPD unit that sends officers deep undercover to bust fellow cops</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-12-11-00-00 +0000</span></div>
@@ -10285,13 +10404,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.wsj.com/politics/policy/trump-to-hold-up-saudi-nuclear-deal-over-israel-normalization-6bc19027?mod=rss_worldnews">Trump to Hold Up Saudi Nuclear Deal Over Israel Normalization</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-11-20-49-00 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.wsj.com/politics/policy/trump-to-hold-up-saudi-nuclear-deal-over-israel-normalization-6bc19027?mod=rss_socialpoliticsfeed">Trump makes an 11th-hour demand to Saudi Arabia: Establish diplomatic relations with Israel or the nuclear deal doesn&#8217;t go through</a>
             <div class='byline small text-muted'>
             wsj, 
@@ -10964,14 +11076,14 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.latimes.com/california/story/2026-12-11/nithya-raman-nerd-mayor">Arellano: Why Nithya Raman needs to nerd out to be a successful mayor</a>
+            <li><a href="https://www.latimes.com/california/story/2026-12-11/oly-unite">L.A.'s powerful Unite Here union is escalating its battle with L.A. Olympics organizers</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-11-11-00-00 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.latimes.com/california/story/2026-12-11/oly-unite">L.A.'s powerful Unite Here union is escalating its battle with L.A. Olympics organizers</a>
+            <li><a href="https://www.latimes.com/environment/story/2026-12-11/elevated-cases-of-blood-cancer-found-near-aliso-canyon">Elevated cases of blood cancer found near Aliso Canyon</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-11-11-00-00 +0000</span></div>
@@ -10985,7 +11097,7 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.latimes.com/environment/story/2026-12-11/elevated-cases-of-blood-cancer-found-near-aliso-canyon">Elevated cases of blood cancer found near Aliso Canyon</a>
+            <li><a href="https://www.latimes.com/california/story/2026-12-11/nithya-raman-nerd-mayor">Arellano: Why Nithya Raman needs to nerd out to be a successful mayor</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-11-11-00-00 +0000</span></div>
@@ -11853,13 +11965,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/cwly4e14vxxzo?at_medium=RSS&at_campaign=rss">Iceland supermarket bought jet before boss was made UK cost-of-living champion</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-10-14-17-21 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.wsj.com/economy/jobs/u-s-jobless-claims-rise-but-remain-low-33c10bf5?mod=rss_socialeconomyfeed">U.S. Jobless Claims Rise but Remain Low</a>
             <div class='byline small text-muted'>
             wsj, 
@@ -11920,13 +12025,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-12-10-11-58-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss">Data of 1.7 million passengers stolen in Singapore Changi airport hack</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-10-11-25-53 +0000</span></div>
             </li>
         
 
@@ -12000,20 +12098,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.latimes.com/california/story/2026-12-10/coming-after-all-jews-culver-city-man-had-guns-made-threats-police-say">'Coming after all Jews': Culver City man with weapons cache made disturbing threats, police say</a>
-            <div class='byline small text-muted'>
-            latimes, 
-            <span class="datetime">2026-12-10-11-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.latimes.com/california/story/2026-12-10/la-firefighter-dragged-unhoused-woman-from-tent-in-sexual-assault-incident-prosecutors-say">L.A. firefighter dragged unhoused woman from tent in sexual assault incident, prosecutors allege</a>
-            <div class='byline small text-muted'>
-            latimes, 
-            <span class="datetime">2026-12-10-11-00-00 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.latimes.com/california/story/2026-12-10/atty-gen-bonta-strikes-deal-with-la-over-probe-sparked-by-city-hall-audio-leak">Atty. Gen. Bonta strikes deal with L.A. over probe sparked by City Hall audio leak</a>
             <div class='byline small text-muted'>
             latimes, 
@@ -12022,6 +12106,20 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
         
 
             <li><a href="https://www.latimes.com/business/story/2026-12-10/no-room-for-error-how-local-builder-landed-endeavour-in-la">A $2-billion shuttle and no room for error: How a local builder landed Endeavour in L.A.</a>
+            <div class='byline small text-muted'>
+            latimes, 
+            <span class="datetime">2026-12-10-11-00-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.latimes.com/california/story/2026-12-10/coming-after-all-jews-culver-city-man-had-guns-made-threats-police-say">'Coming after all Jews': Culver City man with weapons cache made disturbing threats, police say</a>
+            <div class='byline small text-muted'>
+            latimes, 
+            <span class="datetime">2026-12-10-11-00-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.latimes.com/california/story/2026-12-10/la-firefighter-dragged-unhoused-woman-from-tent-in-sexual-assault-incident-prosecutors-say">L.A. firefighter dragged unhoused woman from tent in sexual assault incident, prosecutors allege</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-10-11-00-00 +0000</span></div>
@@ -12109,13 +12207,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-12-10-02-16-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://48hills.org/2026/12/lurie-mahmood-want-to-cut-public-services-and-give-a-huge-tax-break-to-the-very-rich/">Lurie, Mahmood want to cut public services and give a huge tax break to the very rich</a>
-            <div class='byline small text-muted'>
-            48hills, 
-            <span class="datetime">2026-12-10-02-15-51 +0000</span></div>
             </li>
         
 
@@ -13299,20 +13390,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             bbc, 
             <span class="datetime">2026-12-08-05-53-15 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/economy/trade/chinas-export-machine-roared-on-in-november-8671a9b0?mod=rss_socialeconomyfeed">Chinese exports jumped more than 30% from a year earlier in November, putting the country on track to surpass its $1.19 trillion trade surplus last year</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-08-04-13-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.latimes.com/sports/lakers/story/2026-12-07/jeanie-buss-lakers-sale-josh-kushner">Buss family closing in on agreement to sell its Lakers stake to Joshua Kushner-led group</a>
-            <div class='byline small text-muted'>
-            latimes, 
-            <span class="datetime">2026-12-08-04-07-56 +0000</span></div>
             </li>
         
     </ul>
