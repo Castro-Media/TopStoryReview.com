@@ -1,5 +1,821 @@
 [
   {
+    "headline": "Oil Futures End Week Higher on Stepped-Up Middle East Tensions",
+    "link": "https://www.wsj.com/finance/commodities-futures/oil-declines-market-caught-between-geopolitical-risk-rising-supply-503db0a4?mod=rss_markets_main",
+    "source": "wsj",
+    "pubdate": "2026-12-18-20-52-00 +0000"
+  },
+  {
+    "headline": "Live: Mangione tells family of slain health care exec that his apology was sincere",
+    "link": "https://www.startribune.com/luigi-mangione-sentencing-brian-thompson/601948942",
+    "source": "startribune",
+    "pubdate": "2026-12-18-20-51-51 +0000"
+  },
+  {
+    "headline": "Missing New Hampshire Pilot Has Left the U.S., Police Say",
+    "link": "https://www.nytimes.com/2026/12/17/us/new-hampshire-pilot-missing-andrew-mahn.html",
+    "source": "nyt",
+    "pubdate": "2026-12-18-20-51-15 +0000"
+  },
+  {
+    "headline": "Opinion | A Sports Mogul’s Bewildering Insurance Scandal",
+    "link": "https://www.wsj.com/opinion/a-sports-moguls-bewildering-insurance-scandal-7908cb3b?mod=pls_whats_news_us_business_f",
+    "source": "wsj",
+    "pubdate": "2026-12-18-20-50-00 +0000"
+  },
+  {
+    "headline": "Fed Vote on Bank Rules Shows Trump’s Influence",
+    "link": "https://www.nytimes.com/2026/12/18/business/fed-bank-rules-trump-influence.html",
+    "source": "nyt",
+    "pubdate": "2026-12-18-20-49-02 +0000"
+  },
+  {
+    "headline": "Opinion | The Lesson of Macy Gilliam’s DIY Sweater",
+    "link": "https://www.wsj.com/opinion/the-lesson-of-macy-gilliams-diy-sweater-d8821db7?mod=rss_usnews",
+    "source": "wsj",
+    "pubdate": "2026-12-18-20-49-00 +0000"
+  },
+  {
+    "headline": "Furious California parents and students revolt over plans to replace their school with Mandarin immersion campus",
+    "link": "https://nypost.com/2026/12/18/us-news/sf-parents-fume-over-plan-to-revamp-school-for-mandarin-immersion/",
+    "source": "nypost",
+    "pubdate": "2026-12-18-20-48-04 +0000"
+  },
+  {
+    "headline": "Opinion | New Year’s Resolutions for Democrats",
+    "link": "https://www.wsj.com/opinion/new-years-resolutions-for-democrats-56d58449?mod=rss_usnews",
+    "source": "wsj",
+    "pubdate": "2026-12-18-20-48-00 +0000"
+  },
+  {
+    "headline": "Australia Inquiry Finds Flawed Process Allowed Bondi Gunmen to Obtain Forearms",
+    "link": "https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html",
+    "source": "nyt",
+    "pubdate": "2026-12-18-20-46-49 +0000"
+  },
+  {
+    "headline": "Australia Inquiry Finds Flawed Process Allowed Bondi Gunmen to Obtain Forearms",
+    "link": "https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html",
+    "source": "nyt",
+    "pubdate": "2026-12-18-20-46-49 +0000"
+  },
+  {
+    "headline": "Senate Panel Demands Intelligence Reports on Chip Diversion to China",
+    "link": "https://www.nytimes.com/2026/12/18/us/politics/senate-intelligence-chips-china.html",
+    "source": "nyt",
+    "pubdate": "2026-12-18-20-41-04 +0000"
+  },
+  {
+    "headline": "Senate Panel Demands Intelligence Reports on Chip Diversion to China",
+    "link": "https://www.nytimes.com/2026/12/18/us/politics/senate-intelligence-chips-china.html",
+    "source": "nyt",
+    "pubdate": "2026-12-18-20-41-04 +0000"
+  },
+  {
+    "headline": "Jacky Liang remembered as devoted, hardworking family man during tearful goodbye: ‘You can rest now’",
+    "link": "https://nypost.com/2026/12/18/us-news/jacky-liang-remembered-as-devoted-hardworking-family-man-during-tearful-goodbye/",
+    "source": "nypost",
+    "pubdate": "2026-12-18-20-38-23 +0000"
+  },
+  {
+    "headline": "Arkansas Supreme Court Chief Justice Karen Baker Appeals Suspension",
+    "link": "https://www.nytimes.com/2026/12/18/us/arkansas-chief-justice-karen-baker.html",
+    "source": "nyt",
+    "pubdate": "2026-12-18-20-37-27 +0000"
+  },
+  {
+    "headline": "Opinion | Could ‘Airplane!’ Be Made Today?",
+    "link": "https://www.wsj.com/opinion/could-airplane-be-made-today-aba35f64?mod=rss_usnews",
+    "source": "wsj",
+    "pubdate": "2026-12-18-20-37-00 +0000"
+  },
+  {
+    "headline": "What to Know About ‘Dunesday,’ the Parallel Releases of ‘Dune’ and ‘Avengers’",
+    "link": "https://www.nytimes.com/2026/12/18/movies/avengers-doomsday-dune-part-three-dunesday-release.html",
+    "source": "nyt",
+    "pubdate": "2026-12-18-20-36-27 +0000"
+  },
+  {
+    "headline": "At least 3 infants in Gaza have died from extreme cold since winter began, officials say",
+    "link": "https://www.cbc.ca/news/world/children-die-cold-gaza-strip-9.7467761?cmp=rss",
+    "source": "cbc",
+    "pubdate": "2026-12-18-20-36-16 +0000"
+  },
+  {
+    "headline": "'Claremont lost a true champion.' Beloved elementary school principal dies after being hit by car",
+    "link": "https://www.latimes.com/california/story/2026-12-18/claremont-principal-amy-stanger-dies-after-being-hit-by-car",
+    "source": "latimes",
+    "pubdate": "2026-12-18-20-33-33 +0000"
+  },
+  {
+    "headline": "Judge in Luigi Mangione sentencing hears from victims’ family and co-workers",
+    "link": "https://www.chicagotribune.com/2026/12/18/luigi-mangione-sentence/",
+    "source": "chitri",
+    "pubdate": "2026-12-18-20-33-33 +0000"
+  },
+  {
+    "headline": "California restaurant with fully French wine list closes after two years — blaming rising costs",
+    "link": "https://nypost.com/2026/12/18/business/swanky-california-restaurant-with-french-wine-menu-closing-in-2027/",
+    "source": "nypost",
+    "pubdate": "2026-12-18-20-32-58 +0000"
+  },
+  {
+    "headline": "House Panel Says GOP Lawmaker Received $450,000 in Mystery Cash",
+    "link": "https://www.wsj.com/politics/policy/house-panel-says-gop-lawmaker-received-450-000-in-mystery-cash-f520e346?mod=rss_usnews",
+    "source": "wsj",
+    "pubdate": "2026-12-18-20-31-00 +0000"
+  },
+  {
+    "headline": "The House Ethics Committee voted to refer outgoing Rep. Cory Mills to the DOJ for criminal investigation after uncovering that he received $450,000 from an unknown source during his time in Congress",
+    "link": "https://www.wsj.com/politics/policy/house-panel-says-gop-lawmaker-received-450-000-in-mystery-cash-f520e346?mod=rss_socialpoliticsfeed",
+    "source": "wsj",
+    "pubdate": "2026-12-18-20-31-00 +0000"
+  },
+  {
+    "headline": "U.S. Natural Gas Futures End Week With Losses",
+    "link": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-extend-selling-db3783e2?mod=rss_markets_main",
+    "source": "wsj",
+    "pubdate": "2026-12-18-20-30-00 +0000"
+  },
+  {
+    "headline": "New York City Says Goodbye to Jie Cai ‘Jacky’ Liang",
+    "link": "https://www.wsj.com/us-news/new-york-city-says-goodbye-to-jie-cai-jacky-liang-6691afa5?mod=rss_usnews",
+    "source": "wsj",
+    "pubdate": "2026-12-18-20-29-00 +0000"
+  },
+  {
+    "headline": "Optimum raised some cable bills by $20 before bankruptcy. Could customers face more hikes?",
+    "link": "https://nypost.com/2026/12/18/business/optimum-raised-some-cable-bills-by-20-before-bankruptcy-could-customers-face-more-hikes/",
+    "source": "nypost",
+    "pubdate": "2026-12-18-20-27-27 +0000"
+  },
+  {
+    "headline": "'A narcissistic spoiled kid' - Brian Thompson's tearful family address Mangione in court",
+    "link": "https://www.bbc.co.uk/news/articles/cqd010ej0977o?at_medium=RSS&at_campaign=rss",
+    "source": "bbc",
+    "pubdate": "2026-12-18-20-24-07 +0000"
+  },
+  {
+    "headline": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
+    "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+    "source": "bbc",
+    "pubdate": "2026-12-18-20-23-54 +0000"
+  },
+  {
+    "headline": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
+    "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+    "source": "bbc",
+    "pubdate": "2026-12-18-20-23-54 +0000"
+  },
+  {
+    "headline": "Israel busts Hamas network preparing coordinated wave of attacks",
+    "link": "https://nypost.com/2026/12/18/world-news/israel-busts-hamas-network-preparing-coordinated-wave-of-attacks/",
+    "source": "nypost",
+    "pubdate": "2026-12-18-20-23-15 +0000"
+  },
+  {
+    "headline": "Opinion | Gavin Newsom and the War on the Death Penalty",
+    "link": "https://www.wsj.com/opinion/gavin-newsom-and-the-war-on-the-death-penalty-5e4cdd02?mod=rss_usnews",
+    "source": "wsj",
+    "pubdate": "2026-12-18-20-19-00 +0000"
+  },
+  {
+    "headline": "A turbulent eight years for Walz, right to the end",
+    "link": "https://www.startribune.com/tim-walz-tenure/601945180",
+    "source": "startribune",
+    "pubdate": "2026-12-18-20-12-44 +0000"
+  },
+  {
+    "headline": "ICE agents have vast discretion on who they target, S.F. director says",
+    "link": "https://missionlocal.org/2026/12/ice-field-director-bay-area-targeting-field-coordination-centers/",
+    "source": "missionlocal",
+    "pubdate": "2026-12-18-20-11-39 +0000"
+  },
+  {
+    "headline": "This Year’s Biggest News Stories, From Artificial Intelligence to the Iran War to America’s 250th, as Told by WSJ",
+    "link": "https://www.wsj.com/business/biggest-news-stories-2026-artificial-intelligence-iran-war-ee625352?mod=rss_usnews",
+    "source": "wsj",
+    "pubdate": "2026-12-18-20-04-00 +0000"
+  },
+  {
+    "headline": "This Year’s Biggest News Stories, From Artificial Intelligence to the Iran War to America’s 250th, as Told by WSJ",
+    "link": "https://www.wsj.com/business/biggest-news-stories-2026-artificial-intelligence-iran-war-ee625352?mod=rss_worldnews",
+    "source": "wsj",
+    "pubdate": "2026-12-18-20-04-00 +0000"
+  },
+  {
+    "headline": "This Year’s Biggest News Stories, From Artificial Intelligence to the Iran War to America’s 250th, as Told by WSJ",
+    "link": "https://www.wsj.com/business/biggest-news-stories-2026-artificial-intelligence-iran-war-ee625352?mod=pls_whats_news_us_business_f",
+    "source": "wsj",
+    "pubdate": "2026-12-18-20-04-00 +0000"
+  },
+  {
+    "headline": "9 Ways Science Is Under Siege",
+    "link": "https://www.nytimes.com/2026/12/18/science/science-under-siege-takeaways-trump.html",
+    "source": "nyt",
+    "pubdate": "2026-12-18-20-03-45 +0000"
+  },
+  {
+    "headline": "A look back at some of the newsmakers who died during the year",
+    "link": "https://www.wsj.com/politics/a-look-back-at-those-who-died-in-2026-e1cb0737?mod=rss_socialpoliticsfeed",
+    "source": "wsj",
+    "pubdate": "2026-12-18-20-03-00 +0000"
+  },
+  {
+    "headline": "Excelsior Buzz: Break into song at the laundromat",
+    "link": "https://missionlocal.org/2026/12/excelsior-buzz-break-into-song-at-the-laundromat/",
+    "source": "missionlocal",
+    "pubdate": "2026-12-18-20-00-00 +0000"
+  },
+  {
+    "headline": "Why your emergency fund doesn't belong in your checking account",
+    "link": "https://www.washingtonpost.com/business/2026/12/18/why-your-emergency-fund-doesnt-belong-your-checking-account/",
+    "source": "wapo",
+    "pubdate": "2026-12-18-20-00-00 +0000"
+  },
+  {
+    "headline": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+    "link": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
+    "source": "bbc",
+    "pubdate": "2026-12-18-19-57-35 +0000"
+  },
+  {
+    "headline": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+    "link": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
+    "source": "bbc",
+    "pubdate": "2026-12-18-19-57-35 +0000"
+  },
+  {
+    "headline": "Arby’s worker spits in customer’s food, allegedly giving her herpes — but denies it’s against the law",
+    "link": "https://nypost.com/2026/12/18/us-news/arrested-arbys-worker-argues-spitting-in-customers-food-isnt-serious-crime/",
+    "source": "nypost",
+    "pubdate": "2026-12-18-19-57-29 +0000"
+  },
+  {
+    "headline": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+    "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+    "source": "bbc",
+    "pubdate": "2026-12-18-19-55-02 +0000"
+  },
+  {
+    "headline": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+    "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+    "source": "bbc",
+    "pubdate": "2026-12-18-19-55-02 +0000"
+  },
+  {
+    "headline": "Stephen Miller recruits Jan. 6 rally organizer for senior White House role",
+    "link": "https://www.washingtonpost.com/politics/2026/12/18/stephen-miller-gives-senior-job-caroline-wren-jan-6-rally-organizer/",
+    "source": "wapo",
+    "pubdate": "2026-12-18-19-53-58 +0000"
+  },
+  {
+    "headline": "Incoming Hennepin County Attorney picks familiar name for second-in-command",
+    "link": "https://www.startribune.com/cedrick-frazier-new-leadership/601948712",
+    "source": "startribune",
+    "pubdate": "2026-12-18-19-51-25 +0000"
+  },
+  {
+    "headline": "Fresh talks on future of Chagos Islands set for new year",
+    "link": "https://www.bbc.co.uk/news/articles/c6wy4y9ekyypo?at_medium=RSS&at_campaign=rss",
+    "source": "bbc",
+    "pubdate": "2026-12-18-19-50-41 +0000"
+  },
+  {
+    "headline": "Fresh talks on future of Chagos Islands set for new year",
+    "link": "https://www.bbc.co.uk/news/articles/c6wy4y9ekyypo?at_medium=RSS&at_campaign=rss",
+    "source": "bbc",
+    "pubdate": "2026-12-18-19-50-41 +0000"
+  },
+  {
+    "headline": "Terrifying rise in cancer cases rocks tranquil California street — as victims point the finger",
+    "link": "https://nypost.com/2026/12/18/us-news/chiquita-canyon-landfill-families-face-christmas-eviction/",
+    "source": "nypost",
+    "pubdate": "2026-12-18-19-49-31 +0000"
+  },
+  {
+    "headline": "Chilling new details released after 23-year-old tourist found dead in tropical pool villa",
+    "link": "https://nypost.com/2026/12/18/world-news/new-details-after-tourist-byron-haddow-found-dead-in-bali-villa/",
+    "source": "nypost",
+    "pubdate": "2026-12-18-19-49-29 +0000"
+  },
+  {
+    "headline": "L.A. Mayor Raman targets graffiti and roadside dumping in new executive order",
+    "link": "https://www.latimes.com/california/story/2026-12-18/mayor-raman-targets-graffiti-dumped-couches-in-new-order",
+    "source": "latimes",
+    "pubdate": "2026-12-18-19-48-08 +0000"
+  },
+  {
+    "headline": "Former 'Scrubs' producer convicted of sexually assaulting women he lured to his home",
+    "link": "https://www.latimes.com/california/story/2026-12-18/sex-crimes-trial-scrubs-producer-verdict",
+    "source": "latimes",
+    "pubdate": "2026-12-18-19-46-33 +0000"
+  },
+  {
+    "headline": "NJ grandpa in fatal Jersey Shore boat crash that killed 2 grandkids is indicted",
+    "link": "https://nypost.com/2026/12/18/us-news/nj-grandpa-in-fatal-jersey-shore-boat-crash-that-killed-2-grandkids-is-indicted/",
+    "source": "nypost",
+    "pubdate": "2026-12-18-19-45-27 +0000"
+  },
+  {
+    "headline": "Opinion | JD Vance Has Good Questions, Bad Solutions",
+    "link": "https://www.wsj.com/opinion/jd-vance-has-good-questions-bad-solutions-7aa3bbcf?mod=rss_usnews",
+    "source": "wsj",
+    "pubdate": "2026-12-18-19-45-00 +0000"
+  },
+  {
+    "headline": "Billionaire blocks Santa from landing in iconic ski town: ‘I’m about to be Scrooge’",
+    "link": "https://www.washingtonpost.com/nation/2026/12/18/cloudflare-ceo-matthew-prince-blocks-santa-landing-park-city/",
+    "source": "wapo",
+    "pubdate": "2026-12-18-19-45-00 +0000"
+  },
+  {
+    "headline": "Opinion | The Fed’s Inflation Target Will Hurt Our Kids",
+    "link": "https://www.wsj.com/opinion/the-feds-inflation-target-will-hurt-our-kids-6d87645c?mod=rss_usnews",
+    "source": "wsj",
+    "pubdate": "2026-12-18-19-42-00 +0000"
+  },
+  {
+    "headline": "Casino that greeted generations of Californians on road trips to Las Vegas is about to be demolished",
+    "link": "https://nypost.com/2026/12/18/us-news/iconic-nevada-hotel-and-casino-to-be-demolished-in-early-2027/",
+    "source": "nypost",
+    "pubdate": "2026-12-18-19-38-41 +0000"
+  },
+  {
+    "headline": "Gavin Newsom takes swipe at 2028 Dem rival — who fires back with Epstein files jab",
+    "link": "https://nypost.com/2026/12/18/us-news/gavin-newsom-takes-swipe-at-2028-dem-rival-who-fires-back-with-epstein-files-jab/",
+    "source": "nypost",
+    "pubdate": "2026-12-18-19-36-24 +0000"
+  },
+  {
+    "headline": "Gavin Newsom takes swipe at 2028 Dem rival — who fires back with Epstein files jab",
+    "link": "https://nypost.com/2026/12/18/us-news/gavin-newsom-takes-swipe-at-2028-dem-rival-who-fires-back-with-epstein-files-jab/",
+    "source": "nypost",
+    "pubdate": "2026-12-18-19-36-24 +0000"
+  },
+  {
+    "headline": "Chuck Schumer outlines priorities for Senate Dems in 2027 — but leaves out two big base demands",
+    "link": "https://nypost.com/2026/12/18/us-news/chuck-schumer-outlines-nine-priorities-for-senate-dems-in-2027-but-leaves-out-two-big-base-demands/",
+    "source": "nypost",
+    "pubdate": "2026-12-18-19-35-08 +0000"
+  },
+  {
+    "headline": "Chuck Schumer outlines priorities for Senate Dems in 2027 — but leaves out two big base demands",
+    "link": "https://nypost.com/2026/12/18/us-news/chuck-schumer-outlines-nine-priorities-for-senate-dems-in-2027-but-leaves-out-two-big-base-demands/",
+    "source": "nypost",
+    "pubdate": "2026-12-18-19-35-08 +0000"
+  },
+  {
+    "headline": "Gillibrand eyes two biggest GOP Senate targets, predicts AOC victory — and leaves Fetterman hanging",
+    "link": "https://nypost.com/2026/12/18/us-news/gillibrand-eyes-two-biggest-gop-senate-flips-predicts-aoc-victory-and-leaves-fetterman-hanging/",
+    "source": "nypost",
+    "pubdate": "2026-12-18-19-30-38 +0000"
+  },
+  {
+    "headline": "Gillibrand eyes two biggest GOP Senate targets, predicts AOC victory — and leaves Fetterman hanging",
+    "link": "https://nypost.com/2026/12/18/us-news/gillibrand-eyes-two-biggest-gop-senate-flips-predicts-aoc-victory-and-leaves-fetterman-hanging/",
+    "source": "nypost",
+    "pubdate": "2026-12-18-19-30-38 +0000"
+  },
+  {
+    "headline": "Luigi Mangione ‘is more than his worst act,’ deserves freedom one day, defense says — lauding killer’s ‘humble’ wealthy family",
+    "link": "https://nypost.com/2026/12/18/us-news/luigi-mangione-is-more-than-his-worst-act-deserves-to-be-free-one-day-defense-says-lauding-killers-humble-wealthy-family/",
+    "source": "nypost",
+    "pubdate": "2026-12-18-19-29-25 +0000"
+  },
+  {
+    "headline": "A farm bill finally passes Congress, with big help from Minnesotans",
+    "link": "https://www.startribune.com/a-farm-bill-finally-passes-congress-with-big-help-from-minnesotans/601948185",
+    "source": "startribune",
+    "pubdate": "2026-12-18-19-27-56 +0000"
+  },
+  {
+    "headline": "Warby Parker’s Next Big Bet: Smart Glasses",
+    "link": "https://www.nytimes.com/2026/12/18/business/dealbook/warby-parker-smart-glasses.html",
+    "source": "nyt",
+    "pubdate": "2026-12-18-19-25-28 +0000"
+  },
+  {
+    "headline": "'Birds not of a feather': Friendly turkey spotted hanging out with wild peacocks in Arcadia",
+    "link": "https://www.latimes.com/california/story/2026-12-18/family-finds-friendly-turkey-hanging-out-with-wild-peacocks-in-arcadia",
+    "source": "latimes",
+    "pubdate": "2026-12-18-19-24-30 +0000"
+  },
+  {
+    "headline": "‘It Just Exploded’: Big Turnout in Liang Jiecai Protests Stuns Activists",
+    "link": "https://www.nytimes.com/2026/12/18/us/liang-jiecai-protests-chinese-americans.html",
+    "source": "nyt",
+    "pubdate": "2026-12-18-19-24-04 +0000"
+  },
+  {
+    "headline": "Firefighters in Chile Started a Deadly Fire. Police Still Ask Why.",
+    "link": "https://www.nytimes.com/2026/12/18/world/americas/chile-wildfire-arson-firefighters.html",
+    "source": "nyt",
+    "pubdate": "2026-12-18-19-23-25 +0000"
+  },
+  {
+    "headline": "Firefighters in Chile Started a Deadly Fire. Police Still Ask Why.",
+    "link": "https://www.nytimes.com/2026/12/18/world/americas/chile-wildfire-arson-firefighters.html",
+    "source": "nyt",
+    "pubdate": "2026-12-18-19-23-25 +0000"
+  },
+  {
+    "headline": "Mexican Journalist Gets Justice Against the Man Convicted of Ordering Her Torture",
+    "link": "https://www.nytimes.com/2026/12/18/world/americas/mexico-lydia-cacho-governor-sentence.html",
+    "source": "nyt",
+    "pubdate": "2026-12-18-19-21-27 +0000"
+  },
+  {
+    "headline": "Mexican Journalist Gets Justice Against the Man Convicted of Ordering Her Torture",
+    "link": "https://www.nytimes.com/2026/12/18/world/americas/mexico-lydia-cacho-governor-sentence.html",
+    "source": "nyt",
+    "pubdate": "2026-12-18-19-21-27 +0000"
+  },
+  {
+    "headline": "OnlyFans superstar Sophie Rain reveals stunning multi-million dollar offer she received during battle with AI sex bots",
+    "link": "https://nypost.com/2026/12/18/business/onlyfans-superstar-sophie-rain-reveals-stunning-multi-million-dollar-offer-she-received-during-battle-with-ai-sex-bots/",
+    "source": "nypost",
+    "pubdate": "2026-12-18-19-18-47 +0000"
+  },
+  {
+    "headline": "Brian Thompson’s kin deliver gut-wrenching statements — as Luigi Mangione’s destroyed dad holds head in hands",
+    "link": "https://nypost.com/2026/12/18/us-news/brian-thompsons-kin-deliver-gut-wrenching-statements-as-luigi-mangiones-destroyed-dad-holds-head-in-hands/",
+    "source": "nypost",
+    "pubdate": "2026-12-18-19-12-42 +0000"
+  },
+  {
+    "headline": "Gold Gives Back Gains as Interest Rates Weigh",
+    "link": "https://www.wsj.com/finance/commodities-futures/gold-wavers-as-markets-weigh-central-bank-decisions-126126a9?mod=rss_markets_main",
+    "source": "wsj",
+    "pubdate": "2026-12-18-19-12-00 +0000"
+  },
+  {
+    "headline": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
+    "link": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
+    "source": "bbc",
+    "pubdate": "2026-12-18-19-09-26 +0000"
+  },
+  {
+    "headline": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
+    "link": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
+    "source": "bbc",
+    "pubdate": "2026-12-18-19-09-26 +0000"
+  },
+  {
+    "headline": "Mamdani pays tribute to subway beating victim Jacky Liang at funeral",
+    "link": "https://www.washingtonpost.com/nation/2026/12/18/mamdani-pays-tribute-subway-beating-victim-jacky-liang-funeral/",
+    "source": "wapo",
+    "pubdate": "2026-12-18-19-08-10 +0000"
+  },
+  {
+    "headline": "Watch WSJ Brussels Bureau Chief Dan Michaels explain how Trump’s trade policies have created a long-lasting economic rift between the U.S. and its allies",
+    "link": "https://www.wsj.com/economy/trade/eight-charts-showing-how-trumps-trade-breakup-will-outlast-him-7494854f?mod=rss_socialeconomyfeed",
+    "source": "wsj",
+    "pubdate": "2026-12-18-19-02-00 +0000"
+  },
+  {
+    "headline": "Eight Charts Showing How Trump’s Trade Breakup Will Outlast Him",
+    "link": "https://www.wsj.com/economy/trade/eight-charts-showing-how-trumps-trade-breakup-will-outlast-him-7494854f?mod=rss_worldnews",
+    "source": "wsj",
+    "pubdate": "2026-12-18-19-02-00 +0000"
+  },
+  {
+    "headline": "About 40 members of Congress hold Nvidia stock, with disclosed stakes totaling as much as $62 million, including lawmakers investigating the chip maker",
+    "link": "https://www.wsj.com/politics/policy/see-how-much-nvidia-stock-is-held-by-members-of-congress-fadcd9e0?mod=rss_socialpoliticsfeed",
+    "source": "wsj",
+    "pubdate": "2026-12-18-19-00-00 +0000"
+  },
+  {
+    "headline": "See How Much Nvidia Stock Is Held by Members of Congress",
+    "link": "https://www.wsj.com/politics/policy/see-how-much-nvidia-stock-is-held-by-members-of-congress-fadcd9e0?mod=pls_whats_news_us_business_f",
+    "source": "wsj",
+    "pubdate": "2026-12-18-19-00-00 +0000"
+  },
+  {
+    "headline": "See How Much Nvidia Stock Is Held by Members of Congress",
+    "link": "https://www.wsj.com/politics/policy/see-how-much-nvidia-stock-is-held-by-members-of-congress-fadcd9e0?mod=rss_markets_main",
+    "source": "wsj",
+    "pubdate": "2026-12-18-19-00-00 +0000"
+  },
+  {
+    "headline": "Trump sides with Russia and AI in a global summit",
+    "link": "https://www.washingtonpost.com/politics/2026/12/18/trump-sides-with-russia-ai-global-summit/",
+    "source": "wapo",
+    "pubdate": "2026-12-18-18-59-33 +0000"
+  },
+  {
+    "headline": "Student’s dad and brother seen battering her boyfriend after sneaking into high school",
+    "link": "https://nypost.com/2026/12/18/us-news/high-school-student-attacked-by-girlfriends-dad-brother-who-snuck-past-security-wild-video-shows/",
+    "source": "nypost",
+    "pubdate": "2026-12-18-18-59-14 +0000"
+  },
+  {
+    "headline": "‘A fantastic addition’: Greek restaurant now planned for former Buca di Beppo in Wheeling",
+    "link": "https://www.chicagotribune.com/2026/12/18/a-fantastic-addition-greek-restaurant-now-planned-for-former-buca-di-beppo-in-wheeling/",
+    "source": "chitri",
+    "pubdate": "2026-12-18-18-57-32 +0000"
+  },
+  {
+    "headline": "Defiance and Blame: The Commerce Secretary Goes Before Congress",
+    "link": "https://www.nytimes.com/2026/12/18/podcasts/the-daily/lutnick-hearing-nvidia-testimony-congress-senate.html",
+    "source": "nyt",
+    "pubdate": "2026-12-18-18-57-06 +0000"
+  },
+  {
+    "headline": "Defiance and Blame: The Commerce Secretary Goes Before Congress",
+    "link": "https://www.nytimes.com/2026/12/18/podcasts/the-daily/lutnick-hearing-nvidia-testimony-congress-senate.html",
+    "source": "nyt",
+    "pubdate": "2026-12-18-18-57-06 +0000"
+  },
+  {
+    "headline": "Ethics panel refers Rep. Cory Mills to DOJ over mysterious payments after inquiry",
+    "link": "https://www.washingtonpost.com/politics/2026/12/18/ethics-panel-refers-rep-cory-mills-doj-over-mysterious-payments-after-inquiry/",
+    "source": "wapo",
+    "pubdate": "2026-12-18-18-56-23 +0000"
+  },
+  {
+    "headline": "With Wary Eye on China, Japan Increases Military Spending to Record $410 Billion",
+    "link": "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html",
+    "source": "nyt",
+    "pubdate": "2026-12-18-18-51-46 +0000"
+  },
+  {
+    "headline": "With Wary Eye on China, Japan Increases Military Spending to Record $410 Billion",
+    "link": "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html",
+    "source": "nyt",
+    "pubdate": "2026-12-18-18-51-46 +0000"
+  },
+  {
+    "headline": "Family of unhinged woman slain in SF road rage clash demands manslaughter charges for CBP officer",
+    "link": "https://nypost.com/2026/12/18/us-news/olivia-quinns-family-calls-for-manslaughter-charges-against-officer-in-road-rage-shooting/",
+    "source": "nypost",
+    "pubdate": "2026-12-18-18-49-57 +0000"
+  },
+  {
+    "headline": "German States Vote to Explore a Ban on the Far-Right AfD Party",
+    "link": "https://www.nytimes.com/2026/12/18/world/europe/germany-afd-far-right.html",
+    "source": "nyt",
+    "pubdate": "2026-12-18-18-49-14 +0000"
+  },
+  {
+    "headline": "German States Vote to Explore a Ban on the Far-Right AfD Party",
+    "link": "https://www.nytimes.com/2026/12/18/world/europe/germany-afd-far-right.html",
+    "source": "nyt",
+    "pubdate": "2026-12-18-18-49-14 +0000"
+  },
+  {
+    "headline": "Cash App’s owner to pay nearly $1B to settle DOJ money laundering, trafficking charges – after execs laughed off crime surge",
+    "link": "https://nypost.com/2026/12/18/business/cash-apps-owner-to-pay-nearly-1b-over-rampant-money-laundering-human-trafficking-doj/",
+    "source": "nypost",
+    "pubdate": "2026-12-18-18-49-10 +0000"
+  },
+  {
+    "headline": "Congress Defied Trump on Epstein Files Transparency Act Veto by a Historic Margin",
+    "link": "https://www.nytimes.com/2026/12/18/us/politics/congress-trump-epstein-historic-veto-override.html",
+    "source": "nyt",
+    "pubdate": "2026-12-18-18-47-02 +0000"
+  },
+  {
+    "headline": "Congress Defied Trump on Epstein Files Transparency Act Veto by a Historic Margin",
+    "link": "https://www.nytimes.com/2026/12/18/us/politics/congress-trump-epstein-historic-veto-override.html",
+    "source": "nyt",
+    "pubdate": "2026-12-18-18-47-02 +0000"
+  },
+  {
+    "headline": "Luigi Mangione’s family makes first court appearance at sentencing — finally facing slain CEO Brian Thompson’s widow",
+    "link": "https://nypost.com/2026/12/18/us-news/luigi-mangiones-family-makes-first-court-appearance-at-sentencing-finally-facing-slain-ceo-brian-thompsons-widow/",
+    "source": "nypost",
+    "pubdate": "2026-12-18-18-36-44 +0000"
+  },
+  {
+    "headline": "Wild LA police chase ends in disaster for taco truck owner after suspect drives 25 miles on rims",
+    "link": "https://nypost.com/2026/12/18/us-news/stolen-mercedes-crashes-into-taco-truck-during-east-la-police-chase/",
+    "source": "nypost",
+    "pubdate": "2026-12-18-18-34-48 +0000"
+  },
+  {
+    "headline": "Steve Balich concedes Will County race to Sheri Boniecki-Cooling",
+    "link": "https://www.chicagotribune.com/2026/12/18/steve-balich-concedes-sheri-boniecki-cooling/",
+    "source": "chitri",
+    "pubdate": "2026-12-18-18-34-35 +0000"
+  },
+  {
+    "headline": "31 lucky New Yorkers branded with free trashy tattoos in bizarre  Department of Sanitation promo",
+    "link": "https://nypost.com/2026/12/18/us-news/31-lucky-winners-get-trashy-tats-from-city-sanitation-for-free/",
+    "source": "nypost",
+    "pubdate": "2026-12-18-18-33-43 +0000"
+  },
+  {
+    "headline": "Lender takes back downtown Minneapolis’ landmark Foshay Tower",
+    "link": "https://www.startribune.com/foshay-tower-fire-sale-loan-default-back-to-lender-deutsche-bank-downtown-minneapolis/601927457",
+    "source": "startribune",
+    "pubdate": "2026-12-18-18-26-24 +0000"
+  },
+  {
+    "headline": "Ukraine strikes Russian bridge to Crimea, Russia says",
+    "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+    "source": "bbc",
+    "pubdate": "2026-12-18-18-22-59 +0000"
+  },
+  {
+    "headline": "Ukraine strikes Russian bridge to Crimea, Russia says",
+    "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+    "source": "bbc",
+    "pubdate": "2026-12-18-18-22-59 +0000"
+  },
+  {
+    "headline": "NYC’s Mamdani-backed Amazon delivery bill has contractors and their drivers worried about jobs",
+    "link": "https://nypost.com/2026/12/18/business/nycs-mamdani-backed-amazon-delivery-bill-has-bronx-drivers-worried-about-their-jobs/",
+    "source": "nypost",
+    "pubdate": "2026-12-18-18-22-01 +0000"
+  },
+  {
+    "headline": "NYC’s Mamdani-backed Amazon delivery bill has contractors and their drivers worried about jobs",
+    "link": "https://nypost.com/2026/12/18/business/nycs-mamdani-backed-amazon-delivery-bill-has-bronx-drivers-worried-about-their-jobs/",
+    "source": "nypost",
+    "pubdate": "2026-12-18-18-22-01 +0000"
+  },
+  {
+    "headline": "Man acquitted in late LSU student Madison Brooks’ alleged rape, found guilty of video voyeurism",
+    "link": "https://nypost.com/2026/12/18/us-news/man-acquitted-in-late-lsu-student-madison-brooks-alleged-rape-found-guilty-of-video-voyeurism/",
+    "source": "nypost",
+    "pubdate": "2026-12-18-18-21-42 +0000"
+  },
+  {
+    "headline": "Taiwan’s Foxconn probing theft of alleged Nvidia computer chips sold in China",
+    "link": "https://nypost.com/2026/12/18/world-news/taiwans-foxconn-probing-theft-of-alleged-nvidia-computer-chips-sold-in-china/",
+    "source": "nypost",
+    "pubdate": "2026-12-18-18-19-18 +0000"
+  },
+  {
+    "headline": "Dubai Is Going to Extremes to Get Christmas Trees and Turkeys in Wartime",
+    "link": "https://www.wsj.com/world/middle-east/dubai-is-going-to-extremes-to-get-christmas-trees-and-turkeys-in-wartime-a4449568?mod=rss_worldnews",
+    "source": "wsj",
+    "pubdate": "2026-12-18-18-17-00 +0000"
+  },
+  {
+    "headline": "Dubai Is Going to Extremes to Get Christmas Trees and Turkeys in Wartime",
+    "link": "https://www.wsj.com/world/middle-east/dubai-is-going-to-extremes-to-get-christmas-trees-and-turkeys-in-wartime-a4449568?mod=pls_whats_news_us_business_f",
+    "source": "wsj",
+    "pubdate": "2026-12-18-18-17-00 +0000"
+  },
+  {
+    "headline": "Two Years After Brian Thompson’s Killing, UnitedHealthcare Remains a Target of Consumer Outrage",
+    "link": "https://www.nytimes.com/2026/12/18/nyregion/unitedhealthcare-cost-mangione-thompson.html",
+    "source": "nyt",
+    "pubdate": "2026-12-18-18-13-57 +0000"
+  },
+  {
+    "headline": "Devastated daughter reveals mom Nancy Keck was prepping for cruise just hours before vanishing: ‘Complete mystery’",
+    "link": "https://nypost.com/2026/12/18/us-news/devastated-daughter-reveals-mom-nancy-keck-was-prepping-for-cruise-just-hours-before-vanishing/",
+    "source": "nypost",
+    "pubdate": "2026-12-18-18-11-36 +0000"
+  },
+  {
+    "headline": "Richard Glossip, Former Death Row Inmate, Gets Time Served and Probation",
+    "link": "https://www.nytimes.com/2026/12/17/us/richard-glossip-death-row-inmate-sentence.html",
+    "source": "nyt",
+    "pubdate": "2026-12-18-18-07-21 +0000"
+  },
+  {
+    "headline": "5,000 Years of London History in 12 Objects",
+    "link": "https://www.nytimes.com/2026/12/18/arts/design/london-museum-highlights.html",
+    "source": "nyt",
+    "pubdate": "2026-12-18-18-00-00 +0000"
+  },
+  {
+    "headline": "Tragic new details revealed in Kyle Kennedy’s death certificate",
+    "link": "https://nypost.com/2026/12/18/us-news/tragic-new-details-revealed-in-kyle-kennedys-death-certificate/",
+    "source": "nypost",
+    "pubdate": "2026-12-18-17-59-39 +0000"
+  },
+  {
+    "headline": "Hip California neighborhood loses 2 pizza spots in a week",
+    "link": "https://nypost.com/2026/12/18/business/trendy-la-neighborhood-loses-two-popular-pizza-shops-in-one-week/",
+    "source": "nypost",
+    "pubdate": "2026-12-18-17-57-44 +0000"
+  },
+  {
+    "headline": "One State Tests a Tough New Limit on Being Too Drunk to Drive",
+    "link": "https://www.nytimes.com/2026/12/18/us/california-blood-alcohol-limit.html",
+    "source": "nyt",
+    "pubdate": "2026-12-18-17-51-42 +0000"
+  },
+  {
+    "headline": "The Congressional Budget Office boosted its previous U.S. economic forecasts",
+    "link": "https://www.wsj.com/economy/u-s-growth-forecast-looks-rosier-cbo-says-e910a847?mod=rss_socialeconomyfeed",
+    "source": "wsj",
+    "pubdate": "2026-12-18-17-49-00 +0000"
+  },
+  {
+    "headline": "U.S. Growth Forecast Looks Rosier, CBO Says",
+    "link": "https://www.wsj.com/economy/u-s-growth-forecast-looks-rosier-cbo-says-e910a847?mod=rss_markets_main",
+    "source": "wsj",
+    "pubdate": "2026-12-18-17-49-00 +0000"
+  },
+  {
+    "headline": "Touring Connecticut’s ‘Hallmark Country’ of Christmas Movie Locations",
+    "link": "https://www.nytimes.com/2026/12/18/travel/christmas-movies-hallmark-connecticut.html",
+    "source": "nyt",
+    "pubdate": "2026-12-18-17-42-21 +0000"
+  },
+  {
+    "headline": "Who Should Have Stopped Nvidia Chips From Reaching China?",
+    "link": "https://www.nytimes.com/video/business/100000011350267/who-should-have-stopped-nvidia-chips-from-reaching-china.html",
+    "source": "nyt",
+    "pubdate": "2026-12-18-17-42-05 +0000"
+  },
+  {
+    "headline": "Vang: Murder charges in Pretti’s death are a start. But ICE accountability can’t end there.",
+    "link": "https://www.startribune.com/mn-prosecutors-file-murder-charges-federal-agent-jesus-ochoa/601948946",
+    "source": "startribune",
+    "pubdate": "2026-12-18-17-36-43 +0000"
+  },
+  {
+    "headline": "Auto & Transport Roundup: Market Talk",
+    "link": "https://www.wsj.com/business/earnings/auto-transport-roundup-market-talk-c9dc40d1?mod=pls_whats_news_us_business_f",
+    "source": "wsj",
+    "pubdate": "2026-12-18-17-35-00 +0000"
+  },
+  {
+    "headline": "Auto & Transport Roundup: Market Talk",
+    "link": "https://www.wsj.com/business/earnings/auto-transport-roundup-market-talk-c9dc40d1?mod=rss_markets_main",
+    "source": "wsj",
+    "pubdate": "2026-12-18-17-35-00 +0000"
+  },
+  {
+    "headline": "Warning of ‘Revolution,’ Vance Tests Populist Themes With an Eye on 2028",
+    "link": "https://www.nytimes.com/2026/12/18/us/politics/vance-populism-economy.html",
+    "source": "nyt",
+    "pubdate": "2026-12-18-17-27-15 +0000"
+  },
+  {
+    "headline": "Warning of ‘Revolution,’ Vance Tests Populist Themes With an Eye on 2028",
+    "link": "https://www.nytimes.com/2026/12/18/us/politics/vance-populism-economy.html",
+    "source": "nyt",
+    "pubdate": "2026-12-18-17-27-15 +0000"
+  },
+  {
+    "headline": "Former California mayor busted on suspicion of DUI — just a week after leaving top job",
+    "link": "https://nypost.com/2026/12/18/us-news/ex-california-mayor-arrested-on-suspicion-of-dui-days-after-leaving-office/",
+    "source": "nypost",
+    "pubdate": "2026-12-18-17-21-49 +0000"
+  },
+  {
+    "headline": "Mourners chant 'We are Jacky' at funeral of Chinese man beaten in NYC subway station",
+    "link": "https://www.cbc.ca/news/world/new-york-subway-attack-jacky-liang-9.7467144?cmp=rss",
+    "source": "cbc",
+    "pubdate": "2026-12-18-17-17-04 +0000"
+  },
+  {
+    "headline": "Mangione to face sentencing Friday in Manhattan slaying of UnitedHealthcare CEO",
+    "link": "https://www.washingtonpost.com/national-security/2026/12/18/mangione-face-sentencing-friday-manhattan-slaying-unitedhealthcare-ceo/",
+    "source": "wapo",
+    "pubdate": "2026-12-18-17-15-37 +0000"
+  },
+  {
+    "headline": "2026 in Pictures",
+    "link": "https://www.nytimes.com/video/world/100000011318446/2026-in-pictures.html",
+    "source": "nyt",
+    "pubdate": "2026-12-18-17-11-59 +0000"
+  },
+  {
+    "headline": "Tourist tax is right thing to do, mayor insists",
+    "link": "https://www.bbc.co.uk/news/articles/cm4gnglpp342o?at_medium=RSS&at_campaign=rss",
+    "source": "bbc",
+    "pubdate": "2026-12-18-17-11-21 +0000"
+  },
+  {
+    "headline": "College Students Search for Spouses at Turning Point USA’s Speed-Dating Event",
+    "link": "https://www.nytimes.com/2026/12/18/us/politics/turning-point-usa-speed-dating.html",
+    "source": "nyt",
+    "pubdate": "2026-12-18-17-09-40 +0000"
+  },
+  {
+    "headline": "College Students Search for Spouses at Turning Point USA’s Speed-Dating Event",
+    "link": "https://www.nytimes.com/2026/12/18/us/politics/turning-point-usa-speed-dating.html",
+    "source": "nyt",
+    "pubdate": "2026-12-18-17-09-40 +0000"
+  },
+  {
+    "headline": "At least 16 migrants, including 8 children, killed in shipwreck off Italian island",
+    "link": "https://nypost.com/2026/12/18/world-news/at-least-16-migrants-including-8-children-killed-in-shipwreck-off-italian-island/",
+    "source": "nypost",
+    "pubdate": "2026-12-18-17-08-22 +0000"
+  },
+  {
+    "headline": "German Aircraft-Engine Supplier MTU Aero Weighs Bid for U.K.’s Melrose",
+    "link": "https://www.wsj.com/business/deals/german-aircraft-engine-supplier-mtu-aero-weighs-bid-for-u-k-s-melrose-81a307be?mod=pls_whats_news_us_business_f",
+    "source": "wsj",
+    "pubdate": "2026-12-18-17-04-00 +0000"
+  },
+  {
+    "headline": "At least 21 killed by mudslide in Peruvian Andes",
+    "link": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
+    "source": "bbc",
+    "pubdate": "2026-12-18-17-01-26 +0000"
+  },
+  {
     "headline": "Your kid may already have a Trump Account — here’s why you should claim it now",
     "link": "https://nypost.com/2026/12/18/business/your-kid-may-already-have-a-trump-account-heres-why-you-should-claim-it-now/",
     "source": "nypost",
@@ -12,13 +828,7 @@
     "pubdate": "2026-12-18-16-52-00 +0000"
   },
   {
-    "headline": "Trump admin tightens review of federal funding to Minnesota Department of Education",
-    "link": "https://nypost.com/2026/12/18/us-news/trump-admin-tightens-review-of-federal-funding-to-minnesota-department-of-education/",
-    "source": "nypost",
-    "pubdate": "2026-12-18-16-51-06 +0000"
-  },
-  {
-    "headline": "Trump admin tightens review of federal funding to Minnesota Department of Education",
+    "headline": "Trump admin tightens review of federal funding to Minnesota DOE after $250M fraud",
     "link": "https://nypost.com/2026/12/18/us-news/trump-admin-tightens-review-of-federal-funding-to-minnesota-department-of-education/",
     "source": "nypost",
     "pubdate": "2026-12-18-16-51-06 +0000"
@@ -30,22 +840,10 @@
     "pubdate": "2026-12-18-16-50-00 +0000"
   },
   {
-    "headline": "Polar vortex could bring Arctic blast of cold weather to US in January, forecasters warn",
-    "link": "https://nypost.com/2026/12/18/us-news/polar-vortex-could-bring-arctic-blast-of-cold-weather-to-us-forecasters/",
-    "source": "nypost",
-    "pubdate": "2026-12-18-16-48-37 +0000"
-  },
-  {
     "headline": "Burnham’s Plan to Abolish the House of Lords Has Run Into a Problem: King Charles",
     "link": "https://www.wsj.com/world/uk/burnhams-plan-to-abolish-the-house-of-lords-has-run-into-a-problem-king-charles-084577f8?mod=rss_worldnews",
     "source": "wsj",
     "pubdate": "2026-12-18-16-48-00 +0000"
-  },
-  {
-    "headline": "Live: Luigi Mangione to be sentenced for killing UnitedHealthcare CEO in NYC",
-    "link": "https://www.startribune.com/luigi-mangione-sentencing-brian-thompson/601948942",
-    "source": "startribune",
-    "pubdate": "2026-12-18-16-45-25 +0000"
   },
   {
     "headline": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
@@ -76,18 +874,6 @@
     "link": "https://www.bbc.co.uk/news/articles/cqn0d03ywprro?at_medium=RSS&at_campaign=rss",
     "source": "bbc",
     "pubdate": "2026-12-18-16-36-56 +0000"
-  },
-  {
-    "headline": "‘It Just Exploded’: Big Turnout in Liang Jiecai Protests Stuns Activists",
-    "link": "https://www.nytimes.com/2026/12/18/us/liang-jiecai-protests-chinese-americans.html",
-    "source": "nyt",
-    "pubdate": "2026-12-18-16-35-37 +0000"
-  },
-  {
-    "headline": "Fed Vote on Bank Rules Shows Trump’s Influence",
-    "link": "https://www.nytimes.com/2026/12/18/business/fed-bank-rules-trump-influence.html",
-    "source": "nyt",
-    "pubdate": "2026-12-18-16-35-25 +0000"
   },
   {
     "headline": "The Tug of War Between A.I. and Interest Rates in Your 401(k)",
@@ -132,16 +918,10 @@
     "pubdate": "2026-12-18-16-25-48 +0000"
   },
   {
-    "headline": "Bizarre moment massive sea lion goes rogue on California highway before cozying up on backyard couch",
-    "link": "https://nypost.com/2026/12/18/us-news/huge-california-sea-lion-blocks-traffic-takes-nap-on-couch-in-backyard/",
-    "source": "nypost",
-    "pubdate": "2026-12-18-16-25-38 +0000"
-  },
-  {
     "headline": "Navy Employees Are Charged With Selling Top-Secret Security Clearances",
     "link": "https://www.nytimes.com/2026/12/18/us/security-clearances-scheme-doj-charges.html",
     "source": "nyt",
-    "pubdate": "2026-12-18-16-24-37 +0000"
+    "pubdate": "2026-12-18-16-24-38 +0000"
   },
   {
     "headline": "At least 15 migrants dead as dinghy hits rocks off Italian island",
@@ -177,25 +957,13 @@
     "headline": "Sex Is Not a ‘Marital Duty,’ New French Law Makes Clear",
     "link": "https://www.nytimes.com/2026/12/18/world/europe/france-sex-marital-duty-law.html",
     "source": "nyt",
-    "pubdate": "2026-12-18-16-21-48 +0000"
+    "pubdate": "2026-12-18-16-21-49 +0000"
   },
   {
     "headline": "Sex Is Not a ‘Marital Duty,’ New French Law Makes Clear",
     "link": "https://www.nytimes.com/2026/12/18/world/europe/france-sex-marital-duty-law.html",
     "source": "nyt",
-    "pubdate": "2026-12-18-16-21-48 +0000"
-  },
-  {
-    "headline": "High school student busted smuggling enough fentanyl to kill thousands into ritzy California coastal enclave",
-    "link": "https://nypost.com/2026/12/18/us-news/socal-student-busted-with-165k-doses-of-fentanyl-on-commute-to-school/",
-    "source": "nypost",
-    "pubdate": "2026-12-18-16-21-38 +0000"
-  },
-  {
-    "headline": "5,000 Years of London History in 12 Objects",
-    "link": "https://www.nytimes.com/2026/12/18/arts/design/london-museum-highlights.html",
-    "source": "nyt",
-    "pubdate": "2026-12-18-16-16-57 +0000"
+    "pubdate": "2026-12-18-16-21-49 +0000"
   },
   {
     "headline": "Congress Clears First Long-Term Farm Bill in Nearly a Decade",
@@ -208,18 +976,6 @@
     "link": "https://www.nytimes.com/2026/12/18/us/politics/senate-passes-farm-bill.html",
     "source": "nyt",
     "pubdate": "2026-12-18-16-16-42 +0000"
-  },
-  {
-    "headline": "LI federal judge who moonlights as magician accused of bullying lawyers, hawking tricks in ethics flap",
-    "link": "https://nypost.com/2026/12/18/us-news/li-federal-judge-who-moonlights-as-magician-accused-of-bullying-lawyers-hawking-tricks-in-ethics-flap/",
-    "source": "nypost",
-    "pubdate": "2026-12-18-16-14-01 +0000"
-  },
-  {
-    "headline": "Senate passes Farm Bill delaying Trump’s SNAP cost shift to states, saving New York $2.3B",
-    "link": "https://nypost.com/2026/12/18/us-news/senate-passes-farm-bill-delaying-trumps-snap-cost-shift-to-states-saving-new-york-2-3b/",
-    "source": "nypost",
-    "pubdate": "2026-12-18-16-13-07 +0000"
   },
   {
     "headline": "Senate passes Farm Bill delaying Trump’s SNAP cost shift to states, saving New York $2.3B",
@@ -232,24 +988,6 @@
     "link": "https://nypost.com/2026/12/18/shopping/credit-karma-launches-free-federal-tax-filing-even-for-side-hustles/",
     "source": "nypost",
     "pubdate": "2026-12-18-16-12-03 +0000"
-  },
-  {
-    "headline": "Senate passes 5-year farm bill to shore up food and agriculture support, sending it to Trump",
-    "link": "https://www.startribune.com/senate-nearing-passage-of-5-year-farm-bill-to-bolster-food-and-agriculture-support/601948968",
-    "source": "startribune",
-    "pubdate": "2026-12-18-16-10-02 +0000"
-  },
-  {
-    "headline": "Early morning earthquake rattles serene California coastline",
-    "link": "https://nypost.com/2026/12/18/us-news/3-9-magnitude-earthquake-rattles-central-california-early-friday/",
-    "source": "nypost",
-    "pubdate": "2026-12-18-16-08-36 +0000"
-  },
-  {
-    "headline": "Virginia Giuffre family hails override of Trump Epstein files veto: ‘She’s dancing in the sky’",
-    "link": "https://nypost.com/2026/12/18/us-news/virginia-giuffre-family-hails-override-of-trump-epstein-files-veto-shes-dancing-in-the-sky/",
-    "source": "nypost",
-    "pubdate": "2026-12-18-16-07-37 +0000"
   },
   {
     "headline": "Virginia Giuffre family hails override of Trump Epstein files veto: ‘She’s dancing in the sky’",
@@ -276,40 +1014,16 @@
     "pubdate": "2026-12-18-16-03-19 +0000"
   },
   {
-    "headline": "Bodycam shows NJ police sergeant slurring her words in DUI bust outside daycare",
-    "link": "https://nypost.com/2026/12/18/us-news/bodycam-shows-nj-police-sergeant-slurring-her-words-in-dui-bust-outside-a-daycare/",
-    "source": "nypost",
-    "pubdate": "2026-12-18-16-01-58 +0000"
-  },
-  {
     "headline": "Beyond Meat founder resigns as CEO, company axing jobs after it ‘has not met expectations’",
     "link": "https://nypost.com/2026/12/18/business/beyond-meat-founder-ethan-brown-resigns-as-ceo/",
     "source": "nypost",
     "pubdate": "2026-12-18-16-01-42 +0000"
   },
   {
-    "headline": "House Panel Says GOP Lawmaker Received $450,000 in Mystery Cash",
-    "link": "https://www.wsj.com/politics/policy/house-panel-says-gop-lawmaker-received-450-000-in-mystery-cash-f520e346?mod=rss_usnews",
-    "source": "wsj",
-    "pubdate": "2026-12-18-16-01-00 +0000"
-  },
-  {
-    "headline": "The House Ethics Committee voted to refer outgoing Rep. Cory Mills to the DOJ for criminal investigation after uncovering that he received $450,000 from an unknown source during his time in Congress",
-    "link": "https://www.wsj.com/politics/policy/house-panel-says-gop-lawmaker-received-450-000-in-mystery-cash-f520e346?mod=rss_socialpoliticsfeed",
-    "source": "wsj",
-    "pubdate": "2026-12-18-16-01-00 +0000"
-  },
-  {
     "headline": "U.S. Treasury Yields Higher Before Shortened Holiday Week",
     "link": "https://www.wsj.com/finance/jgbs-fall-ahead-of-boj-meeting-outcome-dff7ba24?mod=rss_markets_main",
     "source": "wsj",
     "pubdate": "2026-12-18-16-00-00 +0000"
-  },
-  {
-    "headline": "Unhinged woman’s family threaten wrongful death suit after California road rage shooting",
-    "link": "https://nypost.com/2026/12/18/us-news/olivia-quinns-family-weighs-wrongful-death-suit-after-fatal-road-rage-shooting/",
-    "source": "nypost",
-    "pubdate": "2026-12-18-15-59-09 +0000"
   },
   {
     "headline": "Farmers poised for some relief as Congress passes first new farm bill in 8 years",
@@ -336,52 +1050,28 @@
     "pubdate": "2026-12-18-15-51-58 +0000"
   },
   {
-    "headline": "Christmas at the Supreme Court Has Not Always Been Merry",
-    "link": "https://www.nytimes.com/2026/12/17/us/politics/the-docket-supreme-court-christmas.html",
-    "source": "nyt",
-    "pubdate": "2026-12-18-15-51-42 +0000"
-  },
-  {
-    "headline": "Christmas at the Supreme Court Has Not Always Been Merry",
-    "link": "https://www.nytimes.com/2026/12/17/us/politics/the-docket-supreme-court-christmas.html",
-    "source": "nyt",
-    "pubdate": "2026-12-18-15-51-42 +0000"
-  },
-  {
-    "headline": "Roger becomes first chimp to get pacemaker, sanctuary says",
-    "link": "https://www.bbc.co.uk/news/articles/cx053352qemdo?at_medium=RSS&at_campaign=rss",
+    "headline": "Superb England take charge of first Test in SA",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/cj75225vg269o?at_medium=RSS&at_campaign=rss",
     "source": "bbc",
-    "pubdate": "2026-12-18-15-46-31 +0000"
+    "pubdate": "2026-12-18-15-48-04 +0000"
   },
   {
     "headline": "Nvidia Scandal Jolts a Dormant Congress Into a Muscular Stance",
     "link": "https://www.nytimes.com/2026/12/18/us/politics/nvidia-congress-power.html",
     "source": "nyt",
-    "pubdate": "2026-12-18-15-46-01 +0000"
+    "pubdate": "2026-12-18-15-46-02 +0000"
   },
   {
     "headline": "Nvidia Scandal Jolts a Dormant Congress Into a Muscular Stance",
     "link": "https://www.nytimes.com/2026/12/18/us/politics/nvidia-congress-power.html",
     "source": "nyt",
-    "pubdate": "2026-12-18-15-46-01 +0000"
+    "pubdate": "2026-12-18-15-46-02 +0000"
   },
   {
     "headline": "Japan approves record defense budget after U.S. urges it to ‘pull its weight’",
     "link": "https://www.washingtonpost.com/world/2026/12/18/japan-approves-record-defense-budget-after-us-urges-it-pull-its-weight/",
     "source": "wapo",
     "pubdate": "2026-12-18-15-45-00 +0000"
-  },
-  {
-    "headline": "Brian Thompson’s son, in gut-wrenching letter before Luigi Mangione sentencing, describes hearing classmates ‘call the killer a savior’",
-    "link": "https://nypost.com/2026/12/18/us-news/brian-thompsons-son-pens-letter-about-hearing-classmates-call-dads-killer-luigi-mangione-a-savior/",
-    "source": "nypost",
-    "pubdate": "2026-12-18-15-43-44 +0000"
-  },
-  {
-    "headline": "Massive sinkhole opens in Brooklyn after water main break — as buildings evacuated following ‘shifting’ report",
-    "link": "https://nypost.com/2026/12/18/us-news/massive-nyc-sinkhole-opens-in-brooklyn-after-water-main-break/",
-    "source": "nypost",
-    "pubdate": "2026-12-18-15-43-17 +0000"
   },
   {
     "headline": "The Biggest Trump Moves That Have Slowed U.S. Population Growth",
@@ -456,46 +1146,22 @@
     "pubdate": "2026-12-18-15-35-06 +0000"
   },
   {
+    "headline": "Tories regain Staffordshire seat from Reform UK",
+    "link": "https://www.bbc.co.uk/news/articles/cmvg2gdkpn0ko?at_medium=RSS&at_campaign=rss",
+    "source": "bbc",
+    "pubdate": "2026-12-18-15-27-44 +0000"
+  },
+  {
     "headline": "Euro Could Stay Weak vs. Dollar in 2027",
     "link": "https://www.wsj.com/finance/currencies/yen-consolidates-ahead-of-bojs-rate-decision-5fe5dadf?mod=rss_markets_main",
     "source": "wsj",
     "pubdate": "2026-12-18-15-27-00 +0000"
   },
   {
-    "headline": "Erika Kirk shares warning with conservative movement: We must be ‘more fearless to save this country’",
-    "link": "https://nypost.com/2026/12/18/us-news/erika-kirk-shares-warning-with-conservative-movement-we-must-be-more-fearless-to-save-this-country/",
-    "source": "nypost",
-    "pubdate": "2026-12-18-15-25-24 +0000"
-  },
-  {
-    "headline": "Hollywood Hills home invasion crew busted with masks, burglary tools and police scanner",
-    "link": "https://nypost.com/2026/12/18/us-news/hollywood-hills-home-invasion-crew-busted-with-masks-burglary-tools-and-police-scanner/",
-    "source": "nypost",
-    "pubdate": "2026-12-18-15-17-03 +0000"
-  },
-  {
-    "headline": "Ukraine strikes Russian bridge to Crimea, Russia says",
-    "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-    "source": "bbc",
-    "pubdate": "2026-12-18-15-16-26 +0000"
-  },
-  {
-    "headline": "Ukraine strikes Russian bridge to Crimea, Russia says",
-    "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-    "source": "bbc",
-    "pubdate": "2026-12-18-15-16-26 +0000"
-  },
-  {
     "headline": "The Surprising Prices of Medical Procedures",
     "link": "https://www.nytimes.com/video/us/100000011326846/the-surprising-prices-of-medical-procedures.html",
     "source": "nyt",
     "pubdate": "2026-12-18-15-12-57 +0000"
-  },
-  {
-    "headline": "Delphi murders bombshell as accused killer Richard Allen’s convictions overturned in case of slain girls",
-    "link": "https://nypost.com/2026/12/18/us-news/delphi-murders-bombshell-as-accused-killer-richard-allen-has-convictions-overturned/",
-    "source": "nypost",
-    "pubdate": "2026-12-18-15-09-07 +0000"
   },
   {
     "headline": "Judge who blocked Trump’s golf course draws new suit over D.C. projects",
@@ -516,22 +1182,10 @@
     "pubdate": "2026-12-18-14-56-13 +0000"
   },
   {
-    "headline": "House Ethics Committee refers GOP Rep. Cory Mills to the DOJ for possible criminal prosecution",
-    "link": "https://nypost.com/2026/12/18/us-news/house-ethics-committee-refers-gop-rep-cory-mills-to-the-doj-for-possible-criminal-prosecution/",
-    "source": "nypost",
-    "pubdate": "2026-12-18-14-56-13 +0000"
-  },
-  {
     "headline": "How Culver’s CEO Julie Fussner Made the Leap From Marketing Chief to Top Boss",
     "link": "https://www.wsj.com/cmo-today/how-culvers-ceo-julie-fussner-made-the-leap-from-marketing-chief-to-top-boss-4e7145e4?mod=pls_whats_news_us_business_f",
     "source": "wsj",
     "pubdate": "2026-12-18-14-52-00 +0000"
-  },
-  {
-    "headline": "‘Oh, You Turkey!’ winners are a flock of talent",
-    "link": "https://www.startribune.com/oh-you-turkey-winners-are-a-flock-of-talent/601945183",
-    "source": "startribune",
-    "pubdate": "2026-12-18-14-46-37 +0000"
   },
   {
     "headline": "Designer Behind Trump’s Washington Golf Course Renovation Cuts Ties With Project",
@@ -558,12 +1212,6 @@
     "pubdate": "2026-12-18-14-43-54 +0000"
   },
   {
-    "headline": "Luigi Mangione is set to be sentenced in the killing of UnitedHealthcare’s CEO",
-    "link": "https://www.chicagotribune.com/2026/12/18/luigi-mangione-sentance/",
-    "source": "chitri",
-    "pubdate": "2026-12-18-14-43-33 +0000"
-  },
-  {
     "headline": "Drag the hols: 17 years of Juanita More’s fabulous annual holiday cards",
     "link": "https://48hills.org/2026/12/drag-the-hols-17-years-of-juanita-mores-fabulous-annual-holiday-cards/",
     "source": "48hills",
@@ -576,22 +1224,10 @@
     "pubdate": "2026-12-18-14-32-33 +0000"
   },
   {
-    "headline": "Horrific details emerge in crash that killed 3 California college girls",
-    "link": "https://nypost.com/2026/12/18/us-news/three-california-college-students-killed-in-nevada-crash-that-claimed-six-lives/",
-    "source": "nypost",
-    "pubdate": "2026-12-18-14-30-00 +0000"
-  },
-  {
-    "headline": "Mom of Luigi Mangione’s victim Brian Thompson reveals Christmas gift she got from him — after his death:  ‘It was freaky’",
-    "link": "https://nypost.com/2026/12/18/us-news/brian-thompsons-mother-got-loving-gift-from-him-days-after-he-was-killed-by-luigi-mangione/",
-    "source": "nypost",
-    "pubdate": "2026-12-18-14-28-49 +0000"
-  },
-  {
-    "headline": "Canada Retail Sales Ease Again After 1% Drop in October",
-    "link": "https://www.wsj.com/economy/canada-retail-sales-ease-again-after-1-drop-in-october-d4c0883e?mod=pls_whats_news_us_business_f",
-    "source": "wsj",
-    "pubdate": "2026-12-18-14-23-00 +0000"
+    "headline": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
+    "link": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss",
+    "source": "bbc",
+    "pubdate": "2026-12-18-14-21-37 +0000"
   },
   {
     "headline": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
@@ -618,22 +1254,10 @@
     "pubdate": "2026-12-18-14-09-00 +0000"
   },
   {
-    "headline": "Crude Futures Mixed in Choppy Trade After Rally",
-    "link": "https://www.wsj.com/finance/commodities-futures/oil-declines-market-caught-between-geopolitical-risk-rising-supply-503db0a4?mod=rss_markets_main",
-    "source": "wsj",
-    "pubdate": "2026-12-18-14-01-00 +0000"
-  },
-  {
     "headline": "The Deadline to Spend Your F.S.A. Money May Be Looming",
     "link": "https://www.nytimes.com/2026/12/18/your-money/flexible-spending-accounts-leftover-money.html",
     "source": "nyt",
     "pubdate": "2026-12-18-14-00-04 +0000"
-  },
-  {
-    "headline": "Fan-favorite SoCal brewery abruptly closing after 34 years",
-    "link": "https://nypost.com/2026/12/18/us-news/redondo-beach-brewing-co-closing-for-good-after-34-years/",
-    "source": "nypost",
-    "pubdate": "2026-12-18-14-00-00 +0000"
   },
   {
     "headline": "Up, Down, Up! Don’t Let This Manic Stock Market Drive You Crazy",
@@ -652,12 +1276,6 @@
     "link": "https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html",
     "source": "nyt",
     "pubdate": "2026-12-18-13-58-02 +0000"
-  },
-  {
-    "headline": "U.S. Natural Gas Futures Extend Selling",
-    "link": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-extend-selling-db3783e2?mod=rss_markets_main",
-    "source": "wsj",
-    "pubdate": "2026-12-18-13-52-00 +0000"
   },
   {
     "headline": "UK leader Andy Burnham denies rift with King Charles over plan to replace House of Lords",
@@ -690,12 +1308,6 @@
     "pubdate": "2026-12-18-13-28-30 +0000"
   },
   {
-    "headline": "Missing New Hampshire Pilot Has Left the U.S., Police Say",
-    "link": "https://www.nytimes.com/2026/12/17/us/new-hampshire-pilot-missing-andrew-mahn.html",
-    "source": "nyt",
-    "pubdate": "2026-12-18-13-27-08 +0000"
-  },
-  {
     "headline": "Woman struggles to raise cash to keep elderly warm",
     "link": "https://www.bbc.co.uk/news/articles/c6n4kkkwen7eo?at_medium=RSS&at_campaign=rss",
     "source": "bbc",
@@ -718,12 +1330,6 @@
     "link": "https://www.nytimes.com/2026/12/18/business/dealbook/lutnick-senate-testimony-blame.html",
     "source": "nyt",
     "pubdate": "2026-12-18-13-04-53 +0000"
-  },
-  {
-    "headline": "Warby Parker’s Next Big Bet: Smart Glasses",
-    "link": "https://www.nytimes.com/2026/12/18/business/dealbook/warby-parker-smart-glasses.html",
-    "source": "nyt",
-    "pubdate": "2026-12-18-13-01-59 +0000"
   },
   {
     "headline": "Why has the King got involved in Burnham's Lords plan?",
@@ -798,18 +1404,6 @@
     "pubdate": "2026-12-18-12-31-00 +0000"
   },
   {
-    "headline": "Firefighters in Chile Started a Deadly Fire. Police Still Ask Why.",
-    "link": "https://www.nytimes.com/2026/12/18/world/americas/chile-wildfire-arson-firefighters.html",
-    "source": "nyt",
-    "pubdate": "2026-12-18-12-25-59 +0000"
-  },
-  {
-    "headline": "Firefighters in Chile Started a Deadly Fire. Police Still Ask Why.",
-    "link": "https://www.nytimes.com/2026/12/18/world/americas/chile-wildfire-arson-firefighters.html",
-    "source": "nyt",
-    "pubdate": "2026-12-18-12-25-59 +0000"
-  },
-  {
     "headline": "Cartel of building firms overcharged for schools and hospitals, regulator says",
     "link": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
     "source": "bbc",
@@ -834,12 +1428,6 @@
     "pubdate": "2026-12-18-12-00-00 +0000"
   },
   {
-    "headline": "Tucker Carlson won’t be attending AmericaFest, the annual confab held by Turning Point USA. Read more in today’s WSJ Politics Newsletter:",
-    "link": "https://www.wsj.com/politics/what-tucker-carlsons-absence-from-this-event-says-about-magas-problems-1510d2fb?mod=rss_socialpoliticsfeed",
-    "source": "wsj",
-    "pubdate": "2026-12-18-12-00-00 +0000"
-  },
-  {
     "headline": "The Epstein documents the incoming Oversight Committee chair is requesting",
     "link": "https://www.washingtonpost.com/politics/2026/12/18/epstein-documents-incoming-oversight-committee-chair-is-requesting/",
     "source": "wapo",
@@ -854,12 +1442,6 @@
   {
     "headline": "U.S. House watchdog finds errors but no disclosure violation by Ilhan Omar",
     "link": "https://www.startribune.com/watchdog-clears-omar-on-financial-disclosures-but-faults-dismissal-of-scrutiny/601948563",
-    "source": "startribune",
-    "pubdate": "2026-12-18-12-00-00 +0000"
-  },
-  {
-    "headline": "St. Paul’s City Council roiled by leadership vote",
-    "link": "https://www.startribune.com/st-paul-city-council-nelsie-yang-cheniqua-johnson-discrimination/601948145",
     "source": "startribune",
     "pubdate": "2026-12-18-12-00-00 +0000"
   },
@@ -897,7 +1479,7 @@
     "headline": "CoreWeave Is Propping Up the A.I. Boom. What if It Collapses?",
     "link": "https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html",
     "source": "nyt",
-    "pubdate": "2026-12-18-11-54-01 +0000"
+    "pubdate": "2026-12-18-11-54-02 +0000"
   },
   {
     "headline": "Housing Looks Awful. These Housing-Related Stocks Don’t.",
@@ -906,22 +1488,10 @@
     "pubdate": "2026-12-18-11-43-00 +0000"
   },
   {
-    "headline": "Auto & Transport Roundup: Market Talk",
-    "link": "https://www.wsj.com/business/earnings/auto-transport-roundup-market-talk-c9dc40d1?mod=pls_whats_news_us_business_f",
-    "source": "wsj",
-    "pubdate": "2026-12-18-11-36-00 +0000"
-  },
-  {
     "headline": "Scoggins: Wild should keep Quinn Hughes — even without a contract extension",
     "link": "https://www.startribune.com/quinn-hughes-contract-extension-minnesota-wild-nhl-trade-deadline-2027-bill-guerin-stanley-cup-odds/601945280",
     "source": "startribune",
     "pubdate": "2026-12-18-11-30-00 +0000"
-  },
-  {
-    "headline": "Cheap Stocks Are Now More Expensive Than Expensive Stocks",
-    "link": "https://www.wsj.com/finance/investing/cheap-stocks-are-now-more-expensive-than-expensive-stocks-b3da40c6?mod=rss_markets_main",
-    "source": "wsj",
-    "pubdate": "2026-12-18-11-25-00 +0000"
   },
   {
     "headline": "Why U.S. Allies Want Nuclear-Powered Subs",
@@ -938,12 +1508,6 @@
   {
     "headline": "The Ex-CEO Who Saved Marvel From Doomsday",
     "link": "https://www.wsj.com/articles/the-ex-ceo-who-saved-marvel-from-doomsday-6d28303b?mod=pls_whats_news_us_business_f",
-    "source": "wsj",
-    "pubdate": "2026-12-18-11-06-00 +0000"
-  },
-  {
-    "headline": "China Has the U.S. Over a Barrel in the Fight Over AI Chip Exports",
-    "link": "https://www.wsj.com/tech/china-has-the-u-s-over-a-barrel-in-the-fight-over-ai-chip-exports-dc17028f?mod=rss_markets_main",
     "source": "wsj",
     "pubdate": "2026-12-18-11-06-00 +0000"
   },
@@ -972,18 +1536,6 @@
     "pubdate": "2026-12-18-11-00-21 +0000"
   },
   {
-    "headline": "Defiance and Blame: The Commerce Secretary Goes Before Congress",
-    "link": "https://www.nytimes.com/2026/12/18/podcasts/the-daily/lutnick-hearing-nvidia-testimony-congress-senate.html",
-    "source": "nyt",
-    "pubdate": "2026-12-18-11-00-19 +0000"
-  },
-  {
-    "headline": "Defiance and Blame: The Commerce Secretary Goes Before Congress",
-    "link": "https://www.nytimes.com/2026/12/18/podcasts/the-daily/lutnick-hearing-nvidia-testimony-congress-senate.html",
-    "source": "nyt",
-    "pubdate": "2026-12-18-11-00-19 +0000"
-  },
-  {
     "headline": "The surprising and complicated impact of GLP-1s on our drinking habits",
     "link": "https://www.washingtonpost.com/health/2026/12/18/surprising-complicated-impact-glp-1s-our-drinking-habits/",
     "source": "wapo",
@@ -1002,14 +1554,8 @@
     "pubdate": "2026-12-18-11-00-00 +0000"
   },
   {
-    "headline": "From Baylor to Syracuse, big-name colleges face steep deficits and cuts",
+    "headline": "Even big-name colleges struggle financially as enrollment drops and costs rise",
     "link": "https://www.washingtonpost.com/education/2026/12/18/baylor-syracuse-big-name-colleges-face-steep-deficits-cuts/",
-    "source": "wapo",
-    "pubdate": "2026-12-18-11-00-00 +0000"
-  },
-  {
-    "headline": "Mangione to face sentencing Friday in Manhattan slaying of UnitedHealthcare CEO",
-    "link": "https://www.washingtonpost.com/national-security/2026/12/18/mangione-face-sentencing-friday-manhattan-slaying-unitedhealthcare-ceo/",
     "source": "wapo",
     "pubdate": "2026-12-18-11-00-00 +0000"
   },
@@ -1020,14 +1566,14 @@
     "pubdate": "2026-12-18-11-00-00 +0000"
   },
   {
-    "headline": "Hiltzik: Howard Lutnick just made the chips scandal look even worse",
-    "link": "https://www.latimes.com/business/story/2026-12-18/howard-lutnick-just-made-chips-scandal-look-even-worse",
+    "headline": "What is the singularity? AI leaders say it may have already begun",
+    "link": "https://www.latimes.com/business/story/2026-12-18/what-is-singularity-ai-leaders-say-singularity-may-have-already-begun",
     "source": "latimes",
     "pubdate": "2026-12-18-11-00-00 +0000"
   },
   {
-    "headline": "What is the singularity? AI leaders say it may have already begun",
-    "link": "https://www.latimes.com/business/story/2026-12-18/what-is-singularity-ai-leaders-say-singularity-may-have-already-begun",
+    "headline": "Hiltzik: Howard Lutnick just made the chips scandal look even worse",
+    "link": "https://www.latimes.com/business/story/2026-12-18/howard-lutnick-just-made-chips-scandal-look-even-worse",
     "source": "latimes",
     "pubdate": "2026-12-18-11-00-00 +0000"
   },
@@ -1038,34 +1584,10 @@
     "pubdate": "2026-12-18-11-00-00 +0000"
   },
   {
-    "headline": "Farmington’s data center foes tried everything. They came up short.",
-    "link": "https://www.startribune.com/farmington-data-center-lawsuit/601943280",
-    "source": "startribune",
-    "pubdate": "2026-12-18-11-00-00 +0000"
-  },
-  {
-    "headline": "Cheers & Jeers: Brad Finstad’s loss, Quinn Hughes’ future, City Council progressives",
-    "link": "https://www.startribune.com/mn-news-midterm-election-results-minnesota-wild-hockey/601943087",
-    "source": "startribune",
-    "pubdate": "2026-12-18-11-00-00 +0000"
-  },
-  {
     "headline": "David Zaslav got slammed across Hollywood over his $1B payout selling Warner Bros. Discovery — now he’s slammed with job offers",
     "link": "https://nypost.com/2026/12/18/media/david-zaslav-got-slammed-across-hollywood-over-his-1b-payout-selling-warner-bros-discovery-now-hes-slammed-with-job-offers/",
     "source": "nypost",
     "pubdate": "2026-12-18-11-00-00 +0000"
-  },
-  {
-    "headline": "With Wary Eye on China, Japan Increases Military Spending to Record $410 Billion",
-    "link": "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html",
-    "source": "nyt",
-    "pubdate": "2026-12-18-10-57-16 +0000"
-  },
-  {
-    "headline": "With Wary Eye on China, Japan Increases Military Spending to Record $410 Billion",
-    "link": "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html",
-    "source": "nyt",
-    "pubdate": "2026-12-18-10-57-16 +0000"
   },
   {
     "headline": "Vikings and Nike spent two years bringing these ‘dark warrior’ uniforms to life",
@@ -1086,14 +1608,14 @@
     "pubdate": "2026-12-18-10-30-00 +0000"
   },
   {
-    "headline": "Nvidia’s Smooth Profit Margins Deserve More Scrutiny",
-    "link": "https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138?mod=pls_whats_news_us_business_f",
+    "headline": "He Has 50 Vans, 100 Drivers and One Giant Headache Over Mamdani’s Amazon Bill",
+    "link": "https://www.wsj.com/business/retail/he-has-50-vans-100-drivers-and-one-giant-headache-over-mamdanis-amazon-bill-d43d484e?mod=pls_whats_news_us_business_f",
     "source": "wsj",
     "pubdate": "2026-12-18-10-30-00 +0000"
   },
   {
-    "headline": "He Has 50 Vans, 100 Drivers and One Giant Headache Over Mamdani’s Amazon Bill",
-    "link": "https://www.wsj.com/business/retail/he-has-50-vans-100-drivers-and-one-giant-headache-over-mamdanis-amazon-bill-d43d484e?mod=pls_whats_news_us_business_f",
+    "headline": "Nvidia’s Smooth Profit Margins Deserve More Scrutiny",
+    "link": "https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138?mod=pls_whats_news_us_business_f",
     "source": "wsj",
     "pubdate": "2026-12-18-10-30-00 +0000"
   },
@@ -1164,12 +1686,6 @@
     "pubdate": "2026-12-18-10-02-44 +0000"
   },
   {
-    "headline": "Utah Did It. Could California Lower Its D.U.I. Limit, Too?",
-    "link": "https://www.nytimes.com/2026/12/18/us/california-blood-alcohol-limit.html",
-    "source": "nyt",
-    "pubdate": "2026-12-18-10-02-12 +0000"
-  },
-  {
     "headline": "Hezbollah Demonstrations Shut Down Beirut Streets",
     "link": "https://www.nytimes.com/video/world/middleeast/100000011333583/hezbollah-demonstrations-shut-down-beirut-streets.html",
     "source": "nyt",
@@ -1180,12 +1696,6 @@
     "link": "https://www.nytimes.com/video/world/middleeast/100000011333583/hezbollah-demonstrations-shut-down-beirut-streets.html",
     "source": "nyt",
     "pubdate": "2026-12-18-10-02-05 +0000"
-  },
-  {
-    "headline": "Touring Connecticut’s ‘Hallmark Country’ of Christmas Movie Locations",
-    "link": "https://www.nytimes.com/2026/12/18/travel/christmas-movies-hallmark-connecticut.html",
-    "source": "nyt",
-    "pubdate": "2026-12-18-10-01-21 +0000"
   },
   {
     "headline": "How Arbitration Firms Are Setting Sky-High Prices for Medical Care",
@@ -1206,14 +1716,14 @@
     "pubdate": "2026-12-18-10-00-07 +0000"
   },
   {
-    "headline": "When ‘The Nutcracker’ premiered, critics hated it",
-    "link": "https://www.washingtonpost.com/world/2026/12/18/when-nutcracker-premiered-critics-hated-it/",
+    "headline": "Who really paid for the Statue of Liberty? Take our Gilded Age quiz.",
+    "link": "https://www.washingtonpost.com/nation/interactive/2026/12/18/who-really-paid-statue-liberty-take-our-gilded-age-quiz/",
     "source": "wapo",
     "pubdate": "2026-12-18-10-00-00 +0000"
   },
   {
-    "headline": "Who really paid for the Statue of Liberty? Take our Gilded Age quiz.",
-    "link": "https://www.washingtonpost.com/nation/interactive/2026/12/18/who-really-paid-statue-liberty-take-our-gilded-age-quiz/",
+    "headline": "When ‘The Nutcracker’ premiered, critics hated it",
+    "link": "https://www.washingtonpost.com/world/2026/12/18/when-nutcracker-premiered-critics-hated-it/",
     "source": "wapo",
     "pubdate": "2026-12-18-10-00-00 +0000"
   },
@@ -1278,7 +1788,7 @@
     "pubdate": "2026-12-18-09-52-05 +0000"
   },
   {
-    "headline": "Stock Market Today: Major Indexes Extend Gains Even as Micron Shares Slide",
+    "headline": "Stock Market Today: Major Indexes Extend Gains",
     "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026?mod=rss_markets_main",
     "source": "wsj",
     "pubdate": "2026-12-18-09-49-04 +0000"
@@ -1308,12 +1818,6 @@
     "pubdate": "2026-12-18-09-19-00 +0000"
   },
   {
-    "headline": "Gold on Track for Weekly Loss on Fed Rate-Hike Outlook",
-    "link": "https://www.wsj.com/finance/commodities-futures/gold-wavers-as-markets-weigh-central-bank-decisions-126126a9?mod=rss_markets_main",
-    "source": "wsj",
-    "pubdate": "2026-12-18-09-16-00 +0000"
-  },
-  {
     "headline": "How a Nigerian student used AI to scam a Canadian man out of thousands of dollars",
     "link": "https://www.cbc.ca/news/canada/cbc-investigates-global-crypto-scam-powered-by-ai-code-9.7466002?cmp=rss",
     "source": "cbc",
@@ -1326,14 +1830,14 @@
     "pubdate": "2026-12-18-09-00-00 +0000"
   },
   {
-    "headline": "Funeral home sanctioned in U.S. over alleged Mafia ties is tenant of Canadian senator's family",
-    "link": "https://www.cbc.ca/news/politics/vescio-funeral-homes-woodbridge-chapel-sanctions-lease-9.7464916?cmp=rss",
+    "headline": "Random police stops in Quebec unjustifiably violate Black drivers’ rights, Supreme Court rules",
+    "link": "https://www.cbc.ca/news/canada/montreal/luamba-random-police-stops-supreme-court-canada-ruling-9.7463805?cmp=rss",
     "source": "cbc",
     "pubdate": "2026-12-18-09-00-00 +0000"
   },
   {
-    "headline": "Random police stops in Quebec unjustifiably violate Black drivers’ rights, Supreme Court rules",
-    "link": "https://www.cbc.ca/news/canada/montreal/luamba-random-police-stops-supreme-court-canada-ruling-9.7463805?cmp=rss",
+    "headline": "Funeral home sanctioned in U.S. over alleged Mafia ties is tenant of Canadian senator's family",
+    "link": "https://www.cbc.ca/news/politics/vescio-funeral-homes-woodbridge-chapel-sanctions-lease-9.7464916?cmp=rss",
     "source": "cbc",
     "pubdate": "2026-12-18-09-00-00 +0000"
   },
@@ -1354,12 +1858,6 @@
     "link": "https://www.bbc.co.uk/news/videos/cx9877qvz432o?at_medium=RSS&at_campaign=rss",
     "source": "bbc",
     "pubdate": "2026-12-18-08-37-28 +0000"
-  },
-  {
-    "headline": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
-    "link": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
-    "source": "bbc",
-    "pubdate": "2026-12-18-08-22-27 +0000"
   },
   {
     "headline": "Japan lifts interest rate again, ending the year with most hikes since 1989",
@@ -1416,22 +1914,16 @@
     "pubdate": "2026-12-18-07-48-21 +0000"
   },
   {
+    "headline": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+    "link": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
+    "source": "bbc",
+    "pubdate": "2026-12-18-07-48-21 +0000"
+  },
+  {
     "headline": "Asian Stocks Lose Steam as Micron Guidance Puts Damper on Tech Optimism",
     "link": "https://www.wsj.com/finance/stocks/asian-stocks-rise-on-renewed-tech-optimism-ac9a4e2d?mod=rss_markets_main",
     "source": "wsj",
     "pubdate": "2026-12-18-07-48-00 +0000"
-  },
-  {
-    "headline": "German Consumer Confidence Falls to Eight-Month Low on High Prices",
-    "link": "https://www.wsj.com/economy/german-consumer-confidence-falls-to-eight-month-low-on-high-prices-20db8921?mod=rss_socialeconomyfeed",
-    "source": "wsj",
-    "pubdate": "2026-12-18-07-10-00 +0000"
-  },
-  {
-    "headline": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
-    "link": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
-    "source": "bbc",
-    "pubdate": "2026-12-18-07-05-36 +0000"
   },
   {
     "headline": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
@@ -1456,18 +1948,6 @@
     "link": "https://www.nytimes.com/2026/12/17/world/punk-music-global-epstein-files.html",
     "source": "nyt",
     "pubdate": "2026-12-18-06-43-41 +0000"
-  },
-  {
-    "headline": "Australia Inquiry Finds Flawed Process Allowed Bondi Gunmen to Obtain Forearms",
-    "link": "https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html",
-    "source": "nyt",
-    "pubdate": "2026-12-18-06-16-22 +0000"
-  },
-  {
-    "headline": "Australia Inquiry Finds Flawed Process Allowed Bondi Gunmen to Obtain Forearms",
-    "link": "https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html",
-    "source": "nyt",
-    "pubdate": "2026-12-18-06-16-22 +0000"
   },
   {
     "headline": "Democrats Say Homeland Security Steered $1.4 Billion to Noem Supporter’s Firms",
@@ -1552,12 +2032,6 @@
     "link": "https://www.chicagotribune.com/2026/12/17/laguardia-air-traffic-controllers-suspended/",
     "source": "chitri",
     "pubdate": "2026-12-18-03-49-28 +0000"
-  },
-  {
-    "headline": "Richard Glossip, Former Death Row Inmate, Gets Time Served and Probation",
-    "link": "https://www.nytimes.com/2026/12/17/us/richard-glossip-death-row-inmate-sentence.html",
-    "source": "nyt",
-    "pubdate": "2026-12-18-03-46-35 +0000"
   },
   {
     "headline": "Elizabeth Holmes Files Motion to Vacate Theranos Fraud Conviction",
@@ -1650,7 +2124,7 @@
     "pubdate": "2026-12-18-02-34-47 +0000"
   },
   {
-    "headline": "Video of ICE officer being kicked in face went viral. Now L.A. man is target of federal charges",
+    "headline": "Feds swarm home of man accused of kicking ICE officer in the face, post social media taunt",
     "link": "https://www.latimes.com/california/story/2026-12-17/video-la-man-kicked-ice-officer-in-face-federal-charges",
     "source": "latimes",
     "pubdate": "2026-12-18-02-30-09 +0000"
@@ -1738,12 +2212,6 @@
     "link": "https://www.latimes.com/california/story/2026-12-17/why-are-hundreds-of-oiled-birds-showing-up-on-california-coast",
     "source": "latimes",
     "pubdate": "2026-12-18-01-36-20 +0000"
-  },
-  {
-    "headline": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
-    "link": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss",
-    "source": "bbc",
-    "pubdate": "2026-12-18-01-30-09 +0000"
   },
   {
     "headline": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
@@ -1884,10 +2352,10 @@
     "pubdate": "2026-12-18-00-16-00 +0000"
   },
   {
-    "headline": "Trump takes swipe at Fed chief Kevin Warsh for first time for not cutting rates: ‘Disappointed’",
-    "link": "https://nypost.com/2026/12/17/business/trump-takes-swipe-at-fed-chief-kevin-warsh-for-first-time-for-not-cutting-rates-disappointed/",
-    "source": "nypost",
-    "pubdate": "2026-12-18-00-12-27 +0000"
+    "headline": "Banks Facing AI-Fueled Cyberattacks Suspected From China, State Actors",
+    "link": "https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930?mod=rss_markets_main",
+    "source": "wsj",
+    "pubdate": "2026-12-18-00-16-00 +0000"
   },
   {
     "headline": "Trump takes swipe at Fed chief Kevin Warsh for first time for not cutting rates: ‘Disappointed’",
@@ -1896,16 +2364,10 @@
     "pubdate": "2026-12-18-00-12-27 +0000"
   },
   {
-    "headline": "Five Takeaways From the Census Report Showing a Historic Decline in U.S. Immigration",
-    "link": "https://www.nytimes.com/2026/12/17/us/politics/immigration-decline-united-states.html",
-    "source": "nyt",
-    "pubdate": "2026-12-18-00-12-24 +0000"
-  },
-  {
-    "headline": "Five Takeaways From the Census Report Showing a Historic Decline in U.S. Immigration",
-    "link": "https://www.nytimes.com/2026/12/17/us/politics/immigration-decline-united-states.html",
-    "source": "nyt",
-    "pubdate": "2026-12-18-00-12-24 +0000"
+    "headline": "Trump takes swipe at Fed chief Kevin Warsh for first time for not cutting rates: ‘Disappointed’",
+    "link": "https://nypost.com/2026/12/17/business/trump-takes-swipe-at-fed-chief-kevin-warsh-for-first-time-for-not-cutting-rates-disappointed/",
+    "source": "nypost",
+    "pubdate": "2026-12-18-00-12-27 +0000"
   },
   {
     "headline": "Woman accused of shooting at Rihanna's home asked ChatGPT's advice on attack, court transcript says",
@@ -2022,30 +2484,6 @@
     "pubdate": "2026-12-17-23-22-13 +0000"
   },
   {
-    "headline": "About 40 members of Congress hold Nvidia stock, with disclosed stakes totaling as much as $62 million, including lawmakers investigating the chip maker",
-    "link": "https://www.wsj.com/politics/policy/see-how-much-nvidia-stock-is-held-by-members-of-congress-fadcd9e0?mod=rss_socialpoliticsfeed",
-    "source": "wsj",
-    "pubdate": "2026-12-17-23-21-00 +0000"
-  },
-  {
-    "headline": "See How Much Nvidia Stock Is Held by Members of Congress",
-    "link": "https://www.wsj.com/politics/policy/see-how-much-nvidia-stock-is-held-by-members-of-congress-fadcd9e0?mod=pls_whats_news_us_business_f",
-    "source": "wsj",
-    "pubdate": "2026-12-17-23-21-00 +0000"
-  },
-  {
-    "headline": "See How Much Nvidia Stock Is Held by Members of Congress",
-    "link": "https://www.wsj.com/politics/policy/see-how-much-nvidia-stock-is-held-by-members-of-congress-fadcd9e0?mod=rss_markets_main",
-    "source": "wsj",
-    "pubdate": "2026-12-17-23-21-00 +0000"
-  },
-  {
-    "headline": "Opinion | Sam Altman Can Save Us From Himself",
-    "link": "https://www.wsj.com/opinion/sam-altman-can-save-us-from-himself-da47e97c?mod=rss_usnews",
-    "source": "wsj",
-    "pubdate": "2026-12-17-23-18-00 +0000"
-  },
-  {
     "headline": "Defiant Lutnick Dodges Blame in Senate Showdown over Nvidia Chips",
     "link": "https://www.wsj.com/politics/policy/defiant-lutnick-dodges-blame-in-senate-showdown-over-nvidia-chips-34a5e424?mod=rss_usnews",
     "source": "wsj",
@@ -2101,12 +2539,6 @@
   },
   {
     "headline": "Opinion | All Howard Lutnick’s Chip Diversions",
-    "link": "https://www.wsj.com/opinion/howard-lutnick-congress-nvidia-china-chip-exports-c4131fa1?mod=rss_usnews",
-    "source": "wsj",
-    "pubdate": "2026-12-17-22-59-00 +0000"
-  },
-  {
-    "headline": "Opinion | All Howard Lutnick’s Chip Diversions",
     "link": "https://www.wsj.com/opinion/howard-lutnick-congress-nvidia-china-chip-exports-c4131fa1?mod=rss_worldnews",
     "source": "wsj",
     "pubdate": "2026-12-17-22-59-00 +0000"
@@ -2122,12 +2554,6 @@
     "link": "https://www.washingtonpost.com/world/2026/12/17/icc-seeks-venezuelan-military-officials-over-alleged-crimes-against-humanity/",
     "source": "wapo",
     "pubdate": "2026-12-17-22-56-54 +0000"
-  },
-  {
-    "headline": "Opinion | The National Dysfunction Authorization Act",
-    "link": "https://www.wsj.com/opinion/ndaa-congress-republicans-national-defense-57d297cb?mod=rss_usnews",
-    "source": "wsj",
-    "pubdate": "2026-12-17-22-56-00 +0000"
   },
   {
     "headline": "Judge rules Mount Prospect mayor can stay on electoral board",
@@ -2146,12 +2572,6 @@
     "link": "https://nypost.com/2026/12/17/business/consumers-can-expect-to-pay-more-for-slower-deliveries-after-nyc-passes-controversial-amazon-bill/",
     "source": "nypost",
     "pubdate": "2026-12-17-22-50-08 +0000"
-  },
-  {
-    "headline": "Opinion | Amazon, Mamdani and the Socialist Method",
-    "link": "https://www.wsj.com/opinion/new-york-amazon-teamsters-zohran-mamdani-0ca35f67?mod=rss_usnews",
-    "source": "wsj",
-    "pubdate": "2026-12-17-22-50-00 +0000"
   },
   {
     "headline": "The U.N. ​Is About to Be Leaderless, Reflecting Its Broader Paralysis",
@@ -2182,12 +2602,6 @@
     "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-311b6827?mod=rss_markets_main",
     "source": "wsj",
     "pubdate": "2026-12-17-22-49-00 +0000"
-  },
-  {
-    "headline": "Opinion | Jacky Liang’s Murder Was About Crime, Not Race",
-    "link": "https://www.wsj.com/opinion/jacky-liangs-murder-was-about-crime-not-race-32db4fba?mod=rss_usnews",
-    "source": "wsj",
-    "pubdate": "2026-12-17-22-48-00 +0000"
   },
   {
     "headline": "Energy & Utilities Roundup: Market Talk",
@@ -2236,12 +2650,6 @@
     "link": "https://www.cbc.ca/news/canada/british-columbia/david-eby-stepping-down-mla-9.7466485?cmp=rss",
     "source": "cbc",
     "pubdate": "2026-12-17-22-38-04 +0000"
-  },
-  {
-    "headline": "Trump’s Grip on G.O.P. Seems to Break as Republicans Override Epstein Bill Veto and Grill Lutnick",
-    "link": "https://www.nytimes.com/2026/12/17/us/politics/trump-republicans-epstein-veto-congress.html",
-    "source": "nyt",
-    "pubdate": "2026-12-17-22-37-50 +0000"
   },
   {
     "headline": "Trump’s Grip on G.O.P. Seems to Break as Republicans Override Epstein Bill Veto and Grill Lutnick",
@@ -2352,12 +2760,6 @@
     "pubdate": "2026-12-17-22-12-00 +0000"
   },
   {
-    "headline": "The Arkansas Supreme Court Is Deep in Scandal. Who Should Investigate?",
-    "link": "https://www.nytimes.com/2026/12/17/us/arkansas-supreme-court-bar-exam-investigation.html",
-    "source": "nyt",
-    "pubdate": "2026-12-17-22-07-43 +0000"
-  },
-  {
     "headline": "Epstein Victims Sue Todd Blanche Under New Epstein Files Law",
     "link": "https://www.wsj.com/us-news/law/epstein-victims-sue-todd-blanche-under-new-epstein-files-law-23abcccb?mod=rss_usnews",
     "source": "wsj",
@@ -2398,18 +2800,6 @@
     "link": "https://www.nytimes.com/2026/12/17/us/politics/the-latest.html",
     "source": "nyt",
     "pubdate": "2026-12-17-21-46-40 +0000"
-  },
-  {
-    "headline": "Here’s the latest.",
-    "link": "https://www.nytimes.com/2026/12/17/us/politics/the-latest.html",
-    "source": "nyt",
-    "pubdate": "2026-12-17-21-46-40 +0000"
-  },
-  {
-    "headline": "Opinion | Ukraine Is Our War, Like It or Not",
-    "link": "https://www.wsj.com/opinion/ukraine-is-our-war-like-it-or-not-577ff0a8?mod=rss_usnews",
-    "source": "wsj",
-    "pubdate": "2026-12-17-21-44-00 +0000"
   },
   {
     "headline": "Opinion | Ukraine Is Our War, Like It or Not",
@@ -2454,18 +2844,6 @@
     "pubdate": "2026-12-17-21-41-01 +0000"
   },
   {
-    "headline": "When Will New Epstein Files Be Released? It Could Take a While.",
-    "link": "https://www.nytimes.com/2026/12/17/us/epstein-files-release.html",
-    "source": "nyt",
-    "pubdate": "2026-12-17-21-40-57 +0000"
-  },
-  {
-    "headline": "When Will New Epstein Files Be Released? It Could Take a While.",
-    "link": "https://www.nytimes.com/2026/12/17/us/epstein-files-release.html",
-    "source": "nyt",
-    "pubdate": "2026-12-17-21-40-57 +0000"
-  },
-  {
     "headline": "Saudi-Owned Vessel Attacked Off East Africa",
     "link": "https://www.wsj.com/world/middle-east/saudi-owned-vessel-sinks-after-being-attacked-off-east-africa-ba2e507b?mod=rss_worldnews",
     "source": "wsj",
@@ -2490,12 +2868,6 @@
     "pubdate": "2026-12-17-21-34-39 +0000"
   },
   {
-    "headline": "Micron Revenue Growth Soars, Buyback Authorization Boosted by $36 Billion",
-    "link": "https://www.wsj.com/business/earnings/micron-revenue-growth-soars-buyback-authorization-boosted-by-36-bill-a03d785e?mod=pls_whats_news_us_business_f",
-    "source": "wsj",
-    "pubdate": "2026-12-17-21-34-00 +0000"
-  },
-  {
     "headline": "‘The Madness of Markets’ Review: The Psychology of Investors",
     "link": "https://www.wsj.com/finance/investing/the-madness-of-markets-review-the-psychology-of-investors-5294923b?mod=rss_markets_main",
     "source": "wsj",
@@ -2514,10 +2886,10 @@
     "pubdate": "2026-12-17-21-29-44 +0000"
   },
   {
-    "headline": "Lutnick’s Senate grilling shows the AI chip debacle with China is very much a scandal",
-    "link": "https://nypost.com/2026/12/17/business/lutnicks-senate-grilling-shows-the-ai-chip-debacle-with-china-is-a-scandal/",
-    "source": "nypost",
-    "pubdate": "2026-12-17-21-27-24 +0000"
+    "headline": "Maduro urges judge to toss U.S. charges, arguing he is immune from prosecution",
+    "link": "https://www.washingtonpost.com/national-security/2026/12/17/maduro-returns-court-seeking-derail-us-prosecution/",
+    "source": "wapo",
+    "pubdate": "2026-12-17-21-29-44 +0000"
   },
   {
     "headline": "Michigan Passes Bill Binding Politicians to Disclose Payments to Influencers",
@@ -2604,12 +2976,6 @@
     "pubdate": "2026-12-17-21-01-00 +0000"
   },
   {
-    "headline": "Some public school teachers have doubled their wages with Wall Street-style bonuses — thanks to data centers",
-    "link": "https://nypost.com/2026/12/17/business/public-school-teachers-getting-wall-street-style-bonuses-thanks-to-data-centers/",
-    "source": "nypost",
-    "pubdate": "2026-12-17-20-57-47 +0000"
-  },
-  {
     "headline": "What Is the UK’s House of Lords and Why Does Burnham Want to Abolish It?",
     "link": "https://www.nytimes.com/2026/12/17/world/europe/what-is-house-lords-uk-burnham.html",
     "source": "nyt",
@@ -2620,509 +2986,5 @@
     "link": "https://www.nytimes.com/2026/12/17/world/europe/what-is-house-lords-uk-burnham.html",
     "source": "nyt",
     "pubdate": "2026-12-17-20-57-09 +0000"
-  },
-  {
-    "headline": "DuPage State’s Attorney Bob Berlin, last Republican in countywide office, will run as a Democrat in 2028",
-    "link": "https://www.chicagotribune.com/2026/12/17/bob-berlin-dupage-prosecutor-joining-democrats/",
-    "source": "chitri",
-    "pubdate": "2026-12-17-20-53-19 +0000"
-  },
-  {
-    "headline": "At least 13 killed by mudslide in Peruvian Andes",
-    "link": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
-    "source": "bbc",
-    "pubdate": "2026-12-17-20-51-07 +0000"
-  },
-  {
-    "headline": "Senators Ask Nvidia’s Board and Others to Testify",
-    "link": "https://www.nytimes.com/2026/12/17/technology/nvidia-board-testify-senate.html",
-    "source": "nyt",
-    "pubdate": "2026-12-17-20-50-30 +0000"
-  },
-  {
-    "headline": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
-    "link": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
-    "source": "bbc",
-    "pubdate": "2026-12-17-20-47-12 +0000"
-  },
-  {
-    "headline": "Activist Investor Elliott Ramps Up Pressure on PepsiCo",
-    "link": "https://www.wsj.com/business/retail/activist-investor-elliott-ramps-up-pressure-on-pepsico-ed3a50c0?mod=pls_whats_news_us_business_f",
-    "source": "wsj",
-    "pubdate": "2026-12-17-20-47-00 +0000"
-  },
-  {
-    "headline": "Ossoff and DeSantis Clash on Immigration in Potential 2028 Preview",
-    "link": "https://www.nytimes.com/2026/12/17/us/politics/ossoff-desantis-immigration-tensions-2028.html",
-    "source": "nyt",
-    "pubdate": "2026-12-17-20-46-14 +0000"
-  },
-  {
-    "headline": "Ossoff and DeSantis Clash on Immigration in Potential 2028 Preview",
-    "link": "https://www.nytimes.com/2026/12/17/us/politics/ossoff-desantis-immigration-tensions-2028.html",
-    "source": "nyt",
-    "pubdate": "2026-12-17-20-46-14 +0000"
-  },
-  {
-    "headline": "Assisted Living Home Owner Charged With Manslaughter After Deadly Fire",
-    "link": "https://www.nytimes.com/2026/12/17/us/assisted-living-home-fire-manslaughter-charges.html",
-    "source": "nyt",
-    "pubdate": "2026-12-17-20-46-01 +0000"
-  },
-  {
-    "headline": "Vintage Chicago Tribune: A look back at Richard J. Daley’s 21 years as Chicago’s mayor",
-    "link": "https://www.chicagotribune.com/2026/12/17/vintage-chicago-tribune-mayor-richard-j-daley/",
-    "source": "chitri",
-    "pubdate": "2026-12-17-20-45-07 +0000"
-  },
-  {
-    "headline": "Poilievre calls for harsher punishment after Carney's $100 ethics violation fine",
-    "link": "https://www.cbc.ca/news/politics/poilievre-goldberg-reax-9.7466175?cmp=rss",
-    "source": "cbc",
-    "pubdate": "2026-12-17-20-42-11 +0000"
-  },
-  {
-    "headline": "How some malls are thriving by transforming themselves into mixed-use complexes, with space for community events",
-    "link": "https://www.chicagotribune.com/2026/12/17/how-some-malls-are-thriving-by-transforming-themselves-into-mixed-use-complexes-with-space-for-community-events/",
-    "source": "chitri",
-    "pubdate": "2026-12-17-20-39-37 +0000"
-  },
-  {
-    "headline": "Harvey mayoral, aldermanic candidates knocked off the ballot as some allege unfair process",
-    "link": "https://www.chicagotribune.com/2026/12/17/harvey-mayoral-aldermanic-candidates-off-ballot/",
-    "source": "chitri",
-    "pubdate": "2026-12-17-20-39-09 +0000"
-  },
-  {
-    "headline": "Oil Extends Rally as Iran Steps Up Attacks on Shipping",
-    "link": "https://www.wsj.com/business/energy-oil/oil-extends-gains-as-middle-east-shipping-risks-threaten-resilient-gulf-flows-1f9e954c?mod=pls_whats_news_us_business_f",
-    "source": "wsj",
-    "pubdate": "2026-12-17-20-39-00 +0000"
-  },
-  {
-    "headline": "Congress overriding Trump’s Epstein veto is rare moment in modern U.S. politics",
-    "link": "https://www.washingtonpost.com/politics/2026/12/17/congress-overriding-trumps-epstein-veto-is-rare-moment-modern-politics/",
-    "source": "wapo",
-    "pubdate": "2026-12-17-20-36-21 +0000"
-  },
-  {
-    "headline": "Nepal Seeks Answers After Israeli Strike Killed 4 Peacekeepers",
-    "link": "https://www.nytimes.com/2026/12/17/world/asia/nepal-peacekeepers-killed-israel-syria.html",
-    "source": "nyt",
-    "pubdate": "2026-12-17-20-35-57 +0000"
-  },
-  {
-    "headline": "Nepal Seeks Answers After Israeli Strike Killed 4 Peacekeepers",
-    "link": "https://www.nytimes.com/2026/12/17/world/asia/nepal-peacekeepers-killed-israel-syria.html",
-    "source": "nyt",
-    "pubdate": "2026-12-17-20-35-57 +0000"
-  },
-  {
-    "headline": "Nepal Seeks Answers After Israeli Strike Killed 4 Peacekeepers",
-    "link": "https://www.nytimes.com/2026/12/17/world/asia/nepal-peacekeepers-killed-israel-syria.html",
-    "source": "nyt",
-    "pubdate": "2026-12-17-20-35-57 +0000"
-  },
-  {
-    "headline": "Epstein Victims Sue Justice Department to Slow Down Release of More Files",
-    "link": "https://www.nytimes.com/2026/12/17/business/epstein-victims-lawsuit-files-release.html",
-    "source": "nyt",
-    "pubdate": "2026-12-17-20-30-58 +0000"
-  },
-  {
-    "headline": "Epstein Victims Sue Justice Department to Slow Down Release of More Files",
-    "link": "https://www.nytimes.com/2026/12/17/business/epstein-victims-lawsuit-files-release.html",
-    "source": "nyt",
-    "pubdate": "2026-12-17-20-30-58 +0000"
-  },
-  {
-    "headline": "US population grows at lowest rate since records began, as more people leave than enter",
-    "link": "https://www.bbc.co.uk/news/articles/cq4gnn299rddo?at_medium=RSS&at_campaign=rss",
-    "source": "bbc",
-    "pubdate": "2026-12-17-20-30-46 +0000"
-  },
-  {
-    "headline": "Trump’s Push to Install White House Ally at Watchdog Agency Collapses",
-    "link": "https://www.nytimes.com/2026/12/17/us/politics/senate-eric-ueland-gao.html",
-    "source": "nyt",
-    "pubdate": "2026-12-17-20-29-38 +0000"
-  },
-  {
-    "headline": "Trump’s Push to Install White House Ally at Watchdog Agency Collapses",
-    "link": "https://www.nytimes.com/2026/12/17/us/politics/senate-eric-ueland-gao.html",
-    "source": "nyt",
-    "pubdate": "2026-12-17-20-29-38 +0000"
-  },
-  {
-    "headline": "Girl, 9, Dies After Being Found in St. Louis School’s HVAC System",
-    "link": "https://www.nytimes.com/2026/12/17/us/girl-dies-hvac-st-louis-elementary-school.html",
-    "source": "nyt",
-    "pubdate": "2026-12-17-20-28-42 +0000"
-  },
-  {
-    "headline": "Inside Google’s Decision to Roll Out A.I. for Kids",
-    "link": "https://www.nytimes.com/2026/12/17/technology/google-ai-search-schools.html",
-    "source": "nyt",
-    "pubdate": "2026-12-17-20-24-05 +0000"
-  },
-  {
-    "headline": "Ottawa says Trump's Paris Agreement withdrawal is hindering Canada's climate goals",
-    "link": "https://www.cbc.ca/news/politics/trump-climate-paris-canada-emissions-9.7466111?cmp=rss",
-    "source": "cbc",
-    "pubdate": "2026-12-17-20-23-12 +0000"
-  },
-  {
-    "headline": "Vail Resorts Seeks to Include Shareholder Votes to Give Chapek Board Seat",
-    "link": "https://www.wsj.com/business/vail-resorts-seeks-to-include-shareholder-votes-to-give-chapek-board-seat-8160ef4e?mod=pls_whats_news_us_business_f",
-    "source": "wsj",
-    "pubdate": "2026-12-17-20-23-00 +0000"
-  },
-  {
-    "headline": "How Polluters Have Gone Unpunished Under Trump",
-    "link": "https://www.nytimes.com/2026/12/17/climate/trump-pollution-epa.html",
-    "source": "nyt",
-    "pubdate": "2026-12-17-20-22-33 +0000"
-  },
-  {
-    "headline": "Iran hits record eight oil tankers in the Strait of Hormuz as part of ‘new phase of management’",
-    "link": "https://nypost.com/2026/12/17/world-news/iran-hits-record-eight-oil-tankers-in-the-strait-of-hormuz-as-part-of-new-phase-of-management/",
-    "source": "nypost",
-    "pubdate": "2026-12-17-20-14-04 +0000"
-  },
-  {
-    "headline": "Famous German dominatrix’s ‘singing sex slave’ killed in car wreck: ‘I miss him’",
-    "link": "https://nypost.com/2026/12/17/world-news/famous-german-dominatrixs-singing-sex-slave-dead-in-car-wreck/",
-    "source": "nypost",
-    "pubdate": "2026-12-17-20-02-33 +0000"
-  },
-  {
-    "headline": "Port of Los Angeles terminal operator pitches $1-billion expansion that could create 11,000 jobs",
-    "link": "https://www.latimes.com/business/story/2026-12-17/port-of-los-angeles-has-1-billion-expansion-plan-that-could-create-11-000-jobs",
-    "source": "latimes",
-    "pubdate": "2026-12-17-20-00-01 +0000"
-  },
-  {
-    "headline": "Shipping Giant CMA CGM Plans $1 Billion Upgrade at Port of Los Angeles",
-    "link": "https://www.wsj.com/logistics-report/shipping-giant-cma-cgm-plans-1-billion-upgrade-at-port-of-los-angeles-90a5054a?mod=pls_whats_news_us_business_f",
-    "source": "wsj",
-    "pubdate": "2026-12-17-20-00-00 +0000"
-  },
-  {
-    "headline": "How Congress voted on overriding Trump’s veto of Epstein bill",
-    "link": "https://www.washingtonpost.com/politics/interactive/2026/12/17/how-every-house-member-voted-override-trumps-veto-epstein-bill/",
-    "source": "wapo",
-    "pubdate": "2026-12-17-19-57-19 +0000"
-  },
-  {
-    "headline": "Maduro Returns to Court Over US Charges, Planning to Argue He Has Immunity",
-    "link": "https://www.nytimes.com/2026/12/17/nyregion/nicolas-maduro-venezuela-sovereign-immunity.html",
-    "source": "nyt",
-    "pubdate": "2026-12-17-19-50-25 +0000"
-  },
-  {
-    "headline": "Opinion | More Healthcare Woes From Across the Pond",
-    "link": "https://www.wsj.com/opinion/more-healthcare-woes-from-across-the-pond-22fac146?mod=rss_worldnews",
-    "source": "wsj",
-    "pubdate": "2026-12-17-19-46-00 +0000"
-  },
-  {
-    "headline": "Will County Board approves fines for misuse of Flock type cameras",
-    "link": "https://www.chicagotribune.com/2026/12/17/will-county-fines-misuse-flock-cameras/",
-    "source": "chitri",
-    "pubdate": "2026-12-17-19-45-39 +0000"
-  },
-  {
-    "headline": "Moment Senate votes to override Trump's veto of Epstein files bill",
-    "link": "https://www.bbc.co.uk/news/videos/c6jreez4ln7ro?at_medium=RSS&at_campaign=rss",
-    "source": "bbc",
-    "pubdate": "2026-12-17-19-41-17 +0000"
-  },
-  {
-    "headline": "Judge rules evidence against Edison in Eaton fire doesn't support punitive damages",
-    "link": "https://www.latimes.com/business/story/2026-12-17/judge-rules-evidence-against-edison-in-eaton-fire-doesnt-support-punitive-damages",
-    "source": "latimes",
-    "pubdate": "2026-12-17-19-25-44 +0000"
-  },
-  {
-    "headline": "Judge rules evidence against Edison in Eaton fire doesn't support punitive damages",
-    "link": "https://www.latimes.com/business/story/2026-12-17/judge-rules-evidence-against-edison-in-eaton-fire-doesnt-support-punitive-damages",
-    "source": "latimes",
-    "pubdate": "2026-12-17-19-25-44 +0000"
-  },
-  {
-    "headline": "Judge rules evidence against Edison in Eaton fire doesn't support punitive damages",
-    "link": "https://www.latimes.com/business/story/2026-12-17/judge-rules-evidence-against-edison-in-eaton-fire-doesnt-support-punitive-damages",
-    "source": "latimes",
-    "pubdate": "2026-12-17-19-25-44 +0000"
-  },
-  {
-    "headline": "Lutnick Blames Bessent and Everyone but Himself for Nvidia Chips Sold to China",
-    "link": "https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html",
-    "source": "nyt",
-    "pubdate": "2026-12-17-19-22-20 +0000"
-  },
-  {
-    "headline": "Congress Sends Bill Banning Chinese Cars to Trump",
-    "link": "https://www.nytimes.com/2026/12/17/business/congress-china-car-ban-trump.html",
-    "source": "nyt",
-    "pubdate": "2026-12-17-19-21-57 +0000"
-  },
-  {
-    "headline": "Congress Sends Bill Banning Chinese Cars to Trump",
-    "link": "https://www.nytimes.com/2026/12/17/business/congress-china-car-ban-trump.html",
-    "source": "nyt",
-    "pubdate": "2026-12-17-19-21-57 +0000"
-  },
-  {
-    "headline": "Congress Sends Bill Banning Chinese Cars to Trump",
-    "link": "https://www.nytimes.com/2026/12/17/business/congress-china-car-ban-trump.html",
-    "source": "nyt",
-    "pubdate": "2026-12-17-19-21-57 +0000"
-  },
-  {
-    "headline": "Fox News cancels 'Sunday Morning Futures,' the show created for Maria Bartiromo",
-    "link": "https://www.latimes.com/entertainment-arts/business/story/2026-12-17/fox-news-cancels-sunday-morning-futures-maria-bartiromo",
-    "source": "latimes",
-    "pubdate": "2026-12-17-19-21-22 +0000"
-  },
-  {
-    "headline": "Tesla Cybercab Crashes in Austin Suburb After Taking ‘Evasive Action’",
-    "link": "https://www.wsj.com/business/autos/tesla-cybercab-crashes-in-austin-suburb-after-taking-evasive-action-4d3b0016?mod=pls_whats_news_us_business_f",
-    "source": "wsj",
-    "pubdate": "2026-12-17-19-21-00 +0000"
-  },
-  {
-    "headline": "Tesla Cybercab Crashes in Austin Suburb After Taking ‘Evasive Action’",
-    "link": "https://www.wsj.com/business/autos/tesla-cybercab-crashes-in-austin-suburb-after-taking-evasive-action-4d3b0016?mod=pls_whats_news_us_business_f",
-    "source": "wsj",
-    "pubdate": "2026-12-17-19-21-00 +0000"
-  },
-  {
-    "headline": "Boy, 5, found dead at golf resort on day of his parents’ wedding after wandering off in pajamas",
-    "link": "https://nypost.com/2026/12/17/world-news/boy-5-found-dead-at-golf-resort-on-day-of-his-parents-wedding/",
-    "source": "nypost",
-    "pubdate": "2026-12-17-19-18-35 +0000"
-  },
-  {
-    "headline": "Trendy California skatewear store grinds to a halt, closing after 10-year run",
-    "link": "https://nypost.com/2026/12/17/business/trendy-la-skatewear-store-closes-after-10-year-run/",
-    "source": "nypost",
-    "pubdate": "2026-12-17-19-13-08 +0000"
-  },
-  {
-    "headline": "JPMorgan Closed Trump’s Accounts Over Jan. 6 Riot, Records Suggest, but Didn’t Break Law",
-    "link": "https://www.nytimes.com/2026/12/16/business/jpmorgan-trump-accounts-closed-jan-6-riot.html",
-    "source": "nyt",
-    "pubdate": "2026-12-17-19-10-12 +0000"
-  },
-  {
-    "headline": "‘Hot’ Israeli spy sparks White House espionage scare after ‘10/10’ honeypot targeted Trump aide",
-    "link": "https://nypost.com/2026/12/17/us-news/hot-israeli-spy-sparks-white-house-espionage-scare-after-10-10-honeypot-flirted-with-trump-aide/",
-    "source": "nypost",
-    "pubdate": "2026-12-17-19-09-18 +0000"
-  },
-  {
-    "headline": "European Central Bank Raises Rates for Third Time This Year",
-    "link": "https://www.nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html",
-    "source": "nyt",
-    "pubdate": "2026-12-17-19-06-38 +0000"
-  },
-  {
-    "headline": "European Central Bank Raises Rates for Third Time This Year",
-    "link": "https://www.nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html",
-    "source": "nyt",
-    "pubdate": "2026-12-17-19-06-38 +0000"
-  },
-  {
-    "headline": "California Gov-elect Xavier Becerra picks right-hand man — and it’s very telling what to expect",
-    "link": "https://nypost.com/2026/12/17/us-news/what-xavier-becerras-chief-of-staff-pick-means-for-california-politics/",
-    "source": "nypost",
-    "pubdate": "2026-12-17-19-05-51 +0000"
-  },
-  {
-    "headline": "Court tosses contempt ruling against San Francisco public defender",
-    "link": "https://missionlocal.org/2026/12/court-tosses-contempt-ruling-against-san-francisco-public-defender/",
-    "source": "missionlocal",
-    "pubdate": "2026-12-17-19-03-24 +0000"
-  },
-  {
-    "headline": "Five charged with selling security clearances for up to $3K, allegedly promoting grift on TikTok",
-    "link": "https://nypost.com/2026/12/17/us-news/five-charged-with-selling-security-clearances-for-up-to-3k-allegedly-promoting-grift-on-tiktok/",
-    "source": "nypost",
-    "pubdate": "2026-12-17-19-01-52 +0000"
-  },
-  {
-    "headline": "Gold Futures Bounce Back As U.S. Dollar Relents",
-    "link": "https://www.wsj.com/finance/commodities-futures/gold-rises-in-likely-technical-rebound-d041ae7a?mod=rss_markets_main",
-    "source": "wsj",
-    "pubdate": "2026-12-17-19-00-00 +0000"
-  },
-  {
-    "headline": "Last-Minute Import Surge Pushes Busiest U.S. Ports Toward Record Year",
-    "link": "https://www.wsj.com/logistics-report/last-minute-import-surge-pushes-busiest-u-s-ports-toward-record-year-03b8fce6?mod=pls_whats_news_us_business_f",
-    "source": "wsj",
-    "pubdate": "2026-12-17-18-49-00 +0000"
-  },
-  {
-    "headline": "Mahmood says deportation plan 'totally different' to Rwanda scheme",
-    "link": "https://www.bbc.co.uk/news/articles/cqx2ee7z7xmgo?at_medium=RSS&at_campaign=rss",
-    "source": "bbc",
-    "pubdate": "2026-12-17-18-43-37 +0000"
-  },
-  {
-    "headline": "Trump Fires Tammy Bruce as Deputy U.N. Ambassador",
-    "link": "https://www.nytimes.com/2026/12/17/us/trump-fires-deputy-un-ambassador-tammy-bruce.html",
-    "source": "nyt",
-    "pubdate": "2026-12-17-18-42-29 +0000"
-  },
-  {
-    "headline": "Jeep Maker Stellantis Was in Disarray. Now It’s Getting Even Worse.",
-    "link": "https://www.wsj.com/business/autos/auto-industry-stellantis-struggles-jeep-67cd02ab?mod=pls_whats_news_us_business_f",
-    "source": "wsj",
-    "pubdate": "2026-12-17-18-40-00 +0000"
-  },
-  {
-    "headline": "Jeep Maker Stellantis Was in Disarray. Now It’s Getting Even Worse.",
-    "link": "https://www.wsj.com/business/autos/auto-industry-stellantis-struggles-jeep-67cd02ab?mod=pls_whats_news_us_business_f",
-    "source": "wsj",
-    "pubdate": "2026-12-17-18-40-00 +0000"
-  },
-  {
-    "headline": "Blanche Vows to Fight New Epstein Law in Court If Trump Veto Is Overridden",
-    "link": "https://www.nytimes.com/2026/12/17/us/politics/epstein-bill-trump-veto-blanche-court.html",
-    "source": "nyt",
-    "pubdate": "2026-12-17-18-37-05 +0000"
-  },
-  {
-    "headline": "Blanche Vows to Fight New Epstein Law in Court If Trump Veto Is Overridden",
-    "link": "https://www.nytimes.com/2026/12/17/us/politics/epstein-bill-trump-veto-blanche-court.html",
-    "source": "nyt",
-    "pubdate": "2026-12-17-18-37-05 +0000"
-  },
-  {
-    "headline": "Southern California storm could bring showers, mountain snow and power outages",
-    "link": "https://www.latimes.com/california/story/2026-12-17/storm-could-ice-mountain-roads-knock-out-power-in-southern-california",
-    "source": "latimes",
-    "pubdate": "2026-12-17-18-36-33 +0000"
-  },
-  {
-    "headline": "Opinion | JD Vance Wants to Europeanize the GOP",
-    "link": "https://www.wsj.com/opinion/jd-vance-wants-to-europeanize-the-gop-81660a73?mod=rss_worldnews",
-    "source": "wsj",
-    "pubdate": "2026-12-17-18-36-00 +0000"
-  },
-  {
-    "headline": "Christmas joy for Poundland workers after jobs are saved",
-    "link": "https://www.bbc.co.uk/news/videos/ckjwjjyy3v8yo?at_medium=RSS&at_campaign=rss",
-    "source": "bbc",
-    "pubdate": "2026-12-17-18-35-47 +0000"
-  },
-  {
-    "headline": "California sues Trump administration for billions in Medicaid payments withheld over fraud claims",
-    "link": "https://www.latimes.com/politics/story/2026-12-17/california-sues-trump-admin-for-billions-in-medicaid-payments-withheld-over-fraud-claims",
-    "source": "latimes",
-    "pubdate": "2026-12-17-18-35-14 +0000"
-  },
-  {
-    "headline": "California sues Trump administration for billions in Medicaid payments withheld over fraud claims",
-    "link": "https://www.latimes.com/politics/story/2026-12-17/california-sues-trump-admin-for-billions-in-medicaid-payments-withheld-over-fraud-claims",
-    "source": "latimes",
-    "pubdate": "2026-12-17-18-35-14 +0000"
-  },
-  {
-    "headline": "'New Age Moses': O.C. church leader spent donated money on luxury lifestyle, feds charge",
-    "link": "https://www.latimes.com/california/story/2026-12-17/oc-church-leader-matthew-louis-wirgler-federal-charges",
-    "source": "latimes",
-    "pubdate": "2026-12-17-18-32-24 +0000"
-  },
-  {
-    "headline": "Democrats question DOJ’s use of antitrust lawyers on immigration cases",
-    "link": "https://www.washingtonpost.com/national-security/2026/12/17/democrats-question-dojs-use-antitrust-lawyers-immigration-cases/",
-    "source": "wapo",
-    "pubdate": "2026-12-17-18-31-36 +0000"
-  },
-  {
-    "headline": "Senate calling Scott Bessent, US Trade Rep Jamieson Greer to testify after Lutnick points finger over China chip access",
-    "link": "https://nypost.com/2026/12/17/us-news/senate-calling-scott-bessent-us-trade-rep-jamieson-greer-to-testify-after-lutnick-testimony/",
-    "source": "nypost",
-    "pubdate": "2026-12-17-18-28-12 +0000"
-  },
-  {
-    "headline": "Harris warns Democrats against complacency after Republican rout",
-    "link": "https://www.washingtonpost.com/politics/2026/12/17/harris-warns-democrats-against-complacency-after-republican-rout/",
-    "source": "wapo",
-    "pubdate": "2026-12-17-18-26-02 +0000"
-  },
-  {
-    "headline": "Watch: Republicans and Democrats slam Trump's Epstein veto",
-    "link": "https://www.bbc.co.uk/news/videos/c8r4ggdnvep4o?at_medium=RSS&at_campaign=rss",
-    "source": "bbc",
-    "pubdate": "2026-12-17-18-19-16 +0000"
-  },
-  {
-    "headline": "Brunch Local seeks to bring ‘vacation’ feel to Grayslake",
-    "link": "https://www.chicagotribune.com/2026/12/17/brunch-local-grayslake/",
-    "source": "chitri",
-    "pubdate": "2026-12-17-18-18-52 +0000"
-  },
-  {
-    "headline": "Errant Strike Inflames Debate Over Israel’s Controversial Presence in Syria",
-    "link": "https://www.wsj.com/world/middle-east/israel-debates-its-position-in-syria-after-errant-strike-kills-u-n-troops-a85934ff?mod=rss_worldnews",
-    "source": "wsj",
-    "pubdate": "2026-12-17-18-13-00 +0000"
-  },
-  {
-    "headline": "House passes ban on Chinese cars until 2042, sending bill to Trump",
-    "link": "https://nypost.com/2026/12/17/business/house-votes-to-approve-chinese-car-ban-sending-bill-to-trump/",
-    "source": "nypost",
-    "pubdate": "2026-12-17-18-10-00 +0000"
-  },
-  {
-    "headline": "House passes ban on Chinese cars until 2042, sending bill to Trump",
-    "link": "https://nypost.com/2026/12/17/business/house-votes-to-approve-chinese-car-ban-sending-bill-to-trump/",
-    "source": "nypost",
-    "pubdate": "2026-12-17-18-10-00 +0000"
-  },
-  {
-    "headline": "House passes ban on Chinese cars until 2042, sending bill to Trump",
-    "link": "https://nypost.com/2026/12/17/business/house-votes-to-approve-chinese-car-ban-sending-bill-to-trump/",
-    "source": "nypost",
-    "pubdate": "2026-12-17-18-10-00 +0000"
-  },
-  {
-    "headline": "Burnham's 10-year plan is deeply underwhelming, Welsh first minister says",
-    "link": "https://www.bbc.co.uk/news/articles/c6d9110jd9pzo?at_medium=RSS&at_campaign=rss",
-    "source": "bbc",
-    "pubdate": "2026-12-17-18-09-43 +0000"
-  },
-  {
-    "headline": "U.K.’s Burnham Plans to Abolish 700-Year-Old House of Lords",
-    "link": "https://www.wsj.com/world/uk/u-k-s-burnham-plans-to-abolish-700-year-old-house-of-lords-628d0dcc?mod=rss_worldnews",
-    "source": "wsj",
-    "pubdate": "2026-12-17-18-08-00 +0000"
-  },
-  {
-    "headline": "U.K.’s Burnham Plans to Abolish 700-Year-Old House of Lords",
-    "link": "https://www.wsj.com/world/uk/u-k-s-burnham-plans-to-abolish-700-year-old-house-of-lords-628d0dcc?mod=rss_worldnews",
-    "source": "wsj",
-    "pubdate": "2026-12-17-18-08-00 +0000"
-  },
-  {
-    "headline": "AG Todd Blanche claims no knowledge of Alice Huang indictment, despite Lutnick claim",
-    "link": "https://nypost.com/2026/12/17/us-news/ag-todd-blanche-claims-no-knowledge-of-alice-huang-indictment-despite-lutnick-claim/",
-    "source": "nypost",
-    "pubdate": "2026-12-17-18-07-55 +0000"
-  },
-  {
-    "headline": "U.S. Population Growth Stalls as More People Leave Nation Than Arrive",
-    "link": "https://www.wsj.com/economy/u-s-population-growth-stalls-as-more-people-leave-nation-than-arrive-0c872eb0?mod=rss_usnews",
-    "source": "wsj",
-    "pubdate": "2026-12-17-18-06-00 +0000"
-  },
-  {
-    "headline": "How a first-time photographer captured the dawn of flight",
-    "link": "https://www.washingtonpost.com/nation/2026/12/17/how-first-time-photographer-captured-first-airplane-flight/",
-    "source": "wapo",
-    "pubdate": "2026-12-17-17-58-23 +0000"
   }
 ]
