@@ -19,7 +19,7 @@ title: World News
     </fieldset>
 </section>
 
-<div class="byline small text-muted">List updated <span class="datetime">2026-12-19 08:12 UTC</span>.</div>
+<div class="byline small text-muted">List updated <span class="datetime">2026-12-19 09:09 UTC</span>.</div>
 
 <p>Every aspect of this analysis and app are running in github and completely open source.
 Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> and
@@ -28,24 +28,59 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
     <h2>Top 1h</h2>
     <ul>
         
-            <li><a href="https://www.bbc.co.uk/news/videos/cm7022x65ex8o?at_medium=RSS&at_campaign=rss">What's your total Christmas present spend?</a>
+            <li><a href="https://nypost.com/2026/12/19/us-news/natalee-holloways-death-under-new-investigation-in-netherlands-around-joran-van-der-sloot/">Natalee Holloway&#8217;s death under new investigation as Dutch authorities build case against Joran van der Sloot</a>
             <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-19-06-39-30 +0000</span></div>
+            nypost, 
+            <span class="datetime">2026-12-19-07-43-41 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege">SoCal police officer tracked his ex with Flock cameras for two years, prosecutors say</a>
+            <li><a href="https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html">Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote</a>
             <div class='byline small text-muted'>
-            latimes, 
-            <span class="datetime">2026-12-19-06-14-01 +0000</span></div>
+            nyt, 
+            <span class="datetime">2026-12-19-07-46-10 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/videos/cm7022x65ex8o?at_medium=RSS&at_campaign=rss">What's your total Christmas present spend?</a>
+            <li><a href="https://nypost.com/2026/12/19/us-news/alabama-man-jacob-deady-made-up-story-of-attack-by-black-assailant-to-hide-college-graduation-lie-police/">Alabama man made up story of attack by Black assailant to hide college graduation lie: police</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-19-07-54-25 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/19/us-news/new-hampshire-hacker-andrew-mahn-in-russia-with-florida-deputy-john-mark-dougan-after-vanishing-in-plane-over-us/">Missing New Hampshire hacker hiding in Russia with disgraced Florida deputy after fleeing US in small plane: report</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-19-07-22-59 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/19/us-news/nypd-looking-for-four-armed-crooks-who-stole-10k-in-central-park-robberies/">NYPD releases photos of armed thugs accused of $10K Central Park stickup</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-19-06-59-17 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/c3qj5nvq1dnxo?at_medium=RSS&at_campaign=rss">Flat owners complain about 'unfair' service charges</a>
             <div class='byline small text-muted'>
             bbc, 
-            <span class="datetime">2026-12-19-06-39-30 +0000</span></div>
+            <span class="datetime">2026-12-19-07-12-39 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/c62emdly9vqo?at_medium=RSS&at_campaign=rss">Is it still affordable to study in Bristol?</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-19-07-20-07 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html">Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-19-07-46-10 +0000</span></div>
             </li>
         
     </ul>
@@ -55,52 +90,17 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
     <h2>Top 24h</h2>
     <ul>
         
-            <li><a href="https://www.wsj.com/politics/policy/trump-will-make-the-call-on-feds-lisa-cook-after-hearing-she-skipped-hassett-says-7a2b61b8?mod=rss_socialeconomyfeed">President Trump said that he would &#8220;like to&#8221; fire Fed governor Lisa Cook, days after a White House committee held a closed-door hearing on mortgage-fraud allegations against her</a>
+            <li><a href="https://www.wsj.com/politics/policy/trump-foe-thomas-massie-gets-his-hollywood-ending-in-epstein-vote-5545df55?mod=rss_socialpoliticsfeed">Rep. Thomas Massie, a Trump foe, lost his seat to a Trump-backed challenger but scored a big win this week when Congress overrode the president&#8217;s veto of the Epstein bill</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-18-22-15-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/politics/policy/trump-will-make-the-call-on-feds-lisa-cook-after-hearing-she-skipped-hassett-says-7a2b61b8?mod=rss_socialpoliticsfeed">President Trump said that he would &#8220;like to&#8221; fire Fed governor Lisa Cook, days after a White House committee held a closed-door hearing on mortgage-fraud allegations against her</a>
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-12-18-22-46-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss">Release of new Epstein files face uncertain path even with new law, legal experts say</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-19-03-33-24 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/18/us-news/yana-jackson-girl-charged-in-jacky-liang-nyc-subway-murder-spotted-in-ct-after-custody-release/">Teen girl charged in Jacky Liang subway murder spotted for first time just one day after judge released her from custody</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-19-00-24-50 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/business/biggest-news-stories-2026-artificial-intelligence-iran-war-ee625352?mod=rss_usnews">This Year&#8217;s Biggest News Stories, From Artificial Intelligence to the Iran War to America&#8217;s 250th, as Told by WSJ</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-18-20-04-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/18/us/politics/trump-israel-arms-sale.html">Trump Administration Bypasses Congress to Advance Nearly $7 Billion in Arms to Israel</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-19-00-58-50 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.cbc.ca/news/world/luigi-mangione-sentencing-9.7466993?cmp=rss">Luigi Mangione sentenced to more than 35 years in prison in killing of UnitedHealthcare CEO</a>
-            <div class='byline small text-muted'>
-            cbc, 
-            <span class="datetime">2026-12-18-21-25-34 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/18/us/politics/trump-north-south-korea-nuclear-troops.html">Trump Says He Plans to Meet North Korea&#8217;s Kim Jong-un &#8216;Sometime Next Year&#8217;</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-19-01-48-46 +0000</span></div>
             </li>
         
 
@@ -111,17 +111,52 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
+            <li><a href="https://www.wsj.com/business/biggest-news-stories-2026-artificial-intelligence-iran-war-ee625352?mod=rss_worldnews">This Year&#8217;s Biggest News Stories, From Artificial Intelligence to the Iran War to America&#8217;s 250th, as Told by WSJ</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-18-20-04-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/18/us-news/yana-jackson-girl-charged-in-jacky-liang-nyc-subway-murder-spotted-in-ct-after-custody-release/">Teen girl charged in Jacky Liang subway murder spotted for first time just one day after judge released her from custody</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-19-00-24-50 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.cbc.ca/news/world/luigi-mangione-sentencing-9.7466993?cmp=rss">Luigi Mangione sentenced to more than 35 years in prison in killing of UnitedHealthcare CEO</a>
+            <div class='byline small text-muted'>
+            cbc, 
+            <span class="datetime">2026-12-18-21-25-34 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss">Black man stopped by police nearly a dozen times wins landmark Canada court case</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-18-19-09-26 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/18/us/politics/trump-north-south-korea-nuclear-troops.html">Trump Says He Plans to Meet North Korea&#8217;s Kim Jong-un &#8216;Sometime Next Year&#8217;</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-19-01-48-46 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html">With Wary Eye on China, Japan Increases Military Spending to Record $410 Billion</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-18-18-51-46 +0000</span></div>
+            </li>
+        
+
             <li><a href="https://www.wsj.com/world/uk/in-defense-of-the-house-of-lords-6c0f82af?mod=rss_socialpoliticsfeed">Considering the huge issues facing modern Britain, one might have assumed that Andy Burnham would have wanted to protect the sense of continuity that the House of Lords represents, Andrew Roberts writes.</a>
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-12-19-01-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/politics/policy/the-farm-bill-just-passed-heres-whats-in-it-11819e02?mod=rss_socialpoliticsfeed">A look at the new farm bill, which the Congressional Budget Office has estimated would support $1.4 trillion in spending on programs through 2036</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-18-16-50-00 +0000</span></div>
             </li>
         
     </ul>
@@ -207,24 +242,59 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
     <h2>All 1h</h2>
     <ul>
         
-            <li><a href="https://www.bbc.co.uk/news/videos/cm7022x65ex8o?at_medium=RSS&at_campaign=rss">What's your total Christmas present spend?</a>
+            <li><a href="https://nypost.com/2026/12/19/us-news/alabama-man-jacob-deady-made-up-story-of-attack-by-black-assailant-to-hide-college-graduation-lie-police/">Alabama man made up story of attack by Black assailant to hide college graduation lie: police</a>
             <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-19-06-39-30 +0000</span></div>
+            nypost, 
+            <span class="datetime">2026-12-19-07-54-25 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/videos/cm7022x65ex8o?at_medium=RSS&at_campaign=rss">What's your total Christmas present spend?</a>
+            <li><a href="https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html">Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote</a>
             <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-19-06-39-30 +0000</span></div>
+            nyt, 
+            <span class="datetime">2026-12-19-07-46-10 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege">SoCal police officer tracked his ex with Flock cameras for two years, prosecutors say</a>
+            <li><a href="https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html">Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote</a>
             <div class='byline small text-muted'>
-            latimes, 
-            <span class="datetime">2026-12-19-06-14-01 +0000</span></div>
+            nyt, 
+            <span class="datetime">2026-12-19-07-46-10 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/19/us-news/natalee-holloways-death-under-new-investigation-in-netherlands-around-joran-van-der-sloot/">Natalee Holloway&#8217;s death under new investigation as Dutch authorities build case against Joran van der Sloot</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-19-07-43-41 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/19/us-news/new-hampshire-hacker-andrew-mahn-in-russia-with-florida-deputy-john-mark-dougan-after-vanishing-in-plane-over-us/">Missing New Hampshire hacker hiding in Russia with disgraced Florida deputy after fleeing US in small plane: report</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-19-07-22-59 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/c62emdly9vqo?at_medium=RSS&at_campaign=rss">Is it still affordable to study in Bristol?</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-19-07-20-07 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/c3qj5nvq1dnxo?at_medium=RSS&at_campaign=rss">Flat owners complain about 'unfair' service charges</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-19-07-12-39 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/19/us-news/nypd-looking-for-four-armed-crooks-who-stole-10k-in-central-park-robberies/">NYPD releases photos of armed thugs accused of $10K Central Park stickup</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-19-06-59-17 +0000</span></div>
             </li>
         
     </ul>
@@ -234,6 +304,62 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
     <h2>All 24h</h2>
     <ul>
         
+            <li><a href="https://nypost.com/2026/12/19/us-news/alabama-man-jacob-deady-made-up-story-of-attack-by-black-assailant-to-hide-college-graduation-lie-police/">Alabama man made up story of attack by Black assailant to hide college graduation lie: police</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-19-07-54-25 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html">Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-19-07-46-10 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html">Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-19-07-46-10 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/19/us-news/natalee-holloways-death-under-new-investigation-in-netherlands-around-joran-van-der-sloot/">Natalee Holloway&#8217;s death under new investigation as Dutch authorities build case against Joran van der Sloot</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-19-07-43-41 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/19/us-news/new-hampshire-hacker-andrew-mahn-in-russia-with-florida-deputy-john-mark-dougan-after-vanishing-in-plane-over-us/">Missing New Hampshire hacker hiding in Russia with disgraced Florida deputy after fleeing US in small plane: report</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-19-07-22-59 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/c62emdly9vqo?at_medium=RSS&at_campaign=rss">Is it still affordable to study in Bristol?</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-19-07-20-07 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/c3qj5nvq1dnxo?at_medium=RSS&at_campaign=rss">Flat owners complain about 'unfair' service charges</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-19-07-12-39 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/19/us-news/nypd-looking-for-four-armed-crooks-who-stole-10k-in-central-park-robberies/">NYPD releases photos of armed thugs accused of $10K Central Park stickup</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-19-06-59-17 +0000</span></div>
+            </li>
+        
+
             <li><a href="https://www.bbc.co.uk/news/videos/cm7022x65ex8o?at_medium=RSS&at_campaign=rss">What's your total Christmas present spend?</a>
             <div class='byline small text-muted'>
             bbc, 
@@ -843,7 +969,7 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.latimes.com/california/story/2026-12-18/huntington-park-graciela-ortiz-sworn-in-pool-protest">Facing corruption charges, Huntington Park's Graciela Ortiz to be sworn in amid 'pool party protest'</a>
+            <li><a href="https://www.latimes.com/california/story/2026-12-18/huntington-park-graciela-ortiz-sworn-in-pool-protest">Huntington Park council member accused of corruption faces wrath at her swearing-in</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-19-00-03-01 +0000</span></div>
@@ -1011,24 +1137,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/18/us-news/olivia-kim-quinns-prior-road-rage-attacks-revealed-by-san-francisco-police/">Cops reveal wild details of SF educator Olivia Quinn&#8217;s prior road-rage attacks: &#8216;Reckless and aggressive&#8217;</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-18-23-24-26 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.washingtonpost.com/politics/2026/12/18/trump-forecasts-meeting-with-north-korea-kim-jong-un-2027/">Trump says he will meet with North Korean leader Kim Jong Un in 2027</a>
             <div class='byline small text-muted'>
             wapo, 
             <span class="datetime">2026-12-18-23-23-58 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/18/us-news/feds-bust-illegal-migrants-in-boat-off-southern-california-coast-video-shows/">Dramatic moment feds intercept boat stuffed with illegal migrants off SoCal coast: &#8216;Can&#8217;t even get in there&#8217;s so many&#8217;</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-18-23-22-37 +0000</span></div>
             </li>
         
 
@@ -1046,24 +1158,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/18/us-news/green-beret-convicted-of-insider-trading-after-winning-over-400k-on-polymarket-on-maduros-capture/">Green Beret convicted of wire fraud&#160;after winning over $400K on Polymarket on Maduro&#8217;s capture</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-18-23-18-32 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.nytimes.com/2026/12/18/us/harvard-international-students.html">Appeals Court Dismisses Harvard International Students Case</a>
             <div class='byline small text-muted'>
             nyt, 
             <span class="datetime">2026-12-18-23-17-03 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/18/us-news/brian-thompsons-tearful-family-pays-tribute-to-generous-and-cheerful-ceo-murdered-by-luigi-mangione/">Brian Thompson&#8217;s tearful family pays tribute to &#8216;generous&#8217; and cheerful CEO murdered by Luigi Mangione</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-18-23-15-27 +0000</span></div>
             </li>
         
 
@@ -2432,13 +2530,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/cm5y11nd32xko?at_medium=RSS&at_campaign=rss">Bee Network fares frozen for whole of 2027</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-18-15-54-49 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss">German states back commission to assess possible ban on far-right AfD</a>
             <div class='byline small text-muted'>
             bbc, 
@@ -2709,13 +2800,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             wapo, 
             <span class="datetime">2026-12-18-13-32-20 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cmvg28n15nl4o?at_medium=RSS&at_campaign=rss">Free activities for families over Christmas</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-18-13-30-41 +0000</span></div>
             </li>
         
 
@@ -3355,48 +3439,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <span class="datetime">2026-12-18-08-03-56 +0000</span></div>
             </li>
         
-
-            <li><a href="https://www.nytimes.com/2026/12/17/business/boj-interest-rate-hike.html">Japan Declares Its Deflationary Days Over</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-18-07-50-02 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/videos/cw78223plvyyo?at_medium=RSS&at_campaign=rss">'Burnham hasn't thought any of this through', says Conservative deputy leader</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-18-07-48-40 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss">Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-18-07-48-21 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss">Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-18-07-48-21 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/finance/stocks/asian-stocks-rise-on-renewed-tech-optimism-ac9a4e2d?mod=rss_markets_main">Asian Stocks Lose Steam as Micron Guidance Puts Damper on Tech Optimism</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-18-07-48-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss">Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-18-07-05-36 +0000</span></div>
-            </li>
-        
     </ul>
 </div>
 
@@ -3404,6 +3446,62 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
     <h2>All 7d</h2>
     <ul>
         
+            <li><a href="https://nypost.com/2026/12/19/us-news/alabama-man-jacob-deady-made-up-story-of-attack-by-black-assailant-to-hide-college-graduation-lie-police/">Alabama man made up story of attack by Black assailant to hide college graduation lie: police</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-19-07-54-25 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html">Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-19-07-46-10 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html">Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-19-07-46-10 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/19/us-news/natalee-holloways-death-under-new-investigation-in-netherlands-around-joran-van-der-sloot/">Natalee Holloway&#8217;s death under new investigation as Dutch authorities build case against Joran van der Sloot</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-19-07-43-41 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/19/us-news/new-hampshire-hacker-andrew-mahn-in-russia-with-florida-deputy-john-mark-dougan-after-vanishing-in-plane-over-us/">Missing New Hampshire hacker hiding in Russia with disgraced Florida deputy after fleeing US in small plane: report</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-19-07-22-59 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/c62emdly9vqo?at_medium=RSS&at_campaign=rss">Is it still affordable to study in Bristol?</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-19-07-20-07 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/c3qj5nvq1dnxo?at_medium=RSS&at_campaign=rss">Flat owners complain about 'unfair' service charges</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-19-07-12-39 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/19/us-news/nypd-looking-for-four-armed-crooks-who-stole-10k-in-central-park-robberies/">NYPD releases photos of armed thugs accused of $10K Central Park stickup</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-19-06-59-17 +0000</span></div>
+            </li>
+        
+
             <li><a href="https://www.bbc.co.uk/news/videos/cm7022x65ex8o?at_medium=RSS&at_campaign=rss">What's your total Christmas present spend?</a>
             <div class='byline small text-muted'>
             bbc, 
@@ -4013,7 +4111,7 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.latimes.com/california/story/2026-12-18/huntington-park-graciela-ortiz-sworn-in-pool-protest">Facing corruption charges, Huntington Park's Graciela Ortiz to be sworn in amid 'pool party protest'</a>
+            <li><a href="https://www.latimes.com/california/story/2026-12-18/huntington-park-graciela-ortiz-sworn-in-pool-protest">Huntington Park council member accused of corruption faces wrath at her swearing-in</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-19-00-03-01 +0000</span></div>
@@ -4181,24 +4279,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/18/us-news/olivia-kim-quinns-prior-road-rage-attacks-revealed-by-san-francisco-police/">Cops reveal wild details of SF educator Olivia Quinn&#8217;s prior road-rage attacks: &#8216;Reckless and aggressive&#8217;</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-18-23-24-26 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.washingtonpost.com/politics/2026/12/18/trump-forecasts-meeting-with-north-korea-kim-jong-un-2027/">Trump says he will meet with North Korean leader Kim Jong Un in 2027</a>
             <div class='byline small text-muted'>
             wapo, 
             <span class="datetime">2026-12-18-23-23-58 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/18/us-news/feds-bust-illegal-migrants-in-boat-off-southern-california-coast-video-shows/">Dramatic moment feds intercept boat stuffed with illegal migrants off SoCal coast: &#8216;Can&#8217;t even get in there&#8217;s so many&#8217;</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-18-23-22-37 +0000</span></div>
             </li>
         
 
@@ -4216,24 +4300,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/18/us-news/green-beret-convicted-of-insider-trading-after-winning-over-400k-on-polymarket-on-maduros-capture/">Green Beret convicted of wire fraud&#160;after winning over $400K on Polymarket on Maduro&#8217;s capture</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-18-23-18-32 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.nytimes.com/2026/12/18/us/harvard-international-students.html">Appeals Court Dismisses Harvard International Students Case</a>
             <div class='byline small text-muted'>
             nyt, 
             <span class="datetime">2026-12-18-23-17-03 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/18/us-news/brian-thompsons-tearful-family-pays-tribute-to-generous-and-cheerful-ceo-murdered-by-luigi-mangione/">Brian Thompson&#8217;s tearful family pays tribute to &#8216;generous&#8217; and cheerful CEO murdered by Luigi Mangione</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-18-23-15-27 +0000</span></div>
             </li>
         
 
@@ -5602,13 +5672,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/cm5y11nd32xko?at_medium=RSS&at_campaign=rss">Bee Network fares frozen for whole of 2027</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-18-15-54-49 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss">German states back commission to assess possible ban on far-right AfD</a>
             <div class='byline small text-muted'>
             bbc, 
@@ -5879,13 +5942,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             wapo, 
             <span class="datetime">2026-12-18-13-32-20 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cmvg28n15nl4o?at_medium=RSS&at_campaign=rss">Free activities for families over Christmas</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-18-13-30-41 +0000</span></div>
             </li>
         
 
@@ -6775,20 +6831,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-12-18-02-08-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html">Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-18-02-06-54 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html">Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-18-02-06-54 +0000</span></div>
             </li>
         
 
@@ -11167,7 +11209,7 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.latimes.com/business/story/2026-12-15/a-ringing-defense-of-immigration-from-one-of-americas-most-conservative-think-tanks">Hiltzik: A ringing defense of immigration from one of America's most conservative think tanks</a>
+            <li><a href="https://www.latimes.com/business/story/2026-12-15/jack-in-box-to-move-headquarters-out-of-san-diego">Jack in the Box to move its headquarters out of San Diego</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-15-11-00-00 +0000</span></div>
@@ -11181,7 +11223,7 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.latimes.com/business/story/2026-12-15/jack-in-box-to-move-headquarters-out-of-san-diego">Jack in the Box to move its headquarters out of San Diego</a>
+            <li><a href="https://www.latimes.com/business/story/2026-12-15/a-ringing-defense-of-immigration-from-one-of-americas-most-conservative-think-tanks">Hiltzik: A ringing defense of immigration from one of America's most conservative think tanks</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-15-11-00-00 +0000</span></div>
