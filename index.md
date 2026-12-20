@@ -19,7 +19,7 @@ title: World News
     </fieldset>
 </section>
 
-<div class="byline small text-muted">List updated <span class="datetime">2026-12-20 06:15 UTC</span>.</div>
+<div class="byline small text-muted">List updated <span class="datetime">2026-12-20 07:11 UTC</span>.</div>
 
 <p>Every aspect of this analysis and app are running in github and completely open source.
 Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> and
@@ -28,17 +28,45 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
     <h2>Top 1h</h2>
     <ul>
         
-            <li><a href="https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html">Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.</a>
+            <li><a href="https://www.nytimes.com/2026/12/20/world/africa/south-africa-immigration-fraud.html">A Model Immigrant in South Africa or Evidence of Fraud in a Broken System?</a>
             <div class='byline small text-muted'>
             nyt, 
-            <span class="datetime">2026-12-20-04-07-34 +0000</span></div>
+            <span class="datetime">2026-12-20-05-01-06 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html">Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.</a>
+            <li><a href="https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html">JD Vance Is Jeered During Speech at Conservative Conference</a>
             <div class='byline small text-muted'>
             nyt, 
-            <span class="datetime">2026-12-20-04-07-34 +0000</span></div>
+            <span class="datetime">2026-12-20-05-02-02 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss">Dozens injured as Israel anti-government protests turn violent</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-20-05-48-41 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss">Australia's Home Affairs department hit in latest wave of cyber-attacks</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-20-05-26-43 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html">JD Vance Is Jeered During Speech at Conservative Conference</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-20-05-02-02 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/20/world/africa/south-africa-immigration-fraud.html">A Model Immigrant in South Africa or Evidence of Fraud in a Broken System?</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-20-05-01-06 +0000</span></div>
             </li>
         
     </ul>
@@ -62,17 +90,17 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.wsj.com/world/americas/trump-familys-emirati-business-partner-accused-of-getting-a-leg-up-in-fight-for-venezuelan-gold-mine-1acad80e?mod=pls_whats_news_us_business_f">Trump Family&#8217;s Emirati Business Partner Accused of Getting a Leg Up in Fight for Venezuelan Gold Mine</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-19-18-43-00 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.wsj.com/politics/policy/jd-vance-booed-at-conservative-gathering-marked-by-signs-of-maga-frustration-27921de5?mod=rss_socialpoliticsfeed">Vice President JD Vance was repeatedly interrupted and booed at a major conservative gathering, a sign of the deep divisions over the future of the Republican Party.</a>
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-12-20-00-52-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/world/americas/trump-familys-emirati-business-partner-accused-of-getting-a-leg-up-in-fight-for-venezuelan-gold-mine-1acad80e?mod=pls_whats_news_us_business_f">Trump Family&#8217;s Emirati Business Partner Accused of Getting a Leg Up in Fight for Venezuelan Gold Mine</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-19-18-43-00 +0000</span></div>
             </li>
         
 
@@ -166,6 +194,13 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
+            <li><a href="https://www.wsj.com/finance/investing/up-down-up-dont-let-this-manic-stock-market-drive-you-crazy-a8692607?mod=rss_markets_main">Up, Down, Up! Don&#8217;t Let This Manic Stock Market Drive You Crazy</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-18-14-00-00 +0000</span></div>
+            </li>
+        
+
             <li><a href="https://missionlocal.org/2026/12/olivia-kim-quinn-john-burris-attorney-civil-lawsuit/">Olivia Kim Quinn&#8217;s family plans to sue off-duty CBP officer in fatal shooting</a>
             <div class='byline small text-muted'>
             missionlocal, 
@@ -186,13 +221,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <span class="datetime">2026-12-19-17-14-31 +0000</span></div>
             </li>
         
-
-            <li><a href="https://www.wsj.com/finance/investing/up-down-up-dont-let-this-manic-stock-market-drive-you-crazy-a8692607?mod=rss_markets_main">Up, Down, Up! Don&#8217;t Let This Manic Stock Market Drive You Crazy</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-18-14-00-00 +0000</span></div>
-            </li>
-        
     </ul>
 </div>
 
@@ -200,17 +228,45 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
     <h2>All 1h</h2>
     <ul>
         
-            <li><a href="https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html">Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.</a>
+            <li><a href="https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss">Dozens injured as Israel anti-government protests turn violent</a>
             <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-20-04-07-34 +0000</span></div>
+            bbc, 
+            <span class="datetime">2026-12-20-05-48-41 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html">Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.</a>
+            <li><a href="https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss">Australia's Home Affairs department hit in latest wave of cyber-attacks</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-20-05-26-43 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html">JD Vance Is Jeered During Speech at Conservative Conference</a>
             <div class='byline small text-muted'>
             nyt, 
-            <span class="datetime">2026-12-20-04-07-34 +0000</span></div>
+            <span class="datetime">2026-12-20-05-02-02 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html">JD Vance Is Jeered During Speech at Conservative Conference</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-20-05-02-02 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/20/world/africa/south-africa-immigration-fraud.html">A Model Immigrant in South Africa or Evidence of Fraud in a Broken System?</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-20-05-01-06 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/20/world/africa/south-africa-immigration-fraud.html">A Model Immigrant in South Africa or Evidence of Fraud in a Broken System?</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-20-05-01-06 +0000</span></div>
             </li>
         
     </ul>
@@ -220,6 +276,62 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
     <h2>All 24h</h2>
     <ul>
         
+            <li><a href="https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss">Dozens injured as Israel anti-government protests turn violent</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-20-05-48-41 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss">Australia's Home Affairs department hit in latest wave of cyber-attacks</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-20-05-26-43 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html">JD Vance Is Jeered During Speech at Conservative Conference</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-20-05-02-02 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html">JD Vance Is Jeered During Speech at Conservative Conference</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-20-05-02-02 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/20/world/africa/south-africa-immigration-fraud.html">A Model Immigrant in South Africa or Evidence of Fraud in a Broken System?</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-20-05-01-06 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/20/world/africa/south-africa-immigration-fraud.html">A Model Immigrant in South Africa or Evidence of Fraud in a Broken System?</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-20-05-01-06 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.latimes.com/california/story/2026-12-19/fema-unlocks-1b-for-2028-olympics-safety-still-shy-of-la-ask">FEMA unlocks $1 billion for 2028 Olympics security &#8212; far below L.A.'s estimated bill</a>
+            <div class='byline small text-muted'>
+            latimes, 
+            <span class="datetime">2026-12-20-04-51-37 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss">Vance calls out hecklers as he's booed at conservative conference</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-20-04-15-07 +0000</span></div>
+            </li>
+        
+
             <li><a href="https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html">Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.</a>
             <div class='byline small text-muted'>
             nyt, 
@@ -280,20 +392,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-20-02-13-45 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html">JD Vance Is Jeered During Speech at Conservative Conference</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-20-02-11-34 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html">JD Vance Is Jeered During Speech at Conservative Conference</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-20-02-11-34 +0000</span></div>
             </li>
         
 
@@ -493,17 +591,17 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
+            <li><a href="https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss">Watch: Why thousands of protesters have taken to streets of Tel Aviv</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-20-00-16-54 +0000</span></div>
+            </li>
+        
+
             <li><a href="https://nypost.com/2026/12/19/world-news/russian-spies-behind-deadly-serbian-defense-facility-blast/">Russian spies behind deadly Serbian explosives factory blasts: US intelligence</a>
             <div class='byline small text-muted'>
             nypost, 
             <span class="datetime">2026-12-20-00-16-27 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss">Police officers injured as Israel anti-government protests turn violent</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-20-00-05-23 +0000</span></div>
             </li>
         
 
@@ -595,6 +693,13 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-19-23-24-53 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss">Briefings against King over Lords plan must stop, says No 10</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-19-23-21-26 +0000</span></div>
             </li>
         
 
@@ -1606,14 +1711,14 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.washingtonpost.com/politics/2026/12/19/trumps-political-grip-wanes-gop-defies-him-foreign-leaders-look-past-him/">Trump&#8217;s political grip wanes as GOP defies him, foreign leaders look past him</a>
+            <li><a href="https://www.washingtonpost.com/politics/2026/12/19/how-trump-relationship-with-jensen-huang-bloomed/">How Jensen Huang worked his way into Trump&#8217;s inner circle</a>
             <div class='byline small text-muted'>
             wapo, 
             <span class="datetime">2026-12-19-10-00-00 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.washingtonpost.com/politics/2026/12/19/how-trump-relationship-with-jensen-huang-bloomed/">How Jensen Huang worked his way into Trump&#8217;s inner circle</a>
+            <li><a href="https://www.washingtonpost.com/politics/2026/12/19/trumps-political-grip-wanes-gop-defies-him-foreign-leaders-look-past-him/">Trump&#8217;s political grip wanes as GOP defies him, foreign leaders look past him</a>
             <div class='byline small text-muted'>
             wapo, 
             <span class="datetime">2026-12-19-10-00-00 +0000</span></div>
@@ -1787,13 +1892,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <span class="datetime">2026-12-19-05-57-02 +0000</span></div>
             </li>
         
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss">Ukraine strikes Russian bridge to Crimea, Russia says</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-19-05-13-33 +0000</span></div>
-            </li>
-        
     </ul>
 </div>
 
@@ -1801,6 +1899,62 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
     <h2>All 7d</h2>
     <ul>
         
+            <li><a href="https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss">Dozens injured as Israel anti-government protests turn violent</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-20-05-48-41 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss">Australia's Home Affairs department hit in latest wave of cyber-attacks</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-20-05-26-43 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html">JD Vance Is Jeered During Speech at Conservative Conference</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-20-05-02-02 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html">JD Vance Is Jeered During Speech at Conservative Conference</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-20-05-02-02 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/20/world/africa/south-africa-immigration-fraud.html">A Model Immigrant in South Africa or Evidence of Fraud in a Broken System?</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-20-05-01-06 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/20/world/africa/south-africa-immigration-fraud.html">A Model Immigrant in South Africa or Evidence of Fraud in a Broken System?</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-20-05-01-06 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.latimes.com/california/story/2026-12-19/fema-unlocks-1b-for-2028-olympics-safety-still-shy-of-la-ask">FEMA unlocks $1 billion for 2028 Olympics security &#8212; far below L.A.'s estimated bill</a>
+            <div class='byline small text-muted'>
+            latimes, 
+            <span class="datetime">2026-12-20-04-51-37 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss">Vance calls out hecklers as he's booed at conservative conference</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-20-04-15-07 +0000</span></div>
+            </li>
+        
+
             <li><a href="https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html">Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.</a>
             <div class='byline small text-muted'>
             nyt, 
@@ -1861,20 +2015,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-20-02-13-45 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html">JD Vance Is Jeered During Speech at Conservative Conference</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-20-02-11-34 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html">JD Vance Is Jeered During Speech at Conservative Conference</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-20-02-11-34 +0000</span></div>
             </li>
         
 
@@ -2074,17 +2214,17 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
+            <li><a href="https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss">Watch: Why thousands of protesters have taken to streets of Tel Aviv</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-20-00-16-54 +0000</span></div>
+            </li>
+        
+
             <li><a href="https://nypost.com/2026/12/19/world-news/russian-spies-behind-deadly-serbian-defense-facility-blast/">Russian spies behind deadly Serbian explosives factory blasts: US intelligence</a>
             <div class='byline small text-muted'>
             nypost, 
             <span class="datetime">2026-12-20-00-16-27 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss">Police officers injured as Israel anti-government protests turn violent</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-20-00-05-23 +0000</span></div>
             </li>
         
 
@@ -2176,6 +2316,13 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-19-23-24-53 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss">Briefings against King over Lords plan must stop, says No 10</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-19-23-21-26 +0000</span></div>
             </li>
         
 
@@ -3187,14 +3334,14 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.washingtonpost.com/politics/2026/12/19/trumps-political-grip-wanes-gop-defies-him-foreign-leaders-look-past-him/">Trump&#8217;s political grip wanes as GOP defies him, foreign leaders look past him</a>
+            <li><a href="https://www.washingtonpost.com/politics/2026/12/19/how-trump-relationship-with-jensen-huang-bloomed/">How Jensen Huang worked his way into Trump&#8217;s inner circle</a>
             <div class='byline small text-muted'>
             wapo, 
             <span class="datetime">2026-12-19-10-00-00 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.washingtonpost.com/politics/2026/12/19/how-trump-relationship-with-jensen-huang-bloomed/">How Jensen Huang worked his way into Trump&#8217;s inner circle</a>
+            <li><a href="https://www.washingtonpost.com/politics/2026/12/19/trumps-political-grip-wanes-gop-defies-him-foreign-leaders-look-past-him/">Trump&#8217;s political grip wanes as GOP defies him, foreign leaders look past him</a>
             <div class='byline small text-muted'>
             wapo, 
             <span class="datetime">2026-12-19-10-00-00 +0000</span></div>
@@ -3579,13 +3726,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss">I make unsettling, spiky outfits out of the tools I used as a child labourer</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-19-01-13-58 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://missionlocal.org/2026/12/sfpd-says-off-duty-cbp-officer-called-911-only-after-shooting-olivia-kim-quinn/">SFPD says off-duty CBP officer called 911 only after shooting Olivia Kim Quinn</a>
             <div class='byline small text-muted'>
             missionlocal, 
@@ -3688,13 +3828,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             bbc, 
             <span class="datetime">2026-12-19-00-16-22 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss">US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-19-00-12-39 +0000</span></div>
             </li>
         
 
@@ -5147,6 +5280,13 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
+            <li><a href="https://www.wsj.com/finance/investing/up-down-up-dont-let-this-manic-stock-market-drive-you-crazy-a8692607?mod=rss_markets_main">Up, Down, Up! Don&#8217;t Let This Manic Stock Market Drive You Crazy</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-18-14-00-00 +0000</span></div>
+            </li>
+        
+
             <li><a href="https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html">Germany Gives Vast New Powers to Intelligence Agencies</a>
             <div class='byline small text-muted'>
             nyt, 
@@ -5392,14 +5532,14 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.latimes.com/business/story/2026-12-18/what-is-singularity-ai-leaders-say-singularity-may-have-already-begun">What is the singularity? AI leaders say it may have already begun</a>
+            <li><a href="https://www.latimes.com/business/story/2026-12-18/howard-lutnick-just-made-chips-scandal-look-even-worse">Hiltzik: Howard Lutnick just made the chips scandal look even worse</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-18-11-00-00 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.latimes.com/business/story/2026-12-18/howard-lutnick-just-made-chips-scandal-look-even-worse">Hiltzik: Howard Lutnick just made the chips scandal look even worse</a>
+            <li><a href="https://www.latimes.com/business/story/2026-12-18/what-is-singularity-ai-leaders-say-singularity-may-have-already-begun">What is the singularity? AI leaders say it may have already begun</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-18-11-00-00 +0000</span></div>
@@ -7919,13 +8059,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/videos/cqe877nn938no?at_medium=RSS&at_campaign=rss">Two catchy songs, one familiar tune and a $10m dispute</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-17-01-51-07 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.bbc.co.uk/news/articles/c6gm304ey2yko?at_medium=RSS&at_campaign=rss">Covid disrupted Radhika's schooling at 10. Five years on, has she caught up?</a>
             <div class='byline small text-muted'>
             bbc, 
@@ -8039,6 +8172,13 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
         
 
             <li><a href="https://www.wsj.com/politics/national-security/missed-warnings-and-lax-oversight-put-lutnick-in-the-hot-seat-8e63f9db?mod=rss_worldnews">Missed Warnings and Lax Oversight Put Lutnick in the Hot Seat</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-17-00-00-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/world/ukraine-commander-rescue-07ac56dd?mod=rss_worldnews">He Couldn&#8217;t Watch His Men Die, So He Jumped in His Truck and Hit the Gas</a>
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-12-17-00-00-00 +0000</span></div>
@@ -8406,13 +8546,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-16-19-51-22 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/16/world/europe/afd-germany-public-broadcaster.html">German Far Right, in First Move Since Taking Power, Targets Public TV</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-16-19-45-25 +0000</span></div>
             </li>
         
 
@@ -9788,13 +9921,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss">Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-15-00-57-29 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.bbc.co.uk/news/articles/c90k6mnyd54yo?at_medium=RSS&at_campaign=rss">How India became the world's 'protest capital'</a>
             <div class='byline small text-muted'>
             bbc, 
@@ -9967,13 +10093,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-14-20-30-17 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.latimes.com/california/story/2026-12-14/raman-orders-storm-drains-cleared-for-el-nino-in-her-first-official-action-as-mayor">Raman orders storm drains cleared for El Ni&#241;o in her first official action as mayor</a>
-            <div class='byline small text-muted'>
-            latimes, 
-            <span class="datetime">2026-12-14-20-22-50 +0000</span></div>
             </li>
         
 
@@ -10446,24 +10565,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.wsj.com/finance/stocks/markets-are-freaking-outand-thats-fine-with-kevin-warsh-4af86bf2?mod=rss_markets_main">Markets Are Freaking Out&#8212;and That&#8217;s Fine With Kevin Warsh</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-13-10-30-00 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.chicagotribune.com/2026/12/13/today-in-history-saddam-hussein/">Today in History: Saddam Hussein captured</a>
             <div class='byline small text-muted'>
             chitri, 
             <span class="datetime">2026-12-13-09-30-28 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/c6wy4erev2rxo?at_medium=RSS&at_campaign=rss">Nigeria immigration system breach - could your identity be at risk?</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-13-05-33-03 +0000</span></div>
             </li>
         
     </ul>
