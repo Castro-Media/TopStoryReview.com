@@ -19,7 +19,7 @@ title: World News
     </fieldset>
 </section>
 
-<div class="byline small text-muted">List updated <span class="datetime">2026-12-20 09:10 UTC</span>.</div>
+<div class="byline small text-muted">List updated <span class="datetime">2026-12-20 10:08 UTC</span>.</div>
 
 <p>Every aspect of this analysis and app are running in github and completely open source.
 Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> and
@@ -27,6 +27,40 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
 <div id="top1h" class="col-12">
     <h2>Top 1h</h2>
     <ul>
+        
+            <li><a href="https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html">Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-20-07-56-49 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/20/us-news/colorado-mom-michelle-vanek-disappeared-on-hike-nearly-20-years-later-pastors-dream-helped-solve-mountain-mystery/">Colorado mom disappeared on hike &#8211; nearly 20 years later, pastor&#8217;s dream helped solve mountain mystery</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-20-08-20-19 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/20/us-news/tsa-discovers-28-pounds-of-marijuana-hidden-in-portland-airport-passengers-bag/">Suspicious odor plus glued zipper lead TSA to remarkable 28-pound discovery</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-20-08-52-23 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html">Thousands Demonstrate Against Eisenkot&#8217;s Government in Israel</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-20-08-53-31 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html">Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-20-07-56-49 +0000</span></div>
+            </li>
         
     </ul>
 </div>
@@ -42,14 +76,7 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/19/us-news/linda-beall-bought-garry-odom-pricey-ring-before-he-was-charged-with-her-murder/">Arkansas socialite bought new hubby $1,100 Christmas ring days before he was charged with her murder: cops</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-19-22-51-06 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/world/americas/trump-familys-emirati-business-partner-accused-of-getting-a-leg-up-in-fight-for-venezuelan-gold-mine-1acad80e?mod=pls_whats_news_us_business_f">Trump Family&#8217;s Emirati Business Partner Accused of Getting a Leg Up in Fight for Venezuelan Gold Mine</a>
+            <li><a href="https://www.wsj.com/world/americas/trump-familys-emirati-business-partner-accused-of-getting-a-leg-up-in-fight-for-venezuelan-gold-mine-1acad80e?mod=rss_worldnews">Trump Family&#8217;s Emirati Business Partner Accused of Getting a Leg Up in Fight for Venezuelan Gold Mine</a>
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-12-19-18-43-00 +0000</span></div>
@@ -63,10 +90,24 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/19/us-news/gavin-newsoms-homelessness-task-force-failed-to-clear-a-single-encampment-all-year/">Gavin Newsom&#8217;s much-hyped homelessness task force failed to clear a single encampment all year</a>
+            <li><a href="https://www.washingtonpost.com/politics/2026/12/19/oklahoma-becomes-first-state-sue-doj-records-under-new-epstein-files-law/">Oklahoma becomes first state to sue DOJ for records under new Epstein files law</a>
+            <div class='byline small text-muted'>
+            wapo, 
+            <span class="datetime">2026-12-19-21-15-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/19/us-news/smugglers-disguise-migrant-boat-with-christmas-lights-and-santa-hats-to-sneak-into-san-diego-parade/">Christmas lights and Santa hats concealed sinister secret aboard boat intercepted off California coast</a>
             <div class='byline small text-muted'>
             nypost, 
-            <span class="datetime">2026-12-19-23-37-13 +0000</span></div>
+            <span class="datetime">2026-12-20-00-55-40 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.chicagotribune.com/2026/12/19/president-trump-north-korea-meeting/">President Trump says he&#8217;ll meet next year with Kim Jong Un while threatening to pull troops from South Korea</a>
+            <div class='byline small text-muted'>
+            chitri, 
+            <span class="datetime">2026-12-19-21-44-27 +0000</span></div>
             </li>
         
 
@@ -74,13 +115,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-12-19-17-43-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/business/autos/tesla-cybercab-first-buyers-ed1119ff?mod=pls_whats_news_us_business_f">A $29,990 Car You Don&#8217;t Even Drive? Meet Tesla&#8217;s First Cybercab Buyers</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-19-10-30-00 +0000</span></div>
             </li>
         
 
@@ -94,7 +128,7 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <li><a href="https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html">Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.</a>
             <div class='byline small text-muted'>
             nyt, 
-            <span class="datetime">2026-12-20-04-07-34 +0000</span></div>
+            <span class="datetime">2026-12-20-07-56-49 +0000</span></div>
             </li>
         
 
@@ -139,7 +173,7 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.wsj.com/politics/policy/trump-will-make-the-call-on-feds-lisa-cook-after-hearing-she-skipped-hassett-says-7a2b61b8?mod=rss_socialpoliticsfeed">President Trump said that he would &#8220;like to&#8221; fire Fed governor Lisa Cook, days after a White House committee held a closed-door hearing on mortgage-fraud allegations against her</a>
+            <li><a href="https://www.wsj.com/politics/policy/trump-will-make-the-call-on-feds-lisa-cook-after-hearing-she-skipped-hassett-says-7a2b61b8?mod=rss_socialeconomyfeed">President Trump said that he would &#8220;like to&#8221; fire Fed governor Lisa Cook, days after a White House committee held a closed-door hearing on mortgage-fraud allegations against her</a>
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-12-18-22-46-00 +0000</span></div>
@@ -167,17 +201,17 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.latimes.com/california/story/2026-12-16/newsom-death-penalty-next-move">What's next for California's death penalty? High court leaves Newsom few moves</a>
-            <div class='byline small text-muted'>
-            latimes, 
-            <span class="datetime">2026-12-16-11-00-00 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.nytimes.com/2026/12/18/us/politics/trump-israel-arms-sale.html">Trump Administration Bypasses Congress to Advance Nearly $7 Billion in Arms to Israel</a>
             <div class='byline small text-muted'>
             nyt, 
             <span class="datetime">2026-12-19-17-14-31 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.latimes.com/california/story/2026-12-16/newsom-death-penalty-next-move">What's next for California's death penalty? High court leaves Newsom few moves</a>
+            <div class='byline small text-muted'>
+            latimes, 
+            <span class="datetime">2026-12-16-11-00-00 +0000</span></div>
             </li>
         
     </ul>
@@ -187,6 +221,40 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
     <h2>All 1h</h2>
     <ul>
         
+            <li><a href="https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html">Thousands Demonstrate Against Eisenkot&#8217;s Government in Israel</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-20-08-53-31 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/20/us-news/tsa-discovers-28-pounds-of-marijuana-hidden-in-portland-airport-passengers-bag/">Suspicious odor plus glued zipper lead TSA to remarkable 28-pound discovery</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-20-08-52-23 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/20/us-news/colorado-mom-michelle-vanek-disappeared-on-hike-nearly-20-years-later-pastors-dream-helped-solve-mountain-mystery/">Colorado mom disappeared on hike &#8211; nearly 20 years later, pastor&#8217;s dream helped solve mountain mystery</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-20-08-20-19 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html">Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-20-07-56-49 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html">Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-20-07-56-49 +0000</span></div>
+            </li>
+        
     </ul>
 </div>
 
@@ -194,6 +262,97 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
     <h2>All 24h</h2>
     <ul>
         
+            <li><a href="https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html">Thousands Demonstrate Against Eisenkot&#8217;s Government in Israel</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-20-08-53-31 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/20/us-news/tsa-discovers-28-pounds-of-marijuana-hidden-in-portland-airport-passengers-bag/">Suspicious odor plus glued zipper lead TSA to remarkable 28-pound discovery</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-20-08-52-23 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/20/us-news/colorado-mom-michelle-vanek-disappeared-on-hike-nearly-20-years-later-pastors-dream-helped-solve-mountain-mystery/">Colorado mom disappeared on hike &#8211; nearly 20 years later, pastor&#8217;s dream helped solve mountain mystery</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-20-08-20-19 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html">Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-20-07-56-49 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html">Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-20-07-56-49 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/20/us-news/us-senate-sends-college-sports-overhaul-to-trump/">US Senate sends college sports overhaul to Trump</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-20-07-46-44 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/20/us-news/us-senate-sends-college-sports-overhaul-to-trump/">US Senate sends college sports overhaul to Trump</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-20-07-46-44 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/ckg5rjlgnj69o?at_medium=RSS&at_campaign=rss">BBQ was used to heat home, fire service says</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-20-07-40-58 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/20/us-news/peta-wants-norad-to-give-rudolph-the-boot-replace-santas-reindeer-with-electric-sleigh/">PETA wants NORAD to give Rudolph the boot, replace Santa&#8217;s reindeer with electric sleigh</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-20-07-29-51 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/20/us-news/utah-ski-town-slams-parking-offenders-with-steep-fines/">Utah ski town slams parking offenders with steep fines: &#8216;Need to feel the pain&#8217;</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-20-07-19-17 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/20/us-news/arizona-wife-kimberly-lacount-sentenced-to-death-for-having-secret-lover-kill-partner-mother-in-law/">Arizona wife sentenced to death for having &#8216;secret lover&#8217; kill partner, mother-in-law: &#8216;Fueled by greed and sex&#8217;</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-20-07-15-09 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html">Congress Gives Final Approval to Landmark College Sports Bill</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-20-06-51-42 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html">Congress Gives Final Approval to Landmark College Sports Bill</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-20-06-51-42 +0000</span></div>
+            </li>
+        
+
             <li><a href="https://www.bbc.co.uk/news/articles/cm792pgxzq83o?at_medium=RSS&at_campaign=rss">The food banks relieving Christmas anxiety</a>
             <div class='byline small text-muted'>
             bbc, 
@@ -275,20 +434,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             bbc, 
             <span class="datetime">2026-12-20-04-15-07 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html">Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-20-04-07-34 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html">Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-20-04-07-34 +0000</span></div>
             </li>
         
 
@@ -453,13 +598,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html">Thousands Demonstrate Against Eisenkot&#8217;s Government in Israel</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-20-00-59-35 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://nypost.com/2026/12/19/us-news/attorney-for-family-killed-in-florida-learjet-crash-criticizes-faa-for-allowing-plane-to-operate-without-flight-data-recorder/">Attorney for family killed in Florida Learjet crash blasts FAA flight data recorder rules</a>
             <div class='byline small text-muted'>
             nypost, 
@@ -607,13 +745,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/19/us-news/tv-heartthrob-identified-as-good-samaritan-who-rushed-to-aid-tourist-brutally-beaten-in-random-weho-attack/">TV heartthrob identified as good Samaritan who rushed to aid tourist brutally beaten in random WeHo attack</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-19-23-51-27 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.startribune.com/high-school-boys-hockey-moorhead-minnetonka-minnesota/601947151">Minnetonka leaves Moorhead behind in clash of top-ranked boys hockey teams</a>
             <div class='byline small text-muted'>
             startribune, 
@@ -625,20 +756,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nypost, 
             <span class="datetime">2026-12-19-23-37-13 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/19/us-news/gavin-newsoms-homelessness-task-force-failed-to-clear-a-single-encampment-all-year/">Gavin Newsom&#8217;s much-hyped homelessness task force failed to clear a single encampment all year</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-19-23-37-13 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/19/us-news/ohio-supreme-court-upholds-state-ban-on-gender-affirming-care-for-minors/">Ohio Supreme Court upholds state ban on gender-affirming care for minors</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-19-23-30-26 +0000</span></div>
             </li>
         
 
@@ -681,27 +798,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nyt, 
             <span class="datetime">2026-12-19-22-55-39 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/19/us-news/three-wounded-in-bronx-homeless-shelter-knife-attack-suspect-on-the-run/">3 wounded in bloody knife attack at NYC homeless shelter as stabber flees</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-19-22-53-10 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/19/us-news/linda-beall-bought-garry-odom-pricey-ring-before-he-was-charged-with-her-murder/">Arkansas socialite bought new hubby $1,100 Christmas ring days before he was charged with her murder: cops</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-19-22-51-06 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/19/us-news/serial-killer-victim-found-dead-51-years-ago-in-florida-idd-as-new-jersey-mom/">Serial killer victim found dead 51 years ago in Florida ID&#8217;d as NJ mom in cold case find</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-19-22-41-55 +0000</span></div>
             </li>
         
 
@@ -1664,14 +1760,14 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.washingtonpost.com/politics/2026/12/19/how-trump-relationship-with-jensen-huang-bloomed/">How Jensen Huang worked his way into Trump&#8217;s inner circle</a>
+            <li><a href="https://www.washingtonpost.com/politics/2026/12/19/trumps-political-grip-wanes-gop-defies-him-foreign-leaders-look-past-him/">Trump&#8217;s political grip wanes as GOP defies him, foreign leaders look past him</a>
             <div class='byline small text-muted'>
             wapo, 
             <span class="datetime">2026-12-19-10-00-00 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.washingtonpost.com/politics/2026/12/19/trumps-political-grip-wanes-gop-defies-him-foreign-leaders-look-past-him/">Trump&#8217;s political grip wanes as GOP defies him, foreign leaders look past him</a>
+            <li><a href="https://www.washingtonpost.com/politics/2026/12/19/how-trump-relationship-with-jensen-huang-bloomed/">How Jensen Huang worked his way into Trump&#8217;s inner circle</a>
             <div class='byline small text-muted'>
             wapo, 
             <span class="datetime">2026-12-19-10-00-00 +0000</span></div>
@@ -1775,6 +1871,97 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
     <h2>All 7d</h2>
     <ul>
         
+            <li><a href="https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html">Thousands Demonstrate Against Eisenkot&#8217;s Government in Israel</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-20-08-53-31 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/20/us-news/tsa-discovers-28-pounds-of-marijuana-hidden-in-portland-airport-passengers-bag/">Suspicious odor plus glued zipper lead TSA to remarkable 28-pound discovery</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-20-08-52-23 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/20/us-news/colorado-mom-michelle-vanek-disappeared-on-hike-nearly-20-years-later-pastors-dream-helped-solve-mountain-mystery/">Colorado mom disappeared on hike &#8211; nearly 20 years later, pastor&#8217;s dream helped solve mountain mystery</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-20-08-20-19 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html">Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-20-07-56-49 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html">Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-20-07-56-49 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/20/us-news/us-senate-sends-college-sports-overhaul-to-trump/">US Senate sends college sports overhaul to Trump</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-20-07-46-44 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/20/us-news/us-senate-sends-college-sports-overhaul-to-trump/">US Senate sends college sports overhaul to Trump</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-20-07-46-44 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/ckg5rjlgnj69o?at_medium=RSS&at_campaign=rss">BBQ was used to heat home, fire service says</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-20-07-40-58 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/20/us-news/peta-wants-norad-to-give-rudolph-the-boot-replace-santas-reindeer-with-electric-sleigh/">PETA wants NORAD to give Rudolph the boot, replace Santa&#8217;s reindeer with electric sleigh</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-20-07-29-51 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/20/us-news/utah-ski-town-slams-parking-offenders-with-steep-fines/">Utah ski town slams parking offenders with steep fines: &#8216;Need to feel the pain&#8217;</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-20-07-19-17 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/20/us-news/arizona-wife-kimberly-lacount-sentenced-to-death-for-having-secret-lover-kill-partner-mother-in-law/">Arizona wife sentenced to death for having &#8216;secret lover&#8217; kill partner, mother-in-law: &#8216;Fueled by greed and sex&#8217;</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-20-07-15-09 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html">Congress Gives Final Approval to Landmark College Sports Bill</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-20-06-51-42 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html">Congress Gives Final Approval to Landmark College Sports Bill</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-20-06-51-42 +0000</span></div>
+            </li>
+        
+
             <li><a href="https://www.bbc.co.uk/news/articles/cm792pgxzq83o?at_medium=RSS&at_campaign=rss">The food banks relieving Christmas anxiety</a>
             <div class='byline small text-muted'>
             bbc, 
@@ -1856,20 +2043,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             bbc, 
             <span class="datetime">2026-12-20-04-15-07 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html">Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-20-04-07-34 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html">Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-20-04-07-34 +0000</span></div>
             </li>
         
 
@@ -2034,13 +2207,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html">Thousands Demonstrate Against Eisenkot&#8217;s Government in Israel</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-20-00-59-35 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://nypost.com/2026/12/19/us-news/attorney-for-family-killed-in-florida-learjet-crash-criticizes-faa-for-allowing-plane-to-operate-without-flight-data-recorder/">Attorney for family killed in Florida Learjet crash blasts FAA flight data recorder rules</a>
             <div class='byline small text-muted'>
             nypost, 
@@ -2188,13 +2354,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/19/us-news/tv-heartthrob-identified-as-good-samaritan-who-rushed-to-aid-tourist-brutally-beaten-in-random-weho-attack/">TV heartthrob identified as good Samaritan who rushed to aid tourist brutally beaten in random WeHo attack</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-19-23-51-27 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.startribune.com/high-school-boys-hockey-moorhead-minnetonka-minnesota/601947151">Minnetonka leaves Moorhead behind in clash of top-ranked boys hockey teams</a>
             <div class='byline small text-muted'>
             startribune, 
@@ -2206,20 +2365,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nypost, 
             <span class="datetime">2026-12-19-23-37-13 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/19/us-news/gavin-newsoms-homelessness-task-force-failed-to-clear-a-single-encampment-all-year/">Gavin Newsom&#8217;s much-hyped homelessness task force failed to clear a single encampment all year</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-19-23-37-13 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/19/us-news/ohio-supreme-court-upholds-state-ban-on-gender-affirming-care-for-minors/">Ohio Supreme Court upholds state ban on gender-affirming care for minors</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-19-23-30-26 +0000</span></div>
             </li>
         
 
@@ -2262,27 +2407,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nyt, 
             <span class="datetime">2026-12-19-22-55-39 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/19/us-news/three-wounded-in-bronx-homeless-shelter-knife-attack-suspect-on-the-run/">3 wounded in bloody knife attack at NYC homeless shelter as stabber flees</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-19-22-53-10 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/19/us-news/linda-beall-bought-garry-odom-pricey-ring-before-he-was-charged-with-her-murder/">Arkansas socialite bought new hubby $1,100 Christmas ring days before he was charged with her murder: cops</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-19-22-51-06 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/19/us-news/serial-killer-victim-found-dead-51-years-ago-in-florida-idd-as-new-jersey-mom/">Serial killer victim found dead 51 years ago in Florida ID&#8217;d as NJ mom in cold case find</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-19-22-41-55 +0000</span></div>
             </li>
         
 
@@ -3245,14 +3369,14 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.washingtonpost.com/politics/2026/12/19/how-trump-relationship-with-jensen-huang-bloomed/">How Jensen Huang worked his way into Trump&#8217;s inner circle</a>
+            <li><a href="https://www.washingtonpost.com/politics/2026/12/19/trumps-political-grip-wanes-gop-defies-him-foreign-leaders-look-past-him/">Trump&#8217;s political grip wanes as GOP defies him, foreign leaders look past him</a>
             <div class='byline small text-muted'>
             wapo, 
             <span class="datetime">2026-12-19-10-00-00 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.washingtonpost.com/politics/2026/12/19/trumps-political-grip-wanes-gop-defies-him-foreign-leaders-look-past-him/">Trump&#8217;s political grip wanes as GOP defies him, foreign leaders look past him</a>
+            <li><a href="https://www.washingtonpost.com/politics/2026/12/19/how-trump-relationship-with-jensen-huang-bloomed/">How Jensen Huang worked his way into Trump&#8217;s inner circle</a>
             <div class='byline small text-muted'>
             wapo, 
             <span class="datetime">2026-12-19-10-00-00 +0000</span></div>
@@ -3406,13 +3530,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/videos/cm7022x65ex8o?at_medium=RSS&at_campaign=rss">What's your total Christmas present spend?</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-19-06-39-30 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege">Newport Beach cop used Flock cameras to track wife, teen daughter for 2 years, D.A. says</a>
             <div class='byline small text-muted'>
             latimes, 
@@ -3424,13 +3541,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             bbc, 
             <span class="datetime">2026-12-19-05-57-02 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss">Ukraine strikes Russian bridge to Crimea, Russia says</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-19-05-13-33 +0000</span></div>
             </li>
         
 
@@ -3637,6 +3747,13 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
+            <li><a href="https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss">I make unsettling, spiky outfits out of the tools I used as a child labourer</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-19-01-13-58 +0000</span></div>
+            </li>
+        
+
             <li><a href="https://missionlocal.org/2026/12/sfpd-says-off-duty-cbp-officer-called-911-only-after-shooting-olivia-kim-quinn/">SFPD says off-duty CBP officer called 911 only after shooting Olivia Kim Quinn</a>
             <div class='byline small text-muted'>
             missionlocal, 
@@ -3833,13 +3950,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2026/12/18/us/guantanamo-immigration-jail.html">Judge Bars Trump&#8217;s Use of Guant&#225;namo to Hold Immigration Detainees</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-18-23-43-58 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://nypost.com/2026/12/18/us-news/pete-hegseth-touts-four-bs-at-amfest-26-speech-bibles-babies-borders-and-bullets/">Pete Hegseth tells TPUSA the &#8216;four Bs&#8217; to success at AmFest 26 honoring Charlie Kirk</a>
             <div class='byline small text-muted'>
             nypost, 
@@ -3942,13 +4052,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nyt, 
             <span class="datetime">2026-12-18-23-02-44 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss">Activist Joshua Wong was jailed for 10 years - his friends say he's worried they'll forget him</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-18-23-01-59 +0000</span></div>
             </li>
         
 
@@ -4589,13 +4692,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/18/us-news/gillibrand-eyes-two-biggest-gop-senate-flips-predicts-aoc-victory-and-leaves-fetterman-hanging/">Gillibrand eyes two biggest GOP Senate targets, predicts AOC victory &#8212; and leaves Fetterman hanging</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-18-19-30-38 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.nytimes.com/2026/12/18/business/dealbook/warby-parker-smart-glasses.html">Warby Parker&#8217;s Next Big Bet: Smart Glasses</a>
             <div class='byline small text-muted'>
             nyt, 
@@ -4698,13 +4794,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             chitri, 
             <span class="datetime">2026-12-18-18-57-32 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/18/podcasts/the-daily/lutnick-hearing-nvidia-testimony-congress-senate.html">Defiance and Blame: The Commerce Secretary Goes Before Congress</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-18-18-57-06 +0000</span></div>
             </li>
         
 
@@ -5429,14 +5518,14 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.latimes.com/business/story/2026-12-18/howard-lutnick-just-made-chips-scandal-look-even-worse">Hiltzik: Howard Lutnick just made the chips scandal look even worse</a>
+            <li><a href="https://www.latimes.com/business/story/2026-12-18/what-is-singularity-ai-leaders-say-singularity-may-have-already-begun">What is the singularity? AI leaders say it may have already begun</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-18-11-00-00 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.latimes.com/business/story/2026-12-18/what-is-singularity-ai-leaders-say-singularity-may-have-already-begun">What is the singularity? AI leaders say it may have already begun</a>
+            <li><a href="https://www.latimes.com/business/story/2026-12-18/howard-lutnick-just-made-chips-scandal-look-even-worse">Hiltzik: Howard Lutnick just made the chips scandal look even worse</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-18-11-00-00 +0000</span></div>
@@ -5611,14 +5700,14 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.washingtonpost.com/nation/interactive/2026/12/18/who-really-paid-statue-liberty-take-our-gilded-age-quiz/">Who really paid for the Statue of Liberty? Take our Gilded Age quiz.</a>
+            <li><a href="https://www.washingtonpost.com/world/2026/12/18/when-nutcracker-premiered-critics-hated-it/">When &#8216;The Nutcracker&#8217; premiered, critics hated it</a>
             <div class='byline small text-muted'>
             wapo, 
             <span class="datetime">2026-12-18-10-00-00 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.washingtonpost.com/world/2026/12/18/when-nutcracker-premiered-critics-hated-it/">When &#8216;The Nutcracker&#8217; premiered, critics hated it</a>
+            <li><a href="https://www.washingtonpost.com/nation/interactive/2026/12/18/who-really-paid-statue-liberty-take-our-gilded-age-quiz/">Who really paid for the Statue of Liberty? Take our Gilded Age quiz.</a>
             <div class='byline small text-muted'>
             wapo, 
             <span class="datetime">2026-12-18-10-00-00 +0000</span></div>
@@ -7830,13 +7919,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2026/12/16/world/hamas-gaza-israel-haiti.html">The Resurgence of Hamas</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-17-05-41-12 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://48hills.org/2026/12/tripping-through-terence-mckennas-magical-archives/">Tripping through Terence McKenna&#8217;s magical archives</a>
             <div class='byline small text-muted'>
             48hills, 
@@ -8369,13 +8451,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2026/12/16/world/americas/haiti-gang-raid-carrefour-evacuations.html">Thousands Flee by Sea as Haiti Gang Raid Unravels</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-16-20-51-08 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.wsj.com/world/russia/u-s-envoys-decline-to-call-war-in-ukraine-an-invasion-16550226?mod=rss_worldnews">U.S. Envoys Say Prisoner Swap Is Sign of Progress in Talks to End Ukraine War</a>
             <div class='byline small text-muted'>
             wsj, 
@@ -8450,13 +8525,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-16-19-51-22 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/16/world/europe/afd-germany-public-broadcaster.html">German Far Right, in First Move Since Taking Power, Targets Public TV</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-16-19-45-25 +0000</span></div>
             </li>
         
 
