@@ -19,7 +19,7 @@ title: World News
     </fieldset>
 </section>
 
-<div class="byline small text-muted">List updated <span class="datetime">2026-12-20 08:12 UTC</span>.</div>
+<div class="byline small text-muted">List updated <span class="datetime">2026-12-20 09:10 UTC</span>.</div>
 
 <p>Every aspect of this analysis and app are running in github and completely open source.
 Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> and
@@ -27,33 +27,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
 <div id="top1h" class="col-12">
     <h2>Top 1h</h2>
     <ul>
-        
-            <li><a href="https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html">India&#8217;s Deadliest Mine Blast in Decades Came After Safety Warnings From Workers</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-20-06-00-07 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.chicagotribune.com/2026/12/20/cbs-2-chicago-buyouts-skydance/">CBS 2 Chicago announces two more departures as Skydance buyout shrinks on-air news staff</a>
-            <div class='byline small text-muted'>
-            chitri, 
-            <span class="datetime">2026-12-20-06-22-01 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cm792pgxzq83o?at_medium=RSS&at_campaign=rss">The food banks relieving Christmas anxiety</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-20-06-47-12 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html">India&#8217;s Deadliest Mine Blast in Decades Came After Safety Warnings From Workers</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-20-06-00-07 +0000</span></div>
-            </li>
         
     </ul>
 </div>
@@ -76,7 +49,7 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.wsj.com/world/americas/trump-familys-emirati-business-partner-accused-of-getting-a-leg-up-in-fight-for-venezuelan-gold-mine-1acad80e?mod=rss_worldnews">Trump Family&#8217;s Emirati Business Partner Accused of Getting a Leg Up in Fight for Venezuelan Gold Mine</a>
+            <li><a href="https://www.wsj.com/world/americas/trump-familys-emirati-business-partner-accused-of-getting-a-leg-up-in-fight-for-venezuelan-gold-mine-1acad80e?mod=pls_whats_news_us_business_f">Trump Family&#8217;s Emirati Business Partner Accused of Getting a Leg Up in Fight for Venezuelan Gold Mine</a>
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-12-19-18-43-00 +0000</span></div>
@@ -90,17 +63,17 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.wsj.com/politics/policy/rubio-targets-somali-refugees-for-deportation-c3495ca1?mod=rss_socialpoliticsfeed">The Trump administration is moving to strip some Somali refugees of their legal status and target them for deportation, under an order issued late Friday by Secretary of State Marco Rubio</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-19-17-43-00 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://nypost.com/2026/12/19/us-news/gavin-newsoms-homelessness-task-force-failed-to-clear-a-single-encampment-all-year/">Gavin Newsom&#8217;s much-hyped homelessness task force failed to clear a single encampment all year</a>
             <div class='byline small text-muted'>
             nypost, 
             <span class="datetime">2026-12-19-23-37-13 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/politics/policy/rubio-targets-somali-refugees-for-deportation-c3495ca1?mod=rss_socialpoliticsfeed">The Trump administration is moving to strip some Somali refugees of their legal status and target them for deportation, under an order issued late Friday by Secretary of State Marco Rubio</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-19-17-43-00 +0000</span></div>
             </li>
         
 
@@ -213,33 +186,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
 <div id="all1h" class="col-12">
     <h2>All 1h</h2>
     <ul>
-        
-            <li><a href="https://www.bbc.co.uk/news/articles/cm792pgxzq83o?at_medium=RSS&at_campaign=rss">The food banks relieving Christmas anxiety</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-20-06-47-12 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.chicagotribune.com/2026/12/20/cbs-2-chicago-buyouts-skydance/">CBS 2 Chicago announces two more departures as Skydance buyout shrinks on-air news staff</a>
-            <div class='byline small text-muted'>
-            chitri, 
-            <span class="datetime">2026-12-20-06-22-01 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html">India&#8217;s Deadliest Mine Blast in Decades Came After Safety Warnings From Workers</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-20-06-00-07 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html">India&#8217;s Deadliest Mine Blast in Decades Came After Safety Warnings From Workers</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-20-06-00-07 +0000</span></div>
-            </li>
         
     </ul>
 </div>
@@ -1820,48 +1766,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             cbc, 
             <span class="datetime">2026-12-19-09-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html">Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-19-07-46-10 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html">Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-19-07-46-10 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss">US says thousands of Somali refugees could be deported</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-19-07-27-23 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss">US says thousands of Somali refugees could be deported</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-19-07-27-23 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/c62emdly9vqo?at_medium=RSS&at_campaign=rss">Is it still affordable to study in Bristol?</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-19-07-20-07 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/c3qj5nvq1dnxo?at_medium=RSS&at_campaign=rss">Flat owners complain about 'unfair' service charges</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-19-07-12-39 +0000</span></div>
             </li>
         
     </ul>
