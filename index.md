@@ -19,7 +19,7 @@ title: World News
     </fieldset>
 </section>
 
-<div class="byline small text-muted">List updated <span class="datetime">2026-12-20 07:11 UTC</span>.</div>
+<div class="byline small text-muted">List updated <span class="datetime">2026-12-20 08:12 UTC</span>.</div>
 
 <p>Every aspect of this analysis and app are running in github and completely open source.
 Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> and
@@ -28,45 +28,31 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
     <h2>Top 1h</h2>
     <ul>
         
-            <li><a href="https://www.nytimes.com/2026/12/20/world/africa/south-africa-immigration-fraud.html">A Model Immigrant in South Africa or Evidence of Fraud in a Broken System?</a>
+            <li><a href="https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html">India&#8217;s Deadliest Mine Blast in Decades Came After Safety Warnings From Workers</a>
             <div class='byline small text-muted'>
             nyt, 
-            <span class="datetime">2026-12-20-05-01-06 +0000</span></div>
+            <span class="datetime">2026-12-20-06-00-07 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html">JD Vance Is Jeered During Speech at Conservative Conference</a>
+            <li><a href="https://www.chicagotribune.com/2026/12/20/cbs-2-chicago-buyouts-skydance/">CBS 2 Chicago announces two more departures as Skydance buyout shrinks on-air news staff</a>
             <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-20-05-02-02 +0000</span></div>
+            chitri, 
+            <span class="datetime">2026-12-20-06-22-01 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss">Dozens injured as Israel anti-government protests turn violent</a>
+            <li><a href="https://www.bbc.co.uk/news/articles/cm792pgxzq83o?at_medium=RSS&at_campaign=rss">The food banks relieving Christmas anxiety</a>
             <div class='byline small text-muted'>
             bbc, 
-            <span class="datetime">2026-12-20-05-48-41 +0000</span></div>
+            <span class="datetime">2026-12-20-06-47-12 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss">Australia's Home Affairs department hit in latest wave of cyber-attacks</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-20-05-26-43 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html">JD Vance Is Jeered During Speech at Conservative Conference</a>
+            <li><a href="https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html">India&#8217;s Deadliest Mine Blast in Decades Came After Safety Warnings From Workers</a>
             <div class='byline small text-muted'>
             nyt, 
-            <span class="datetime">2026-12-20-05-02-02 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/20/world/africa/south-africa-immigration-fraud.html">A Model Immigrant in South Africa or Evidence of Fraud in a Broken System?</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-20-05-01-06 +0000</span></div>
+            <span class="datetime">2026-12-20-06-00-07 +0000</span></div>
             </li>
         
     </ul>
@@ -90,17 +76,17 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
+            <li><a href="https://www.wsj.com/world/americas/trump-familys-emirati-business-partner-accused-of-getting-a-leg-up-in-fight-for-venezuelan-gold-mine-1acad80e?mod=rss_worldnews">Trump Family&#8217;s Emirati Business Partner Accused of Getting a Leg Up in Fight for Venezuelan Gold Mine</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-19-18-43-00 +0000</span></div>
+            </li>
+        
+
             <li><a href="https://www.wsj.com/politics/policy/jd-vance-booed-at-conservative-gathering-marked-by-signs-of-maga-frustration-27921de5?mod=rss_socialpoliticsfeed">Vice President JD Vance was repeatedly interrupted and booed at a major conservative gathering, a sign of the deep divisions over the future of the Republican Party.</a>
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-12-20-00-52-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/world/americas/trump-familys-emirati-business-partner-accused-of-getting-a-leg-up-in-fight-for-venezuelan-gold-mine-1acad80e?mod=pls_whats_news_us_business_f">Trump Family&#8217;s Emirati Business Partner Accused of Getting a Leg Up in Fight for Venezuelan Gold Mine</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-19-18-43-00 +0000</span></div>
             </li>
         
 
@@ -228,45 +214,31 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
     <h2>All 1h</h2>
     <ul>
         
-            <li><a href="https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss">Dozens injured as Israel anti-government protests turn violent</a>
+            <li><a href="https://www.bbc.co.uk/news/articles/cm792pgxzq83o?at_medium=RSS&at_campaign=rss">The food banks relieving Christmas anxiety</a>
             <div class='byline small text-muted'>
             bbc, 
-            <span class="datetime">2026-12-20-05-48-41 +0000</span></div>
+            <span class="datetime">2026-12-20-06-47-12 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss">Australia's Home Affairs department hit in latest wave of cyber-attacks</a>
+            <li><a href="https://www.chicagotribune.com/2026/12/20/cbs-2-chicago-buyouts-skydance/">CBS 2 Chicago announces two more departures as Skydance buyout shrinks on-air news staff</a>
             <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-20-05-26-43 +0000</span></div>
+            chitri, 
+            <span class="datetime">2026-12-20-06-22-01 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html">JD Vance Is Jeered During Speech at Conservative Conference</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-20-05-02-02 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html">JD Vance Is Jeered During Speech at Conservative Conference</a>
+            <li><a href="https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html">India&#8217;s Deadliest Mine Blast in Decades Came After Safety Warnings From Workers</a>
             <div class='byline small text-muted'>
             nyt, 
-            <span class="datetime">2026-12-20-05-02-02 +0000</span></div>
+            <span class="datetime">2026-12-20-06-00-07 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2026/12/20/world/africa/south-africa-immigration-fraud.html">A Model Immigrant in South Africa or Evidence of Fraud in a Broken System?</a>
+            <li><a href="https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html">India&#8217;s Deadliest Mine Blast in Decades Came After Safety Warnings From Workers</a>
             <div class='byline small text-muted'>
             nyt, 
-            <span class="datetime">2026-12-20-05-01-06 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/20/world/africa/south-africa-immigration-fraud.html">A Model Immigrant in South Africa or Evidence of Fraud in a Broken System?</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-20-05-01-06 +0000</span></div>
+            <span class="datetime">2026-12-20-06-00-07 +0000</span></div>
             </li>
         
     </ul>
@@ -276,6 +248,34 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
     <h2>All 24h</h2>
     <ul>
         
+            <li><a href="https://www.bbc.co.uk/news/articles/cm792pgxzq83o?at_medium=RSS&at_campaign=rss">The food banks relieving Christmas anxiety</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-20-06-47-12 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.chicagotribune.com/2026/12/20/cbs-2-chicago-buyouts-skydance/">CBS 2 Chicago announces two more departures as Skydance buyout shrinks on-air news staff</a>
+            <div class='byline small text-muted'>
+            chitri, 
+            <span class="datetime">2026-12-20-06-22-01 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html">India&#8217;s Deadliest Mine Blast in Decades Came After Safety Warnings From Workers</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-20-06-00-07 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html">India&#8217;s Deadliest Mine Blast in Decades Came After Safety Warnings From Workers</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-20-06-00-07 +0000</span></div>
+            </li>
+        
+
             <li><a href="https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss">Dozens injured as Israel anti-government protests turn violent</a>
             <div class='byline small text-muted'>
             bbc, 
@@ -483,6 +483,13 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             wapo, 
             <span class="datetime">2026-12-20-01-03-30 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/business/media/kevin-feiges-doomsday-plan-to-cure-marvel-fatigue-blow-it-up-and-start-over-5170548d?mod=pls_whats_news_us_business_f">Kevin Feige&#8217;s &#8216;Doomsday&#8217; Plan to Cure Marvel Fatigue: Blow It Up and Start Over</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-20-01-00-00 +0000</span></div>
             </li>
         
 
@@ -1707,7 +1714,7 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <li><a href="https://www.nytimes.com/2026/12/19/business/victorias-secret-hillary-super-business-model.html">Victoria&#8217;s Secret Is Moving Forward by Looking Back. Are Shoppers Buying It?</a>
             <div class='byline small text-muted'>
             nyt, 
-            <span class="datetime">2026-12-19-10-00-11 +0000</span></div>
+            <span class="datetime">2026-12-19-10-00-12 +0000</span></div>
             </li>
         
 
@@ -1857,41 +1864,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <span class="datetime">2026-12-19-07-12-39 +0000</span></div>
             </li>
         
-
-            <li><a href="https://www.bbc.co.uk/news/articles/c9ly44y785nro?at_medium=RSS&at_campaign=rss">The council chief, the consultant and the &#163;5k 'culture-change' chat</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-19-06-40-47 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/videos/cm7022x65ex8o?at_medium=RSS&at_campaign=rss">What's your total Christmas present spend?</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-19-06-39-30 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/videos/cm7022x65ex8o?at_medium=RSS&at_campaign=rss">What's your total Christmas present spend?</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-19-06-39-30 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege">Newport Beach cop used Flock cameras to track wife, teen daughter for 2 years, D.A. says</a>
-            <div class='byline small text-muted'>
-            latimes, 
-            <span class="datetime">2026-12-19-06-14-01 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cr62ppey5peeo?at_medium=RSS&at_campaign=rss">Churchill's last surviving female spy tells how she smuggled secrets past the Nazis</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-19-05-57-02 +0000</span></div>
-            </li>
-        
     </ul>
 </div>
 
@@ -1899,6 +1871,34 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
     <h2>All 7d</h2>
     <ul>
         
+            <li><a href="https://www.bbc.co.uk/news/articles/cm792pgxzq83o?at_medium=RSS&at_campaign=rss">The food banks relieving Christmas anxiety</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-20-06-47-12 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.chicagotribune.com/2026/12/20/cbs-2-chicago-buyouts-skydance/">CBS 2 Chicago announces two more departures as Skydance buyout shrinks on-air news staff</a>
+            <div class='byline small text-muted'>
+            chitri, 
+            <span class="datetime">2026-12-20-06-22-01 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html">India&#8217;s Deadliest Mine Blast in Decades Came After Safety Warnings From Workers</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-20-06-00-07 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html">India&#8217;s Deadliest Mine Blast in Decades Came After Safety Warnings From Workers</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-20-06-00-07 +0000</span></div>
+            </li>
+        
+
             <li><a href="https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss">Dozens injured as Israel anti-government protests turn violent</a>
             <div class='byline small text-muted'>
             bbc, 
@@ -2106,6 +2106,13 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             wapo, 
             <span class="datetime">2026-12-20-01-03-30 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/business/media/kevin-feiges-doomsday-plan-to-cure-marvel-fatigue-blow-it-up-and-start-over-5170548d?mod=pls_whats_news_us_business_f">Kevin Feige&#8217;s &#8216;Doomsday&#8217; Plan to Cure Marvel Fatigue: Blow It Up and Start Over</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-20-01-00-00 +0000</span></div>
             </li>
         
 
@@ -3330,7 +3337,7 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <li><a href="https://www.nytimes.com/2026/12/19/business/victorias-secret-hillary-super-business-model.html">Victoria&#8217;s Secret Is Moving Forward by Looking Back. Are Shoppers Buying It?</a>
             <div class='byline small text-muted'>
             nyt, 
-            <span class="datetime">2026-12-19-10-00-11 +0000</span></div>
+            <span class="datetime">2026-12-19-10-00-12 +0000</span></div>
             </li>
         
 
@@ -3950,13 +3957,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.wsj.com/business/retail/kroger-hires-former-walmart-executive-to-pick-products-and-set-prices-e0cbd95d?mod=pls_whats_news_us_business_f">Kroger Hires Former Walmart Executive to Pick Products and Set Prices</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-18-23-27-00 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://nypost.com/2026/12/18/us-news/nearly-two-thirds-of-maga-republicans-say-trump-is-too-accommodating-toward-russia-fox-news-poll/">Nearly two-thirds of MAGA thinks Trump is &#8216;too accommodating&#8217; toward Russia: poll</a>
             <div class='byline small text-muted'>
             nypost, 
@@ -4381,13 +4381,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nyt, 
             <span class="datetime">2026-12-18-21-26-28 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cqe9k90ky08do?at_medium=RSS&at_campaign=rss">Gas bills to rise by &#163;237 a year from January</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-18-21-26-25 +0000</span></div>
             </li>
         
 
@@ -8472,6 +8465,13 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
+            <li><a href="https://www.nytimes.com/2026/12/16/world/americas/haiti-gang-raid-carrefour-evacuations.html">Thousands Flee by Sea as Haiti Gang Raid Unravels</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-16-20-51-08 +0000</span></div>
+            </li>
+        
+
             <li><a href="https://www.wsj.com/world/russia/u-s-envoys-decline-to-call-war-in-ukraine-an-invasion-16550226?mod=rss_worldnews">U.S. Envoys Say Prisoner Swap Is Sign of Progress in Talks to End Ukraine War</a>
             <div class='byline small text-muted'>
             wsj, 
@@ -8546,6 +8546,13 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-16-19-51-22 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/16/world/europe/afd-germany-public-broadcaster.html">German Far Right, in First Move Since Taking Power, Targets Public TV</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-16-19-45-25 +0000</span></div>
             </li>
         
 
@@ -10191,13 +10198,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             bbc, 
             <span class="datetime">2026-12-14-16-03-02 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/14/business/gm-ford-electric-vehicles-batteries.html">G.M. and Ford Race to Try to Catch Up to China on Batteries</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-14-15-49-50 +0000</span></div>
             </li>
         
 
