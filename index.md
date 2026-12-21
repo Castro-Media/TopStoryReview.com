@@ -19,7 +19,7 @@ title: World News
     </fieldset>
 </section>
 
-<div class="byline small text-muted">List updated <span class="datetime">2026-12-21 19:08 UTC</span>.</div>
+<div class="byline small text-muted">List updated <span class="datetime">2026-12-21 20:10 UTC</span>.</div>
 
 <p>Every aspect of this analysis and app are running in github and completely open source.
 Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> and
@@ -27,75 +27,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
 <div id="top1h" class="col-12">
     <h2>Top 1h</h2>
     <ul>
-        
-            <li><a href="https://www.wsj.com/world/europe/u-k-man-sentenced-to-life-for-drugging-his-wife-and-inviting-men-to-rape-her-de1b1ee3?mod=rss_worldnews">U.K. Man Sentenced to Life for Drugging His Wife and Inviting Men to Rape Her</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-21-17-31-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/21/us-news/americans-should-prepare-for-ai-9-11-in-next-18-months-ex-cia-officer-turned-senator-warns/">Americans should prepare for &#8216;AI 9/11&#8217; in next 18 months, ex-CIA officer turned senator warns</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-21-17-45-12 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html">Iran&#8217;s Military Has Seized the Country&#8217;s Oil Wealth to Fund a War Machine</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-21-17-47-53 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/21/us/politics/klobuchar-morrison-minnesota-senate.html">Amy Klobuchar to Appoint Rep. Kelly Morrison as Her Senate Successor in Minnesota</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-21-17-12-04 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss">Thousands without power in northwest US as winter storm threatens Christmas travel</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-21-17-47-35 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/21/us-news/video-shows-california-deputy-saving-elderly-woman-from-burning-home/">Heart-stopping bodycam footage shows moment California sheriff&#8217;s deputy saves woman from burning home</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-21-17-43-18 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/21/media/tv-news-boss-roasted-for-griping-about-37-porterhouse-steak-as-employee-fires-back-i-ate-off-the-value-menu-at-mcdonalds/">TV news boss roasted for griping about $37 porterhouse steak as employee fires back: &#8216;I ate off the value menu at McDonald&#8217;s&#8217;</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-21-17-23-27 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/21/us-news/la-beauty-store-closed-after-predatory-sales-practices-resurfaces/">LA beauty store shuttered after disturbing accusations pops up again with new name</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-21-17-39-59 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/21/us-news/deadbeat-mass-mom-charged-in-toddlers-death-after-she-wasnt-seen-alive-for-more-than-a-year/">Deadbeat Mass. mom charged in toddler&#8217;s death &#8212; after she wasn&#8217;t seen alive for more than a year</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-21-16-59-42 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sentencing-joanne-young.html">Philip Young Sentenced to Life in Prison for Drugging and Raping Wife Along With Others</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-21-17-38-13 +0000</span></div>
-            </li>
         
     </ul>
 </div>
@@ -132,13 +63,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/20/world-news/43-police-officers-injured-in-tense-israel-protests-against-new-pm-gadi-eisenkot/">43 police officers injured, dozens arrested during tense Israel protests against new PM Gadi Eisenkot</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-20-19-17-00 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sentencing-joanne-young.html">Philip Young Sentenced to Life in Prison for Drugging and Raping Wife Along With Others</a>
             <div class='byline small text-muted'>
             nyt, 
@@ -153,10 +77,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss">Thousands without power in northwest US as winter storm threatens Christmas travel</a>
+            <li><a href="https://www.nytimes.com/2026/12/21/world/asia/india-social-media-censorship.html">India&#8217;s New Rules Led Meta to Remove 5.4 Million Social Media Posts</a>
             <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-21-17-47-35 +0000</span></div>
+            nyt, 
+            <span class="datetime">2026-12-21-05-01-06 +0000</span></div>
             </li>
         
 
@@ -164,6 +88,13 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nypost, 
             <span class="datetime">2026-12-21-14-58-29 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss">Thousands without power in northwest US as winter storm threatens Christmas travel</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-21-17-47-35 +0000</span></div>
             </li>
         
 
@@ -243,10 +174,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.latimes.com/california/story/2026-12-16/newsom-death-penalty-next-move">What's next for California's death penalty? High court leaves Newsom few moves</a>
+            <li><a href="https://www.latimes.com/california/story/2026-12-15/new-war-on-christmas-covering-your-car-with-thousands-of-holiday-lights">The new war on Christmas: Covering your car with thousands of holiday lights</a>
             <div class='byline small text-muted'>
             latimes, 
-            <span class="datetime">2026-12-16-11-00-00 +0000</span></div>
+            <span class="datetime">2026-12-15-11-00-00 +0000</span></div>
             </li>
         
     </ul>
@@ -255,278 +186,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
 <div id="all1h" class="col-12">
     <h2>All 1h</h2>
     <ul>
-        
-            <li><a href="https://nypost.com/2026/12/21/world-news/video-shows-soccer-player-13-being-struck-by-lightning/">Video shows soccer player, 13, being struck by lightning while playing in heavy storm</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-21-17-54-01 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.cbc.ca/news/politics/paul-martin-state-funeral-jan-30-9.7470468?cmp=rss">State funeral for former prime minister Paul Martin to be held Jan. 30</a>
-            <div class='byline small text-muted'>
-            cbc, 
-            <span class="datetime">2026-12-21-17-52-12 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/world/2026/12/21/poland-arrests-four-alleged-russian-plot-torch-ukrainian-warehouse/">Poland arrests four in alleged Russian plot to torch Ukrainian warehouse</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-21-17-50-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/politics/interactive/2025/trump-appointee-tracker/">Tracking who Trump is appointing to fill key administration roles</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-21-17-49-35 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html">Iran&#8217;s Military Has Seized the Country&#8217;s Oil Wealth to Fund a War Machine</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-21-17-47-53 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html">Iran&#8217;s Military Has Seized the Country&#8217;s Oil Wealth to Fund a War Machine</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-21-17-47-53 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/c6lyynj3l5z7o?at_medium=RSS&at_campaign=rss">Budget talks reach 'successful outcome', says finance minister</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-21-17-47-51 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss">Thousands without power in northwest US as winter storm threatens Christmas travel</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-21-17-47-35 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss">Thousands without power in northwest US as winter storm threatens Christmas travel</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-21-17-47-35 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/21/us-news/heartbreaking-social-media-posts-emerge-of-3-california-girls-killed-in-crash/">Heartbreaking social media posts emerge of 3 California girls killed in crash driving home from college</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-21-17-47-33 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/opinion/the-iran-war-will-raise-your-grocery-bill-209a09d2?mod=rss_worldnews">Opinion | The Iran War Will Raise Your Grocery Bill</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-21-17-47-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/opinion/the-iran-war-will-raise-your-grocery-bill-209a09d2?mod=pls_whats_news_us_business_f">Opinion | The Iran War Will Raise Your Grocery Bill</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-21-17-47-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/opinion/the-devils-dictionary-2026-edition-f82254a7?mod=rss_usnews">Opinion | The Devil&#8217;s Dictionary, 2026 Edition</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-21-17-46-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/21/world-news/teens-arrested-over-foiled-terrorist-attack-targeting-politicians/">Teens arrested over foiled terrorist attack targeting politicians: French authorities</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-21-17-45-26 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/21/us-news/americans-should-prepare-for-ai-9-11-in-next-18-months-ex-cia-officer-turned-senator-warns/">Americans should prepare for &#8216;AI 9/11&#8217; in next 18 months, ex-CIA officer turned senator warns</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-21-17-45-12 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/21/us-news/americans-should-prepare-for-ai-9-11-in-next-18-months-ex-cia-officer-turned-senator-warns/">Americans should prepare for &#8216;AI 9/11&#8217; in next 18 months, ex-CIA officer turned senator warns</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-21-17-45-12 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/21/business/california-winery-closes-after-45-year-run-amid-family-feud/">California winery rocked by family drama closes down after 45-year run</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-21-17-44-50 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/21/us/clavicular-rape-charges-arraignment.html">Male Beauty Influencer Clavicular Pleads Not Guilty to a New Rape Charge</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-21-17-44-10 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/21/us-news/video-shows-california-deputy-saving-elderly-woman-from-burning-home/">Heart-stopping bodycam footage shows moment California sheriff&#8217;s deputy saves woman from burning home</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-21-17-43-18 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/21/us-news/la-beauty-store-closed-after-predatory-sales-practices-resurfaces/">LA beauty store shuttered after disturbing accusations pops up again with new name</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-21-17-39-59 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sentencing-joanne-young.html">Philip Young Sentenced to Life in Prison for Drugging and Raping Wife Along With Others</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-21-17-38-13 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sentencing-joanne-young.html">Philip Young Sentenced to Life in Prison for Drugging and Raping Wife Along With Others</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-21-17-38-13 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/buyside/personal-finance/life-insurance/best-term-life-insurance?mod=rss_usnews">Best Term Life Insurance Companies of 2026</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-21-17-38-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/21/world-news/deadly-mers-virus-reported-in-china-and-the-who-cant-figure-out-how-its-spreading/">Deadly virus reported in China &#8212; and the WHO can&#8217;t figure out how it&#8217;s spreading</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-21-17-35-54 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/world/europe/u-k-man-sentenced-to-life-for-drugging-his-wife-and-inviting-men-to-rape-her-de1b1ee3?mod=rss_usnews">U.K. Man Sentenced to Life for Drugging His Wife and Inviting Men to Rape Her</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-21-17-31-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/world/europe/u-k-man-sentenced-to-life-for-drugging-his-wife-and-inviting-men-to-rape-her-de1b1ee3?mod=rss_worldnews">U.K. Man Sentenced to Life for Drugging His Wife and Inviting Men to Rape Her</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-21-17-31-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/dc-md-va/2026/12/21/david-hearn-attorneys-file-federal-tort-claims-act-claim-after-reflecting-pool-arrest/">Ex-Olympian arrested at Reflecting Pool prepares to sue Trump administration</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-21-17-27-33 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/business/basic-materials-roundup-market-talk-519c5117?mod=rss_markets_main">Basic Materials Roundup: Market Talk</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-21-17-26-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/business/financial-services-roundup-market-talk-69daf746?mod=rss_markets_main">Financial Services Roundup: Market Talk</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-21-17-24-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/21/media/tv-news-boss-roasted-for-griping-about-37-porterhouse-steak-as-employee-fires-back-i-ate-off-the-value-menu-at-mcdonalds/">TV news boss roasted for griping about $37 porterhouse steak as employee fires back: &#8216;I ate off the value menu at McDonald&#8217;s&#8217;</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-21-17-23-27 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/buyside/personal-finance/pet-insurance/best-pet-insurance?mod=rss_usnews">Best Pet Insurance Companies of 2026</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-21-17-23-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.startribune.com/amy-klobuchar-senate-seat-pick-kelly-morrison/601923524">Klobuchar chooses Kelly Morrison to fill her seat in the U.S. Senate</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-21-17-22-26 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/21/world-news/sick-ex-uk-politician-learns-fate-for-letting-strangers-rape-his-drugged-wife/">Sick ex-UK politician learns fate for drugging wife to be raped by strangers</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-21-17-18-24 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/finance/stocks/stock-futures-edge-higher-ahead-of-holiday-shortened-week-02cbbc82?mod=rss_markets_main">Stocks Extend Winning Streak, but AI Jitters Persist</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-21-17-14-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/21/us/politics/klobuchar-morrison-minnesota-senate.html">Amy Klobuchar to Appoint Rep. Kelly Morrison as Her Senate Successor in Minnesota</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-21-17-12-04 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/21/us/politics/klobuchar-morrison-minnesota-senate.html">Amy Klobuchar to Appoint Rep. Kelly Morrison as Her Senate Successor in Minnesota</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-21-17-12-04 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.cbc.ca/news/world/un-warehouse-gaza-israeli-strike-9.7470319?cmp=rss">Israeli shells hit UN warehouse in Gaza killing 3, authorities say</a>
-            <div class='byline small text-muted'>
-            cbc, 
-            <span class="datetime">2026-12-21-17-03-39 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/21/us-news/deadbeat-mass-mom-charged-in-toddlers-death-after-she-wasnt-seen-alive-for-more-than-a-year/">Deadbeat Mass. mom charged in toddler&#8217;s death &#8212; after she wasn&#8217;t seen alive for more than a year</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-21-16-59-42 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/21/us/hegseths-military-religion.html">Hegseth&#8217;s War on a &#8216;Godless&#8217; and &#8216;Toxic&#8217; Culture Is Upending the Military</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-21-16-58-01 +0000</span></div>
-            </li>
         
     </ul>
 </div>
@@ -3024,104 +2683,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nyt, 
             <span class="datetime">2026-12-20-19-00-26 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/20/world-news/israel-pm-gadi-eisenkot-condemns-protests-by-netanyahu-supporters/">Israeli PM Gadi Eisenkot condemns violent protests by Netanyahu supporters that left dozens injured</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-20-18-46-15 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/19/movies/genevieve-bujold-dead.html">Genevi&#232;ve Bujold, Actress of Delicacy and Steel, Dies at 84</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-20-18-45-50 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/19/movies/genevieve-bujold-dead.html">Genevi&#232;ve Bujold, Actress of Delicacy and Steel, Dies at 84</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-20-18-45-50 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/19/movies/genevieve-bujold-dead.html">Genevi&#232;ve Bujold, Actress of Delicacy and Steel, Dies at 84</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-20-18-45-50 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/politics/2026/12/20/melania-trump-accuses-rep-thomas-massie-lies-over-epstein-comments/">Melania Trump demands Rep. Massie apologize over Epstein allegations</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-20-18-45-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html">How Pride and Politics Contributed to Nepal&#8217;s Flood Catastrophe</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-20-18-41-30 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html">How Pride and Politics Contributed to Nepal&#8217;s Flood Catastrophe</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-20-18-41-30 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html">Cancer Research Has Been Disrupted Under Trump</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-20-18-38-26 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html">Cancer Research Has Been Disrupted Under Trump</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-20-18-38-26 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/politics/2026/12/20/senate-punts-defense-bill-passes-college-sports-measure-it-wraps-up-work/">Senate punts defense bill, passes college sports measure as it wraps up work</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-20-18-38-24 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss">Storm to cause 'problems with Christmas travel' in the US</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-20-18-20-30 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss">Storm to cause 'problems with Christmas travel' in the US</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-20-18-20-30 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/opinion/demand-alone-wont-lower-energy-expenses-027116fa?mod=pls_whats_news_us_business_f">Opinion | Demand Alone Won&#8217;t Lower Energy Expenses</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-20-18-16-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/world/2026/12/20/french-police-arrest-hundreds-mass-protests-disrupt-christmas-season/">French police arrest hundreds as mass protests disrupt Christmas season</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-20-18-05-00 +0000</span></div>
             </li>
         
     </ul>
@@ -11794,13 +11355,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             chitri, 
             <span class="datetime">2026-12-14-19-13-25 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.chicagotribune.com/2026/12/14/supreme-court-ten-commandments-schools/">Supreme Court leaves in place laws in 2 states requiring Ten Commandments in public schools</a>
-            <div class='byline small text-muted'>
-            chitri, 
-            <span class="datetime">2026-12-14-17-58-19 +0000</span></div>
             </li>
         
     </ul>
