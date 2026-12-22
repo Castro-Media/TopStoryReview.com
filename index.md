@@ -19,7 +19,7 @@ title: World News
     </fieldset>
 </section>
 
-<div class="byline small text-muted">List updated <span class="datetime">2026-12-22 08:13 UTC</span>.</div>
+<div class="byline small text-muted">List updated <span class="datetime">2026-12-22 09:11 UTC</span>.</div>
 
 <p>Every aspect of this analysis and app are running in github and completely open source.
 Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> and
@@ -27,54 +27,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
 <div id="top1h" class="col-12">
     <h2>Top 1h</h2>
     <ul>
-        
-            <li><a href="https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss">US Congress passes AI chip export restrictions in wake of Nvidia scandal</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-22-06-54-51 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/22/us-news/road-raging-twerp-20-who-beat-81-year-old-driver-then-wished-he-hurt-him-more-avoids-prison-time/">Road-raging twerp, 20, who beat 81-year-old driver then wished he hurt him more gets slap-on-the-wrist sentence</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-22-06-31-51 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/22/us-news/parenting-advice-youtuber-ruby-franke-convicted-of-child-abuse-in-utah-denied-parole/">Parenting advice YouTuber Ruby Franke, convicted of child abuse in Utah, denied parole</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-22-06-31-44 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss">'They want to traumatise a generation': Iranians tell of escalating torture and executions</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-22-06-00-17 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cr3wg95qg53eo?at_medium=RSS&at_campaign=rss">Families to miss out on free Christmas holiday clubs</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-22-06-16-27 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss">US Congress passes AI chip export restrictions in wake of Nvidia scandal</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-22-06-54-51 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss">US Congress passes AI chip export restrictions in wake of Nvidia scandal</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-22-06-54-51 +0000</span></div>
-            </li>
         
     </ul>
 </div>
@@ -97,10 +49,17 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.wsj.com/politics/policy/spacex-stock-trump-accounts-4f020580?mod=rss_socialpoliticsfeed">Two shares of SpaceX landed on Monday in the ledgers of millions of children whose parents claimed one of the government&#8217;s new Trump Accounts</a>
+            <li><a href="https://nypost.com/2026/12/21/us-news/elon-musk-drops-20b-gift-into-trump-accounts-for-americas-kids-as-parents-urged-to-sign-up-for-free-money/">Elon Musk drops $20B gift into Trump Accounts for America&#8217;s kids &#8212; as parents urged to sign up for &#8216;free money&#8217;</a>
             <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-21-20-20-00 +0000</span></div>
+            nypost, 
+            <span class="datetime">2026-12-21-21-40-28 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss">UK warns Saudi Arabia that diplomats must obey law after report two fled country</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-21-09-28-34 +0000</span></div>
             </li>
         
 
@@ -118,17 +77,17 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2026/12/21/us/politics/mcentee-trump-vance-rubio-2028.html">President Trump Watched John McEntee&#8217;s Speech At Turning Point. Then He Called Him.</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-22-01-26-43 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://nypost.com/2026/12/21/world-news/ukrainian-drone-strikes-send-russias-oil-production-plunging-to-23-year-low-in-major-blow-to-putins-war-machine/">Ukrainian drone strikes send Russia&#8217;s oil production plunging to 23-year low in major blow to Putin&#8217;s war machine</a>
             <div class='byline small text-muted'>
             nypost, 
             <span class="datetime">2026-12-22-01-13-48 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/21/us/politics/mcentee-trump-vance-rubio-2028.html">President Trump Watched John McEntee&#8217;s Speech At Turning Point. Then He Called Him.</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-22-01-26-43 +0000</span></div>
             </li>
         
 
@@ -139,17 +98,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss">UK warns Saudi Arabia that diplomats must obey law after report two fled country</a>
+            <li><a href="https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss">Hundreds of thousands lose power in US as winter storm threatens Christmas travel</a>
             <div class='byline small text-muted'>
             bbc, 
-            <span class="datetime">2026-12-21-09-28-34 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss">'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-21-15-23-05 +0000</span></div>
+            <span class="datetime">2026-12-22-03-36-05 +0000</span></div>
             </li>
         
     </ul>
@@ -234,54 +186,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
 <div id="all1h" class="col-12">
     <h2>All 1h</h2>
     <ul>
-        
-            <li><a href="https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss">US Congress passes AI chip export restrictions in wake of Nvidia scandal</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-22-06-54-51 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss">US Congress passes AI chip export restrictions in wake of Nvidia scandal</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-22-06-54-51 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss">US Congress passes AI chip export restrictions in wake of Nvidia scandal</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-22-06-54-51 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/22/us-news/road-raging-twerp-20-who-beat-81-year-old-driver-then-wished-he-hurt-him-more-avoids-prison-time/">Road-raging twerp, 20, who beat 81-year-old driver then wished he hurt him more gets slap-on-the-wrist sentence</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-22-06-31-51 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/22/us-news/parenting-advice-youtuber-ruby-franke-convicted-of-child-abuse-in-utah-denied-parole/">Parenting advice YouTuber Ruby Franke, convicted of child abuse in Utah, denied parole</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-22-06-31-44 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cr3wg95qg53eo?at_medium=RSS&at_campaign=rss">Families to miss out on free Christmas holiday clubs</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-22-06-16-27 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss">'They want to traumatise a generation': Iranians tell of escalating torture and executions</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-22-06-00-17 +0000</span></div>
-            </li>
         
     </ul>
 </div>
@@ -3241,48 +3145,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-12-21-08-08-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/business/anglo-american-suspends-operations-at-chilean-copper-mine-for-10-days-after-spill-e3dc3fab?mod=rss_worldnews">Anglo American Suspends Operations at Chilean Copper Mine for 10 Days After Spill</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-21-07-49-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/business/anglo-american-suspends-operations-at-chilean-copper-mine-for-10-days-after-spill-e3dc3fab?mod=rss_usnews">Anglo American Suspends Operations at Chilean Copper Mine for 10 Days After Spill</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-21-07-49-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/tech/cognition-to-triple-asia-pacific-head-count-as-it-bets-on-ai-coding-demand-8b45763a?mod=pls_whats_news_us_business_f">Cognition to Triple Asia-Pacific Head Count as It Bets on AI Coding Demand</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-21-07-40-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss">Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-21-07-25-04 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss">Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-21-07-25-04 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/business/retail/kering-to-take-1-28-billion-hit-from-valentino-stake-write-down-0c3ad2d8?mod=pls_whats_news_us_business_f">Kering to Take $1.28 Billion Hit From Valentino Stake Write-Down</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-21-07-23-00 +0000</span></div>
             </li>
         
     </ul>
