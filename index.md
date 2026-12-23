@@ -19,7 +19,7 @@ title: World News
     </fieldset>
 </section>
 
-<div class="byline small text-muted">List updated <span class="datetime">2026-12-23 05:10 UTC</span>.</div>
+<div class="byline small text-muted">List updated <span class="datetime">2026-12-23 06:17 UTC</span>.</div>
 
 <p>Every aspect of this analysis and app are running in github and completely open source.
 Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> and
@@ -28,73 +28,73 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
     <h2>Top 1h</h2>
     <ul>
         
-            <li><a href="https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html">Trump Announces Deal to Sell Red Cross HQ to His Library Foundation for $25 Million</a>
+            <li><a href="https://nypost.com/2026/12/22/us-news/ex-oakland-mayor-sheng-thao-guilty-in-historic-bribery-case/">Ex-Oakland mayor Sheng Thao found guilty in bombshell bribery trial</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-23-04-02-37 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/world/china/the-year-record-exports-couldnt-fix-chinas-broader-economic-troubles-39c0b860?mod=rss_socialeconomyfeed">This year underscored a challenging reality for China: Industrial strength isn&#8217;t enough to fix its wider economic troubles</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-23-04-00-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/22/us-news/husband-says-sf-police-tried-to-dehumanize-wife-killed-by-off-duty-cbp-agent/">Husband of SF road rage driver fatally shot by federal officer claims cops trying to &#8216;dehumanize&#8217; her with thorough investigation</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-23-04-30-22 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.latimes.com/california/story/2026-12-22/clint-eastwoods-complicated-colorful-political-history-in-california">Clint Eastwood's complicated, colorful political history in California</a>
+            <div class='byline small text-muted'>
+            latimes, 
+            <span class="datetime">2026-12-23-04-17-58 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/22/us-news/prosecutors-drop-charges-against-virginia-couple-busted-for-hosting-wild-underage-party-for-hundreds-of-teens/">Prosecutors drop charges against Virginia couple busted for hosting wild underage party for hundreds of teens</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-23-04-18-15 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.washingtonpost.com/immigration/2026/12/22/ice-fires-recruit-who-told-family-he-was-involved-fatal-maine-shooting/">ICE fires recruit who told family he was involved in fatal Maine shooting</a>
+            <div class='byline small text-muted'>
+            wapo, 
+            <span class="datetime">2026-12-23-04-13-10 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/world/china/the-year-record-exports-couldnt-fix-chinas-broader-economic-troubles-39c0b860?mod=rss_worldnews">The Year Record Exports Couldn&#8217;t Fix China&#8217;s Broader Economic Troubles</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-23-04-00-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/22/us/oakland-mayor-sheng-thao-guilty.html">Former Oakland Mayor Sheng Thao Is Found Guilty of Corruption</a>
             <div class='byline small text-muted'>
             nyt, 
-            <span class="datetime">2026-12-23-03-39-32 +0000</span></div>
+            <span class="datetime">2026-12-23-03-58-02 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.wsj.com/finance/wall-street-is-making-more-money-than-ever-on-an-asian-stock-boom-f304d7a6?mod=rss_worldnews">Wall Street Is Making More Money Than Ever on an Asian Stock Boom</a>
+            <li><a href="https://www.latimes.com/california/story/2026-12-22/clint-eastwoods-complicated-colorful-political-history-in-california">Clint Eastwood's complicated, colorful political history in California</a>
             <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-23-03-00-00 +0000</span></div>
+            latimes, 
+            <span class="datetime">2026-12-23-04-17-58 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/videos/cmzxxdr3p9ego?at_medium=RSS&at_campaign=rss">Dirty Harry to Million Dollar Baby: the many highs of Clint Eastwood's Hollywood career</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-23-03-31-58 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/22/us-news/guard-hid-fentanyl-in-body-cavity-to-deliver-to-prisoner-officials/">Former prison guard hid fentanyl in her &#8216;body cavity&#8217; to deliver to inmate lover: officials</a>
+            <li><a href="https://nypost.com/2026/12/22/us-news/ex-oakland-mayor-sheng-thao-guilty-in-historic-bribery-case/">Ex-Oakland mayor Sheng Thao found guilty in bombshell bribery trial</a>
             <div class='byline small text-muted'>
             nypost, 
-            <span class="datetime">2026-12-23-03-13-18 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/22/us-news/nyc-man-35-goes-missing-after-night-out-at-newly-renovated-brooklyn-nightclub-pacha/">NYC man, 35, vanishes after night out at Brooklyn nightclub that replaced troubled venue where 2 others disappeared</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-23-03-06-52 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/world/in-ukraines-far-west-lies-an-island-of-normalcyas-far-from-russia-as-possible-c56fb84a?mod=rss_worldnews">In Ukraine&#8217;s Far West Lies an Island of Normalcy&#8212;as Far From Russia as Possible</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-23-03-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://missionlocal.org/2026/12/san-francisco-scaffolding-falls-on-power-lines-castro/">Castro block without power after scaffolding falls on power lines</a>
-            <div class='byline small text-muted'>
-            missionlocal, 
-            <span class="datetime">2026-12-23-03-43-24 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss">'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-23-03-03-02 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.startribune.com/minnesota-wild-los-angeles-kings-score-today-mats-zuccarello-kirill-kaprizov-quinn-hughes-stats/601918920">Live: Wild set franchise record for goals against at home in 9-3 loss to Kings</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-23-03-48-12 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.startribune.com/clint-eastwood-actor-and-oscar-winning-director-of-classic-films-like-unforgiven-has-died-at-96/601953019">Clint Eastwood, tough-guy movie star and Oscar-winning director, dies at 96</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-23-03-40-05 +0000</span></div>
+            <span class="datetime">2026-12-23-04-02-37 +0000</span></div>
             </li>
         
     </ul>
@@ -160,17 +160,17 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.cbc.ca/news/world/trump-eisenkot-meeting-mar-a-lago-iran-9.7472685?cmp=rss">'No immediate plan' for new military action against Iran, Trump says after meeting with Eisenkot</a>
-            <div class='byline small text-muted'>
-            cbc, 
-            <span class="datetime">2026-12-23-01-08-56 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://nypost.com/2026/12/22/us-news/clint-eastwoods-unlikely-political-career-how-ice-cream-helped-make-him-california-mayor/">Clint Eastwood&#8217;s wild detour into California politics started with an ice cream fight in Carmel</a>
             <div class='byline small text-muted'>
             nypost, 
             <span class="datetime">2026-12-23-02-13-37 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.cbc.ca/news/world/trump-eisenkot-meeting-mar-a-lago-iran-9.7472685?cmp=rss">'No immediate plan' for new military action against Iran, Trump says after meeting with Eisenkot</a>
+            <div class='byline small text-muted'>
+            cbc, 
+            <span class="datetime">2026-12-23-01-08-56 +0000</span></div>
             </li>
         
     </ul>
@@ -236,17 +236,17 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.chicagotribune.com/2026/12/18/andy-burnham-king-charles-house-of-lords/">UK leader Andy Burnham denies rift with King Charles over plan to replace House of Lords</a>
-            <div class='byline small text-muted'>
-            chitri, 
-            <span class="datetime">2026-12-18-13-51-15 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss">US passes bill to ban prediction market bets on death and war</a>
             <div class='byline small text-muted'>
             bbc, 
             <span class="datetime">2026-12-22-02-55-57 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss">Hezbollah supporters protest in Beirut amid stand-off with Lebanese government</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-20-16-23-27 +0000</span></div>
             </li>
         
     </ul>
@@ -256,143 +256,73 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
     <h2>All 1h</h2>
     <ul>
         
-            <li><a href="https://www.startribune.com/minnesota-wild-los-angeles-kings-score-today-mats-zuccarello-kirill-kaprizov-quinn-hughes-stats/601918920">Live: Wild set franchise record for goals against at home in 9-3 loss to Kings</a>
+            <li><a href="https://nypost.com/2026/12/22/us-news/husband-says-sf-police-tried-to-dehumanize-wife-killed-by-off-duty-cbp-agent/">Husband of SF road rage driver fatally shot by federal officer claims cops trying to &#8216;dehumanize&#8217; her with thorough investigation</a>
             <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-23-03-48-12 +0000</span></div>
+            nypost, 
+            <span class="datetime">2026-12-23-04-30-22 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss">Severe weather threatens busy US holiday travel</a>
+            <li><a href="https://nypost.com/2026/12/22/us-news/prosecutors-drop-charges-against-virginia-couple-busted-for-hosting-wild-underage-party-for-hundreds-of-teens/">Prosecutors drop charges against Virginia couple busted for hosting wild underage party for hundreds of teens</a>
             <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-23-03-45-09 +0000</span></div>
+            nypost, 
+            <span class="datetime">2026-12-23-04-18-15 +0000</span></div>
             </li>
         
 
-            <li><a href="https://missionlocal.org/2026/12/san-francisco-scaffolding-falls-on-power-lines-castro/">Castro block without power after scaffolding falls on power lines</a>
+            <li><a href="https://www.latimes.com/california/story/2026-12-22/clint-eastwoods-complicated-colorful-political-history-in-california">Clint Eastwood's complicated, colorful political history in California</a>
             <div class='byline small text-muted'>
-            missionlocal, 
-            <span class="datetime">2026-12-23-03-43-24 +0000</span></div>
+            latimes, 
+            <span class="datetime">2026-12-23-04-17-58 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.startribune.com/clint-eastwood-actor-and-oscar-winning-director-of-classic-films-like-unforgiven-has-died-at-96/601953019">Clint Eastwood, tough-guy movie star and Oscar-winning director, dies at 96</a>
+            <li><a href="https://www.latimes.com/california/story/2026-12-22/clint-eastwoods-complicated-colorful-political-history-in-california">Clint Eastwood's complicated, colorful political history in California</a>
             <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-23-03-40-05 +0000</span></div>
+            latimes, 
+            <span class="datetime">2026-12-23-04-17-58 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html">Trump Announces Deal to Sell Red Cross HQ to His Library Foundation for $25 Million</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-23-03-39-32 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html">Trump Announces Deal to Sell Red Cross HQ to His Library Foundation for $25 Million</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-23-03-39-32 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/videos/cmzxxdr3p9ego?at_medium=RSS&at_campaign=rss">Dirty Harry to Million Dollar Baby: the many highs of Clint Eastwood's Hollywood career</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-23-03-31-58 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/politics/2026/12/22/democrats-vow-block-trump-foundations-25m-deal-red-cross-headquarters/">Trump raises backing off Red Cross plan as Democrats call for probes</a>
+            <li><a href="https://www.washingtonpost.com/immigration/2026/12/22/ice-fires-recruit-who-told-family-he-was-involved-fatal-maine-shooting/">ICE fires recruit who told family he was involved in fatal Maine shooting</a>
             <div class='byline small text-muted'>
             wapo, 
-            <span class="datetime">2026-12-23-03-26-11 +0000</span></div>
+            <span class="datetime">2026-12-23-04-13-10 +0000</span></div>
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/22/us-news/guard-hid-fentanyl-in-body-cavity-to-deliver-to-prisoner-officials/">Former prison guard hid fentanyl in her &#8216;body cavity&#8217; to deliver to inmate lover: officials</a>
+            <li><a href="https://nypost.com/2026/12/22/us-news/ex-oakland-mayor-sheng-thao-guilty-in-historic-bribery-case/">Ex-Oakland mayor Sheng Thao found guilty in bombshell bribery trial</a>
             <div class='byline small text-muted'>
             nypost, 
-            <span class="datetime">2026-12-23-03-13-18 +0000</span></div>
+            <span class="datetime">2026-12-23-04-02-37 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.startribune.com/groups-sue-to-stop-trump-administrations-push-to-deport-somali-refugees/601953015">Groups sue to stop Trump administration&#8217;s push to deport Somali refugees</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-23-03-09-28 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/22/business/ford-recalls-over-343000-mustangs-due-to-an-airbag-deployment-defect/">Ford recalls over 343,000 Mustangs due to an airbag deployment defect</a>
+            <li><a href="https://nypost.com/2026/12/22/us-news/ex-oakland-mayor-sheng-thao-guilty-in-historic-bribery-case/">Ex-Oakland mayor Sheng Thao found guilty in bombshell bribery trial</a>
             <div class='byline small text-muted'>
             nypost, 
-            <span class="datetime">2026-12-23-03-09-23 +0000</span></div>
+            <span class="datetime">2026-12-23-04-02-37 +0000</span></div>
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/22/us-news/nyc-man-35-goes-missing-after-night-out-at-newly-renovated-brooklyn-nightclub-pacha/">NYC man, 35, vanishes after night out at Brooklyn nightclub that replaced troubled venue where 2 others disappeared</a>
+            <li><a href="https://www.wsj.com/world/china/the-year-record-exports-couldnt-fix-chinas-broader-economic-troubles-39c0b860?mod=rss_socialeconomyfeed">This year underscored a challenging reality for China: Industrial strength isn&#8217;t enough to fix its wider economic troubles</a>
             <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-23-03-06-52 +0000</span></div>
+            wsj, 
+            <span class="datetime">2026-12-23-04-00-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/world/china/the-year-record-exports-couldnt-fix-chinas-broader-economic-troubles-39c0b860?mod=rss_worldnews">The Year Record Exports Couldn&#8217;t Fix China&#8217;s Broader Economic Troubles</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-23-04-00-00 +0000</span></div>
             </li>
         
 
             <li><a href="https://www.nytimes.com/2026/12/22/us/oakland-mayor-sheng-thao-guilty.html">Former Oakland Mayor Sheng Thao Is Found Guilty of Corruption</a>
             <div class='byline small text-muted'>
             nyt, 
-            <span class="datetime">2026-12-23-03-05-42 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.latimes.com/california/story/2026-12-22/recycler-built-wall-of-trash-on-private-antelope-valley-land-prosecutor-says">Recycler built a 'wall of trash' on private Antelope Valley land, prosecutor says</a>
-            <div class='byline small text-muted'>
-            latimes, 
-            <span class="datetime">2026-12-23-03-03-59 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss">'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-23-03-03-02 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/22/us/clint-eastwood-carmel-mayor.html">Clint Eastwood Ran for Carmel Mayor to Make Ice Cream Great Again</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-23-03-00-37 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/world/in-ukraines-far-west-lies-an-island-of-normalcyas-far-from-russia-as-possible-c56fb84a?mod=rss_worldnews">In Ukraine&#8217;s Far West Lies an Island of Normalcy&#8212;as Far From Russia as Possible</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-23-03-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/finance/wall-street-is-making-more-money-than-ever-on-an-asian-stock-boom-f304d7a6?mod=rss_worldnews">Wall Street Is Making More Money Than Ever on an Asian Stock Boom</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-23-03-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/finance/wall-street-is-making-more-money-than-ever-on-an-asian-stock-boom-f304d7a6?mod=rss_markets_main">Wall Street Is Making More Money Than Ever on an Asian Stock Boom</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-23-03-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://48hills.org/2026/12/how-lurie-is-handing-trump-a-potential-40-million-windfall-at-the-expense-of-affordable-housing/">How Lurie is handing Trump a potential $40 million windfall&#8212;at the expense of affordable housing</a>
-            <div class='byline small text-muted'>
-            48hills, 
-            <span class="datetime">2026-12-23-02-59-18 +0000</span></div>
+            <span class="datetime">2026-12-23-03-58-02 +0000</span></div>
             </li>
         
     </ul>
@@ -402,6 +332,83 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
     <h2>All 24h</h2>
     <ul>
         
+            <li><a href="https://nypost.com/2026/12/22/us-news/husband-says-sf-police-tried-to-dehumanize-wife-killed-by-off-duty-cbp-agent/">Husband of SF road rage driver fatally shot by federal officer claims cops trying to &#8216;dehumanize&#8217; her with thorough investigation</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-23-04-30-22 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/22/us-news/prosecutors-drop-charges-against-virginia-couple-busted-for-hosting-wild-underage-party-for-hundreds-of-teens/">Prosecutors drop charges against Virginia couple busted for hosting wild underage party for hundreds of teens</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-23-04-18-15 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.latimes.com/california/story/2026-12-22/clint-eastwoods-complicated-colorful-political-history-in-california">Clint Eastwood's complicated, colorful political history in California</a>
+            <div class='byline small text-muted'>
+            latimes, 
+            <span class="datetime">2026-12-23-04-17-58 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.latimes.com/california/story/2026-12-22/clint-eastwoods-complicated-colorful-political-history-in-california">Clint Eastwood's complicated, colorful political history in California</a>
+            <div class='byline small text-muted'>
+            latimes, 
+            <span class="datetime">2026-12-23-04-17-58 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.washingtonpost.com/immigration/2026/12/22/ice-fires-recruit-who-told-family-he-was-involved-fatal-maine-shooting/">ICE fires recruit who told family he was involved in fatal Maine shooting</a>
+            <div class='byline small text-muted'>
+            wapo, 
+            <span class="datetime">2026-12-23-04-13-10 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/22/us-news/ex-oakland-mayor-sheng-thao-guilty-in-historic-bribery-case/">Ex-Oakland mayor Sheng Thao found guilty in bombshell bribery trial</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-23-04-02-37 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/22/us-news/ex-oakland-mayor-sheng-thao-guilty-in-historic-bribery-case/">Ex-Oakland mayor Sheng Thao found guilty in bombshell bribery trial</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-23-04-02-37 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/world/china/the-year-record-exports-couldnt-fix-chinas-broader-economic-troubles-39c0b860?mod=rss_socialeconomyfeed">This year underscored a challenging reality for China: Industrial strength isn&#8217;t enough to fix its wider economic troubles</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-23-04-00-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/world/china/the-year-record-exports-couldnt-fix-chinas-broader-economic-troubles-39c0b860?mod=rss_worldnews">The Year Record Exports Couldn&#8217;t Fix China&#8217;s Broader Economic Troubles</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-23-04-00-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/22/us/oakland-mayor-sheng-thao-guilty.html">Former Oakland Mayor Sheng Thao Is Found Guilty of Corruption</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-23-03-58-02 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.startribune.com/clint-eastwood-actor-and-oscar-winning-director-of-classic-films-like-unforgiven-has-died-at-96/601953019">Clint Eastwood, tough-guy movie star and Oscar-winning director, dies at 96</a>
+            <div class='byline small text-muted'>
+            startribune, 
+            <span class="datetime">2026-12-23-03-55-02 +0000</span></div>
+            </li>
+        
+
             <li><a href="https://www.startribune.com/minnesota-wild-los-angeles-kings-score-today-mats-zuccarello-kirill-kaprizov-quinn-hughes-stats/601918920">Live: Wild set franchise record for goals against at home in 9-3 loss to Kings</a>
             <div class='byline small text-muted'>
             startribune, 
@@ -420,13 +427,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             missionlocal, 
             <span class="datetime">2026-12-23-03-43-24 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.startribune.com/clint-eastwood-actor-and-oscar-winning-director-of-classic-films-like-unforgiven-has-died-at-96/601953019">Clint Eastwood, tough-guy movie star and Oscar-winning director, dies at 96</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-23-03-40-05 +0000</span></div>
             </li>
         
 
@@ -486,13 +486,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2026/12/22/us/oakland-mayor-sheng-thao-guilty.html">Former Oakland Mayor Sheng Thao Is Found Guilty of Corruption</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-23-03-05-42 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.latimes.com/california/story/2026-12-22/recycler-built-wall-of-trash-on-private-antelope-valley-land-prosecutor-says">Recycler built a 'wall of trash' on private Antelope Valley land, prosecutor says</a>
             <div class='byline small text-muted'>
             latimes, 
@@ -539,13 +532,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             48hills, 
             <span class="datetime">2026-12-23-02-59-18 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/immigration/2026/12/22/ice-fires-recruit-who-told-family-he-was-involved-fatal-maine-shooting/">ICE fires recruit who told family he was involved in fatal Maine shooting</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-23-02-44-23 +0000</span></div>
             </li>
         
 
@@ -577,7 +563,7 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss">Clint Eastwood: Giant of American cinema who spent decades at the top</a>
+            <li><a href="https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss">Clint Eastwood: The Man With No Name who became a giant of American cinema</a>
             <div class='byline small text-muted'>
             bbc, 
             <span class="datetime">2026-12-23-02-27-39 +0000</span></div>
@@ -626,6 +612,13 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
+            <li><a href="https://www.wsj.com/arts-culture/film/clint-eastwood-hollywood-giant-quiet-tough-guy-dies-at-96-ec51d62c?mod=rss_worldnews">Clint Eastwood, Hollywood Giant, Quiet Tough Guy, Dies at 96</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-23-02-11-00 +0000</span></div>
+            </li>
+        
+
             <li><a href="https://www.cbc.ca/news/entertainment/clint-eastwood-dead-9.7472730?cmp=rss">Oscar-winning director and actor Clint Eastwood dead at 96</a>
             <div class='byline small text-muted'>
             cbc, 
@@ -647,7 +640,7 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss">UK calls for release of Jimmy Lai following reports of hospitalisation</a>
+            <li><a href="https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss">UK renews calls for release of Jimmy Lai following reports of hospitalisation</a>
             <div class='byline small text-muted'>
             bbc, 
             <span class="datetime">2026-12-23-02-01-15 +0000</span></div>
@@ -1256,13 +1249,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/22/us-news/man-who-hurled-anti-gay-slurs-in-subway-beatdown-charged-federally/">Alleged bigot who hurled anti-gay slurs in subway beatdown now facing federal charges under new crackdown</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-22-22-46-47 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.washingtonpost.com/business/2026/12/21/pay-attention-return-policies-while-buying-gifts-this-holiday-season/">Don&#8217;t fall into this holiday gift trap</a>
             <div class='byline small text-muted'>
             wapo, 
@@ -1291,13 +1277,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/22/us-news/california-climber-falls-and-dies-at-john-wayne-national-forest/">Young climber dies in terrifying plunge from California peak as officials issue urgent rescue warnings</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-22-22-27-02 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.nytimes.com/2026/12/22/us/politics/trump-congress-republicans-trifecta.html">In Congress, Trump&#8217;s Republican Trifecta Limps to the Finish</a>
             <div class='byline small text-muted'>
             nyt, 
@@ -1309,13 +1288,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nyt, 
             <span class="datetime">2026-12-22-22-24-58 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/22/us-news/nyc-area-prices-have-risen-21-faster-than-us-average-since-zohran-mamdani-took-over-data-shows/">NYC prices have risen 21% faster than US average since Mamdani took over, data shows</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-22-22-21-45 +0000</span></div>
             </li>
         
 
@@ -2667,13 +2639,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             chitri, 
             <span class="datetime">2026-12-22-14-58-20 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/21/us/politics/lauren-boebert-resign-congress.html">Lauren Boebert Resigns From Congress Early After Midterm Loss</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-22-14-56-32 +0000</span></div>
             </li>
         
 
@@ -3796,34 +3761,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <span class="datetime">2026-12-22-05-52-42 +0000</span></div>
             </li>
         
-
-            <li><a href="https://www.nytimes.com/2026/12/21/world/asia/china-mers-disease-virus-cases.html">China on Alert After the Return of a Coronavirus Last Seen in 2015</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-22-04-31-34 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/21/world/asia/china-mers-disease-virus-cases.html">China on Alert After the Return of a Coronavirus Last Seen in 2015</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-22-04-31-34 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cmx2254qlqpvo?at_medium=RSS&at_campaign=rss">Iran wakes up to third national shutdown in a month</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-22-04-24-02 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/investigations/2026/12/21/trump-administration-signs-deal-sell-red-cross-headquarters-presidents-library-foundation/">Trump administration signs deal to sell Red Cross headquarters to president&#8217;s library foundation</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-22-04-14-57 +0000</span></div>
-            </li>
-        
     </ul>
 </div>
 
@@ -3831,6 +3768,83 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
     <h2>All 7d</h2>
     <ul>
         
+            <li><a href="https://nypost.com/2026/12/22/us-news/husband-says-sf-police-tried-to-dehumanize-wife-killed-by-off-duty-cbp-agent/">Husband of SF road rage driver fatally shot by federal officer claims cops trying to &#8216;dehumanize&#8217; her with thorough investigation</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-23-04-30-22 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/22/us-news/prosecutors-drop-charges-against-virginia-couple-busted-for-hosting-wild-underage-party-for-hundreds-of-teens/">Prosecutors drop charges against Virginia couple busted for hosting wild underage party for hundreds of teens</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-23-04-18-15 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.latimes.com/california/story/2026-12-22/clint-eastwoods-complicated-colorful-political-history-in-california">Clint Eastwood's complicated, colorful political history in California</a>
+            <div class='byline small text-muted'>
+            latimes, 
+            <span class="datetime">2026-12-23-04-17-58 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.latimes.com/california/story/2026-12-22/clint-eastwoods-complicated-colorful-political-history-in-california">Clint Eastwood's complicated, colorful political history in California</a>
+            <div class='byline small text-muted'>
+            latimes, 
+            <span class="datetime">2026-12-23-04-17-58 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.washingtonpost.com/immigration/2026/12/22/ice-fires-recruit-who-told-family-he-was-involved-fatal-maine-shooting/">ICE fires recruit who told family he was involved in fatal Maine shooting</a>
+            <div class='byline small text-muted'>
+            wapo, 
+            <span class="datetime">2026-12-23-04-13-10 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/22/us-news/ex-oakland-mayor-sheng-thao-guilty-in-historic-bribery-case/">Ex-Oakland mayor Sheng Thao found guilty in bombshell bribery trial</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-23-04-02-37 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/22/us-news/ex-oakland-mayor-sheng-thao-guilty-in-historic-bribery-case/">Ex-Oakland mayor Sheng Thao found guilty in bombshell bribery trial</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-23-04-02-37 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/world/china/the-year-record-exports-couldnt-fix-chinas-broader-economic-troubles-39c0b860?mod=rss_socialeconomyfeed">This year underscored a challenging reality for China: Industrial strength isn&#8217;t enough to fix its wider economic troubles</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-23-04-00-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/world/china/the-year-record-exports-couldnt-fix-chinas-broader-economic-troubles-39c0b860?mod=rss_worldnews">The Year Record Exports Couldn&#8217;t Fix China&#8217;s Broader Economic Troubles</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-23-04-00-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/22/us/oakland-mayor-sheng-thao-guilty.html">Former Oakland Mayor Sheng Thao Is Found Guilty of Corruption</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-23-03-58-02 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.startribune.com/clint-eastwood-actor-and-oscar-winning-director-of-classic-films-like-unforgiven-has-died-at-96/601953019">Clint Eastwood, tough-guy movie star and Oscar-winning director, dies at 96</a>
+            <div class='byline small text-muted'>
+            startribune, 
+            <span class="datetime">2026-12-23-03-55-02 +0000</span></div>
+            </li>
+        
+
             <li><a href="https://www.startribune.com/minnesota-wild-los-angeles-kings-score-today-mats-zuccarello-kirill-kaprizov-quinn-hughes-stats/601918920">Live: Wild set franchise record for goals against at home in 9-3 loss to Kings</a>
             <div class='byline small text-muted'>
             startribune, 
@@ -3849,13 +3863,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             missionlocal, 
             <span class="datetime">2026-12-23-03-43-24 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.startribune.com/clint-eastwood-actor-and-oscar-winning-director-of-classic-films-like-unforgiven-has-died-at-96/601953019">Clint Eastwood, tough-guy movie star and Oscar-winning director, dies at 96</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-23-03-40-05 +0000</span></div>
             </li>
         
 
@@ -3915,13 +3922,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2026/12/22/us/oakland-mayor-sheng-thao-guilty.html">Former Oakland Mayor Sheng Thao Is Found Guilty of Corruption</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-23-03-05-42 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.latimes.com/california/story/2026-12-22/recycler-built-wall-of-trash-on-private-antelope-valley-land-prosecutor-says">Recycler built a 'wall of trash' on private Antelope Valley land, prosecutor says</a>
             <div class='byline small text-muted'>
             latimes, 
@@ -3971,13 +3971,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.washingtonpost.com/immigration/2026/12/22/ice-fires-recruit-who-told-family-he-was-involved-fatal-maine-shooting/">ICE fires recruit who told family he was involved in fatal Maine shooting</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-23-02-44-23 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.wsj.com/finance/currencies/asian-currencies-consolidate-ahead-of-major-u-s-data-bb279c9a?mod=rss_markets_main">Singapore Dollar Consolidates Amid Pre-Holiday-Thinned Trading</a>
             <div class='byline small text-muted'>
             wsj, 
@@ -4006,7 +3999,7 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss">Clint Eastwood: Giant of American cinema who spent decades at the top</a>
+            <li><a href="https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss">Clint Eastwood: The Man With No Name who became a giant of American cinema</a>
             <div class='byline small text-muted'>
             bbc, 
             <span class="datetime">2026-12-23-02-27-39 +0000</span></div>
@@ -4055,6 +4048,13 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
+            <li><a href="https://www.wsj.com/arts-culture/film/clint-eastwood-hollywood-giant-quiet-tough-guy-dies-at-96-ec51d62c?mod=rss_worldnews">Clint Eastwood, Hollywood Giant, Quiet Tough Guy, Dies at 96</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-23-02-11-00 +0000</span></div>
+            </li>
+        
+
             <li><a href="https://www.cbc.ca/news/entertainment/clint-eastwood-dead-9.7472730?cmp=rss">Oscar-winning director and actor Clint Eastwood dead at 96</a>
             <div class='byline small text-muted'>
             cbc, 
@@ -4076,7 +4076,7 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss">UK calls for release of Jimmy Lai following reports of hospitalisation</a>
+            <li><a href="https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss">UK renews calls for release of Jimmy Lai following reports of hospitalisation</a>
             <div class='byline small text-muted'>
             bbc, 
             <span class="datetime">2026-12-23-02-01-15 +0000</span></div>
@@ -4685,13 +4685,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/22/us-news/man-who-hurled-anti-gay-slurs-in-subway-beatdown-charged-federally/">Alleged bigot who hurled anti-gay slurs in subway beatdown now facing federal charges under new crackdown</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-22-22-46-47 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.washingtonpost.com/business/2026/12/21/pay-attention-return-policies-while-buying-gifts-this-holiday-season/">Don&#8217;t fall into this holiday gift trap</a>
             <div class='byline small text-muted'>
             wapo, 
@@ -4720,13 +4713,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/22/us-news/california-climber-falls-and-dies-at-john-wayne-national-forest/">Young climber dies in terrifying plunge from California peak as officials issue urgent rescue warnings</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-22-22-27-02 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.nytimes.com/2026/12/22/us/politics/trump-congress-republicans-trifecta.html">In Congress, Trump&#8217;s Republican Trifecta Limps to the Finish</a>
             <div class='byline small text-muted'>
             nyt, 
@@ -4738,13 +4724,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nyt, 
             <span class="datetime">2026-12-22-22-24-58 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/22/us-news/nyc-area-prices-have-risen-21-faster-than-us-average-since-zohran-mamdani-took-over-data-shows/">NYC prices have risen 21% faster than US average since Mamdani took over, data shows</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-22-22-21-45 +0000</span></div>
             </li>
         
 
@@ -6096,13 +6075,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             chitri, 
             <span class="datetime">2026-12-22-14-58-20 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/21/us/politics/lauren-boebert-resign-congress.html">Lauren Boebert Resigns From Congress Early After Midterm Loss</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-22-14-56-32 +0000</span></div>
             </li>
         
 
@@ -7447,13 +7419,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-12-22-02-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/21/us-news/dr-oz-pulls-federal-funding-from-medicaid-funded-ny-senior-day-cares-he-calls-clubhouses-for-criminals/">Feds to &#8216;shut down&#8217; New York&#8217;s Medicaid-funded senior daycare program over fraud: &#8216;Clubhouses for criminals&#8217;</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-22-01-22-27 +0000</span></div>
             </li>
         
 
@@ -10593,13 +10558,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.wsj.com/world/uk/burnhams-plan-to-abolish-the-house-of-lords-has-run-into-a-problem-king-charles-084577f8?mod=rss_worldnews">Burnham&#8217;s Plan to Abolish the House of Lords Has Run Into a Problem: King Charles</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-18-16-48-00 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.bbc.co.uk/news/articles/cqn0d03ywprro?at_medium=RSS&at_campaign=rss">Chris Mason:  Burnham seems determined to scrap the Lords - but can he deliver?</a>
             <div class='byline small text-muted'>
             bbc, 
@@ -11755,6 +11713,13 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
+            <li><a href="https://www.latimes.com/california/story/2026-12-17/trump-wont-be-on-2027-parks-pass-its-putting-one-california-woman-out-of-business-shes-thrilled">Trump won't be on 2027 parks pass. It's putting one California woman out of business, and she's thrilled</a>
+            <div class='byline small text-muted'>
+            latimes, 
+            <span class="datetime">2026-12-17-11-00-00 +0000</span></div>
+            </li>
+        
+
             <li><a href="https://www.latimes.com/california/story/2026-12-17/ucla-vice-chancellor-uc-policy-violations-investigation">UCLA vice chancellor likely threw objects, intimidated staff, report says. She denies claims</a>
             <div class='byline small text-muted'>
             latimes, 
@@ -11763,13 +11728,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
         
 
             <li><a href="https://www.latimes.com/california/story/2026-12-17/california-sues-chino-valley-unified-transgender-sports-ban">After defying state warning, Chino Valley Unified is hit with lawsuit over transgender sports ban</a>
-            <div class='byline small text-muted'>
-            latimes, 
-            <span class="datetime">2026-12-17-11-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.latimes.com/california/story/2026-12-17/trump-wont-be-on-2027-parks-pass-its-putting-one-california-woman-out-of-business-shes-thrilled">Trump won't be on 2027 parks pass. It's putting one California woman out of business, and she's thrilled</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-17-11-00-00 +0000</span></div>
@@ -11843,13 +11801,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             chitri, 
             <span class="datetime">2026-12-17-09-30-08 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/economy/central-banking/philippine-central-bank-raises-rates-for-fifth-straight-meeting-5ea16f02?mod=rss_socialeconomyfeed">Philippine Central Bank Raises Rates for Fifth Time This Year</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-17-08-18-00 +0000</span></div>
             </li>
         
 
@@ -11934,13 +11885,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nyt, 
             <span class="datetime">2026-12-17-00-08-28 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/politics/national-security/missed-warnings-and-lax-oversight-put-lutnick-in-the-hot-seat-8e63f9db?mod=rss_worldnews">Missed Warnings and Lax Oversight Put Lutnick in the Hot Seat</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-17-00-00-00 +0000</span></div>
             </li>
         
 
@@ -12434,21 +12378,14 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.latimes.com/california/story/2026-12-16/congress-oks-u-s-minted-silver-gold-coins-for-la-summer-olympics">Congress approves U.S.-minted silver and gold coins for L.A. Summer Olympics</a>
+            <li><a href="https://www.latimes.com/california/story/2026-12-16/calling-shots-smuggled-phones-in-california-state-prisons">Calling the Shots: Smuggled phones in California state prisons</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-16-11-00-00 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.latimes.com/california/story/2026-12-16/sheriffs-dept-is-reviewing-how-it-handles-restraining-orders-luna-says">Sheriff's Department is reviewing how it handles restraining orders, Luna says</a>
-            <div class='byline small text-muted'>
-            latimes, 
-            <span class="datetime">2026-12-16-11-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.latimes.com/california/story/2026-12-16/traffic-deaths-on-pace-to-outnumber-homicides-los-angeles-report">Car crashes have taken more lives than homicides in L.A. this year, report shows</a>
+            <li><a href="https://www.latimes.com/california/story/2026-12-16/so-blatant-corruption-scandal-shocks-huntington-park-residents">'They robbed us in plain sight': Corruption scandal shocks residents for its alleged brazenness</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-16-11-00-00 +0000</span></div>
