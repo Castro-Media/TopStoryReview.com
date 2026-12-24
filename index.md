@@ -19,7 +19,7 @@ title: World News
     </fieldset>
 </section>
 
-<div class="byline small text-muted">List updated <span class="datetime">2026-12-24 16:11 UTC</span>.</div>
+<div class="byline small text-muted">List updated <span class="datetime">2026-12-24 17:09 UTC</span>.</div>
 
 <p>Every aspect of this analysis and app are running in github and completely open source.
 Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> and
@@ -28,73 +28,73 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
     <h2>Top 1h</h2>
     <ul>
         
-            <li><a href="https://www.chicagotribune.com/2026/12/24/christmas-truce-russia-and-ukraine/">A US-brokered Christmas truce begins between Russia and Ukraine</a>
-            <div class='byline small text-muted'>
-            chitri, 
-            <span class="datetime">2026-12-24-14-31-41 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html">In Today&#8217;s Wars, Prohibition on Striking Civilians Targets is Eroding</a>
+            <li><a href="https://www.nytimes.com/2026/12/24/world/europe/ukraine-opera-theater-bomb-russia.html">The Theater Was Bombed, but Ukraine&#8217;s Christmas Show Will Go On</a>
             <div class='byline small text-muted'>
             nyt, 
-            <span class="datetime">2026-12-24-14-43-45 +0000</span></div>
+            <span class="datetime">2026-12-24-15-47-45 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.washingtonpost.com/world/2026/12/24/italian-authorities-say-us-farm-bill-allows-food-identity-theft/">Italian authorities say U.S. farm bill allows food identity theft</a>
+            <li><a href="https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html">Suicide Bombing Kills at Least 21 at Funeral in Pakistan</a>
             <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-24-14-15-00 +0000</span></div>
+            nyt, 
+            <span class="datetime">2026-12-24-15-05-28 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss">US and China agree to extend trade truce by six months</a>
+            <li><a href="https://www.nytimes.com/2026/12/24/us/politics/pentagon-cyberattacks-military-war.html">Pentagon Seeks Bigger Role for Industry in Military Cyber Operations</a>
             <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-24-14-25-11 +0000</span></div>
+            nyt, 
+            <span class="datetime">2026-12-24-15-31-18 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss">A stormy Christmas Eve and more travel disruption ahead for millions of Americans</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-24-14-53-43 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/24/business/ai-chip-magnate-ordered-to-pay-ex-wife-707m-in-divorce-of-the-century-plus-nearly-100k-a-day-in-interest/">AI billionaire who fathered child with younger lover ordered to pay ex-wife $707M &#8212; plus nearly $100K a day in interest</a>
+            <li><a href="https://nypost.com/2026/12/24/us-news/ground-stops-at-jfk-laguardia-newark-airports-ground-stops-spark-nyc-travel-chaos/">JFK, LaGuardia and Newark airports hit with ground stops as Christmas Eve storm sparks NYC travel chaos</a>
             <div class='byline small text-muted'>
             nypost, 
-            <span class="datetime">2026-12-24-14-44-50 +0000</span></div>
+            <span class="datetime">2026-12-24-15-34-11 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/cqvgg4n24v48o?at_medium=RSS&at_campaign=rss">Ghana's police deploy drones to tackle festive-season pickpockets in crowded Accra markets</a>
+            <li><a href="https://nypost.com/2026/12/24/us-news/california-middle-school-brawl-caught-on-video-as-man-slams-boy-to-ground/">California schoolyard brawl erupts as mom eggs on kids and grown man slams boy to ground in shocking video</a>
             <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-24-14-44-39 +0000</span></div>
+            nypost, 
+            <span class="datetime">2026-12-24-15-39-53 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.wsj.com/business/retail/canada-wholesale-sales-estimated-to-have-risen-in-november-6734d60b?mod=pls_whats_news_us_business_f">Canada Wholesale Sales Estimated to Have Risen in November</a>
+            <li><a href="https://nypost.com/2026/12/24/us-news/pregnant-real-estate-agent-reality-star-describes-excruciating-pain-after-serial-psychos-bleach-attack/">Pregnant real estate agent, reality star describes &#8216;excruciating&#8217; pain after serial psycho&#8217;s bleach attack</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-24-15-41-22 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/24/us-news/thrill-seeker-dies-after-suffering-medical-emergency-on-incredible-hulk-roller-coaster-at-universal-studios/">Thrill-seeker dies after suffering medical emergency on Incredible Hulk roller coaster at Universal Studios</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-24-15-41-28 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/24/us-news/dui-santa-arrested-after-crashing-his-sleigh-on-snowy-road-slurs-ive-got-a-lot-of-s-t-going-on/">DUI Santa arrested after crashing his sleigh on snowy road, slurs: &#8216;I&#8217;ve got a lot of s&#8211;t going on&#8217;</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-24-15-05-48 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/24/business/david-ellisons-skydance-mistakenly-overpaid-nyc-employees-who-took-buyouts/">Skydance overpaid NYC employees who took buyouts &#8212; then gave them 30 days to return money</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-24-15-45-04 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/finance/commodities-futures/oil-mixed-as-u-s-signals-no-immediate-action-on-iran-a5928132?mod=rss_markets_main">Oil Futures Extend Decline in Light Pre-Holiday Trade</a>
             <div class='byline small text-muted'>
             wsj, 
-            <span class="datetime">2026-12-24-14-03-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/24/us-news/man-dies-after-being-punched-on-nyc-subway-platform-marking-11th-underground-homicide-of-2026/">Man dies after being punched on NYC subway platform &#8212; marking 11th underground homicide of 2026</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-24-14-41-55 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.chicagotribune.com/2026/12/24/nike-lebron-james-kevin-durant/">LeBron James divests interest in Nike&#8217;s youth league as Kevin Durant says relationship isn&#8217;t over</a>
-            <div class='byline small text-muted'>
-            chitri, 
-            <span class="datetime">2026-12-24-14-05-15 +0000</span></div>
+            <span class="datetime">2026-12-24-15-04-00 +0000</span></div>
             </li>
         
     </ul>
@@ -111,45 +111,24 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.wsj.com/politics/policy/spacex-confirms-it-was-behind-starlink-slowdowns-in-ukraine-117d41a0?mod=rss_socialpoliticsfeed">SpaceX acknowledged it throttled some Ukrainian drone forces, and Anthropic&#8217;s staff is struggling to keep up with AI agents. Read more in today&#8217;s What&#8217;s News newsletter:</a>
+            <li><a href="https://www.wsj.com/politics/policy/spacex-confirms-it-was-behind-starlink-slowdowns-in-ukraine-117d41a0?mod=rss_socialeconomyfeed">SpaceX acknowledged it throttled some Ukrainian drone forces, and Anthropic&#8217;s staff is struggling to keep up with AI agents. Read more in today&#8217;s What&#8217;s News newsletter:</a>
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-12-23-23-01-00 +0000</span></div>
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/23/business/classic-orange-county-cocktail-bar-closes-this-week-after-15-years/">Orange County gastropub and cocktail bar that helped transform local nightlife closes days before Christmas after 15-year run</a>
+            <li><a href="https://www.cbc.ca/news/world/christmas-truce-ukraine-russia-9.7474142?cmp=rss">Christmas truce takes hold in war-weary Ukraine a day after Russian strikes kill 20</a>
             <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-23-18-28-24 +0000</span></div>
+            cbc, 
+            <span class="datetime">2026-12-24-12-51-56 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss">No immediate plan for further military action in Iran, says Trump after Eisenkot meeting</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-23-15-26-37 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/24/us-news/spacex-claims-ukraine-cant-use-its-systems-for-drone-warfare-in-first-throttling-explanation/">SpaceX claims Ukraine can&#8217;t use its systems for drone warfare in first &#8216;throttling&#8217; explanation</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-24-11-56-52 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/business/bodyguard-sues-american-express-ceo-claims-he-made-racist-remarks-9f69115c?mod=pls_whats_news_us_business_f">Bodyguard Sues American Express CEO, Claims He Made Racist Remarks</a>
+            <li><a href="https://www.wsj.com/business/bodyguard-sues-american-express-ceo-claims-he-made-racist-remarks-9f69115c?mod=rss_usnews">Bodyguard Sues American Express CEO, Claims He Made Racist Remarks</a>
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-12-23-20-12-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.latimes.com/politics/story/2026-12-23/2-california-nonprofits-will-benefit-as-emirati-investors-exit-trump-crypto-venture">2 California nonprofits will benefit as Emirati investors exit Trump crypto venture</a>
-            <div class='byline small text-muted'>
-            latimes, 
-            <span class="datetime">2026-12-23-21-39-04 +0000</span></div>
             </li>
         
 
@@ -160,17 +139,38 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2026/12/23/us/clint-eastwood-carmel-california.html">Clint Eastwood Found Paradise in Carmel, a Town Far From Hollywood</a>
+            <li><a href="https://nypost.com/2026/12/23/us-news/eisenkot-reveals-plan-to-stop-iran-chemical-weapons-program-while-trump-suggests-israel-may-have-to-hit-hamas-again/">Eisenkot reveals plan to stop Iran chemical weapons program &#8212; while Trump suggests Israel may have to hit Hamas again</a>
             <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-24-02-34-30 +0000</span></div>
+            nypost, 
+            <span class="datetime">2026-12-23-18-18-59 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss">Tobacco giant Imperial Brands set to leave UK stock market in &#163;30bn takeover</a>
+            <li><a href="https://www.latimes.com/politics/story/2026-12-23/2-california-nonprofits-will-benefit-as-emirati-investors-exit-trump-crypto-venture">2 California nonprofits will benefit as Emirati investors exit Trump crypto venture</a>
             <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-24-11-59-46 +0000</span></div>
+            latimes, 
+            <span class="datetime">2026-12-23-21-39-04 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/23/business/media/clint-eastwood-hollywood-warner-bros.html">Clint Eastwood&#8217;s 51-Year Parking Spot Said Everything About a Hollywood Era</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-23-20-23-08 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.latimes.com/business/story/2026-12-23/state-farm-extends-living-expense-payments-to-eaton-palisades-fire-victims-county-officials-say">State Farm extends living expense payments to Eaton and Palisades fire victims, county officials say</a>
+            <div class='byline small text-muted'>
+            latimes, 
+            <span class="datetime">2026-12-23-19-33-11 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html">Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-23-20-25-24 +0000</span></div>
             </li>
         
     </ul>
@@ -208,13 +208,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.wsj.com/politics/policy/emirati-royal-exits-trump-crypto-venture-ahead-of-looming-democratic-probes-c8add0be?mod=rss_socialpoliticsfeed">A powerful Emirati royal has backed out of a high-profile investment in a cryptocurrency company co-owned by President Trump ahead of looming Democratic questioning</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-23-10-00-00 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.chicagotribune.com/2026/12/23/us-china-trade-truce/">Trump administration says the US and China have agreed to extend their trade truce for 6 months</a>
             <div class='byline small text-muted'>
             chitri, 
@@ -222,17 +215,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.chicagotribune.com/2026/12/22/jensen-huang-nvidia/">Jensen Huang promises changes at Nvidia will help it keep better track of where its chips go</a>
+            <li><a href="https://www.chicagotribune.com/2026/12/18/illinois-house-speaker-race-narrows/">Illinois House speaker race narrows to 4 as Marcus Evans, Will Davis drop out of bid to succeed Chris Welch</a>
             <div class='byline small text-muted'>
             chitri, 
-            <span class="datetime">2026-12-22-19-26-23 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.chicagotribune.com/2026/12/18/andy-burnham-king-charles-house-of-lords/">UK leader Andy Burnham denies rift with King Charles over plan to replace House of Lords</a>
-            <div class='byline small text-muted'>
-            chitri, 
-            <span class="datetime">2026-12-18-13-51-15 +0000</span></div>
+            <span class="datetime">2026-12-18-23-09-49 +0000</span></div>
             </li>
         
 
@@ -249,6 +235,20 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <span class="datetime">2026-12-23-20-25-24 +0000</span></div>
             </li>
         
+
+            <li><a href="https://nypost.com/2026/12/23/us-news/gavin-newsom-walks-back-california-high-speed-rail-progress-claims/">Gavin Newsom bizarrely claims &#8216;tens and tens of miles of track&#8217; have been laid in troubled California High-Speed Rail project</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-23-18-37-34 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/23/media/lawmakers-shred-3-5-billion-mega-netflixs-fifa-world-cup-streaming-deal/">Lawmakers shred Netflix&#8217;s $3.5B mega FIFA World Cup streaming deal: &#8216;Paywall would hit American soccer fans in the pocket&#8217;</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-23-18-34-34 +0000</span></div>
+            </li>
+        
     </ul>
 </div>
 
@@ -256,206 +256,178 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
     <h2>All 1h</h2>
     <ul>
         
-            <li><a href="https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss">A stormy Christmas Eve and more travel disruption ahead for millions of Americans</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-24-14-53-43 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss">A stormy Christmas Eve and more travel disruption ahead for millions of Americans</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-24-14-53-43 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/tech/meta-to-appeal-dutch-ban-on-smartglasses-sale-d8ea6c95?mod=rss_usnews">Meta to Appeal Dutch Ban on Smartglasses Sale</a>
+            <li><a href="https://www.wsj.com/business/media/charter-communications-sues-l-a-lakers-over-tv-rights-6ac73f18?mod=pls_whats_news_us_business_f">Charter Communications Sues L.A. Lakers Over TV Rights</a>
             <div class='byline small text-muted'>
             wsj, 
-            <span class="datetime">2026-12-24-14-52-00 +0000</span></div>
+            <span class="datetime">2026-12-24-15-48-00 +0000</span></div>
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/24/business/ai-chip-magnate-ordered-to-pay-ex-wife-707m-in-divorce-of-the-century-plus-nearly-100k-a-day-in-interest/">AI billionaire who fathered child with younger lover ordered to pay ex-wife $707M &#8212; plus nearly $100K a day in interest</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-24-14-44-50 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cqvgg4n24v48o?at_medium=RSS&at_campaign=rss">Ghana's police deploy drones to tackle festive-season pickpockets in crowded Accra markets</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-24-14-44-39 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html">In Today&#8217;s Wars, Prohibition on Striking Civilians Targets is Eroding</a>
+            <li><a href="https://www.nytimes.com/2026/12/24/world/europe/ukraine-opera-theater-bomb-russia.html">The Theater Was Bombed, but Ukraine&#8217;s Christmas Show Will Go On</a>
             <div class='byline small text-muted'>
             nyt, 
-            <span class="datetime">2026-12-24-14-43-45 +0000</span></div>
+            <span class="datetime">2026-12-24-15-47-45 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html">In Today&#8217;s Wars, Prohibition on Striking Civilians Targets is Eroding</a>
+            <li><a href="https://www.nytimes.com/2026/12/24/world/europe/ukraine-opera-theater-bomb-russia.html">The Theater Was Bombed, but Ukraine&#8217;s Christmas Show Will Go On</a>
             <div class='byline small text-muted'>
             nyt, 
-            <span class="datetime">2026-12-24-14-43-45 +0000</span></div>
+            <span class="datetime">2026-12-24-15-47-45 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html">In Today&#8217;s Wars, Prohibition on Striking Civilians Targets is Eroding</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-24-14-43-45 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/24/business/media/skydance-ellison-mr-irrelevant.html">Hollywood&#8217;s New King Wants You to Have a Good Cry</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-24-14-42-03 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/24/us-news/man-dies-after-being-punched-on-nyc-subway-platform-marking-11th-underground-homicide-of-2026/">Man dies after being punched on NYC subway platform &#8212; marking 11th underground homicide of 2026</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-24-14-41-55 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.startribune.com/its-still-snowing-but-heres-how-much-has-already-fallen/601954126">How much snow has fallen? 10 inches in Eagan.</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-24-14-41-42 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.chicagotribune.com/2026/12/24/christmas-truce-russia-and-ukraine/">A US-brokered Christmas truce begins between Russia and Ukraine</a>
-            <div class='byline small text-muted'>
-            chitri, 
-            <span class="datetime">2026-12-24-14-31-41 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.chicagotribune.com/2026/12/24/christmas-truce-russia-and-ukraine/">A US-brokered Christmas truce begins between Russia and Ukraine</a>
-            <div class='byline small text-muted'>
-            chitri, 
-            <span class="datetime">2026-12-24-14-31-41 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/business/gold-price-today-dec-24-2026-live-spot-rate-and-historical-chart/">Gold price today Dec. 24, 2026: Live spot rate and historical chart</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-24-14-31-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/24/us-news/amish-bishop-charged-with-pressuring-abused-woman/">Amish bishop charged with pressuring abused woman to drop protective order against husband</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-24-14-30-27 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/24/us-news/california-cities-dominate-zillows-hottest-housing-markets-as-ai-boom-fuels-bay-area-surge/">The surprising California cities topping the list of America&#8217;s most in-demand housing markets</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-24-14-30-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss">US and China agree to extend trade truce by six months</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-24-14-25-11 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss">US and China agree to extend trade truce by six months</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-24-14-25-11 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss">US-China trade truce extended by six months</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-24-14-25-11 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss">Nasa shares image of 'Christmas Tree' star cluster on holiday eve</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-24-14-22-48 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/24/us/fraternities-jane-doe-sexual-assault.html">Decades Apart, Jane Does Who Fought Fraternities Tell the Same Story</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-24-14-17-19 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/world/2026/12/24/italian-authorities-say-us-farm-bill-allows-food-identity-theft/">Italian authorities say U.S. farm bill allows food identity theft</a>
+            <li><a href="https://www.washingtonpost.com/world/2026/12/24/us-brazil-end-diplomatic-standoff-with-deal-ambassador-visas/">U.S. and Brazil end diplomatic standoff with deal on ambassador visas</a>
             <div class='byline small text-muted'>
             wapo, 
-            <span class="datetime">2026-12-24-14-15-00 +0000</span></div>
+            <span class="datetime">2026-12-24-15-47-00 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.washingtonpost.com/world/2026/12/24/italian-authorities-say-us-farm-bill-allows-food-identity-theft/">Italian authorities say U.S. farm bill allows food identity theft</a>
+            <li><a href="https://nypost.com/2026/12/24/business/david-ellisons-skydance-mistakenly-overpaid-nyc-employees-who-took-buyouts/">Skydance overpaid NYC employees who took buyouts &#8212; then gave them 30 days to return money</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-24-15-45-04 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/c90kk8n5yxm0o?at_medium=RSS&at_campaign=rss">Council seeks to reassure people over bank details request</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-24-15-44-29 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/us-news/death-of-brooklyn-man-punched-in-nyc-subway-dispute-ruled-a-homicide-f87cc046?mod=rss_usnews">Death of Brooklyn Man Punched in NYC Subway Dispute Ruled a Homicide</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-24-15-44-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/24/us-news/thrill-seeker-dies-after-suffering-medical-emergency-on-incredible-hulk-roller-coaster-at-universal-studios/">Thrill-seeker dies after suffering medical emergency on Incredible Hulk roller coaster at Universal Studios</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-24-15-41-28 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/24/us-news/pregnant-real-estate-agent-reality-star-describes-excruciating-pain-after-serial-psychos-bleach-attack/">Pregnant real estate agent, reality star describes &#8216;excruciating&#8217; pain after serial psycho&#8217;s bleach attack</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-24-15-41-22 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/24/us-news/california-middle-school-brawl-caught-on-video-as-man-slams-boy-to-ground/">California schoolyard brawl erupts as mom eggs on kids and grown man slams boy to ground in shocking video</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-24-15-39-53 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/24/us-news/ground-stops-at-jfk-laguardia-newark-airports-ground-stops-spark-nyc-travel-chaos/">JFK, LaGuardia and Newark airports hit with ground stops as Christmas Eve storm sparks NYC travel chaos</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-24-15-34-11 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/finance/stocks/stock-futures-edge-higher-after-u-s-china-extend-trade-truce-4728ffc4?mod=rss_markets_main">Stocks Advance After U.S., China Extend Trade Truce</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-24-15-34-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/24/us/politics/pentagon-cyberattacks-military-war.html">Pentagon Seeks Bigger Role for Industry in Military Cyber Operations</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-24-15-31-18 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/24/us/politics/pentagon-cyberattacks-military-war.html">Pentagon Seeks Bigger Role for Industry in Military Cyber Operations</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-24-15-31-18 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss">At least 19 people killed in suicide bombing at Pakistan funeral</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-24-15-31-12 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss">Tobacco giant Imperial Brands set to leave UK stock market in &#163;30bn takeover</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-24-15-28-06 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/24/us-news/california-man-deported-from-japan-arrested-at-lax-on-federal-charges/">Accused California sicko living secret life in Japan for nearly 20 years nabbed in LA</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-24-15-25-03 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/24/us-news/dui-santa-arrested-after-crashing-his-sleigh-on-snowy-road-slurs-ive-got-a-lot-of-s-t-going-on/">DUI Santa arrested after crashing his sleigh on snowy road, slurs: &#8216;I&#8217;ve got a lot of s&#8211;t going on&#8217;</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-24-15-05-48 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html">Suicide Bombing Kills at Least 21 at Funeral in Pakistan</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-24-15-05-28 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html">Suicide Bombing Kills at Least 21 at Funeral in Pakistan</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-24-15-05-28 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/finance/commodities-futures/oil-mixed-as-u-s-signals-no-immediate-action-on-iran-a5928132?mod=rss_markets_main">Oil Futures Extend Decline in Light Pre-Holiday Trade</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-24-15-04-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.washingtonpost.com/world/2026/12/24/hours-into-holiday-ceasefire-ukraine-russia-allege-violations/">Hours into holiday ceasefire, Ukraine and Russia allege violations</a>
             <div class='byline small text-muted'>
             wapo, 
-            <span class="datetime">2026-12-24-14-15-00 +0000</span></div>
+            <span class="datetime">2026-12-24-15-00-00 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.chicagotribune.com/2026/12/24/nike-lebron-james-kevin-durant/">LeBron James divests interest in Nike&#8217;s youth league as Kevin Durant says relationship isn&#8217;t over</a>
-            <div class='byline small text-muted'>
-            chitri, 
-            <span class="datetime">2026-12-24-14-05-15 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/business/retail/canada-wholesale-sales-estimated-to-have-risen-in-november-6734d60b?mod=pls_whats_news_us_business_f">Canada Wholesale Sales Estimated to Have Risen in November</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-24-14-03-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/business/retail/canada-wholesale-sales-estimated-to-have-risen-in-november-6734d60b?mod=rss_socialeconomyfeed">Canada Wholesale Sales Estimated to Have Risen in November</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-24-14-03-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://missionlocal.org/2026/12/frosty/">Frosty</a>
-            <div class='byline small text-muted'>
-            missionlocal, 
-            <span class="datetime">2026-12-24-14-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/24/us-news/christmas-eve-no-burn-day-alert-hits-southern-california/">Golden State Grinches pour cold water on SoCal Christmas with fireplace ban</a>
+            <li><a href="https://nypost.com/2026/12/24/us-news/tahoe-residents-push-back-against-new-crystal-bay-casino-venue/">Ritzy ski town torn apart over proposed 3,000-person concert venue</a>
             <div class='byline small text-muted'>
             nypost, 
-            <span class="datetime">2026-12-24-14-00-00 +0000</span></div>
+            <span class="datetime">2026-12-24-15-00-00 +0000</span></div>
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/24/world-news/russia-breaks-trump-brokered-christmas-cease-fire-zelensky-says-people-have-been-killed/">Russia breaks Trump-brokered Christmas cease-fire, Zelensky says: &#8216;People have been killed&#8217;</a>
+            <li><a href="https://www.wsj.com/cmo-today/inside-the-burgeoning-business-of-marketing-hope-to-estranged-parents-588f4902?mod=pls_whats_news_us_business_f">Inside the Burgeoning Business of Marketing Hope to Estranged Parents</a>
             <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-24-13-58-46 +0000</span></div>
+            wsj, 
+            <span class="datetime">2026-12-24-14-59-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/world/russia/ukraine-russia-begin-fragile-christmas-truce-02d825ae?mod=rss_worldnews">Ukraine, Russia Begin Fragile Christmas Truce</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-24-14-58-00 +0000</span></div>
             </li>
         
     </ul>
@@ -465,6 +437,181 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
     <h2>All 24h</h2>
     <ul>
         
+            <li><a href="https://www.wsj.com/business/media/charter-communications-sues-l-a-lakers-over-tv-rights-6ac73f18?mod=pls_whats_news_us_business_f">Charter Communications Sues L.A. Lakers Over TV Rights</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-24-15-48-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/24/world/europe/ukraine-opera-theater-bomb-russia.html">The Theater Was Bombed, but Ukraine&#8217;s Christmas Show Will Go On</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-24-15-47-45 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/24/world/europe/ukraine-opera-theater-bomb-russia.html">The Theater Was Bombed, but Ukraine&#8217;s Christmas Show Will Go On</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-24-15-47-45 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.washingtonpost.com/world/2026/12/24/us-brazil-end-diplomatic-standoff-with-deal-ambassador-visas/">U.S. and Brazil end diplomatic standoff with deal on ambassador visas</a>
+            <div class='byline small text-muted'>
+            wapo, 
+            <span class="datetime">2026-12-24-15-47-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/24/business/david-ellisons-skydance-mistakenly-overpaid-nyc-employees-who-took-buyouts/">Skydance overpaid NYC employees who took buyouts &#8212; then gave them 30 days to return money</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-24-15-45-04 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/c90kk8n5yxm0o?at_medium=RSS&at_campaign=rss">Council seeks to reassure people over bank details request</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-24-15-44-29 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/us-news/death-of-brooklyn-man-punched-in-nyc-subway-dispute-ruled-a-homicide-f87cc046?mod=rss_usnews">Death of Brooklyn Man Punched in NYC Subway Dispute Ruled a Homicide</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-24-15-44-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/24/us-news/thrill-seeker-dies-after-suffering-medical-emergency-on-incredible-hulk-roller-coaster-at-universal-studios/">Thrill-seeker dies after suffering medical emergency on Incredible Hulk roller coaster at Universal Studios</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-24-15-41-28 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/24/us-news/pregnant-real-estate-agent-reality-star-describes-excruciating-pain-after-serial-psychos-bleach-attack/">Pregnant real estate agent, reality star describes &#8216;excruciating&#8217; pain after serial psycho&#8217;s bleach attack</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-24-15-41-22 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/24/us-news/california-middle-school-brawl-caught-on-video-as-man-slams-boy-to-ground/">California schoolyard brawl erupts as mom eggs on kids and grown man slams boy to ground in shocking video</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-24-15-39-53 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/24/us-news/ground-stops-at-jfk-laguardia-newark-airports-ground-stops-spark-nyc-travel-chaos/">JFK, LaGuardia and Newark airports hit with ground stops as Christmas Eve storm sparks NYC travel chaos</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-24-15-34-11 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/finance/stocks/stock-futures-edge-higher-after-u-s-china-extend-trade-truce-4728ffc4?mod=rss_markets_main">Stocks Advance After U.S., China Extend Trade Truce</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-24-15-34-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/24/us/politics/pentagon-cyberattacks-military-war.html">Pentagon Seeks Bigger Role for Industry in Military Cyber Operations</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-24-15-31-18 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/24/us/politics/pentagon-cyberattacks-military-war.html">Pentagon Seeks Bigger Role for Industry in Military Cyber Operations</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-24-15-31-18 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss">At least 19 people killed in suicide bombing at Pakistan funeral</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-24-15-31-12 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss">Tobacco giant Imperial Brands set to leave UK stock market in &#163;30bn takeover</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-24-15-28-06 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/24/us-news/california-man-deported-from-japan-arrested-at-lax-on-federal-charges/">Accused California sicko living secret life in Japan for nearly 20 years nabbed in LA</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-24-15-25-03 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/24/us-news/dui-santa-arrested-after-crashing-his-sleigh-on-snowy-road-slurs-ive-got-a-lot-of-s-t-going-on/">DUI Santa arrested after crashing his sleigh on snowy road, slurs: &#8216;I&#8217;ve got a lot of s&#8211;t going on&#8217;</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-24-15-05-48 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html">Suicide Bombing Kills at Least 21 at Funeral in Pakistan</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-24-15-05-28 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html">Suicide Bombing Kills at Least 21 at Funeral in Pakistan</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-24-15-05-28 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/finance/commodities-futures/oil-mixed-as-u-s-signals-no-immediate-action-on-iran-a5928132?mod=rss_markets_main">Oil Futures Extend Decline in Light Pre-Holiday Trade</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-24-15-04-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.washingtonpost.com/world/2026/12/24/hours-into-holiday-ceasefire-ukraine-russia-allege-violations/">Hours into holiday ceasefire, Ukraine and Russia allege violations</a>
+            <div class='byline small text-muted'>
+            wapo, 
+            <span class="datetime">2026-12-24-15-00-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/24/us-news/tahoe-residents-push-back-against-new-crystal-bay-casino-venue/">Ritzy ski town torn apart over proposed 3,000-person concert venue</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-24-15-00-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/cmo-today/inside-the-burgeoning-business-of-marketing-hope-to-estranged-parents-588f4902?mod=pls_whats_news_us_business_f">Inside the Burgeoning Business of Marketing Hope to Estranged Parents</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-24-14-59-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/world/russia/ukraine-russia-begin-fragile-christmas-truce-02d825ae?mod=rss_worldnews">Ukraine, Russia Begin Fragile Christmas Truce</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-24-14-58-00 +0000</span></div>
+            </li>
+        
+
             <li><a href="https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss">A stormy Christmas Eve and more travel disruption ahead for millions of Americans</a>
             <div class='byline small text-muted'>
             bbc, 
@@ -476,6 +623,13 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             bbc, 
             <span class="datetime">2026-12-24-14-53-43 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/tech/meta-to-appeal-dutch-ban-on-smartglasses-sale-d8ea6c95?mod=pls_whats_news_us_business_f">Meta to Appeal Dutch Ban on Smartglasses Sale</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-24-14-52-00 +0000</span></div>
             </li>
         
 
@@ -486,14 +640,14 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/24/business/ai-chip-magnate-ordered-to-pay-ex-wife-707m-in-divorce-of-the-century-plus-nearly-100k-a-day-in-interest/">AI billionaire who fathered child with younger lover ordered to pay ex-wife $707M &#8212; plus nearly $100K a day in interest</a>
+            <li><a href="https://nypost.com/2026/12/24/business/ai-chip-magnate-ordered-to-pay-ex-wife-707m-in-divorce-of-the-century-plus-nearly-100k-a-day-in-interest/">AI billionaire who fathered child with younger lover ordered to pay ex-wife $707M &#8212; or face nearly $100K a day in interest</a>
             <div class='byline small text-muted'>
             nypost, 
             <span class="datetime">2026-12-24-14-44-50 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/cqvgg4n24v48o?at_medium=RSS&at_campaign=rss">Ghana's police deploy drones to tackle festive-season pickpockets in crowded Accra markets</a>
+            <li><a href="https://www.bbc.co.uk/news/articles/cqvgg4n24v48o?at_medium=RSS&at_campaign=rss">Ghana's police deploy drones to tackle festive-season pickpockets</a>
             <div class='byline small text-muted'>
             bbc, 
             <span class="datetime">2026-12-24-14-44-39 +0000</span></div>
@@ -521,7 +675,7 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2026/12/24/business/media/skydance-ellison-mr-irrelevant.html">Hollywood&#8217;s New King Wants You to Have a Good Cry</a>
+            <li><a href="https://www.nytimes.com/2026/12/24/business/media/skydance-ellison-mr-irrelevant.html">What &#8216;Mr. Irrelevant&#8217; Reveals About David Ellison, Hollywood&#8217;s New King</a>
             <div class='byline small text-muted'>
             nyt, 
             <span class="datetime">2026-12-24-14-42-03 +0000</span></div>
@@ -969,13 +1123,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.wsj.com/finance/stocks/stock-futures-edge-higher-after-u-s-china-extend-trade-truce-4728ffc4?mod=rss_markets_main">Stock Futures Edge Higher After U.S., China Extend Trade Truce</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-24-12-21-00 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.startribune.com/thousands-gather-for-christmas-in-bethlehem-with-cautious-hope/601954092">Thousands gather for Christmas in Bethlehem with cautious hope</a>
             <div class='byline small text-muted'>
             startribune, 
@@ -1088,13 +1235,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss">Tobacco giant Imperial Brands set to leave UK stock market in &#163;30bn takeover</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-24-11-59-46 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://nypost.com/2026/12/24/us-news/spacex-claims-ukraine-cant-use-its-systems-for-drone-warfare-in-first-throttling-explanation/">SpaceX claims Ukraine can&#8217;t use its systems for drone warfare in first &#8216;throttling&#8217; explanation</a>
             <div class='byline small text-muted'>
             nypost, 
@@ -1148,13 +1288,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-12-24-11-46-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/world/russia/ukraine-russia-begin-fragile-christmas-truce-02d825ae?mod=rss_worldnews">Ukraine, Russia Begin Fragile Christmas Truce</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-24-11-35-00 +0000</span></div>
             </li>
         
 
@@ -1361,27 +1494,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/24/us-news/experts-warn-mamdani-not-to-be-grinch-as-tax-hike-crusade-could-tank-nyc-economy/">Experts warn Mamdani not to be &#8216;Grinch&#8217; as tax hike crusade could tank NYC economy</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-24-11-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/24/us-news/the-posts-225-icons-rockefeller-centers-christmas-tree-puts-nycs-holiday-magic-on-full-display/">The Post&#8217;s 225 icons: Rockefeller Center&#8217;s Christmas tree puts NYC&#8217;s holiday magic on full display</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-24-11-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/24/us-news/indiana-driver-michael-irgang-arrested-for-bus-crash-that-injured-several-students/">Elderly Indiana driver Michael Irgang charged with causing school bus crash that injured several children</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-24-10-46-05 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.wsj.com/business/imperial-brands-signals-support-for-altria-japan-tobaccos-38-5-billion-bid-proposal-2cf83c7e?mod=rss_markets_main">Imperial Brands Shares Top FTSE 100 Risers as Altria, Japan Tobacco Takeover Nears</a>
             <div class='byline small text-muted'>
             wsj, 
@@ -1407,20 +1519,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-12-24-10-30-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/24/world/europe/ukraine-opera-theater-bomb-russia.html">The Theater Was Bombed, but Ukraine&#8217;s Christmas Show Will Go On</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-24-10-27-31 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/24/world/europe/ukraine-opera-theater-bomb-russia.html">The Theater Was Bombed, but Ukraine&#8217;s Christmas Show Will Go On</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-24-10-27-31 +0000</span></div>
             </li>
         
 
@@ -1655,24 +1753,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2026/12/23/us/california-napa-christmas-tree-house.html">Napa 84-Year-Old Could Lose His &#8216;Christmas Tree House&#8217;</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-24-09-15-58 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss">Drone restrictions introduced at over 150 UK defence sites</a>
             <div class='byline small text-muted'>
             bbc, 
             <span class="datetime">2026-12-24-09-11-03 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/24/us-news/nypd-christmas-tree-and-menorah-abruptly-removed-from-office-then-replaced-a-mistake/">NYPD Christmas tree and menorah abruptly removed from office, then replaced: &#8216;A mistake&#8217;</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-24-09-07-41 +0000</span></div>
             </li>
         
 
@@ -1795,13 +1879,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/cxr554yl58nzo?at_medium=RSS&at_campaign=rss">Foodbank welcomes Christmas vouchers to help families</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-24-06-13-23 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss">&#163;50k reward offered in hunt for ex-minister's stolen medals</a>
             <div class='byline small text-muted'>
             bbc, 
@@ -1813,13 +1890,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             bbc, 
             <span class="datetime">2026-12-24-06-01-20 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/24/us-news/georgia-residents-line-neighborhood-with-five-dozen-giant-reindeer-for-boy-9-battling-cancer/">Georgia residents line neighborhood with over five dozen giant reindeer for boy, 9, battling cancer</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-24-05-30-41 +0000</span></div>
             </li>
         
 
@@ -1848,13 +1918,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-12-24-04-29-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/23/us-news/real-life-grinch-porch-pirate-caught-swiping-packages-in-colorado-police/">&#8216;Real-life Grinch&#8217; porch pirate caught swiping packages in Colorado: police</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-24-04-27-04 +0000</span></div>
             </li>
         
 
@@ -1911,20 +1974,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nypost, 
             <span class="datetime">2026-12-24-03-23-52 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/23/us-news/trump-admin-sidelines-36k-truckers-who-failed-english-exams/">Trump admin sidelines 36K truckers who failed English exams in wake of deadly crashes</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-24-03-23-52 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/23/us-news/lindsay-clancy-prosecutors-make-bold-demand-ahead-of-her-second-murder-trial-and-call-out-viral-side-bah-sticker/">Lindsay Clancy prosecutors make bold demand ahead of her second murder trial &#8212; and call out viral &#8216;side bah&#8217; sticker</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-24-03-22-44 +0000</span></div>
             </li>
         
 
@@ -2068,13 +2117,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.wsj.com/finance/commodities-futures/oil-mixed-as-u-s-signals-no-immediate-action-on-iran-a5928132?mod=rss_markets_main">Oil Mixed as U.S. Signals No Immediate Action on Iran</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-24-01-58-00 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.nytimes.com/2026/12/23/business/us-manufacturers-rare-earths-china.html">U.S. Firms Seek New Sources for Rare Earths Amid Trade Sparring With China</a>
             <div class='byline small text-muted'>
             nyt, 
@@ -2167,6 +2209,13 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
         
 
             <li><a href="https://www.wsj.com/business/media/amazon-artificial-openai-sam-altman-andrew-garfield-50f61672?mod=pls_whats_news_us_business_f">Amazon Made One of the Year&#8217;s Buzziest Movies&#8212;Then Refused to Release It</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-24-01-00-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/business/dust-off-your-printer-the-hard-copy-is-making-a-comeback-6f75e9ed?mod=pls_whats_news_us_business_f">Dust Off Your Printer. The Hard Copy Is Making a Comeback.</a>
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-12-24-01-00-00 +0000</span></div>
@@ -3188,13 +3237,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.wsj.com/articles/why-cyclists-pay-30-000-for-these-one-of-a-kind-bikes-ccf93ca1?mod=pls_whats_news_us_business_f">Why Cyclists Pay $30,000 for These One-of-a-Kind Bikes</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-23-17-03-00 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.chicagotribune.com/2026/12/23/school-city-of-hobart-receives-1-6-million-from-amazon-grant/">School City of Hobart receives $1.6 million from Amazon grant</a>
             <div class='byline small text-muted'>
             chitri, 
@@ -3395,209 +3437,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             bbc, 
             <span class="datetime">2026-12-23-15-57-17 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cqy889lv3pd8o?at_medium=RSS&at_campaign=rss">&#163;125m fund to reopen empty shops and buildings</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-23-15-51-18 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html">For Decades, He Unclogged Mexico City&#8217;s Sewers. No One Wants to Replace Him.</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-23-15-47-29 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html">For Decades, He Unclogged Mexico City&#8217;s Sewers. No One Wants to Replace Him.</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-23-15-47-29 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/23/world/asia/japan-fertility-population.html">The Japanese Women on a Patriotic Mission to Have More Babies</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-23-15-46-51 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/23/world/asia/japan-fertility-population.html">The Japanese Women on a Patriotic Mission to Have More Babies</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-23-15-46-51 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/23/business/ai-middle-managers.html">AI Is Coming for the Corporate Org Chart, and Middle Managers</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-23-15-45-40 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/23/business/feds-preferred-inflation-gauge-hits-3-year-high-in-november/">Fed&#8217;s preferred inflation gauge hits 3-year high: &#8216;Doesn&#8217;t appear to be improving&#8217;</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-23-15-42-47 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/world/2026/12/23/russian-drones-missiles-hit-ukraine-hours-before-holiday-ceasefire/">Russian drones, missiles hit Ukraine in hours before holiday ceasefire</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-23-15-32-21 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/business/2026/12/23/core-pce-inflation-hits-3-year-high-fed-weighs-more-rate-hikes/">Key inflation gauge hits three-year high as prices keep rising too fast</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-23-15-30-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cvrll8yn4pl6o?at_medium=RSS&at_campaign=rss">Church denies backing Reform UK by allowing filming</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-23-15-29-45 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/article/ai-cyberattacks-hackers-artex.html">What to Know About Cyberattacks Fueled by A.I. Tools Like Artex</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-23-15-26-46 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/article/ai-cyberattacks-hackers-artex.html">What to Know About Cyberattacks Fueled by A.I. Tools Like Artex</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-23-15-26-46 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss">No immediate plan for further military action in Iran, says Trump after Eisenkot meeting</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-23-15-26-37 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss">No immediate plan for further military action in Iran, says Trump after Eisenkot meeting</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-23-15-26-37 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss">No immediate plan for further military action in Iran, says Trump after Eisenkot meeting</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-23-15-26-37 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/23/us-news/trump-shares-clint-eastwoods-2012-rnc-empty-chair-roast-of-obama-in-tribute-to-late-actor/">Trump shares Clint Eastwood&#8217;s 2012 RNC &#8216;empty chair&#8217; roast of Obama in tribute to late actor</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-23-15-20-40 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.chicagotribune.com/2026/12/23/kenya-ebola-free/">Kenya declared Ebola-free after 42 days with no new infections</a>
-            <div class='byline small text-muted'>
-            chitri, 
-            <span class="datetime">2026-12-23-15-18-32 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/videos/c8e33z3yg1d4o?at_medium=RSS&at_campaign=rss">'Camera captures a lot if you allow it': Eastwood on being an introvert</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-23-15-16-52 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss">Pet owners given more information on vet costs as reforms kick in</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-23-15-14-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html">What to Know About the Mysterious New MERS Cases in China</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-23-15-10-19 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html">What to Know About the Mysterious New MERS Cases in China</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-23-15-10-19 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/23/us/politics/senate-trump-executive-judicial-nominees.html">The Senate Confirmed a Slew of Trump Nominees. They May Be His Last.</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-23-15-09-16 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/23/us/politics/senate-trump-executive-judicial-nominees.html">The Senate Confirmed a Slew of Trump Nominees. They May Be His Last.</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-23-15-09-16 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/economy/trade/treasurys-steady-european-bond-yields-mostly-higher-ahead-of-u-s-data-367be91a?mod=rss_markets_main">Treasury, European Bond Yields Climb After U.S. PCE Data</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-23-15-03-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/economy/trade/treasurys-steady-european-bond-yields-mostly-higher-ahead-of-u-s-data-367be91a?mod=rss_socialeconomyfeed">Treasury, European Bond Yields Climb After U.S. PCE Data</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-23-15-03-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/cmo-today/luxury-toy-cars-turn-toddlers-into-rolling-billboards-for-parents-3b028515?mod=pls_whats_news_us_business_f">Luxury Toy Cars Turn Toddlers Into Rolling Billboards for Parents</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-23-15-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://48hills.org/2026/12/screen-grabs-werwulf-the-debut-la-gradiva-movie-reviews/">Screen Grabs: Arooo, there&#8217;s a &#8216;Werwulf&#8217; under the tree</a>
-            <div class='byline small text-muted'>
-            48hills, 
-            <span class="datetime">2026-12-23-14-59-54 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss">Why are tensions high between the US and Cuba right now?</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-23-14-58-02 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss">Why are tensions high between the US and Cuba right now?</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-23-14-58-02 +0000</span></div>
             </li>
         
     </ul>
@@ -3607,6 +3446,181 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
     <h2>All 7d</h2>
     <ul>
         
+            <li><a href="https://www.wsj.com/business/media/charter-communications-sues-l-a-lakers-over-tv-rights-6ac73f18?mod=pls_whats_news_us_business_f">Charter Communications Sues L.A. Lakers Over TV Rights</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-24-15-48-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/24/world/europe/ukraine-opera-theater-bomb-russia.html">The Theater Was Bombed, but Ukraine&#8217;s Christmas Show Will Go On</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-24-15-47-45 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/24/world/europe/ukraine-opera-theater-bomb-russia.html">The Theater Was Bombed, but Ukraine&#8217;s Christmas Show Will Go On</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-24-15-47-45 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.washingtonpost.com/world/2026/12/24/us-brazil-end-diplomatic-standoff-with-deal-ambassador-visas/">U.S. and Brazil end diplomatic standoff with deal on ambassador visas</a>
+            <div class='byline small text-muted'>
+            wapo, 
+            <span class="datetime">2026-12-24-15-47-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/24/business/david-ellisons-skydance-mistakenly-overpaid-nyc-employees-who-took-buyouts/">Skydance overpaid NYC employees who took buyouts &#8212; then gave them 30 days to return money</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-24-15-45-04 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/c90kk8n5yxm0o?at_medium=RSS&at_campaign=rss">Council seeks to reassure people over bank details request</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-24-15-44-29 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/us-news/death-of-brooklyn-man-punched-in-nyc-subway-dispute-ruled-a-homicide-f87cc046?mod=rss_usnews">Death of Brooklyn Man Punched in NYC Subway Dispute Ruled a Homicide</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-24-15-44-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/24/us-news/thrill-seeker-dies-after-suffering-medical-emergency-on-incredible-hulk-roller-coaster-at-universal-studios/">Thrill-seeker dies after suffering medical emergency on Incredible Hulk roller coaster at Universal Studios</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-24-15-41-28 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/24/us-news/pregnant-real-estate-agent-reality-star-describes-excruciating-pain-after-serial-psychos-bleach-attack/">Pregnant real estate agent, reality star describes &#8216;excruciating&#8217; pain after serial psycho&#8217;s bleach attack</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-24-15-41-22 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/24/us-news/california-middle-school-brawl-caught-on-video-as-man-slams-boy-to-ground/">California schoolyard brawl erupts as mom eggs on kids and grown man slams boy to ground in shocking video</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-24-15-39-53 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/24/us-news/ground-stops-at-jfk-laguardia-newark-airports-ground-stops-spark-nyc-travel-chaos/">JFK, LaGuardia and Newark airports hit with ground stops as Christmas Eve storm sparks NYC travel chaos</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-24-15-34-11 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/finance/stocks/stock-futures-edge-higher-after-u-s-china-extend-trade-truce-4728ffc4?mod=rss_markets_main">Stocks Advance After U.S., China Extend Trade Truce</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-24-15-34-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/24/us/politics/pentagon-cyberattacks-military-war.html">Pentagon Seeks Bigger Role for Industry in Military Cyber Operations</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-24-15-31-18 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/24/us/politics/pentagon-cyberattacks-military-war.html">Pentagon Seeks Bigger Role for Industry in Military Cyber Operations</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-24-15-31-18 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss">At least 19 people killed in suicide bombing at Pakistan funeral</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-24-15-31-12 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss">Tobacco giant Imperial Brands set to leave UK stock market in &#163;30bn takeover</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-24-15-28-06 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/24/us-news/california-man-deported-from-japan-arrested-at-lax-on-federal-charges/">Accused California sicko living secret life in Japan for nearly 20 years nabbed in LA</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-24-15-25-03 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/24/us-news/dui-santa-arrested-after-crashing-his-sleigh-on-snowy-road-slurs-ive-got-a-lot-of-s-t-going-on/">DUI Santa arrested after crashing his sleigh on snowy road, slurs: &#8216;I&#8217;ve got a lot of s&#8211;t going on&#8217;</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-24-15-05-48 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html">Suicide Bombing Kills at Least 21 at Funeral in Pakistan</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-24-15-05-28 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html">Suicide Bombing Kills at Least 21 at Funeral in Pakistan</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-24-15-05-28 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/finance/commodities-futures/oil-mixed-as-u-s-signals-no-immediate-action-on-iran-a5928132?mod=rss_markets_main">Oil Futures Extend Decline in Light Pre-Holiday Trade</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-24-15-04-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.washingtonpost.com/world/2026/12/24/hours-into-holiday-ceasefire-ukraine-russia-allege-violations/">Hours into holiday ceasefire, Ukraine and Russia allege violations</a>
+            <div class='byline small text-muted'>
+            wapo, 
+            <span class="datetime">2026-12-24-15-00-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/24/us-news/tahoe-residents-push-back-against-new-crystal-bay-casino-venue/">Ritzy ski town torn apart over proposed 3,000-person concert venue</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-24-15-00-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/cmo-today/inside-the-burgeoning-business-of-marketing-hope-to-estranged-parents-588f4902?mod=pls_whats_news_us_business_f">Inside the Burgeoning Business of Marketing Hope to Estranged Parents</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-24-14-59-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/world/russia/ukraine-russia-begin-fragile-christmas-truce-02d825ae?mod=rss_worldnews">Ukraine, Russia Begin Fragile Christmas Truce</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-24-14-58-00 +0000</span></div>
+            </li>
+        
+
             <li><a href="https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss">A stormy Christmas Eve and more travel disruption ahead for millions of Americans</a>
             <div class='byline small text-muted'>
             bbc, 
@@ -3618,6 +3632,13 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             bbc, 
             <span class="datetime">2026-12-24-14-53-43 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/tech/meta-to-appeal-dutch-ban-on-smartglasses-sale-d8ea6c95?mod=pls_whats_news_us_business_f">Meta to Appeal Dutch Ban on Smartglasses Sale</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-24-14-52-00 +0000</span></div>
             </li>
         
 
@@ -3628,14 +3649,14 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/24/business/ai-chip-magnate-ordered-to-pay-ex-wife-707m-in-divorce-of-the-century-plus-nearly-100k-a-day-in-interest/">AI billionaire who fathered child with younger lover ordered to pay ex-wife $707M &#8212; plus nearly $100K a day in interest</a>
+            <li><a href="https://nypost.com/2026/12/24/business/ai-chip-magnate-ordered-to-pay-ex-wife-707m-in-divorce-of-the-century-plus-nearly-100k-a-day-in-interest/">AI billionaire who fathered child with younger lover ordered to pay ex-wife $707M &#8212; or face nearly $100K a day in interest</a>
             <div class='byline small text-muted'>
             nypost, 
             <span class="datetime">2026-12-24-14-44-50 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/cqvgg4n24v48o?at_medium=RSS&at_campaign=rss">Ghana's police deploy drones to tackle festive-season pickpockets in crowded Accra markets</a>
+            <li><a href="https://www.bbc.co.uk/news/articles/cqvgg4n24v48o?at_medium=RSS&at_campaign=rss">Ghana's police deploy drones to tackle festive-season pickpockets</a>
             <div class='byline small text-muted'>
             bbc, 
             <span class="datetime">2026-12-24-14-44-39 +0000</span></div>
@@ -3663,7 +3684,7 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2026/12/24/business/media/skydance-ellison-mr-irrelevant.html">Hollywood&#8217;s New King Wants You to Have a Good Cry</a>
+            <li><a href="https://www.nytimes.com/2026/12/24/business/media/skydance-ellison-mr-irrelevant.html">What &#8216;Mr. Irrelevant&#8217; Reveals About David Ellison, Hollywood&#8217;s New King</a>
             <div class='byline small text-muted'>
             nyt, 
             <span class="datetime">2026-12-24-14-42-03 +0000</span></div>
@@ -4111,13 +4132,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.wsj.com/finance/stocks/stock-futures-edge-higher-after-u-s-china-extend-trade-truce-4728ffc4?mod=rss_markets_main">Stock Futures Edge Higher After U.S., China Extend Trade Truce</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-24-12-21-00 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.startribune.com/thousands-gather-for-christmas-in-bethlehem-with-cautious-hope/601954092">Thousands gather for Christmas in Bethlehem with cautious hope</a>
             <div class='byline small text-muted'>
             startribune, 
@@ -4230,13 +4244,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss">Tobacco giant Imperial Brands set to leave UK stock market in &#163;30bn takeover</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-24-11-59-46 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://nypost.com/2026/12/24/us-news/spacex-claims-ukraine-cant-use-its-systems-for-drone-warfare-in-first-throttling-explanation/">SpaceX claims Ukraine can&#8217;t use its systems for drone warfare in first &#8216;throttling&#8217; explanation</a>
             <div class='byline small text-muted'>
             nypost, 
@@ -4290,13 +4297,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-12-24-11-46-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/world/russia/ukraine-russia-begin-fragile-christmas-truce-02d825ae?mod=rss_worldnews">Ukraine, Russia Begin Fragile Christmas Truce</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-24-11-35-00 +0000</span></div>
             </li>
         
 
@@ -4503,27 +4503,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/24/us-news/experts-warn-mamdani-not-to-be-grinch-as-tax-hike-crusade-could-tank-nyc-economy/">Experts warn Mamdani not to be &#8216;Grinch&#8217; as tax hike crusade could tank NYC economy</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-24-11-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/24/us-news/the-posts-225-icons-rockefeller-centers-christmas-tree-puts-nycs-holiday-magic-on-full-display/">The Post&#8217;s 225 icons: Rockefeller Center&#8217;s Christmas tree puts NYC&#8217;s holiday magic on full display</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-24-11-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/24/us-news/indiana-driver-michael-irgang-arrested-for-bus-crash-that-injured-several-students/">Elderly Indiana driver Michael Irgang charged with causing school bus crash that injured several children</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-24-10-46-05 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.wsj.com/business/imperial-brands-signals-support-for-altria-japan-tobaccos-38-5-billion-bid-proposal-2cf83c7e?mod=rss_markets_main">Imperial Brands Shares Top FTSE 100 Risers as Altria, Japan Tobacco Takeover Nears</a>
             <div class='byline small text-muted'>
             wsj, 
@@ -4549,20 +4528,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-12-24-10-30-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/24/world/europe/ukraine-opera-theater-bomb-russia.html">The Theater Was Bombed, but Ukraine&#8217;s Christmas Show Will Go On</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-24-10-27-31 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/24/world/europe/ukraine-opera-theater-bomb-russia.html">The Theater Was Bombed, but Ukraine&#8217;s Christmas Show Will Go On</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-24-10-27-31 +0000</span></div>
             </li>
         
 
@@ -4797,24 +4762,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2026/12/23/us/california-napa-christmas-tree-house.html">Napa 84-Year-Old Could Lose His &#8216;Christmas Tree House&#8217;</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-24-09-15-58 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss">Drone restrictions introduced at over 150 UK defence sites</a>
             <div class='byline small text-muted'>
             bbc, 
             <span class="datetime">2026-12-24-09-11-03 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/24/us-news/nypd-christmas-tree-and-menorah-abruptly-removed-from-office-then-replaced-a-mistake/">NYPD Christmas tree and menorah abruptly removed from office, then replaced: &#8216;A mistake&#8217;</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-24-09-07-41 +0000</span></div>
             </li>
         
 
@@ -4937,13 +4888,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/cxr554yl58nzo?at_medium=RSS&at_campaign=rss">Foodbank welcomes Christmas vouchers to help families</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-24-06-13-23 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss">&#163;50k reward offered in hunt for ex-minister's stolen medals</a>
             <div class='byline small text-muted'>
             bbc, 
@@ -4955,13 +4899,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             bbc, 
             <span class="datetime">2026-12-24-06-01-20 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/24/us-news/georgia-residents-line-neighborhood-with-five-dozen-giant-reindeer-for-boy-9-battling-cancer/">Georgia residents line neighborhood with over five dozen giant reindeer for boy, 9, battling cancer</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-24-05-30-41 +0000</span></div>
             </li>
         
 
@@ -4990,13 +4927,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-12-24-04-29-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/23/us-news/real-life-grinch-porch-pirate-caught-swiping-packages-in-colorado-police/">&#8216;Real-life Grinch&#8217; porch pirate caught swiping packages in Colorado: police</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-24-04-27-04 +0000</span></div>
             </li>
         
 
@@ -5053,20 +4983,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nypost, 
             <span class="datetime">2026-12-24-03-23-52 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/23/us-news/trump-admin-sidelines-36k-truckers-who-failed-english-exams/">Trump admin sidelines 36K truckers who failed English exams in wake of deadly crashes</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-24-03-23-52 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/23/us-news/lindsay-clancy-prosecutors-make-bold-demand-ahead-of-her-second-murder-trial-and-call-out-viral-side-bah-sticker/">Lindsay Clancy prosecutors make bold demand ahead of her second murder trial &#8212; and call out viral &#8216;side bah&#8217; sticker</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-24-03-22-44 +0000</span></div>
             </li>
         
 
@@ -5210,13 +5126,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.wsj.com/finance/commodities-futures/oil-mixed-as-u-s-signals-no-immediate-action-on-iran-a5928132?mod=rss_markets_main">Oil Mixed as U.S. Signals No Immediate Action on Iran</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-24-01-58-00 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.nytimes.com/2026/12/23/business/us-manufacturers-rare-earths-china.html">U.S. Firms Seek New Sources for Rare Earths Amid Trade Sparring With China</a>
             <div class='byline small text-muted'>
             nyt, 
@@ -5309,6 +5218,13 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
         
 
             <li><a href="https://www.wsj.com/business/media/amazon-artificial-openai-sam-altman-andrew-garfield-50f61672?mod=pls_whats_news_us_business_f">Amazon Made One of the Year&#8217;s Buzziest Movies&#8212;Then Refused to Release It</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-24-01-00-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/business/dust-off-your-printer-the-hard-copy-is-making-a-comeback-6f75e9ed?mod=pls_whats_news_us_business_f">Dust Off Your Printer. The Hard Copy Is Making a Comeback.</a>
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-12-24-01-00-00 +0000</span></div>
@@ -6330,13 +6246,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.wsj.com/articles/why-cyclists-pay-30-000-for-these-one-of-a-kind-bikes-ccf93ca1?mod=pls_whats_news_us_business_f">Why Cyclists Pay $30,000 for These One-of-a-Kind Bikes</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-23-17-03-00 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.chicagotribune.com/2026/12/23/school-city-of-hobart-receives-1-6-million-from-amazon-grant/">School City of Hobart receives $1.6 million from Amazon grant</a>
             <div class='byline small text-muted'>
             chitri, 
@@ -6579,13 +6488,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nyt, 
             <span class="datetime">2026-12-23-15-45-40 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/23/business/feds-preferred-inflation-gauge-hits-3-year-high-in-november/">Fed&#8217;s preferred inflation gauge hits 3-year high: &#8216;Doesn&#8217;t appear to be improving&#8217;</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-23-15-42-47 +0000</span></div>
             </li>
         
 
@@ -7730,13 +7632,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.startribune.com/go-big-or-go-dome-watch-dune-on-a-90-foot-screen/601952652">Go big or go dome: Watch &#8216;Dune&#8217; on a 90-foot screen</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-23-01-11-34 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html">Chip Export Bills Could Reorder Trade and Risk Retaliation</a>
             <div class='byline small text-muted'>
             nyt, 
@@ -8091,13 +7986,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nyt, 
             <span class="datetime">2026-12-22-21-00-49 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html">U.S. Chips Powered Iranian Drones That Attacked American Forces</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-22-21-00-05 +0000</span></div>
             </li>
         
 
@@ -8668,13 +8556,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.washingtonpost.com/technology/2026/12/22/huang-tells-deep-regret-end-of-year-letter-nvidia-employees/">Huang tells of deep regret in end-of-year letter to Nvidia employees</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-22-15-20-00 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.nytimes.com/2026/12/22/style/mall-resurgence-holiday-shopping.html">Shoppers Are Returning to Malls This Holiday Season</a>
             <div class='byline small text-muted'>
             nyt, 
@@ -8745,13 +8626,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.washingtonpost.com/nation/2026/12/22/utah-parole-board-denies-ruby-franke-parole/">YouTuber Ruby Franke, convicted of abusing her children, denied parole</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-22-14-53-21 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.nytimes.com/2026/12/21/business/elon-musk-spacex-trump-accounts.html">Elon Musk and SpaceX Donate $20 Billion to Trump Accounts for Children</a>
             <div class='byline small text-muted'>
             nyt, 
@@ -8773,24 +8647,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.wsj.com/cmo-today/scout-motors-ceo-says-marketers-must-ditch-stereotypes-to-reach-the-top-39c75f21?mod=pls_whats_news_us_business_f">Scout Motors CEO Says Marketers Must Ditch Stereotypes to Reach the Top</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-22-14-26-00 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.bbc.co.uk/news/videos/cw8ddj1rr2p2o?at_medium=RSS&at_campaign=rss">Watch: Protests over council refugee housing vote</a>
             <div class='byline small text-muted'>
             bbc, 
             <span class="datetime">2026-12-22-14-24-46 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html">The Billionaire at the Center of Russia&#8217;s Weapons Deals With Iran</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-22-14-13-49 +0000</span></div>
             </li>
         
 
@@ -9956,13 +9816,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.wsj.com/cmo-today/why-brand-managers-treat-fictional-mascots-like-high-maintenance-stars-ed75753a?mod=pls_whats_news_us_business_f">Why Brand Managers Treat Fictional Mascots Like High-Maintenance Stars</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-21-14-35-00 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.wsj.com/world/great-power-rivalry-has-arrived-at-the-south-pole-097196f9?mod=rss_worldnews">Great-Power Rivalry Has Arrived at the South Pole</a>
             <div class='byline small text-muted'>
             wsj, 
@@ -10160,13 +10013,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
         
 
             <li><a href="https://www.wsj.com/finance/investing/warning-signs-in-ai-debt-are-making-stock-investors-nervous-5a7c4515?mod=rss_markets_main">Warning Signs in AI Debt Are Making Stock Investors Nervous</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-21-10-30-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/business/media/the-biggest-celebrity-divas-are-corporate-mascots-acfe22e8?mod=pls_whats_news_us_business_f">The Top-Secret Demands of Kool-Aid Man and Other Corporate Mascots</a>
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-12-21-10-30-00 +0000</span></div>
@@ -11153,13 +10999,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2026/12/18/us/politics/trump-north-south-korea-nuclear-troops.html">Trump Says He Plans to Meet North Korea&#8217;s Kim Jong-un &#8216;Sometime Next Year&#8217;</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-19-01-48-46 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://missionlocal.org/2026/12/olivia-kim-quinn-vigil-lowell-photos/">Photos: Lowell High mourns one of its own at Olivia Kim Quinn vigil</a>
             <div class='byline small text-muted'>
             missionlocal, 
@@ -11318,13 +11157,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-18-22-59-34 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/us-news/luigi-mangione-sentenced-in-ceo-killing-6966a479?mod=rss_usnews">Luigi Mangione Sentenced in CEO Killing</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-18-22-52-00 +0000</span></div>
             </li>
         
 
@@ -12088,34 +11920,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-17-16-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.latimes.com/politics/story/2026-12-17/house-overrides-trumps-veto-of-bill-to-release-more-epstein-files">Congress overrides Trump's veto of bill to release more Epstein files</a>
-            <div class='byline small text-muted'>
-            latimes, 
-            <span class="datetime">2026-12-17-15-56-45 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.latimes.com/politics/story/2026-12-17/viral-videos-at-g20-expose-world-leaders-in-way-public-rarely-gets-to-see">Commentary: Viral videos at G-20 expose world leaders in way the public rarely gets to see</a>
-            <div class='byline small text-muted'>
-            latimes, 
-            <span class="datetime">2026-12-17-15-19-09 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.chicagotribune.com/2026/12/17/duckworth-bill-seeks-automatic-braking-fix-to-protect-cyclists-pedestrians/">US Sen. Tammy Duckworth bill seeks automatic braking fix to protect cyclists, pedestrians</a>
-            <div class='byline small text-muted'>
-            chitri, 
-            <span class="datetime">2026-12-17-15-17-08 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.chicagotribune.com/2026/12/17/duckworth-bill-seeks-automatic-braking-fix-to-protect-cyclists-pedestrians/">US Sen. Tammy Duckworth bill seeks automatic braking fix to protect cyclists, pedestrians</a>
-            <div class='byline small text-muted'>
-            chitri, 
-            <span class="datetime">2026-12-17-15-17-08 +0000</span></div>
             </li>
         
     </ul>
