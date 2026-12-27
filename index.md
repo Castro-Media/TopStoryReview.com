@@ -19,7 +19,7 @@ title: World News
     </fieldset>
 </section>
 
-<div class="byline small text-muted">List updated <span class="datetime">2026-12-27 04:11 UTC</span>.</div>
+<div class="byline small text-muted">List updated <span class="datetime">2026-12-27 05:10 UTC</span>.</div>
 
 <p>Every aspect of this analysis and app are running in github and completely open source.
 Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> and
@@ -27,75 +27,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
 <div id="top1h" class="col-12">
     <h2>Top 1h</h2>
     <ul>
-        
-            <li><a href="https://www.startribune.com/minnesota-ucf-football-cactus-bowl-score-how-to-watch-gophers-golden-knights-live-updates-stats/601939310">Live: Gophers trying to rally vs. UCF in Cactus Bowl with several new faces playing</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-27-02-24-34 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/politics/policy/democrats-have-a-fresh-opening-on-immigrationand-an-early-dilemma-f0e3884c?mod=rss_socialpoliticsfeed">Democrats debate how to balance border security, immigration enforcement and pathways to citizenship as they prepare for the 2028 presidential race</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-27-02-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/26/us-news/sfo-flight-delays-near-seven-hours-as-california-storm-batters-airport-with-rain-and-winds/">Travel chaos for Bay Area as torrential rain triggers 7-hour flight delays</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-27-02-34-32 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/26/us-news/texas-boy-13-opts-for-corporal-punishment-to-avoid-missing-football-game-ends-up-hospitalized-with-severe-bruising-after-paddling/">Texas schoolboy, 13, hospitalized after opting for corporal punishment to avoid missing football game</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-27-02-37-15 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/finance/stocks/forget-the-magnificent-seven-wall-street-crowns-ai-giants-as-techs-2027-champs-c7199826?mod=rss_markets_main">Forget the Magnificent Seven. Wall Street Crowns AI Giants as Tech&#8217;s 2027 Champs.</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-27-02-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/26/us-news/chaos-erupts-as-possible-shooting-reported-at-american-dream-mall-in-nj/">Chaos erupts as possible shooting reported at American Dream Mall in NJ</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-27-02-42-15 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.startribune.com/minnesota-vikings-washington-commanders-score-today-nfl-week-16-live-updates-kirk-cousins-stats/601948134">Live: Vikings lead Commanders in second half as they look to clinch playoff berth</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-27-02-28-58 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss">US ambassador says Cuba's regime is 'shaky' as military activity draws attention</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-27-02-07-06 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/finance/your-home-insurance-claim-was-denied-heres-what-to-do-next-9dd5ce40?mod=rss_markets_main">Your Home Insurance Claim Was Denied. Here&#8217;s What to Do Next.</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-27-02-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.latimes.com/california/story/2026-12-26/l-a-s-new-speed-cameras-start-fining-motorists">L.A.'s new speed cameras start fining motorists</a>
-            <div class='byline small text-muted'>
-            latimes, 
-            <span class="datetime">2026-12-27-02-02-44 +0000</span></div>
-            </li>
         
     </ul>
 </div>
@@ -118,17 +49,17 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/26/us-news/cubas-communist-regime-falling-apart-white-house/">White House warns Cuba&#8217;s communist regime &#8216;falling apart&#8217; &#8212; as US Navy warship spotted off nation&#8217;s coast</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-26-17-26-22 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://nypost.com/2026/12/26/world-news/20-women-killed-in-second-nigeria-stampede-during-christmas-food-distribution/">20 women killed during food distribution stampede day after 19 died in Christmas stampede in Nigeria</a>
             <div class='byline small text-muted'>
             nypost, 
             <span class="datetime">2026-12-26-18-58-06 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss">Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-26-13-05-14 +0000</span></div>
             </li>
         
 
@@ -153,17 +84,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss">Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-26-16-14-23 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/26/us-news/santa-barbara-flu-cases-surge-as-deaths-across-california-hit-nearly-500/">Deadly sickness strikes wealthy California enclave as 1,000 cases reported in massive surge</a>
+            <li><a href="https://nypost.com/2026/12/26/us-news/californians-lose-access-to-homes-during-unpermitted-construction/">California renters left stranded after landlord rips out apartment stairs without warning &#8212; leaving ladder as only way home</a>
             <div class='byline small text-muted'>
             nypost, 
-            <span class="datetime">2026-12-26-23-20-48 +0000</span></div>
+            <span class="datetime">2026-12-26-23-41-41 +0000</span></div>
             </li>
         
 
@@ -171,6 +95,13 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nyt, 
             <span class="datetime">2026-12-26-20-18-06 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/politics/policy/sarah-huckabee-sanders-says-tax-cuts-not-populism-are-the-gops-way-back-8f7bf0d0?mod=rss_socialpoliticsfeed">Sarah Huckabee Sanders argues Republicans should return to traditional conservative principles rather than embrace economic populism as the party looks toward 2028</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-26-10-00-00 +0000</span></div>
             </li>
         
     </ul>
@@ -255,75 +186,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
 <div id="all1h" class="col-12">
     <h2>All 1h</h2>
     <ul>
-        
-            <li><a href="https://nypost.com/2026/12/26/us-news/chaos-erupts-as-possible-shooting-reported-at-american-dream-mall-in-nj/">Chaos erupts as possible shooting reported at American Dream Mall in NJ</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-27-02-42-15 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/26/us-news/texas-boy-13-opts-for-corporal-punishment-to-avoid-missing-football-game-ends-up-hospitalized-with-severe-bruising-after-paddling/">Texas schoolboy, 13, hospitalized after opting for corporal punishment to avoid missing football game</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-27-02-37-15 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/26/us-news/sfo-flight-delays-near-seven-hours-as-california-storm-batters-airport-with-rain-and-winds/">Travel chaos for Bay Area as torrential rain triggers 7-hour flight delays</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-27-02-34-32 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.startribune.com/minnesota-vikings-washington-commanders-score-today-nfl-week-16-live-updates-kirk-cousins-stats/601948134">Live: Vikings lead Commanders in second half as they look to clinch playoff berth</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-27-02-28-58 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.startribune.com/minnesota-ucf-football-cactus-bowl-score-how-to-watch-gophers-golden-knights-live-updates-stats/601939310">Live: Gophers trying to rally vs. UCF in Cactus Bowl with several new faces playing</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-27-02-24-34 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss">US ambassador says Cuba's regime is 'shaky' as military activity draws attention</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-27-02-07-06 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.latimes.com/california/story/2026-12-26/l-a-s-new-speed-cameras-start-fining-motorists">L.A.'s new speed cameras start fining motorists</a>
-            <div class='byline small text-muted'>
-            latimes, 
-            <span class="datetime">2026-12-27-02-02-44 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/politics/policy/democrats-have-a-fresh-opening-on-immigrationand-an-early-dilemma-f0e3884c?mod=rss_socialpoliticsfeed">Democrats debate how to balance border security, immigration enforcement and pathways to citizenship as they prepare for the 2028 presidential race</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-27-02-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/finance/your-home-insurance-claim-was-denied-heres-what-to-do-next-9dd5ce40?mod=rss_markets_main">Your Home Insurance Claim Was Denied. Here&#8217;s What to Do Next.</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-27-02-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/finance/stocks/forget-the-magnificent-seven-wall-street-crowns-ai-giants-as-techs-2027-champs-c7199826?mod=rss_markets_main">Forget the Magnificent Seven. Wall Street Crowns AI Giants as Tech&#8217;s 2027 Champs.</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-27-02-00-00 +0000</span></div>
-            </li>
         
     </ul>
 </div>
@@ -2023,48 +1885,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nyt, 
             <span class="datetime">2026-12-26-04-12-17 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss">Rescuers search for survivors after deadly Ecuador landslides</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-26-03-50-18 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss">Rescuers search for survivors after deadly Ecuador landslides</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-26-03-50-18 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/25/world-news/us-warship-spotted-off-cuba-over-christmas-amid-potential-military-strike/">US warship spotted off Cuba over Christmas amid potential military strike</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-26-03-33-40 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/25/world-news/us-warship-spotted-off-cuba-over-christmas-amid-potential-military-strike/">US warship spotted off Cuba over Christmas amid potential military strike</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-26-03-33-40 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/world/americas/who-is-actually-running-cuba-these-are-the-key-figures-to-know-13fff048?mod=rss_worldnews">Who Is Actually Running Cuba? These Are the Key Figures to Know</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-26-03-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/articles/a-migrant-family-returned-to-trumps-new-venezuelaand-soon-left-cba2e422?mod=rss_worldnews">A Migrant Family Returned to Trump&#8217;s New Venezuela&#8212;and Soon Left</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-26-03-00-00 +0000</span></div>
             </li>
         
     </ul>
@@ -9806,13 +9626,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-20-04-51-37 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.latimes.com/environment/story/2026-12-19/bear-roaming-thousand-oaks-captured-released-into-national-forest">Bear roaming Thousand Oaks captured and released into national forest</a>
-            <div class='byline small text-muted'>
-            latimes, 
-            <span class="datetime">2026-12-20-03-44-03 +0000</span></div>
             </li>
         
     </ul>
