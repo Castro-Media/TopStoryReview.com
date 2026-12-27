@@ -19,7 +19,7 @@ title: World News
     </fieldset>
 </section>
 
-<div class="byline small text-muted">List updated <span class="datetime">2026-12-27 02:14 UTC</span>.</div>
+<div class="byline small text-muted">List updated <span class="datetime">2026-12-27 03:12 UTC</span>.</div>
 
 <p>Every aspect of this analysis and app are running in github and completely open source.
 Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> and
@@ -28,69 +28,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
     <h2>Top 1h</h2>
     <ul>
         
-            <li><a href="https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html">Clashes Erupt at Major Pro-Netanyahu Rally Against Israel&#8217;s New Government</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-27-00-02-46 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss">Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-27-00-03-03 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss">Hezbollah's top military commander targeted in air strike, Israel says</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-27-00-38-41 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.startribune.com/minnesota-ucf-football-cactus-bowl-score-how-to-watch-gophers-golden-knights-live-updates-stats/601939310">Live: Gophers trying to keep P.J. Fleck&#8217;s bowl streak intact vs. UCF in Cactus Bowl</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-27-00-25-53 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html">The Obscure Federal Program That May Shape the Future of U.S. Science</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-27-00-43-01 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/26/us-news/alamdea-county-prosecutor-busted-for-racial-bias-after-remarks-about-black-defendant/">Bay Area prosecutor busted for racial bias after bizarre remarks about defendant: &#8216;Buff black guy&#8217;</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-27-00-14-30 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/26/us-news/driver-makes-950-mile-round-trip-from-chicago-to-missouri-to-return-kitten-that-snuck-onto-his-moving-truck/">Chicago truck driver makes 950-mile Christmas trip to return lost cat that snuck into his trailer</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-27-00-04-32 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.startribune.com/minnetonka-police-identify-suspect-in-road-homicide/601955144">Minnetonka police identify &#8216;armed and dangerous&#8217; suspect in apparent road-rage homicide</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-27-00-39-29 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/26/us-news/california-airbnb-offers-overnight-stays-with-13-golden-retrievers-near-joshua-tree/">California retreat lets visitors cuddle with golden retrievers in desert doggy paradise</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-27-00-17-58 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.nytimes.com/2026/12/26/us/mother-children-killed-murder-suicide-florida.html">Mother and 3 Children Killed in Murder-Suicide Attempt in Florida</a>
             <div class='byline small text-muted'>
             nyt, 
@@ -118,17 +55,17 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/26/us-news/cubas-communist-regime-falling-apart-white-house/">White House warns Cuba&#8217;s communist regime &#8216;falling apart&#8217; &#8212; as US Navy warship spotted off nation&#8217;s coast</a>
+            <li><a href="https://nypost.com/2026/12/26/world-news/trump-administration-warns-american-tourists-of-reported-christmas-ban-in-maldives/">Trump administration warns American tourists of reported Christmas ban in tropical island</a>
             <div class='byline small text-muted'>
             nypost, 
-            <span class="datetime">2026-12-26-17-26-22 +0000</span></div>
+            <span class="datetime">2026-12-26-21-27-39 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.startribune.com/ilhan-omar-still-takes-on-trump-but-stays-mostly-quiet-on-probe-into-her-life/601940155">Ilhan Omar still takes on Trump, but stays mostly quiet on probe into her life</a>
+            <li><a href="https://nypost.com/2026/12/26/us-news/ilhan-omar-hubbys-biz-partner-had-21-businesses-and-almost-no-cash/">Ilhan Omar hubby&#8217;s biz partner had 21 businesses and almost no cash &#8212; raising fresh questions about her family finances</a>
             <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-26-11-00-00 +0000</span></div>
+            nypost, 
+            <span class="datetime">2026-12-26-14-25-02 +0000</span></div>
             </li>
         
 
@@ -160,17 +97,17 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
+            <li><a href="https://nypost.com/2026/12/26/us-news/cubas-communist-regime-falling-apart-white-house/">White House warns Cuba&#8217;s communist regime &#8216;falling apart&#8217; &#8212; as US Navy warship spotted off nation&#8217;s coast</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-26-17-26-22 +0000</span></div>
+            </li>
+        
+
             <li><a href="https://www.chicagotribune.com/2026/12/26/israeli-leader-warns-against-immediate-threat/">Israeli leader warns against &#8216;immediate threat&#8217; as latest anti-government protest begins</a>
             <div class='byline small text-muted'>
             chitri, 
             <span class="datetime">2026-12-26-19-40-39 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss">Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-26-19-03-59 +0000</span></div>
             </li>
         
     </ul>
@@ -236,17 +173,17 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.latimes.com/business/story/2026-12-24/california-fines-mortgage-firms-for-failing-to-report-on-wildfire-payouts">California fines mortgage companies more than $15 million for failing to report on wildfire payouts</a>
-            <div class='byline small text-muted'>
-            latimes, 
-            <span class="datetime">2026-12-24-11-00-00 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.chicagotribune.com/2026/12/22/ukraine-russia-ballistic-missile/">Ukrainian President Volodymyr Zelenskyy claims first successful strike on Russian target using Ukrainian-made ballistic missile</a>
             <div class='byline small text-muted'>
             chitri, 
             <span class="datetime">2026-12-22-14-58-20 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.latimes.com/business/story/2026-12-24/california-fines-mortgage-firms-for-failing-to-report-on-wildfire-payouts">California fines mortgage companies more than $15 million for failing to report on wildfire payouts</a>
+            <div class='byline small text-muted'>
+            latimes, 
+            <span class="datetime">2026-12-24-11-00-00 +0000</span></div>
             </li>
         
     </ul>
@@ -260,104 +197,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nyt, 
             <span class="datetime">2026-12-27-00-57-38 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html">The Obscure Federal Program That May Shape the Future of U.S. Science</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-27-00-43-01 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html">The Obscure Federal Program That May Shape the Future of U.S. Science</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-27-00-43-01 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss">Scores reported injured as Pro-Netanyahu protesters clash with Israeli police</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-27-00-40-13 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.startribune.com/minnetonka-police-identify-suspect-in-road-homicide/601955144">Minnetonka police identify &#8216;armed and dangerous&#8217; suspect in apparent road-rage homicide</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-27-00-39-29 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss">Hezbollah's top military commander targeted in air strike, Israel says</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-27-00-38-41 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss">Hezbollah's top military commander targeted in air strike, Israel says</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-27-00-38-41 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.startribune.com/minnesota-ucf-football-cactus-bowl-score-how-to-watch-gophers-golden-knights-live-updates-stats/601939310">Live: Gophers trying to keep P.J. Fleck&#8217;s bowl streak intact vs. UCF in Cactus Bowl</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-27-00-25-53 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/26/us-news/california-airbnb-offers-overnight-stays-with-13-golden-retrievers-near-joshua-tree/">California retreat lets visitors cuddle with golden retrievers in desert doggy paradise</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-27-00-17-58 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/26/us-news/alamdea-county-prosecutor-busted-for-racial-bias-after-remarks-about-black-defendant/">Bay Area prosecutor busted for racial bias after bizarre remarks about defendant: &#8216;Buff black guy&#8217;</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-27-00-14-30 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/26/us-news/driver-makes-950-mile-round-trip-from-chicago-to-missouri-to-return-kitten-that-snuck-onto-his-moving-truck/">Chicago truck driver makes 950-mile Christmas trip to return lost cat that snuck into his trailer</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-27-00-04-32 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss">Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-27-00-03-03 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss">Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-27-00-03-03 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html">Clashes Erupt at Major Pro-Netanyahu Rally Against Israel&#8217;s New Government</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-27-00-02-46 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html">Clashes Erupt at Major Pro-Netanyahu Rally Against Israel&#8217;s New Government</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-27-00-02-46 +0000</span></div>
             </li>
         
     </ul>
@@ -2093,27 +1932,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-12-26-02-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/25/world-news/trinidad-and-tobago-withdraws-diplomatic-ties-with-cuba-amid-us-military-action/">Trinidad and Tobago withdraws diplomatic ties with Cuba amid US military action</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-26-01-40-15 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/24/us/politics/colom-mississippi-voting-affidavit-ballots.html">How Scott Colom&#8217;s Victory Spotlighted Voting Difficulties in Mississippi</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-26-01-38-13 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/lifestyle/travel/the-airport-lounge-arms-race-heats-up-with-a-club-as-big-as-a-football-field-b2d5c431?mod=pls_whats_news_us_business_f">The Airport Lounge Arms Race Heats Up With a Club as Big as a Football Field</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-26-01-00-00 +0000</span></div>
             </li>
         
     </ul>
@@ -9855,20 +9673,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-12-20-02-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss">Hiking boom draws more Kenyans to the mountains despite safety concerns</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-20-01-15-27 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/19/world/canada/canada-supreme-court-traffic-stops-unconstitutional.html">Canadian Supreme Court Says Random Traffic Stops Constitute Racial Discrimination</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-20-01-07-42 +0000</span></div>
             </li>
         
     </ul>
