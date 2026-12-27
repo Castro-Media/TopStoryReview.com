@@ -19,7 +19,7 @@ title: World News
     </fieldset>
 </section>
 
-<div class="byline small text-muted">List updated <span class="datetime">2026-12-27 07:10 UTC</span>.</div>
+<div class="byline small text-muted">List updated <span class="datetime">2026-12-27 08:12 UTC</span>.</div>
 
 <p>Every aspect of this analysis and app are running in github and completely open source.
 Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> and
@@ -27,75 +27,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
 <div id="top1h" class="col-12">
     <h2>Top 1h</h2>
     <ul>
-        
-            <li><a href="https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss">Hezbollah's top military commander killed in Israeli air strike</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-27-05-17-18 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/27/world-news/anti-fox-hunting-british-pol-attacked-by-very-animal-hes-dedicated-decades-to-protect/">Anti-fox hunting British pol attacked by very animal he&#8217;s dedicated decades to protect</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-27-05-55-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss">People killed in crush at Cameroon stadium before Tiakola concert</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-27-05-20-03 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/27/world/asia/china-russia-shenzhen-chips.html">In Shenzhen&#8217;s Electronics Bazaar, a Chinese Dream and a U.S. Headache</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-27-05-01-10 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/27/world/europe/pope-leo-bob-prevost.html">Pope Leo Is Still Sometimes Just Bob Prevost</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-27-05-01-17 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/27/world-news/iraq-puts-forces-on-highest-alert-after-militia-warns-residents-near-us-embassy-to-leave/">Iraq puts forces on highest alert after Kataib Hezbollah warns residents near US Embassy to leave</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-27-05-35-33 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html">Will Serbia&#8217;s New Government Take On Russia?</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-27-05-01-22 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/27/arts/television/harry-potter-making-of.html">How HBO Made &#8216;Harry Potter and the Philosopher&#8217;s Stone&#8217;</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-27-05-01-09 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss">People killed in crush at Cameroon stadium before Tiakola concert</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-27-05-20-03 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss">Hezbollah's top military commander killed in Israeli air strike</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-27-05-17-18 +0000</span></div>
-            </li>
         
     </ul>
 </div>
@@ -236,17 +167,17 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.chicagotribune.com/2026/12/20/pope-leo-cuba-prisoner-release-ukraine-ceasefire/">Pope Leo welcomes Christmas initiatives of Cuba prisoner release and Russia ceasefire in Ukraine</a>
-            <div class='byline small text-muted'>
-            chitri, 
-            <span class="datetime">2026-12-20-15-28-13 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.latimes.com/business/story/2026-12-24/california-fines-mortgage-firms-for-failing-to-report-on-wildfire-payouts">California fines mortgage companies more than $15 million for failing to report on wildfire payouts</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-24-11-00-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.chicagotribune.com/2026/12/20/pope-leo-cuba-prisoner-release-ukraine-ceasefire/">Pope Leo welcomes Christmas initiatives of Cuba prisoner release and Russia ceasefire in Ukraine</a>
+            <div class='byline small text-muted'>
+            chitri, 
+            <span class="datetime">2026-12-20-15-28-13 +0000</span></div>
             </li>
         
     </ul>
@@ -255,96 +186,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
 <div id="all1h" class="col-12">
     <h2>All 1h</h2>
     <ul>
-        
-            <li><a href="https://nypost.com/2026/12/27/world-news/anti-fox-hunting-british-pol-attacked-by-very-animal-hes-dedicated-decades-to-protect/">Anti-fox hunting British pol attacked by very animal he&#8217;s dedicated decades to protect</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-27-05-55-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/27/world-news/iraq-puts-forces-on-highest-alert-after-militia-warns-residents-near-us-embassy-to-leave/">Iraq puts forces on highest alert after Kataib Hezbollah warns residents near US Embassy to leave</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-27-05-35-33 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss">People killed in crush at Cameroon stadium before Tiakola concert</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-27-05-20-03 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss">People killed in crush at Cameroon stadium before Tiakola concert</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-27-05-20-03 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss">Hezbollah's top military commander killed in Israeli air strike</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-27-05-17-18 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss">Hezbollah's top military commander killed in Israeli air strike</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-27-05-17-18 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html">Will Serbia&#8217;s New Government Take On Russia?</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-27-05-01-22 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html">Will Serbia&#8217;s New Government Take On Russia?</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-27-05-01-22 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/27/world/europe/pope-leo-bob-prevost.html">Pope Leo Is Still Sometimes Just Bob Prevost</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-27-05-01-17 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/27/world/europe/pope-leo-bob-prevost.html">Pope Leo Is Still Sometimes Just Bob Prevost</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-27-05-01-17 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/27/world/asia/china-russia-shenzhen-chips.html">In Shenzhen&#8217;s Electronics Bazaar, a Chinese Dream and a U.S. Headache</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-27-05-01-10 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/27/world/asia/china-russia-shenzhen-chips.html">In Shenzhen&#8217;s Electronics Bazaar, a Chinese Dream and a U.S. Headache</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-27-05-01-10 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/27/arts/television/harry-potter-making-of.html">How HBO Made &#8216;Harry Potter and the Philosopher&#8217;s Stone&#8217;</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-27-05-01-09 +0000</span></div>
-            </li>
         
     </ul>
 </div>
@@ -9834,13 +9675,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             chitri, 
             <span class="datetime">2026-12-20-09-30-44 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.chicagotribune.com/2026/12/20/cbs-2-chicago-buyouts-skydance/">Dave Savini and Suzanne Le Mignot leave CBS 2 Chicago as Skydance buyouts shrink on-air news staff</a>
-            <div class='byline small text-muted'>
-            chitri, 
-            <span class="datetime">2026-12-20-06-22-01 +0000</span></div>
             </li>
         
     </ul>
