@@ -19,7 +19,7 @@ title: World News
     </fieldset>
 </section>
 
-<div class="byline small text-muted">List updated <span class="datetime">2026-12-28 21:09 UTC</span>.</div>
+<div class="byline small text-muted">List updated <span class="datetime">2026-12-28 22:10 UTC</span>.</div>
 
 <p>Every aspect of this analysis and app are running in github and completely open source.
 Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> and
@@ -28,6 +28,75 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
     <h2>Top 1h</h2>
     <ul>
         
+            <li><a href="https://nypost.com/2026/12/28/us-news/trump-teases-new-case-against-ex-venezuela-dictator-maduro-hours-after-us-attack-on-cuba/">Trump teases new case against ex-Venezuela dictator Maduro hours after US attack on Cuba</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-28-20-47-36 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/finance/commodities-futures/oil-rises-after-trump-says-u-s-struck-cuba-3bcc9844?mod=rss_markets_main">Oil Futures Fall as Market Shrugs Off U.S. Strike on Cuba</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-28-20-21-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/cuba-us-military-strikes-drones-retaliation.html">Outgunned and Alone, Cuba Has Little Ability to Retaliate After U.S. Strikes</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-20-51-05 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/28/business/biggest-us-childrens-clothing-chain-closes-california-stores/">Biggest US children&#8217;s clothing chain closes 40 stores after 161-year run, including California stores</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-28-20-22-57 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/brazil-russia-swap-leticia-villar-sergey-cherkasov.html">Russia Frees Beach Soccer Star to Return to Brazil</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-20-37-07 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/28/us-news/mamdani-paying-private-firm-17-3m-to-get-homeless-off-street-during-cold-spells-in-sharp-reversal-from-just-a-month-ago/">Mamdani paying private firm $17.3M to get homeless off street during cold spells &#8212; in sharp reversal from just a month ago</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-28-20-39-58 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.startribune.com/minnesota-wild-vegas-golden-knights-score-today-nhl-marcus-foligno-injury-quinn-hughes-stats/601918925">Live: Wild in control vs. Golden Knights thanks to rookie&#8217;s first NHL goal</a>
+            <div class='byline small text-muted'>
+            startribune, 
+            <span class="datetime">2026-12-28-20-49-07 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html">Trump&#8217;s Decision to Strike Cuba Draws Swift Rebukes From Congress</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-20-48-11 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/opinion/third-country-deportations-are-lawful-and-necessary-66b9e13f?mod=rss_usnews">Opinion | Third-Country Deportations Are Lawful and Necessary</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-28-20-31-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/28/us-news/husband-and-wife-duo-turn-san-diego-home-into-burger-restaurant/">Husband-and-wife duo turn California home into burger joint &#8212; with a bold claim about their patties</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-28-20-10-25 +0000</span></div>
+            </li>
+        
     </ul>
 </div>
 
@@ -35,45 +104,24 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
     <h2>Top 24h</h2>
     <ul>
         
-            <li><a href="https://www.wsj.com/politics/national-security/what-trump-told-wsj-about-the-strikes-on-cuba-5e858f5a?mod=rss_socialpoliticsfeed">President Trump detailed the first direct military confrontation between the U.S. and Cuba&#8217;s military on the island nation during a Monday morning telephone interview with the WSJ</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-28-16-35-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/world/china/trump-warns-chinese-invasion-of-taiwan-inevitable-after-congress-passes-chip-bill-4ccde0c4?mod=rss_socialpoliticsfeed">Trump says a Chinese attack on Taiwan is inevitable, departing from decades of U.S. policy as he criticizes new congressional restrictions on chip exports to China</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-28-05-43-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.chicagotribune.com/2026/12/27/trump-not-sign-chips-export-bill/">President Donald Trump says he won&#8217;t sign chips export control bill but it can become law without him</a>
-            <div class='byline small text-muted'>
-            chitri, 
-            <span class="datetime">2026-12-27-22-39-52 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/finance/commodities-futures/oil-rises-after-trump-says-u-s-struck-cuba-3bcc9844?mod=pls_whats_news_us_business_f">Oil Futures Fall as Market Shrugs Off U.S. Strike on Cuba</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-28-16-18-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/politics/policy/from-austin-progressive-to-texas-governor-gina-hinojosas-tightrope-act-begins-3042f263?mod=rss_socialpoliticsfeed">Gina Hinojosa will be sworn in next month as Texas&#8217; first Latina governor, joined by a Democratic lieutenant governor, attorney general and comptroller&#8212;the first members of their party elected statewide in a generation</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-28-01-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/28/world-news/singapore-charges-megaspeed-over-alleged-illegal-transfers-of-nvidia-ai-chips/">Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips</a>
+            <li><a href="https://nypost.com/2026/12/28/us-news/trump-teases-new-case-against-ex-venezuela-dictator-maduro-hours-after-us-attack-on-cuba/">Trump teases new case against ex-Venezuela dictator Maduro hours after US attack on Cuba</a>
             <div class='byline small text-muted'>
             nypost, 
-            <span class="datetime">2026-12-28-10-57-49 +0000</span></div>
+            <span class="datetime">2026-12-28-20-47-36 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss">Trump says he will not sign bill that puts tight limits on AI chip exports</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-28-08-29-23 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/politics/national-security/what-we-know-about-the-u-s-strike-on-cuba-53766649?mod=rss_socialpoliticsfeed">The strike marked the first direct military confrontation between the U.S. and Cuba&#8217;s military on the island nation.</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-28-14-54-00 +0000</span></div>
             </li>
         
 
@@ -81,6 +129,13 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             chitri, 
             <span class="datetime">2026-12-28-13-22-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/28/tech/trumps-china-comments-about-taiwan-chips-spark-policy-debate/">Trump&#8217;s &#8216;made in China&#8217; comments about Taiwan chips spark policy debate</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-28-15-01-52 +0000</span></div>
             </li>
         
 
@@ -98,10 +153,24 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
+            <li><a href="https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss">Singapore becomes first country to charge Megaspeed in Nvidia chip scandal</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-28-03-37-58 +0000</span></div>
+            </li>
+        
+
             <li><a href="https://www.latimes.com/business/story/2026-12-27/shooting-at-sikh-temple-in-california-6-hospitalized-suspect-detained">Shooting breaks out amid large gathering at Sikh temple in California: 6 hospitalized</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-28-04-55-09 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.chicagotribune.com/2026/12/27/trump-not-sign-chips-export-bill/">President Donald Trump says he won&#8217;t sign chips export control bill but it can become law without him</a>
+            <div class='byline small text-muted'>
+            chitri, 
+            <span class="datetime">2026-12-27-22-39-52 +0000</span></div>
             </li>
         
     </ul>
@@ -132,17 +201,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/26/world-news/russian-forces-bombard-kyiv-after-christmas-ceasefire-ends/">Russia bombards Ukraine after Christmas cease-fire ends, killing at least 4 and wounding 25</a>
+            <li><a href="https://nypost.com/2026/12/28/world-news/russia-kills-4-in-ukraine-bombing-before-truce/">Russia kills 4, cuts power in Kyiv during latest Ukraine bombing &#8212; days before second temporary truce</a>
             <div class='byline small text-muted'>
             nypost, 
-            <span class="datetime">2026-12-26-23-57-30 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.chicagotribune.com/2026/12/26/israeli-leader-warns-against-immediate-threat/">Israeli leader warns against &#8216;immediate threat&#8217; as latest anti-government protest begins</a>
-            <div class='byline small text-muted'>
-            chitri, 
-            <span class="datetime">2026-12-26-19-40-39 +0000</span></div>
+            <span class="datetime">2026-12-28-13-59-53 +0000</span></div>
             </li>
         
 
@@ -153,10 +215,31 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
+            <li><a href="https://www.chicagotribune.com/2026/12/26/israeli-leader-warns-against-immediate-threat/">Israeli leader warns against &#8216;immediate threat&#8217; as latest anti-government protest begins</a>
+            <div class='byline small text-muted'>
+            chitri, 
+            <span class="datetime">2026-12-26-19-40-39 +0000</span></div>
+            </li>
+        
+
             <li><a href="https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss">Trump says he will not sign bill that puts tight limits on AI chip exports</a>
             <div class='byline small text-muted'>
             bbc, 
             <span class="datetime">2026-12-28-08-29-23 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://missionlocal.org/2026/12/these-latin-holiday-drinks-feel-like-love-and-family-at-christmas-time/">These Latin holiday drinks feel like love and family at Christmas time</a>
+            <div class='byline small text-muted'>
+            missionlocal, 
+            <span class="datetime">2026-12-26-12-00-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss">Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-26-13-05-14 +0000</span></div>
             </li>
         
 
@@ -166,26 +249,249 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <span class="datetime">2026-12-27-17-48-19 +0000</span></div>
             </li>
         
-
-            <li><a href="https://www.chicagotribune.com/2026/12/22/ukraine-russia-ballistic-missile/">Ukrainian President Volodymyr Zelenskyy claims first successful strike on Russian target using Ukrainian-made ballistic missile</a>
-            <div class='byline small text-muted'>
-            chitri, 
-            <span class="datetime">2026-12-22-14-58-20 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/economy/jobs/approaching-retirement-in-japan-time-to-go-job-hunting-b584746e?mod=rss_socialeconomyfeed">As people around the world choose to keep working into their later years, Japan offers a road map to other countries that want to make it easier for seniors to stay employed</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-27-19-00-00 +0000</span></div>
-            </li>
-        
     </ul>
 </div>
 
 <div id="all1h" class="col-12">
     <h2>All 1h</h2>
     <ul>
+        
+            <li><a href="https://www.nytimes.com/2026/12/28/world/cuba-us-strikes-trump-bangladesh.html">What Trump Wants in Cuba</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-20-52-13 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military">Live Updates: Trump Claims U.S. Faced &#8216;Direct&#8217; Threat While Warning Cuba&#8217;s Leaders</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-20-51-07 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/cuba-us-military-strikes-drones-retaliation.html">Outgunned and Alone, Cuba Has Little Ability to Retaliate After U.S. Strikes</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-20-51-05 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/cuba-us-military-strikes-drones-retaliation.html">Outgunned and Alone, Cuba Has Little Ability to Retaliate After U.S. Strikes</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-20-51-05 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.startribune.com/trump-says-us-has-launched-strikes-on-cubas-drone-and-missile-program/601955749">US strikes Cuba in a major escalation leading to a diplomatic rupture</a>
+            <div class='byline small text-muted'>
+            startribune, 
+            <span class="datetime">2026-12-28-20-50-15 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/heres-the-latest">Here&#8217;s the latest.</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-20-49-29 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/heres-the-latest">Here&#8217;s the latest.</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-20-49-29 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.startribune.com/minnesota-wild-vegas-golden-knights-score-today-nhl-marcus-foligno-injury-quinn-hughes-stats/601918925">Live: Wild in control vs. Golden Knights thanks to rookie&#8217;s first NHL goal</a>
+            <div class='byline small text-muted'>
+            startribune, 
+            <span class="datetime">2026-12-28-20-49-07 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html">Trump&#8217;s Decision to Strike Cuba Draws Swift Rebukes From Congress</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-20-48-11 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html">Trump&#8217;s Decision to Strike Cuba Draws Swift Rebukes From Congress</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-20-48-11 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/28/us-news/trump-teases-new-case-against-ex-venezuela-dictator-maduro-hours-after-us-attack-on-cuba/">Trump teases new case against ex-Venezuela dictator Maduro hours after US attack on Cuba</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-28-20-47-36 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/28/us-news/trump-teases-new-case-against-ex-venezuela-dictator-maduro-hours-after-us-attack-on-cuba/">Trump teases new case against ex-Venezuela dictator Maduro hours after US attack on Cuba</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-28-20-47-36 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/28/us-news/trump-teases-new-case-against-ex-venezuela-dictator-maduro-hours-after-us-attack-on-cuba/">Trump teases new case against ex-Venezuela dictator Maduro hours after US attack on Cuba</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-28-20-47-36 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/28/us-news/mamdani-paying-private-firm-17-3m-to-get-homeless-off-street-during-cold-spells-in-sharp-reversal-from-just-a-month-ago/">Mamdani paying private firm $17.3M to get homeless off street during cold spells &#8212; in sharp reversal from just a month ago</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-28-20-39-58 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/brazil-russia-swap-leticia-villar-sergey-cherkasov.html">Russia Frees Beach Soccer Star to Return to Brazil</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-20-37-07 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/brazil-russia-swap-leticia-villar-sergey-cherkasov.html">Russia Frees Beach Soccer Star to Return to Brazil</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-20-37-07 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/28/us-news/california-families-despair-as-theyre-forced-out-of-hotels-after-toxic-landfill-explosion/">California families despair as they&#8217;re forced out of hotels after toxic landfill explosion</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-28-20-32-30 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/opinion/third-country-deportations-are-lawful-and-necessary-66b9e13f?mod=rss_worldnews">Opinion | Third-Country Deportations Are Lawful and Necessary</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-28-20-31-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/opinion/third-country-deportations-are-lawful-and-necessary-66b9e13f?mod=rss_usnews">Opinion | Third-Country Deportations Are Lawful and Necessary</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-28-20-31-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/opinion/does-your-baby-need-diaper-insurance-c722b87c?mod=rss_usnews">Opinion | Does Your Baby Need Diaper Insurance?</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-28-20-30-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss">Why has the US struck Cuba and what do we know so far?</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-28-20-28-25 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/opinion/to-build-a-talent-pool-start-early-6aa79bc2?mod=rss_usnews">Opinion | To Build a Talent Pool, Start Early</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-28-20-28-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/finance/commodities-futures/oil-falls-amid-holiday-thinned-trade-but-may-be-supported-by-mideast-tensions-1971b7ff?mod=rss_markets_main">Oil Settles Lower With Little Impact From U.S. Strikes on Cuba</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-28-20-24-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/28/business/biggest-us-childrens-clothing-chain-closes-california-stores/">Biggest US children&#8217;s clothing chain closes 40 stores after 161-year run, including California stores</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-28-20-22-57 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-fall-on-warmer-weather-forecasts-4a8aef25?mod=rss_markets_main">U.S. Natural Gas Sinks as Weather Outlook Hits Expected Demand</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-28-20-22-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/finance/commodities-futures/oil-rises-after-trump-says-u-s-struck-cuba-3bcc9844?mod=rss_worldnews">Oil Futures Fall as Market Shrugs Off U.S. Strike on Cuba</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-28-20-21-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/finance/commodities-futures/oil-rises-after-trump-says-u-s-struck-cuba-3bcc9844?mod=rss_markets_main">Oil Futures Fall as Market Shrugs Off U.S. Strike on Cuba</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-28-20-21-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/finance/commodities-futures/oil-rises-after-trump-says-u-s-struck-cuba-3bcc9844?mod=pls_whats_news_us_business_f">Oil Futures Fall as Market Shrugs Off U.S. Strike on Cuba</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-28-20-21-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.washingtonpost.com/world/2026/12/28/timeline-turbulent-relations-that-preceded-us-attack-cuba/">A timeline of the turbulent relations that preceded U.S. attack on Cuba</a>
+            <div class='byline small text-muted'>
+            wapo, 
+            <span class="datetime">2026-12-28-20-17-36 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/us/texas-legislature-republicans-democrats.html">Republicans in Texas Senate Debate the Future: Bipartisanship or Blockade?</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-20-14-31 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/ckn88ye6e4v5o?at_medium=RSS&at_campaign=rss">'It's bombs, not thunder': Cubans at home and abroad react to US attack</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-28-20-14-24 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss">Trump chose a limited strike on Cuba - but what comes next is unclear</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-28-20-12-48 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/28/us-news/husband-and-wife-duo-turn-san-diego-home-into-burger-restaurant/">Husband-and-wife duo turn California home into burger joint &#8212; with a bold claim about their patties</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-28-20-10-25 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.washingtonpost.com/world/2026/12/28/singapore-charges-megaspeed-case-linked-nvidia-chip-smuggling/">Singapore charges Megaspeed in case linked to Nvidia chip smuggling</a>
+            <div class='byline small text-muted'>
+            wapo, 
+            <span class="datetime">2026-12-28-20-00-00 +0000</span></div>
+            </li>
         
     </ul>
 </div>
@@ -194,6 +500,601 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
     <h2>All 24h</h2>
     <ul>
         
+            <li><a href="https://www.nytimes.com/2026/12/28/world/cuba-us-strikes-trump-bangladesh.html">What Trump Wants in Cuba</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-20-52-13 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military">Live Updates: Trump Claims U.S. Faced &#8216;Direct&#8217; Threat While Warning Cuba&#8217;s Leaders</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-20-51-07 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/cuba-us-military-strikes-drones-retaliation.html">Outgunned and Alone, Cuba Has Little Ability to Retaliate After U.S. Strikes</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-20-51-05 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/cuba-us-military-strikes-drones-retaliation.html">Outgunned and Alone, Cuba Has Little Ability to Retaliate After U.S. Strikes</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-20-51-05 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.startribune.com/trump-says-us-has-launched-strikes-on-cubas-drone-and-missile-program/601955749">US strikes Cuba in a major escalation leading to a diplomatic rupture</a>
+            <div class='byline small text-muted'>
+            startribune, 
+            <span class="datetime">2026-12-28-20-50-15 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/heres-the-latest">Here&#8217;s the latest.</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-20-49-29 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/heres-the-latest">Here&#8217;s the latest.</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-20-49-29 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.startribune.com/minnesota-wild-vegas-golden-knights-score-today-nhl-marcus-foligno-injury-quinn-hughes-stats/601918925">Live: Wild in control vs. Golden Knights thanks to rookie&#8217;s first NHL goal</a>
+            <div class='byline small text-muted'>
+            startribune, 
+            <span class="datetime">2026-12-28-20-49-07 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html">Trump&#8217;s Decision to Strike Cuba Draws Swift Rebukes From Congress</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-20-48-11 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html">Trump&#8217;s Decision to Strike Cuba Draws Swift Rebukes From Congress</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-20-48-11 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/28/us-news/trump-teases-new-case-against-ex-venezuela-dictator-maduro-hours-after-us-attack-on-cuba/">Trump teases new case against ex-Venezuela dictator Maduro hours after US attack on Cuba</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-28-20-47-36 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/28/us-news/trump-teases-new-case-against-ex-venezuela-dictator-maduro-hours-after-us-attack-on-cuba/">Trump teases new case against ex-Venezuela dictator Maduro hours after US attack on Cuba</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-28-20-47-36 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/28/us-news/trump-teases-new-case-against-ex-venezuela-dictator-maduro-hours-after-us-attack-on-cuba/">Trump teases new case against ex-Venezuela dictator Maduro hours after US attack on Cuba</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-28-20-47-36 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/28/us-news/mamdani-paying-private-firm-17-3m-to-get-homeless-off-street-during-cold-spells-in-sharp-reversal-from-just-a-month-ago/">Mamdani paying private firm $17.3M to get homeless off street during cold spells &#8212; in sharp reversal from just a month ago</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-28-20-39-58 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/brazil-russia-swap-leticia-villar-sergey-cherkasov.html">Russia Frees Beach Soccer Star to Return to Brazil</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-20-37-07 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/brazil-russia-swap-leticia-villar-sergey-cherkasov.html">Russia Frees Beach Soccer Star to Return to Brazil</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-20-37-07 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/28/us-news/california-families-despair-as-theyre-forced-out-of-hotels-after-toxic-landfill-explosion/">California families despair as they&#8217;re forced out of hotels after toxic landfill explosion</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-28-20-32-30 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/opinion/third-country-deportations-are-lawful-and-necessary-66b9e13f?mod=rss_worldnews">Opinion | Third-Country Deportations Are Lawful and Necessary</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-28-20-31-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/opinion/third-country-deportations-are-lawful-and-necessary-66b9e13f?mod=rss_usnews">Opinion | Third-Country Deportations Are Lawful and Necessary</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-28-20-31-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/opinion/does-your-baby-need-diaper-insurance-c722b87c?mod=rss_usnews">Opinion | Does Your Baby Need Diaper Insurance?</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-28-20-30-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss">Why has the US struck Cuba and what do we know so far?</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-28-20-28-25 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/opinion/to-build-a-talent-pool-start-early-6aa79bc2?mod=rss_usnews">Opinion | To Build a Talent Pool, Start Early</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-28-20-28-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/finance/commodities-futures/oil-falls-amid-holiday-thinned-trade-but-may-be-supported-by-mideast-tensions-1971b7ff?mod=rss_markets_main">Oil Settles Lower With Little Impact From U.S. Strikes on Cuba</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-28-20-24-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/28/business/biggest-us-childrens-clothing-chain-closes-california-stores/">Biggest US children&#8217;s clothing chain closes 40 stores after 161-year run, including California stores</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-28-20-22-57 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-fall-on-warmer-weather-forecasts-4a8aef25?mod=rss_markets_main">U.S. Natural Gas Sinks as Weather Outlook Hits Expected Demand</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-28-20-22-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/finance/commodities-futures/oil-rises-after-trump-says-u-s-struck-cuba-3bcc9844?mod=rss_worldnews">Oil Futures Fall as Market Shrugs Off U.S. Strike on Cuba</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-28-20-21-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/finance/commodities-futures/oil-rises-after-trump-says-u-s-struck-cuba-3bcc9844?mod=rss_markets_main">Oil Futures Fall as Market Shrugs Off U.S. Strike on Cuba</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-28-20-21-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/finance/commodities-futures/oil-rises-after-trump-says-u-s-struck-cuba-3bcc9844?mod=pls_whats_news_us_business_f">Oil Futures Fall as Market Shrugs Off U.S. Strike on Cuba</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-28-20-21-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.washingtonpost.com/world/2026/12/28/timeline-turbulent-relations-that-preceded-us-attack-cuba/">A timeline of the turbulent relations that preceded U.S. attack on Cuba</a>
+            <div class='byline small text-muted'>
+            wapo, 
+            <span class="datetime">2026-12-28-20-17-36 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/us/texas-legislature-republicans-democrats.html">Republicans in Texas Senate Debate the Future: Bipartisanship or Blockade?</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-20-14-31 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/ckn88ye6e4v5o?at_medium=RSS&at_campaign=rss">'It's bombs, not thunder': Cubans at home and abroad react to US attack</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-28-20-14-24 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss">Trump chose a limited strike on Cuba - but what comes next is unclear</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-28-20-12-48 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/28/us-news/husband-and-wife-duo-turn-san-diego-home-into-burger-restaurant/">Husband-and-wife duo turn California home into burger joint &#8212; with a bold claim about their patties</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-28-20-10-25 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.washingtonpost.com/world/2026/12/28/singapore-charges-megaspeed-case-linked-nvidia-chip-smuggling/">Singapore charges Megaspeed in case linked to Nvidia chip smuggling</a>
+            <div class='byline small text-muted'>
+            wapo, 
+            <span class="datetime">2026-12-28-20-00-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html">Trump&#8217;s Remarks on Taiwan Hint at Major Policy Change</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-19-57-29 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html">Trump&#8217;s Remarks on Taiwan Hint at Major Policy Change</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-19-57-29 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html">Trump&#8217;s Remarks on Taiwan Hint at Major Policy Change</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-19-57-29 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html">Trump&#8217;s Remarks on Taiwan Hint at Major Policy Change</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-19-57-29 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html">Visual Analysis Undercuts Trump&#8217;s Claim That Cuban Drones Were a Threat</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-19-55-37 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html">Visual Analysis Undercuts Trump&#8217;s Claim That Cuban Drones Were a Threat</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-19-55-37 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-trump-latin-america.html">Strikes on Cuba Highlight Latin America&#8217;s Split Over U.S. Policy</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-19-55-18 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-trump-latin-america.html">Strikes on Cuba Highlight Latin America&#8217;s Split Over U.S. Policy</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-19-55-18 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.washingtonpost.com/politics/2026/12/28/trump-administration-asks-supreme-court-allow-overhaul-homeless-policy/">Trump administration asks Supreme Court to allow overhaul of homeless policy</a>
+            <div class='byline small text-muted'>
+            wapo, 
+            <span class="datetime">2026-12-28-19-53-44 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.washingtonpost.com/politics/2026/12/28/trump-administration-asks-supreme-court-allow-overhaul-homeless-policy/">Trump administration asks Supreme Court to allow overhaul of homeless policy</a>
+            <div class='byline small text-muted'>
+            wapo, 
+            <span class="datetime">2026-12-28-19-53-44 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/politics/national-security/trumps-rationale-that-cuba-posed-drone-threat-to-u-s-draws-scrutiny-613109b1?mod=rss_socialpoliticsfeed">President Trump&#8217;s rationale for Monday&#8217;s attack on Cuba is at odds with the assessments of some current and former officials from his own administration</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-28-19-49-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/finance/stocks/stock-futures-fall-after-trump-says-u-s-struck-cuba-22d7a905?mod=rss_markets_main">Nasdaq Sent Lower By Cuba Strike, Chip Bill</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-28-19-49-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/28/us-news/long-island-casino-opens-new-210m-expansion-featuring-bigger-floor-twice-the-games/">Long Island casino opens new $210M expansion featuring bigger floor, twice the games</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-28-19-43-50 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/us/politics/cuba-attack-civilian-casualties.html">U.S. Tried to Limit Civilian Risk in Cuba Attack, Pentagon Leader Says</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-19-39-54 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/us/politics/cuba-attack-civilian-casualties.html">U.S. Tried to Limit Civilian Risk in Cuba Attack, Pentagon Leader Says</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-19-39-54 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/us/politics/bill-gates-donation-new-nonprofit.html">Bill Gates Has Donated at Least $10 Billion to a New Nonprofit</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-19-38-43 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/us/politics/bill-gates-donation-new-nonprofit.html">Bill Gates Has Donated at Least $10 Billion to a New Nonprofit</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-19-38-43 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/28/business/major-budget-airline-pulls-out-of-chicago-just-days-into-the-new-year/">Major budget airline to pull out of Chicago just days into the new year</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-28-19-38-21 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/28/business/gold-prices-on-track-for-worst-year-in-over-a-decade-heres-where-they-could-go-in-2027/">Gold prices on track for worst year in over a decade &#8212; here&#8217;s where they could go in 2027</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-28-19-38-14 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/28/us-news/el-segundo-hotel-carbon-monoxide-leak-leaves-18-sick/">Suspected poisoning at California beach hotel sickens 18 guests, including kids</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-28-19-35-19 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.latimes.com/politics/story/2026-12-28/strategists-see-cuba-strikes-as-prelude-to-broader-campaign">Strategists see Cuba strikes as a prelude to a broader campaign</a>
+            <div class='byline small text-muted'>
+            latimes, 
+            <span class="datetime">2026-12-28-19-32-20 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-western-hemisphere.html">Cuba Strike Is Trump&#8217;s Latest Western Hemisphere Power Play</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-19-30-56 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-western-hemisphere.html">Cuba Strike Is Trump&#8217;s Latest Western Hemisphere Power Play</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-19-30-56 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/us/politics/cuba-us-strikes-2028-potential-president-candidates.html">U.S. Strikes on Cuba Divide Potential 2028 Presidential Candidates</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-19-22-46 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/us/politics/cuba-us-strikes-2028-potential-president-candidates.html">U.S. Strikes on Cuba Divide Potential 2028 Presidential Candidates</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-19-22-46 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/us/politics/cuba-us-strikes-2028-potential-president-candidates.html">U.S. Strikes on Cuba Divide Potential 2028 Presidential Candidates</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-19-22-46 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/finance/commodities-futures/gold-falls-amid-expectations-for-more-rate-hikes-58a9f59c?mod=rss_markets_main">Gold Futures Settle Lower As U.S. Dollar, Yields Tick Up</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-28-19-22-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/us-strike-cuba-marco-rubio-florida">Cuba politics are personal for Rubio, and crucial for Florida Republicans.</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-19-21-51 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/us-strike-cuba-marco-rubio-florida">Cuba politics are personal for Rubio, and crucial for Florida Republicans.</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-19-21-51 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/28/us-news/1-shot-dead-1-stabbed-during-wild-brawl-at-florida-strip-club-video/">Wild video shows mass brawl at Florida strip club &#8212; with 1 shot dead, another stabbed</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-28-19-19-12 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/28/us-news/lindsay-clancys-lawyers-unleash-list-of-demands-involving-retrial/">Lindsay Clancy&#8217;s lawyers unleash list of demands involving retrial &#8212; including pink clothing for supporters</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-28-19-19-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/cuba-venezuela-trump-attack.html">Unclear What Comes Next For Cuba&#8217;s Leaders</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-19-18-10 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/cuba-venezuela-trump-attack.html">Unclear What Comes Next For Cuba&#8217;s Leaders</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-19-18-10 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.cbc.ca/news/world/russia-putin-russian-cruise-missile-finland-9.7475785?cmp=rss">Putin apologizes to Finland president for Russian missile incursion, blames technical fault</a>
+            <div class='byline small text-muted'>
+            cbc, 
+            <span class="datetime">2026-12-28-19-13-58 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.cbc.ca/news/world/russia-putin-russian-cruise-missile-finland-9.7475785?cmp=rss">Putin apologizes to Finland president for Russian missile incursion, blames technical fault</a>
+            <div class='byline small text-muted'>
+            cbc, 
+            <span class="datetime">2026-12-28-19-13-58 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html">What to Know About the U.S. Military Strikes on Cuba</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-19-11-02 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html">What to Know About the U.S. Military Strikes on Cuba</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-19-11-02 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/28/us-news/new-yorkers-trash-bad-marriages-bad-dates-and-even-bad-plumbing-at-times-square-event/">New Yorkers trash bad marriages, bad dates and even bad plumbing at Times Square event</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-28-19-09-50 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/28/us-news/cal-state-san-marcos-reports-ninth-alleged-rape-at-the-quad/">Another rape rocks California college as students sound alarm over string of attacks</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-28-19-09-32 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html">Singapore Charges Megaspeed in Nvidia Chip Diversion Case</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-19-03-14 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html">Singapore Charges Megaspeed in Nvidia Chip Diversion Case</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-19-03-14 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/finance/currencies/yen-consolidates-vs-dollar-but-wide-u-s-japan-rate-differential-may-weigh-d08defed?mod=rss_markets_main">Dollar Strengthens After U.S. Attack on Cuba</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-28-19-00-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/28/us-news/ice-arrests-nypd-traffic-cop-charged-in-bombshell-rape-case/">ICE arrests NYPD traffic cop charged in bombshell rape case</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-28-18-59-27 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/28/us-news/ice-arrests-nypd-traffic-cop-charged-in-bombshell-rape-case/">ICE arrests NYPD traffic cop charged in bombshell rape case</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-28-18-59-27 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-targets-terminal.html">Cubans Report Strikes Targeted Industrial Site and Container Terminal</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-18-58-09 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-targets-terminal.html">Cubans Report Strikes Targeted Industrial Site and Container Terminal</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-18-58-09 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/28/us-news/la-mom-with-baby-leads-chp-chase-and-crashes-suv-into-home/">Mom with baby in SUV leads cops on wild chase through LA before crashing into home</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-28-18-55-55 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/cubas-foreign-minister-diplomatic-relations.html">Cuba&#8217;s Foreign Minister Says Leaders Aim for Peace but Will Remain and Fight</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-18-54-25 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/cubas-foreign-minister-diplomatic-relations.html">Cuba&#8217;s Foreign Minister Says Leaders Aim for Peace but Will Remain and Fight</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-18-54-25 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/us/politics/tiktok-settlement-payment.html">Lutnick&#8217;s Department Was Used to Move TikTok Funds to Trump&#8217;s Projects</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-18-52-58 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/us/politics/tiktok-settlement-payment.html">Lutnick&#8217;s Department Was Used to Move TikTok Funds to Trump&#8217;s Projects</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-18-52-58 +0000</span></div>
+            </li>
+        
+
             <li><a href="https://www.nytimes.com/2026/12/28/us/politics/tiktok-settlement-payment.html">Lutnick&#8217;s Department Was Used to Move TikTok Funds to Trump&#8217;s Projects</a>
             <div class='byline small text-muted'>
             nyt, 
@@ -205,13 +1106,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nypost, 
             <span class="datetime">2026-12-28-18-52-19 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military">Live Updates: Trump Claims Cuba Poses &#8216;Direct&#8217; Threat as He Seeks to Justify Attack</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-28-18-49-50 +0000</span></div>
             </li>
         
 
@@ -250,13 +1144,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.wsj.com/politics/national-security/trumps-rationale-that-cuba-posed-drone-threat-to-u-s-draws-scrutiny-613109b1?mod=rss_socialpoliticsfeed">President Trump&#8217;s rationale for Monday&#8217;s attack on Cuba is at odds with the assessments of some current and former officials from his own administration</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-28-18-44-00 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.chicagotribune.com/2026/12/28/cubans-us-havana/">Awoken by the sounds of explosions, Cubans fear what will come next after US attack on Havana</a>
             <div class='byline small text-muted'>
             chitri, 
@@ -271,7 +1158,7 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/28/us-news/ny-marijuana-merchants-want-hundreds-of-local-towns-to-reconsider-their-weed-bans/">NY marijuana merchants want hundreds of local towns to reconsider their weed bans</a>
+            <li><a href="https://nypost.com/2026/12/28/us-news/ny-marijuana-merchants-want-hundreds-of-local-towns-to-reconsider-their-weed-bans/">NY marijuana industry wants hundreds of local towns to reconsider their weed bans</a>
             <div class='byline small text-muted'>
             nypost, 
             <span class="datetime">2026-12-28-18-37-31 +0000</span></div>
@@ -292,20 +1179,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/us-strike-cuba-marco-rubio-florida">Cuba politics are personal for Rubio, and crucial for Florida Republicans.</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-28-18-31-05 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/us-strike-cuba-marco-rubio-florida">Cuba politics are personal for Rubio, and crucial for Florida Republicans.</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-28-18-31-05 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.nytimes.com/2026/12/28/us/frontotemporal-dementia-mutation-linde-jacobs.html">The Killer in the Family Might Help Save Her Life</a>
             <div class='byline small text-muted'>
             nyt, 
@@ -313,38 +1186,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2026/12/28/us/politics/bill-gates-donation-new-nonprofit.html">Bill Gates Has Donated at Least $10 Billion to a New Nonprofit</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-28-18-28-40 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/28/us/politics/bill-gates-donation-new-nonprofit.html">Bill Gates Has Donated at Least $10 Billion to a New Nonprofit</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-28-18-28-40 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://nypost.com/2026/12/28/us-news/dying-dad-heard-desperately-crying-for-help-after-daughter-16-stabbed-him-in-fight-over-phone-cops/">Dying dad heard desperately crying for &#8216;help&#8217; after daughter, 16, stabbed him in fight over phone: cops</a>
             <div class='byline small text-muted'>
             nypost, 
             <span class="datetime">2026-12-28-18-24-42 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/heres-the-latest">Here&#8217;s the latest.</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-28-18-22-54 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/heres-the-latest">Here&#8217;s the latest.</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-28-18-22-54 +0000</span></div>
             </li>
         
 
@@ -404,10 +1249,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss">Trump chose a limited strike on Cuba - but what comes next is unclear</a>
+            <li><a href="https://nypost.com/2026/12/28/us-news/mayor-zohran-mamdani-condemns-trump-administrations-cuba-strike-as-an-act-of-war/">Mayor Zohran Mamdani condemns Trump administration&#8217;s Cuba strike as an &#8216;act of war&#8217;</a>
             <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-28-18-15-46 +0000</span></div>
+            nypost, 
+            <span class="datetime">2026-12-28-18-11-54 +0000</span></div>
             </li>
         
 
@@ -428,7 +1273,7 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <li><a href="https://www.nytimes.com/2026/12/28/world/americas/miami-cuba-strikes-reactions.html">Cuban Americans in Florida Respond With Jubilation to U.S. Strikes</a>
             <div class='byline small text-muted'>
             nyt, 
-            <span class="datetime">2026-12-28-18-11-05 +0000</span></div>
+            <span class="datetime">2026-12-28-18-11-06 +0000</span></div>
             </li>
         
 
@@ -467,38 +1312,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.wsj.com/finance/currencies/yen-consolidates-vs-dollar-but-wide-u-s-japan-rate-differential-may-weigh-d08defed?mod=rss_markets_main">Stronger Dollar Pressures Commodities and Crypto</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-28-17-51-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html">Trump&#8217;s Decision to Strike Cuba Draws Swift Rebukes From Congress</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-28-17-38-38 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html">Trump&#8217;s Decision to Strike Cuba Draws Swift Rebukes From Congress</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-28-17-38-38 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://nypost.com/2026/12/28/us-news/eureka-man-cries-life-is-over-after-setting-girlfriend-on-fire/">California man&#8217;s chilling comment after dousing girlfriend in kerosene and setting her alight</a>
             <div class='byline small text-muted'>
             nypost, 
             <span class="datetime">2026-12-28-17-37-02 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.startribune.com/trump-says-us-has-launched-strikes-on-cubas-drone-and-missile-program/601955749">US strikes naval base in Cuba</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-28-17-35-02 +0000</span></div>
             </li>
         
 
@@ -523,38 +1340,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.startribune.com/minnesota-wild-vegas-golden-knights-score-today-nhl-marcus-foligno-injury-quinn-hughes-stats/601918925">Live: Wild wrap up homestand with matinee vs. Golden Knights</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-28-17-30-00 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.wsj.com/finance/commodities-futures/basic-materials-roundup-market-talk-dd293bd7?mod=rss_markets_main">Basic Materials Roundup: Market Talk</a>
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-12-28-17-28-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/cubas-foreign-minister-diplomatic-relations.html">Cuba&#8217;s Foreign Minister Says Leaders Aim for Peace but Will Remain and Fight</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-28-17-27-57 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/cubas-foreign-minister-diplomatic-relations.html">Cuba&#8217;s Foreign Minister Says Leaders Aim for Peace but Will Remain and Fight</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-28-17-27-57 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/28/us-news/trump-warns-us-may-go-all-the-way-vows-cuba-will-be-free/">Trump warns US &#8216;may go all the way,&#8217; vows Cuba &#8216;will be free&#8217;</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-28-17-25-05 +0000</span></div>
             </li>
         
 
@@ -572,48 +1361,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.wsj.com/finance/stocks/stock-futures-fall-after-trump-says-u-s-struck-cuba-22d7a905?mod=rss_markets_main">Cuba Strike, Chip Bill Send Nasdaq Lower</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-28-17-21-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html">What to Know About the U.S. Military Strikes on Cuba</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-28-17-19-14 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html">What to Know About the U.S. Military Strikes on Cuba</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-28-17-19-14 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-fall-on-warmer-weather-forecasts-4a8aef25?mod=rss_markets_main">U.S. Natural Gas Futures Extend Weather-Driven Losses</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-28-17-19-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/finance/commodities-futures/oil-falls-amid-holiday-thinned-trade-but-may-be-supported-by-mideast-tensions-1971b7ff?mod=rss_markets_main">Oil Prices Turn Lower</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-28-17-04-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/28/business/new-jersey-workers-to-see-more-money-taken-out-of-their-paychecks-starting-jan-1-heres-how-much/">New Jersey workers to see more money taken out of their paychecks starting Jan. 1 &#8212; here&#8217;s how much</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-28-17-03-57 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://nypost.com/2026/12/28/business/new-jersey-workers-to-see-more-money-taken-out-of-their-paychecks-starting-jan-1-heres-how-much/">New Jersey workers to see more money taken out of their paychecks starting Jan. 1 &#8212; here&#8217;s how much</a>
             <div class='byline small text-muted'>
             nypost, 
@@ -628,38 +1375,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/28/us-news/super-el-nino-fueled-noreaster-slams-east-coast/">Powerful nor&#8217;easter slams East Coast, sparking travel disruptions after Christmas storm</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-28-17-01-56 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/28/us/politics/tiktok-settlement-payment.html">Lutnick&#8217;s Department Was Used to Move TikTok Funds to Trump&#8217;s Projects</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-28-17-00-05 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/28/us/politics/tiktok-settlement-payment.html">Lutnick&#8217;s Department Was Used to Move TikTok Funds to Trump&#8217;s Projects</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-28-17-00-05 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://missionlocal.org/2026/12/dewey-crumpler-sonic-lineages-at-the-museum-of-the-african-diaspora/">&#8216;Dewey Crumpler: Sonic Lineages,&#8217; at the Museum of the African Diaspora</a>
             <div class='byline small text-muted'>
             missionlocal, 
             <span class="datetime">2026-12-28-17-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/ckn88ye6e4v5o?at_medium=RSS&at_campaign=rss">'It's bombs, not thunder': Cubans at home and abroad react to US attack</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-28-16-53-59 +0000</span></div>
             </li>
         
 
@@ -684,10 +1403,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/28/us-news/video-appears-to-show-moment-shots-rang-out-at-nj-american-dream-mall/">American Dream Mall shooting &#8216;captured on video&#8217; &#8212; as masked thug opens fire and flees</a>
+            <li><a href="https://www.cbc.ca/news/world/us-strikes-cuba-donroe-doctrine-9.7475552?cmp=rss">What's the 'Donroe Doctrine,' the policy underpinning Trump's Cuba strikes?</a>
             <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-28-16-46-26 +0000</span></div>
+            cbc, 
+            <span class="datetime">2026-12-28-16-43-33 +0000</span></div>
             </li>
         
 
@@ -709,13 +1428,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nyt, 
             <span class="datetime">2026-12-28-16-36-54 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss">Why has the US struck Cuba and what do we know so far?</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-28-16-36-02 +0000</span></div>
             </li>
         
 
@@ -782,13 +1494,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/28/us-news/fidel-castros-exiled-daughter-sends-powerful-message-to-family-still-in-cuba-realize-you-have-lost/">Fidel Castro&#8217;s exiled daughter sends powerful message to family still in Cuba: &#8216;Realize you have lost&#8217;</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-28-16-25-04 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://nypost.com/business/why-your-debt-keeps-growing/">Year-end debt trap: Why your debt keeps growing even after you&#8217;ve cut back on everything</a>
             <div class='byline small text-muted'>
             nypost, 
@@ -803,45 +1508,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/28/us-news/video-shows-california-sikh-temple-mass-shooting-aftermath/">Chaotic video shows aftermath of California Sikh temple mass shooting</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-28-16-21-58 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/28/us-news/stepfather-19-admits-to-killing-3-year-old-stepdaughter-on-christmas-day-police/">Teen confesses to killing &#8216;sweet&#8217; 3-year-old stepdaughter on Christmas: police</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-28-16-19-52 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.wsj.com/business/airlines/cruise-airline-stocks-fall-after-u-s-strike-against-cuba-c20b11ef?mod=pls_whats_news_us_business_f">Cruise, Airline Stocks Fall After U.S. Strike Against Cuba</a>
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-12-28-16-19-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/finance/commodities-futures/oil-rises-after-trump-says-u-s-struck-cuba-3bcc9844?mod=rss_worldnews">Oil Futures Fall as Market Shrugs Off U.S. Strike on Cuba</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-28-16-18-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/finance/commodities-futures/oil-rises-after-trump-says-u-s-struck-cuba-3bcc9844?mod=rss_markets_main">Oil Futures Fall as Market Shrugs Off U.S. Strike on Cuba</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-28-16-18-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/finance/commodities-futures/oil-rises-after-trump-says-u-s-struck-cuba-3bcc9844?mod=pls_whats_news_us_business_f">Oil Futures Fall as Market Shrugs Off U.S. Strike on Cuba</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-28-16-18-00 +0000</span></div>
             </li>
         
 
@@ -853,20 +1523,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
         
 
             <li><a href="https://www.wsj.com/opinion/college-sports-have-forgotten-their-purpose-27ce6b15?mod=rss_usnews">Opinion | College Sports Have Forgotten Their Purpose</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-28-16-14-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/opinion/no-social-security-free-ride-7b573873?mod=rss_usnews">Opinion | No Social Security Free Ride</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-28-16-14-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/opinion/a-3-700-year-old-lesson-for-mayor-mamdani-a34893a6?mod=rss_usnews">Opinion | A 3,700-Year-Old Lesson for Mayor Mamdani</a>
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-12-28-16-14-00 +0000</span></div>
@@ -894,20 +1550,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-targets-terminal.html">Cubans Report Strikes Targeted Industrial Site and Container Terminal</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-28-16-04-06 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-targets-terminal.html">Cubans Report Strikes Targeted Industrial Site and Container Terminal</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-28-16-04-06 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html">Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear</a>
             <div class='byline small text-muted'>
             nyt, 
@@ -919,13 +1561,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nyt, 
             <span class="datetime">2026-12-28-15-58-43 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/28/us-news/us-attacked-cuba-in-bad-weather-to-prevent-civilian-deaths-gen-caine-says/">US attacked Cuba in &#8216;bad weather&#8217; to prevent civilian deaths, Gen. Caine says</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-28-15-49-30 +0000</span></div>
             </li>
         
 
@@ -985,27 +1620,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/28/us-news/cubans-must-be-able-to-choose-their-own-leaders-rubio-says-after-us-strikes/">Cubans &#8216;deserve&#8217; new regime after 68 years under Communism, Rubio says following US attack</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-28-15-20-08 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-western-hemisphere.html">Cuba Strike Is Trump&#8217;s Latest Western Hemisphere Power Play</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-28-15-11-58 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-western-hemisphere.html">Cuba Strike Is Trump&#8217;s Latest Western Hemisphere Power Play</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-28-15-11-58 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://nypost.com/2026/12/28/tech/trumps-china-comments-about-taiwan-chips-spark-policy-debate/">Trump&#8217;s &#8216;made in China&#8217; comments about Taiwan chips spark policy debate</a>
             <div class='byline small text-muted'>
             nypost, 
@@ -1020,31 +1634,17 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/28/tech/trumps-china-comments-about-taiwan-chips-spark-policy-debate/">Trump&#8217;s &#8216;made in China&#8217; comments about Taiwan chips spark policy debate</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-28-15-01-52 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/finance/commodities-futures/gold-falls-amid-expectations-for-more-rate-hikes-58a9f59c?mod=rss_markets_main">Gold, Silver Prices Fall in Post-Holiday Trading</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-28-15-01-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.cbc.ca/news/world/livestory/trump-speaks-us-precision-strike-on-cuba-9.7475609?cmp=rss">Trump defends U.S. strikes on Cuba as UN condemns attack</a>
+            <li><a href="https://www.cbc.ca/news/world/livestory/trump-speaks-us-precision-strike-on-cuba-9.7475609?cmp=rss">U.S. strikes on Cuba draw international condemnation as Trump threatens further action</a>
             <div class='byline small text-muted'>
             cbc, 
             <span class="datetime">2026-12-28-14-57-55 +0000</span></div>
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/28/us-news/rep-ro-khanna-likely-2028-candidate-calls-for-trump-impeachment/">Rep. Ro Khanna, likely 2028 candidate, calls for Trump impeachment</a>
+            <li><a href="https://www.cbc.ca/news/world/livestory/trump-speaks-us-precision-strike-on-cuba-9.7475609?cmp=rss">U.S. strikes on Cuba draw international condemnation as Trump threatens further action</a>
             <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-28-14-57-09 +0000</span></div>
+            cbc, 
+            <span class="datetime">2026-12-28-14-57-55 +0000</span></div>
             </li>
         
 
@@ -1080,13 +1680,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-12-28-14-54-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/28/us-news/delta-plane-with-111-people-on-board-dodges-mid-air-collision-with-private-jet-that-descended-without-permission-faa/">Delta plane with 106 passengers dodges mid-air crash with private jet that descended without permission: FAA</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-28-14-48-02 +0000</span></div>
             </li>
         
 
@@ -1171,13 +1764,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-12-28-14-15-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.cbc.ca/news/world/livestory/trump-speaks-us-precision-strike-on-cuba-9.7475609?cmp=rss">Trump defends U.S. strikes on Cuba as UN condemns attack</a>
-            <div class='byline small text-muted'>
-            cbc, 
-            <span class="datetime">2026-12-28-14-02-46 +0000</span></div>
             </li>
         
 
@@ -1275,7 +1861,7 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <li><a href="https://www.nytimes.com/2026/12/28/business/dealbook/year-in-deals.html">Big Deals Dominated 2026. Can 2027 Repeat That Success?</a>
             <div class='byline small text-muted'>
             nyt, 
-            <span class="datetime">2026-12-28-12-13-50 +0000</span></div>
+            <span class="datetime">2026-12-28-12-13-51 +0000</span></div>
             </li>
         
 
@@ -1356,7 +1942,7 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://missionlocal.org/2026/12/sf-sunset-roast-duck-lam-hoa-thuan/">The roast duck secrets of Lam Hoa Thun</a>
+            <li><a href="https://missionlocal.org/2026/12/sf-sunset-roast-duck-lam-hoa-thuan/">The roast duck secrets of Lam Hoa Thuan</a>
             <div class='byline small text-muted'>
             missionlocal, 
             <span class="datetime">2026-12-28-12-00-00 +0000</span></div>
@@ -1468,7 +2054,7 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.latimes.com/california/story/2026-12-28/series-of-powerful-el-nino-fueled-storms-target-california-we-are-really-in-for-it">A series of powerful El Ni&#241;o-fueled storms target California: 'We are really in for it'</a>
+            <li><a href="https://www.latimes.com/california/story/2026-12-28/series-of-powerful-el-nino-fueled-storms-target-california-we-are-really-in-for-it">A series of powerful El Ni&#241;o-fueled storms targets California: 'We are really in for it'</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-28-11-00-00 +0000</span></div>
@@ -1573,6 +2159,13 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
+            <li><a href="https://www.cbc.ca/news/world/trump-us-cuba-9.7475509?cmp=rss">Trump says the U.S. has carried out a 'precision strike' on Cuba</a>
+            <div class='byline small text-muted'>
+            cbc, 
+            <span class="datetime">2026-12-28-10-29-35 +0000</span></div>
+            </li>
+        
+
             <li><a href="https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-attack-trump.html">Trump Says U.S. Strike on Cuba Targeted &#8216;Large Accumulation&#8217; of Weapons</a>
             <div class='byline small text-muted'>
             nyt, 
@@ -1598,20 +2191,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nyt, 
             <span class="datetime">2026-12-28-10-13-06 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html">Singapore Charges Megaspeed in Nvidia Chip Diversion Case</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-28-10-11-59 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html">Singapore Charges Megaspeed in Nvidia Chip Diversion Case</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-28-10-11-59 +0000</span></div>
             </li>
         
 
@@ -1682,13 +2261,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nyt, 
             <span class="datetime">2026-12-28-10-02-15 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/28/us/texas-legislature-republicans-democrats.html">Republicans in Texas Senate Debate the Future: Bipartisanship or Blockade?</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-28-10-02-04 +0000</span></div>
             </li>
         
 
@@ -1965,20 +2537,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/brazil-russia-swap-leticia-villar-sergey-cherkasov.html">Russia Frees Beach Soccer Star to Return to Brazil</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-28-05-01-09 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/brazil-russia-swap-leticia-villar-sergey-cherkasov.html">Russia Frees Beach Soccer Star to Return to Brazil</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-28-05-01-09 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.latimes.com/business/story/2026-12-27/shooting-at-sikh-temple-in-california-6-hospitalized-suspect-detained">Shooting breaks out amid large gathering at Sikh temple in California: 6 hospitalized</a>
             <div class='byline small text-muted'>
             latimes, 
@@ -2035,7 +2593,7 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.startribune.com/minnesota-dhs-whistleblower-alleges-years-of-retaliation-after-warning-of-fraud-risks/601955433">Minnesota DHS whistleblower alleges years of retaliation after warning of fraud risks</a>
+            <li><a href="https://www.startribune.com/minnesota-dhs-whistleblower-alleges-years-of-retaliation-after-warning-of-fraud-risks/601955433">Minnesota DHS whistleblower alleges years of retaliation, urges others to come forward</a>
             <div class='byline small text-muted'>
             startribune, 
             <span class="datetime">2026-12-28-03-28-24 +0000</span></div>
@@ -2357,13 +2915,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.wsj.com/opinion/diversity-hiring-the-uncomfortable-truth-d36b9a46?mod=rss_usnews">Opinion | Diversity Hiring: The Uncomfortable Truth</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-27-21-44-00 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.wsj.com/opinion/a-judicial-power-grab-threatens-companies-everywhere-f5054913?mod=rss_worldnews">Opinion | A Judicial Power Grab Threatens Companies Everywhere</a>
             <div class='byline small text-muted'>
             wsj, 
@@ -2406,7 +2957,7 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.chicagotribune.com/2026/12/27/indiana-federal-hemp-laws-cause-confusion/">Indiana, federal hemp laws cause confusion for local businesses</a>
+            <li><a href="https://www.chicagotribune.com/2026/12/27/indiana-federal-hemp-laws-cause-confusion/">Indiana and federal hemp laws cause confusion for local businesses</a>
             <div class='byline small text-muted'>
             chitri, 
             <span class="datetime">2026-12-27-21-37-23 +0000</span></div>
@@ -2440,118 +2991,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <span class="datetime">2026-12-27-21-06-46 +0000</span></div>
             </li>
         
-
-            <li><a href="https://www.chicagotribune.com/2026/12/27/chicago-budget-deadlock-deepens-as-aldermen-fail-again-leaving-two-days-to-avert-a-city-shutdown/">Chicago budget deadlock deepens as aldermen fail again, leaving two days to avert a city shutdown</a>
-            <div class='byline small text-muted'>
-            chitri, 
-            <span class="datetime">2026-12-27-20-54-44 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/opinion/does-trump-have-a-plan-for-cuba-5b74c62e?mod=rss_worldnews">Opinion | Does Trump Have a Plan for Cuba?</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-27-20-51-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/opinion/a-proxy-adviser-conflict-exposed-1d67ff08?mod=rss_markets_main">Opinion | A Proxy Adviser Conflict Exposed</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-27-20-45-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/opinion/a-proxy-adviser-conflict-exposed-1d67ff08?mod=pls_whats_news_us_business_f">Opinion | A Proxy Adviser Conflict Exposed</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-27-20-45-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/opinion/merry-christmas-from-vladimir-putin-4332b653?mod=rss_worldnews">Opinion | Merry Christmas From Vladimir Putin</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-27-20-43-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/27/us-news/democratic-blue-tsunami-sends-unvetted-lawmakers-to-congress-next-week-including-one-who-had-to-google-his-salary/">Democratic &#8216;blue tsunami&#8217; sends &#8216;unvetted&#8217; lawmakers to Congress next week &#8212; including one who had to Google his salary</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-27-20-40-35 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.latimes.com/california/story/2026-12-27/driver-arrested-in-south-los-angeles-hit-and-run-crash">Driver arrested after South L.A. hit-and-run crash left two dead, a third injured</a>
-            <div class='byline small text-muted'>
-            latimes, 
-            <span class="datetime">2026-12-27-20-40-28 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/opinion/rhode-island-pension-reform-02ab2e89?mod=rss_markets_main">Opinion | Rhode Island&#8217;s Pension Reform Success</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-27-20-40-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/politics/policy/trump-plans-ban-on-money-sent-to-somalia-3d8b97a5?mod=rss_socialpoliticsfeed">The Trump administration plans to ban remittance payments to Somalia by Somali immigrants living in the U.S.</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-27-20-39-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/27/us-news/prices-are-set-to-skyrocket-in-2027-and-companies-expect-you-to-just-suck-it-up/">Prices are set to skyrocket in 2027 &#8212; and companies expect you to just suck it up</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-27-20-32-26 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/world/2026/12/27/cubas-president-says-any-us-attack-would-be-unjustifiable/">Cuba&#8217;s president says any U.S. attack &#8216;would be unjustifiable&#8217;</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-27-20-30-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/27/us-news/putin-gushes-over-chemistry-with-trump-as-questions-swirl-over-russia-sabotage/">Putin gushes over &#8216;chemistry&#8217; with Trump &#8212; as questions swirl over Russia sabotage</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-27-20-25-02 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.chicagotribune.com/2026/12/27/ring-in-the-new-year-with-higher-tolls-as-57-rate-hike-set-to-begin/">Ring in the New Year with higher tolls, as 57% rate hike set to kick in</a>
-            <div class='byline small text-muted'>
-            chitri, 
-            <span class="datetime">2026-12-27-20-21-21 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/27/business/hunter-college-art-art-history-department-signs-15-year-renewal-at-205-hudson-st/">Hunter College Art & Art History Department signs 15-year renewal at 205 Hudson St.</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-27-20-19-42 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.latimes.com/california/story/2026-12-27/new-california-law-targets-veterans-claim-sharks-bans-fees-for-va">New California law targets veterans 'claim sharks,' bans fees for VA</a>
-            <div class='byline small text-muted'>
-            latimes, 
-            <span class="datetime">2026-12-27-20-14-08 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.chicagotribune.com/2026/12/27/tensions-cuba-usa-2026/">Here&#8217;s what to know about the US military strikes on Cuba</a>
-            <div class='byline small text-muted'>
-            chitri, 
-            <span class="datetime">2026-12-27-20-14-05 +0000</span></div>
-            </li>
-        
     </ul>
 </div>
 
@@ -2559,6 +2998,601 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
     <h2>All 7d</h2>
     <ul>
         
+            <li><a href="https://www.nytimes.com/2026/12/28/world/cuba-us-strikes-trump-bangladesh.html">What Trump Wants in Cuba</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-20-52-13 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military">Live Updates: Trump Claims U.S. Faced &#8216;Direct&#8217; Threat While Warning Cuba&#8217;s Leaders</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-20-51-07 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/cuba-us-military-strikes-drones-retaliation.html">Outgunned and Alone, Cuba Has Little Ability to Retaliate After U.S. Strikes</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-20-51-05 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/cuba-us-military-strikes-drones-retaliation.html">Outgunned and Alone, Cuba Has Little Ability to Retaliate After U.S. Strikes</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-20-51-05 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.startribune.com/trump-says-us-has-launched-strikes-on-cubas-drone-and-missile-program/601955749">US strikes Cuba in a major escalation leading to a diplomatic rupture</a>
+            <div class='byline small text-muted'>
+            startribune, 
+            <span class="datetime">2026-12-28-20-50-15 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/heres-the-latest">Here&#8217;s the latest.</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-20-49-29 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/heres-the-latest">Here&#8217;s the latest.</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-20-49-29 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.startribune.com/minnesota-wild-vegas-golden-knights-score-today-nhl-marcus-foligno-injury-quinn-hughes-stats/601918925">Live: Wild in control vs. Golden Knights thanks to rookie&#8217;s first NHL goal</a>
+            <div class='byline small text-muted'>
+            startribune, 
+            <span class="datetime">2026-12-28-20-49-07 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html">Trump&#8217;s Decision to Strike Cuba Draws Swift Rebukes From Congress</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-20-48-11 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html">Trump&#8217;s Decision to Strike Cuba Draws Swift Rebukes From Congress</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-20-48-11 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/28/us-news/trump-teases-new-case-against-ex-venezuela-dictator-maduro-hours-after-us-attack-on-cuba/">Trump teases new case against ex-Venezuela dictator Maduro hours after US attack on Cuba</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-28-20-47-36 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/28/us-news/trump-teases-new-case-against-ex-venezuela-dictator-maduro-hours-after-us-attack-on-cuba/">Trump teases new case against ex-Venezuela dictator Maduro hours after US attack on Cuba</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-28-20-47-36 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/28/us-news/trump-teases-new-case-against-ex-venezuela-dictator-maduro-hours-after-us-attack-on-cuba/">Trump teases new case against ex-Venezuela dictator Maduro hours after US attack on Cuba</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-28-20-47-36 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/28/us-news/mamdani-paying-private-firm-17-3m-to-get-homeless-off-street-during-cold-spells-in-sharp-reversal-from-just-a-month-ago/">Mamdani paying private firm $17.3M to get homeless off street during cold spells &#8212; in sharp reversal from just a month ago</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-28-20-39-58 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/brazil-russia-swap-leticia-villar-sergey-cherkasov.html">Russia Frees Beach Soccer Star to Return to Brazil</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-20-37-07 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/brazil-russia-swap-leticia-villar-sergey-cherkasov.html">Russia Frees Beach Soccer Star to Return to Brazil</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-20-37-07 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/28/us-news/california-families-despair-as-theyre-forced-out-of-hotels-after-toxic-landfill-explosion/">California families despair as they&#8217;re forced out of hotels after toxic landfill explosion</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-28-20-32-30 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/opinion/third-country-deportations-are-lawful-and-necessary-66b9e13f?mod=rss_worldnews">Opinion | Third-Country Deportations Are Lawful and Necessary</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-28-20-31-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/opinion/third-country-deportations-are-lawful-and-necessary-66b9e13f?mod=rss_usnews">Opinion | Third-Country Deportations Are Lawful and Necessary</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-28-20-31-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/opinion/does-your-baby-need-diaper-insurance-c722b87c?mod=rss_usnews">Opinion | Does Your Baby Need Diaper Insurance?</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-28-20-30-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss">Why has the US struck Cuba and what do we know so far?</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-28-20-28-25 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/opinion/to-build-a-talent-pool-start-early-6aa79bc2?mod=rss_usnews">Opinion | To Build a Talent Pool, Start Early</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-28-20-28-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/finance/commodities-futures/oil-falls-amid-holiday-thinned-trade-but-may-be-supported-by-mideast-tensions-1971b7ff?mod=rss_markets_main">Oil Settles Lower With Little Impact From U.S. Strikes on Cuba</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-28-20-24-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/28/business/biggest-us-childrens-clothing-chain-closes-california-stores/">Biggest US children&#8217;s clothing chain closes 40 stores after 161-year run, including California stores</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-28-20-22-57 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-fall-on-warmer-weather-forecasts-4a8aef25?mod=rss_markets_main">U.S. Natural Gas Sinks as Weather Outlook Hits Expected Demand</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-28-20-22-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/finance/commodities-futures/oil-rises-after-trump-says-u-s-struck-cuba-3bcc9844?mod=rss_worldnews">Oil Futures Fall as Market Shrugs Off U.S. Strike on Cuba</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-28-20-21-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/finance/commodities-futures/oil-rises-after-trump-says-u-s-struck-cuba-3bcc9844?mod=rss_markets_main">Oil Futures Fall as Market Shrugs Off U.S. Strike on Cuba</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-28-20-21-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/finance/commodities-futures/oil-rises-after-trump-says-u-s-struck-cuba-3bcc9844?mod=pls_whats_news_us_business_f">Oil Futures Fall as Market Shrugs Off U.S. Strike on Cuba</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-28-20-21-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.washingtonpost.com/world/2026/12/28/timeline-turbulent-relations-that-preceded-us-attack-cuba/">A timeline of the turbulent relations that preceded U.S. attack on Cuba</a>
+            <div class='byline small text-muted'>
+            wapo, 
+            <span class="datetime">2026-12-28-20-17-36 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/us/texas-legislature-republicans-democrats.html">Republicans in Texas Senate Debate the Future: Bipartisanship or Blockade?</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-20-14-31 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/ckn88ye6e4v5o?at_medium=RSS&at_campaign=rss">'It's bombs, not thunder': Cubans at home and abroad react to US attack</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-28-20-14-24 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss">Trump chose a limited strike on Cuba - but what comes next is unclear</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2026-12-28-20-12-48 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/28/us-news/husband-and-wife-duo-turn-san-diego-home-into-burger-restaurant/">Husband-and-wife duo turn California home into burger joint &#8212; with a bold claim about their patties</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-28-20-10-25 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.washingtonpost.com/world/2026/12/28/singapore-charges-megaspeed-case-linked-nvidia-chip-smuggling/">Singapore charges Megaspeed in case linked to Nvidia chip smuggling</a>
+            <div class='byline small text-muted'>
+            wapo, 
+            <span class="datetime">2026-12-28-20-00-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html">Trump&#8217;s Remarks on Taiwan Hint at Major Policy Change</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-19-57-29 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html">Trump&#8217;s Remarks on Taiwan Hint at Major Policy Change</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-19-57-29 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html">Trump&#8217;s Remarks on Taiwan Hint at Major Policy Change</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-19-57-29 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html">Trump&#8217;s Remarks on Taiwan Hint at Major Policy Change</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-19-57-29 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html">Visual Analysis Undercuts Trump&#8217;s Claim That Cuban Drones Were a Threat</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-19-55-37 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html">Visual Analysis Undercuts Trump&#8217;s Claim That Cuban Drones Were a Threat</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-19-55-37 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-trump-latin-america.html">Strikes on Cuba Highlight Latin America&#8217;s Split Over U.S. Policy</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-19-55-18 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-trump-latin-america.html">Strikes on Cuba Highlight Latin America&#8217;s Split Over U.S. Policy</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-19-55-18 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.washingtonpost.com/politics/2026/12/28/trump-administration-asks-supreme-court-allow-overhaul-homeless-policy/">Trump administration asks Supreme Court to allow overhaul of homeless policy</a>
+            <div class='byline small text-muted'>
+            wapo, 
+            <span class="datetime">2026-12-28-19-53-44 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.washingtonpost.com/politics/2026/12/28/trump-administration-asks-supreme-court-allow-overhaul-homeless-policy/">Trump administration asks Supreme Court to allow overhaul of homeless policy</a>
+            <div class='byline small text-muted'>
+            wapo, 
+            <span class="datetime">2026-12-28-19-53-44 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/politics/national-security/trumps-rationale-that-cuba-posed-drone-threat-to-u-s-draws-scrutiny-613109b1?mod=rss_socialpoliticsfeed">President Trump&#8217;s rationale for Monday&#8217;s attack on Cuba is at odds with the assessments of some current and former officials from his own administration</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-28-19-49-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/finance/stocks/stock-futures-fall-after-trump-says-u-s-struck-cuba-22d7a905?mod=rss_markets_main">Nasdaq Sent Lower By Cuba Strike, Chip Bill</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-28-19-49-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/28/us-news/long-island-casino-opens-new-210m-expansion-featuring-bigger-floor-twice-the-games/">Long Island casino opens new $210M expansion featuring bigger floor, twice the games</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-28-19-43-50 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/us/politics/cuba-attack-civilian-casualties.html">U.S. Tried to Limit Civilian Risk in Cuba Attack, Pentagon Leader Says</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-19-39-54 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/us/politics/cuba-attack-civilian-casualties.html">U.S. Tried to Limit Civilian Risk in Cuba Attack, Pentagon Leader Says</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-19-39-54 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/us/politics/bill-gates-donation-new-nonprofit.html">Bill Gates Has Donated at Least $10 Billion to a New Nonprofit</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-19-38-43 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/us/politics/bill-gates-donation-new-nonprofit.html">Bill Gates Has Donated at Least $10 Billion to a New Nonprofit</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-19-38-43 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/28/business/major-budget-airline-pulls-out-of-chicago-just-days-into-the-new-year/">Major budget airline to pull out of Chicago just days into the new year</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-28-19-38-21 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/28/business/gold-prices-on-track-for-worst-year-in-over-a-decade-heres-where-they-could-go-in-2027/">Gold prices on track for worst year in over a decade &#8212; here&#8217;s where they could go in 2027</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-28-19-38-14 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/28/us-news/el-segundo-hotel-carbon-monoxide-leak-leaves-18-sick/">Suspected poisoning at California beach hotel sickens 18 guests, including kids</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-28-19-35-19 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.latimes.com/politics/story/2026-12-28/strategists-see-cuba-strikes-as-prelude-to-broader-campaign">Strategists see Cuba strikes as a prelude to a broader campaign</a>
+            <div class='byline small text-muted'>
+            latimes, 
+            <span class="datetime">2026-12-28-19-32-20 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-western-hemisphere.html">Cuba Strike Is Trump&#8217;s Latest Western Hemisphere Power Play</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-19-30-56 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-western-hemisphere.html">Cuba Strike Is Trump&#8217;s Latest Western Hemisphere Power Play</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-19-30-56 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/us/politics/cuba-us-strikes-2028-potential-president-candidates.html">U.S. Strikes on Cuba Divide Potential 2028 Presidential Candidates</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-19-22-46 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/us/politics/cuba-us-strikes-2028-potential-president-candidates.html">U.S. Strikes on Cuba Divide Potential 2028 Presidential Candidates</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-19-22-46 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/us/politics/cuba-us-strikes-2028-potential-president-candidates.html">U.S. Strikes on Cuba Divide Potential 2028 Presidential Candidates</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-19-22-46 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/finance/commodities-futures/gold-falls-amid-expectations-for-more-rate-hikes-58a9f59c?mod=rss_markets_main">Gold Futures Settle Lower As U.S. Dollar, Yields Tick Up</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-28-19-22-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/us-strike-cuba-marco-rubio-florida">Cuba politics are personal for Rubio, and crucial for Florida Republicans.</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-19-21-51 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/us-strike-cuba-marco-rubio-florida">Cuba politics are personal for Rubio, and crucial for Florida Republicans.</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-19-21-51 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/28/us-news/1-shot-dead-1-stabbed-during-wild-brawl-at-florida-strip-club-video/">Wild video shows mass brawl at Florida strip club &#8212; with 1 shot dead, another stabbed</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-28-19-19-12 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/28/us-news/lindsay-clancys-lawyers-unleash-list-of-demands-involving-retrial/">Lindsay Clancy&#8217;s lawyers unleash list of demands involving retrial &#8212; including pink clothing for supporters</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-28-19-19-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/cuba-venezuela-trump-attack.html">Unclear What Comes Next For Cuba&#8217;s Leaders</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-19-18-10 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/cuba-venezuela-trump-attack.html">Unclear What Comes Next For Cuba&#8217;s Leaders</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-19-18-10 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.cbc.ca/news/world/russia-putin-russian-cruise-missile-finland-9.7475785?cmp=rss">Putin apologizes to Finland president for Russian missile incursion, blames technical fault</a>
+            <div class='byline small text-muted'>
+            cbc, 
+            <span class="datetime">2026-12-28-19-13-58 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.cbc.ca/news/world/russia-putin-russian-cruise-missile-finland-9.7475785?cmp=rss">Putin apologizes to Finland president for Russian missile incursion, blames technical fault</a>
+            <div class='byline small text-muted'>
+            cbc, 
+            <span class="datetime">2026-12-28-19-13-58 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html">What to Know About the U.S. Military Strikes on Cuba</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-19-11-02 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html">What to Know About the U.S. Military Strikes on Cuba</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-19-11-02 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/28/us-news/new-yorkers-trash-bad-marriages-bad-dates-and-even-bad-plumbing-at-times-square-event/">New Yorkers trash bad marriages, bad dates and even bad plumbing at Times Square event</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-28-19-09-50 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/28/us-news/cal-state-san-marcos-reports-ninth-alleged-rape-at-the-quad/">Another rape rocks California college as students sound alarm over string of attacks</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-28-19-09-32 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html">Singapore Charges Megaspeed in Nvidia Chip Diversion Case</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-19-03-14 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html">Singapore Charges Megaspeed in Nvidia Chip Diversion Case</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-19-03-14 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/finance/currencies/yen-consolidates-vs-dollar-but-wide-u-s-japan-rate-differential-may-weigh-d08defed?mod=rss_markets_main">Dollar Strengthens After U.S. Attack on Cuba</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-28-19-00-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/28/us-news/ice-arrests-nypd-traffic-cop-charged-in-bombshell-rape-case/">ICE arrests NYPD traffic cop charged in bombshell rape case</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-28-18-59-27 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/28/us-news/ice-arrests-nypd-traffic-cop-charged-in-bombshell-rape-case/">ICE arrests NYPD traffic cop charged in bombshell rape case</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-28-18-59-27 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-targets-terminal.html">Cubans Report Strikes Targeted Industrial Site and Container Terminal</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-18-58-09 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-targets-terminal.html">Cubans Report Strikes Targeted Industrial Site and Container Terminal</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-18-58-09 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/28/us-news/la-mom-with-baby-leads-chp-chase-and-crashes-suv-into-home/">Mom with baby in SUV leads cops on wild chase through LA before crashing into home</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-28-18-55-55 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/cubas-foreign-minister-diplomatic-relations.html">Cuba&#8217;s Foreign Minister Says Leaders Aim for Peace but Will Remain and Fight</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-18-54-25 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/cubas-foreign-minister-diplomatic-relations.html">Cuba&#8217;s Foreign Minister Says Leaders Aim for Peace but Will Remain and Fight</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-18-54-25 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/us/politics/tiktok-settlement-payment.html">Lutnick&#8217;s Department Was Used to Move TikTok Funds to Trump&#8217;s Projects</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-18-52-58 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/us/politics/tiktok-settlement-payment.html">Lutnick&#8217;s Department Was Used to Move TikTok Funds to Trump&#8217;s Projects</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-28-18-52-58 +0000</span></div>
+            </li>
+        
+
             <li><a href="https://www.nytimes.com/2026/12/28/us/politics/tiktok-settlement-payment.html">Lutnick&#8217;s Department Was Used to Move TikTok Funds to Trump&#8217;s Projects</a>
             <div class='byline small text-muted'>
             nyt, 
@@ -2570,13 +3604,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nypost, 
             <span class="datetime">2026-12-28-18-52-19 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military">Live Updates: Trump Claims Cuba Poses &#8216;Direct&#8217; Threat as He Seeks to Justify Attack</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-28-18-49-50 +0000</span></div>
             </li>
         
 
@@ -2615,13 +3642,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.wsj.com/politics/national-security/trumps-rationale-that-cuba-posed-drone-threat-to-u-s-draws-scrutiny-613109b1?mod=rss_socialpoliticsfeed">President Trump&#8217;s rationale for Monday&#8217;s attack on Cuba is at odds with the assessments of some current and former officials from his own administration</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-28-18-44-00 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.chicagotribune.com/2026/12/28/cubans-us-havana/">Awoken by the sounds of explosions, Cubans fear what will come next after US attack on Havana</a>
             <div class='byline small text-muted'>
             chitri, 
@@ -2636,7 +3656,7 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/28/us-news/ny-marijuana-merchants-want-hundreds-of-local-towns-to-reconsider-their-weed-bans/">NY marijuana merchants want hundreds of local towns to reconsider their weed bans</a>
+            <li><a href="https://nypost.com/2026/12/28/us-news/ny-marijuana-merchants-want-hundreds-of-local-towns-to-reconsider-their-weed-bans/">NY marijuana industry wants hundreds of local towns to reconsider their weed bans</a>
             <div class='byline small text-muted'>
             nypost, 
             <span class="datetime">2026-12-28-18-37-31 +0000</span></div>
@@ -2657,20 +3677,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/us-strike-cuba-marco-rubio-florida">Cuba politics are personal for Rubio, and crucial for Florida Republicans.</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-28-18-31-05 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/us-strike-cuba-marco-rubio-florida">Cuba politics are personal for Rubio, and crucial for Florida Republicans.</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-28-18-31-05 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.nytimes.com/2026/12/28/us/frontotemporal-dementia-mutation-linde-jacobs.html">The Killer in the Family Might Help Save Her Life</a>
             <div class='byline small text-muted'>
             nyt, 
@@ -2678,38 +3684,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2026/12/28/us/politics/bill-gates-donation-new-nonprofit.html">Bill Gates Has Donated at Least $10 Billion to a New Nonprofit</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-28-18-28-40 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/28/us/politics/bill-gates-donation-new-nonprofit.html">Bill Gates Has Donated at Least $10 Billion to a New Nonprofit</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-28-18-28-40 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://nypost.com/2026/12/28/us-news/dying-dad-heard-desperately-crying-for-help-after-daughter-16-stabbed-him-in-fight-over-phone-cops/">Dying dad heard desperately crying for &#8216;help&#8217; after daughter, 16, stabbed him in fight over phone: cops</a>
             <div class='byline small text-muted'>
             nypost, 
             <span class="datetime">2026-12-28-18-24-42 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/heres-the-latest">Here&#8217;s the latest.</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-28-18-22-54 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/heres-the-latest">Here&#8217;s the latest.</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-28-18-22-54 +0000</span></div>
             </li>
         
 
@@ -2769,10 +3747,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss">Trump chose a limited strike on Cuba - but what comes next is unclear</a>
+            <li><a href="https://nypost.com/2026/12/28/us-news/mayor-zohran-mamdani-condemns-trump-administrations-cuba-strike-as-an-act-of-war/">Mayor Zohran Mamdani condemns Trump administration&#8217;s Cuba strike as an &#8216;act of war&#8217;</a>
             <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-28-18-15-46 +0000</span></div>
+            nypost, 
+            <span class="datetime">2026-12-28-18-11-54 +0000</span></div>
             </li>
         
 
@@ -2793,7 +3771,7 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <li><a href="https://www.nytimes.com/2026/12/28/world/americas/miami-cuba-strikes-reactions.html">Cuban Americans in Florida Respond With Jubilation to U.S. Strikes</a>
             <div class='byline small text-muted'>
             nyt, 
-            <span class="datetime">2026-12-28-18-11-05 +0000</span></div>
+            <span class="datetime">2026-12-28-18-11-06 +0000</span></div>
             </li>
         
 
@@ -2832,38 +3810,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.wsj.com/finance/currencies/yen-consolidates-vs-dollar-but-wide-u-s-japan-rate-differential-may-weigh-d08defed?mod=rss_markets_main">Stronger Dollar Pressures Commodities and Crypto</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-28-17-51-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html">Trump&#8217;s Decision to Strike Cuba Draws Swift Rebukes From Congress</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-28-17-38-38 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html">Trump&#8217;s Decision to Strike Cuba Draws Swift Rebukes From Congress</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-28-17-38-38 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://nypost.com/2026/12/28/us-news/eureka-man-cries-life-is-over-after-setting-girlfriend-on-fire/">California man&#8217;s chilling comment after dousing girlfriend in kerosene and setting her alight</a>
             <div class='byline small text-muted'>
             nypost, 
             <span class="datetime">2026-12-28-17-37-02 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.startribune.com/trump-says-us-has-launched-strikes-on-cubas-drone-and-missile-program/601955749">US strikes naval base in Cuba</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-28-17-35-02 +0000</span></div>
             </li>
         
 
@@ -2888,38 +3838,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.startribune.com/minnesota-wild-vegas-golden-knights-score-today-nhl-marcus-foligno-injury-quinn-hughes-stats/601918925">Live: Wild wrap up homestand with matinee vs. Golden Knights</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-28-17-30-00 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.wsj.com/finance/commodities-futures/basic-materials-roundup-market-talk-dd293bd7?mod=rss_markets_main">Basic Materials Roundup: Market Talk</a>
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-12-28-17-28-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/cubas-foreign-minister-diplomatic-relations.html">Cuba&#8217;s Foreign Minister Says Leaders Aim for Peace but Will Remain and Fight</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-28-17-27-57 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/cubas-foreign-minister-diplomatic-relations.html">Cuba&#8217;s Foreign Minister Says Leaders Aim for Peace but Will Remain and Fight</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-28-17-27-57 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/28/us-news/trump-warns-us-may-go-all-the-way-vows-cuba-will-be-free/">Trump warns US &#8216;may go all the way,&#8217; vows Cuba &#8216;will be free&#8217;</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-28-17-25-05 +0000</span></div>
             </li>
         
 
@@ -2937,48 +3859,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.wsj.com/finance/stocks/stock-futures-fall-after-trump-says-u-s-struck-cuba-22d7a905?mod=rss_markets_main">Cuba Strike, Chip Bill Send Nasdaq Lower</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-28-17-21-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html">What to Know About the U.S. Military Strikes on Cuba</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-28-17-19-14 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html">What to Know About the U.S. Military Strikes on Cuba</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-28-17-19-14 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-fall-on-warmer-weather-forecasts-4a8aef25?mod=rss_markets_main">U.S. Natural Gas Futures Extend Weather-Driven Losses</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-28-17-19-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/finance/commodities-futures/oil-falls-amid-holiday-thinned-trade-but-may-be-supported-by-mideast-tensions-1971b7ff?mod=rss_markets_main">Oil Prices Turn Lower</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-28-17-04-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/28/business/new-jersey-workers-to-see-more-money-taken-out-of-their-paychecks-starting-jan-1-heres-how-much/">New Jersey workers to see more money taken out of their paychecks starting Jan. 1 &#8212; here&#8217;s how much</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-28-17-03-57 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://nypost.com/2026/12/28/business/new-jersey-workers-to-see-more-money-taken-out-of-their-paychecks-starting-jan-1-heres-how-much/">New Jersey workers to see more money taken out of their paychecks starting Jan. 1 &#8212; here&#8217;s how much</a>
             <div class='byline small text-muted'>
             nypost, 
@@ -2993,38 +3873,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/28/us-news/super-el-nino-fueled-noreaster-slams-east-coast/">Powerful nor&#8217;easter slams East Coast, sparking travel disruptions after Christmas storm</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-28-17-01-56 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/28/us/politics/tiktok-settlement-payment.html">Lutnick&#8217;s Department Was Used to Move TikTok Funds to Trump&#8217;s Projects</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-28-17-00-05 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/28/us/politics/tiktok-settlement-payment.html">Lutnick&#8217;s Department Was Used to Move TikTok Funds to Trump&#8217;s Projects</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-28-17-00-05 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://missionlocal.org/2026/12/dewey-crumpler-sonic-lineages-at-the-museum-of-the-african-diaspora/">&#8216;Dewey Crumpler: Sonic Lineages,&#8217; at the Museum of the African Diaspora</a>
             <div class='byline small text-muted'>
             missionlocal, 
             <span class="datetime">2026-12-28-17-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/ckn88ye6e4v5o?at_medium=RSS&at_campaign=rss">'It's bombs, not thunder': Cubans at home and abroad react to US attack</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-28-16-53-59 +0000</span></div>
             </li>
         
 
@@ -3049,10 +3901,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/28/us-news/video-appears-to-show-moment-shots-rang-out-at-nj-american-dream-mall/">American Dream Mall shooting &#8216;captured on video&#8217; &#8212; as masked thug opens fire and flees</a>
+            <li><a href="https://www.cbc.ca/news/world/us-strikes-cuba-donroe-doctrine-9.7475552?cmp=rss">What's the 'Donroe Doctrine,' the policy underpinning Trump's Cuba strikes?</a>
             <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-28-16-46-26 +0000</span></div>
+            cbc, 
+            <span class="datetime">2026-12-28-16-43-33 +0000</span></div>
             </li>
         
 
@@ -3074,13 +3926,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nyt, 
             <span class="datetime">2026-12-28-16-36-54 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss">Why has the US struck Cuba and what do we know so far?</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-28-16-36-02 +0000</span></div>
             </li>
         
 
@@ -3147,13 +3992,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/28/us-news/fidel-castros-exiled-daughter-sends-powerful-message-to-family-still-in-cuba-realize-you-have-lost/">Fidel Castro&#8217;s exiled daughter sends powerful message to family still in Cuba: &#8216;Realize you have lost&#8217;</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-28-16-25-04 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://nypost.com/business/why-your-debt-keeps-growing/">Year-end debt trap: Why your debt keeps growing even after you&#8217;ve cut back on everything</a>
             <div class='byline small text-muted'>
             nypost, 
@@ -3168,45 +4006,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/28/us-news/video-shows-california-sikh-temple-mass-shooting-aftermath/">Chaotic video shows aftermath of California Sikh temple mass shooting</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-28-16-21-58 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/28/us-news/stepfather-19-admits-to-killing-3-year-old-stepdaughter-on-christmas-day-police/">Teen confesses to killing &#8216;sweet&#8217; 3-year-old stepdaughter on Christmas: police</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-28-16-19-52 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.wsj.com/business/airlines/cruise-airline-stocks-fall-after-u-s-strike-against-cuba-c20b11ef?mod=pls_whats_news_us_business_f">Cruise, Airline Stocks Fall After U.S. Strike Against Cuba</a>
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-12-28-16-19-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/finance/commodities-futures/oil-rises-after-trump-says-u-s-struck-cuba-3bcc9844?mod=rss_worldnews">Oil Futures Fall as Market Shrugs Off U.S. Strike on Cuba</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-28-16-18-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/finance/commodities-futures/oil-rises-after-trump-says-u-s-struck-cuba-3bcc9844?mod=rss_markets_main">Oil Futures Fall as Market Shrugs Off U.S. Strike on Cuba</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-28-16-18-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/finance/commodities-futures/oil-rises-after-trump-says-u-s-struck-cuba-3bcc9844?mod=pls_whats_news_us_business_f">Oil Futures Fall as Market Shrugs Off U.S. Strike on Cuba</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-28-16-18-00 +0000</span></div>
             </li>
         
 
@@ -3218,20 +4021,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
         
 
             <li><a href="https://www.wsj.com/opinion/college-sports-have-forgotten-their-purpose-27ce6b15?mod=rss_usnews">Opinion | College Sports Have Forgotten Their Purpose</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-28-16-14-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/opinion/no-social-security-free-ride-7b573873?mod=rss_usnews">Opinion | No Social Security Free Ride</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-28-16-14-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/opinion/a-3-700-year-old-lesson-for-mayor-mamdani-a34893a6?mod=rss_usnews">Opinion | A 3,700-Year-Old Lesson for Mayor Mamdani</a>
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-12-28-16-14-00 +0000</span></div>
@@ -3259,20 +4048,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-targets-terminal.html">Cubans Report Strikes Targeted Industrial Site and Container Terminal</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-28-16-04-06 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-targets-terminal.html">Cubans Report Strikes Targeted Industrial Site and Container Terminal</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-28-16-04-06 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html">Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear</a>
             <div class='byline small text-muted'>
             nyt, 
@@ -3284,13 +4059,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nyt, 
             <span class="datetime">2026-12-28-15-58-43 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/28/us-news/us-attacked-cuba-in-bad-weather-to-prevent-civilian-deaths-gen-caine-says/">US attacked Cuba in &#8216;bad weather&#8217; to prevent civilian deaths, Gen. Caine says</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-28-15-49-30 +0000</span></div>
             </li>
         
 
@@ -3350,27 +4118,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/28/us-news/cubans-must-be-able-to-choose-their-own-leaders-rubio-says-after-us-strikes/">Cubans &#8216;deserve&#8217; new regime after 68 years under Communism, Rubio says following US attack</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-28-15-20-08 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-western-hemisphere.html">Cuba Strike Is Trump&#8217;s Latest Western Hemisphere Power Play</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-28-15-11-58 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-western-hemisphere.html">Cuba Strike Is Trump&#8217;s Latest Western Hemisphere Power Play</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-28-15-11-58 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://nypost.com/2026/12/28/tech/trumps-china-comments-about-taiwan-chips-spark-policy-debate/">Trump&#8217;s &#8216;made in China&#8217; comments about Taiwan chips spark policy debate</a>
             <div class='byline small text-muted'>
             nypost, 
@@ -3385,31 +4132,17 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/28/tech/trumps-china-comments-about-taiwan-chips-spark-policy-debate/">Trump&#8217;s &#8216;made in China&#8217; comments about Taiwan chips spark policy debate</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-28-15-01-52 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/finance/commodities-futures/gold-falls-amid-expectations-for-more-rate-hikes-58a9f59c?mod=rss_markets_main">Gold, Silver Prices Fall in Post-Holiday Trading</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-28-15-01-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.cbc.ca/news/world/livestory/trump-speaks-us-precision-strike-on-cuba-9.7475609?cmp=rss">Trump defends U.S. strikes on Cuba as UN condemns attack</a>
+            <li><a href="https://www.cbc.ca/news/world/livestory/trump-speaks-us-precision-strike-on-cuba-9.7475609?cmp=rss">U.S. strikes on Cuba draw international condemnation as Trump threatens further action</a>
             <div class='byline small text-muted'>
             cbc, 
             <span class="datetime">2026-12-28-14-57-55 +0000</span></div>
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/28/us-news/rep-ro-khanna-likely-2028-candidate-calls-for-trump-impeachment/">Rep. Ro Khanna, likely 2028 candidate, calls for Trump impeachment</a>
+            <li><a href="https://www.cbc.ca/news/world/livestory/trump-speaks-us-precision-strike-on-cuba-9.7475609?cmp=rss">U.S. strikes on Cuba draw international condemnation as Trump threatens further action</a>
             <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-28-14-57-09 +0000</span></div>
+            cbc, 
+            <span class="datetime">2026-12-28-14-57-55 +0000</span></div>
             </li>
         
 
@@ -3445,13 +4178,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-12-28-14-54-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/28/us-news/delta-plane-with-111-people-on-board-dodges-mid-air-collision-with-private-jet-that-descended-without-permission-faa/">Delta plane with 106 passengers dodges mid-air crash with private jet that descended without permission: FAA</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-28-14-48-02 +0000</span></div>
             </li>
         
 
@@ -3536,13 +4262,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-12-28-14-15-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.cbc.ca/news/world/livestory/trump-speaks-us-precision-strike-on-cuba-9.7475609?cmp=rss">Trump defends U.S. strikes on Cuba as UN condemns attack</a>
-            <div class='byline small text-muted'>
-            cbc, 
-            <span class="datetime">2026-12-28-14-02-46 +0000</span></div>
             </li>
         
 
@@ -3640,7 +4359,7 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <li><a href="https://www.nytimes.com/2026/12/28/business/dealbook/year-in-deals.html">Big Deals Dominated 2026. Can 2027 Repeat That Success?</a>
             <div class='byline small text-muted'>
             nyt, 
-            <span class="datetime">2026-12-28-12-13-50 +0000</span></div>
+            <span class="datetime">2026-12-28-12-13-51 +0000</span></div>
             </li>
         
 
@@ -3721,7 +4440,7 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://missionlocal.org/2026/12/sf-sunset-roast-duck-lam-hoa-thuan/">The roast duck secrets of Lam Hoa Thun</a>
+            <li><a href="https://missionlocal.org/2026/12/sf-sunset-roast-duck-lam-hoa-thuan/">The roast duck secrets of Lam Hoa Thuan</a>
             <div class='byline small text-muted'>
             missionlocal, 
             <span class="datetime">2026-12-28-12-00-00 +0000</span></div>
@@ -3833,7 +4552,7 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.latimes.com/california/story/2026-12-28/series-of-powerful-el-nino-fueled-storms-target-california-we-are-really-in-for-it">A series of powerful El Ni&#241;o-fueled storms target California: 'We are really in for it'</a>
+            <li><a href="https://www.latimes.com/california/story/2026-12-28/series-of-powerful-el-nino-fueled-storms-target-california-we-are-really-in-for-it">A series of powerful El Ni&#241;o-fueled storms targets California: 'We are really in for it'</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-28-11-00-00 +0000</span></div>
@@ -3938,6 +4657,13 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
+            <li><a href="https://www.cbc.ca/news/world/trump-us-cuba-9.7475509?cmp=rss">Trump says the U.S. has carried out a 'precision strike' on Cuba</a>
+            <div class='byline small text-muted'>
+            cbc, 
+            <span class="datetime">2026-12-28-10-29-35 +0000</span></div>
+            </li>
+        
+
             <li><a href="https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-attack-trump.html">Trump Says U.S. Strike on Cuba Targeted &#8216;Large Accumulation&#8217; of Weapons</a>
             <div class='byline small text-muted'>
             nyt, 
@@ -3963,20 +4689,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nyt, 
             <span class="datetime">2026-12-28-10-13-06 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html">Singapore Charges Megaspeed in Nvidia Chip Diversion Case</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-28-10-11-59 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html">Singapore Charges Megaspeed in Nvidia Chip Diversion Case</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-28-10-11-59 +0000</span></div>
             </li>
         
 
@@ -4047,13 +4759,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nyt, 
             <span class="datetime">2026-12-28-10-02-15 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/28/us/texas-legislature-republicans-democrats.html">Republicans in Texas Senate Debate the Future: Bipartisanship or Blockade?</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-28-10-02-04 +0000</span></div>
             </li>
         
 
@@ -4330,20 +5035,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/brazil-russia-swap-leticia-villar-sergey-cherkasov.html">Russia Frees Beach Soccer Star to Return to Brazil</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-28-05-01-09 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/brazil-russia-swap-leticia-villar-sergey-cherkasov.html">Russia Frees Beach Soccer Star to Return to Brazil</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-28-05-01-09 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.latimes.com/business/story/2026-12-27/shooting-at-sikh-temple-in-california-6-hospitalized-suspect-detained">Shooting breaks out amid large gathering at Sikh temple in California: 6 hospitalized</a>
             <div class='byline small text-muted'>
             latimes, 
@@ -4400,7 +5091,7 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.startribune.com/minnesota-dhs-whistleblower-alleges-years-of-retaliation-after-warning-of-fraud-risks/601955433">Minnesota DHS whistleblower alleges years of retaliation after warning of fraud risks</a>
+            <li><a href="https://www.startribune.com/minnesota-dhs-whistleblower-alleges-years-of-retaliation-after-warning-of-fraud-risks/601955433">Minnesota DHS whistleblower alleges years of retaliation, urges others to come forward</a>
             <div class='byline small text-muted'>
             startribune, 
             <span class="datetime">2026-12-28-03-28-24 +0000</span></div>
@@ -4722,13 +5413,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.wsj.com/opinion/diversity-hiring-the-uncomfortable-truth-d36b9a46?mod=rss_usnews">Opinion | Diversity Hiring: The Uncomfortable Truth</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-27-21-44-00 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.wsj.com/opinion/a-judicial-power-grab-threatens-companies-everywhere-f5054913?mod=rss_worldnews">Opinion | A Judicial Power Grab Threatens Companies Everywhere</a>
             <div class='byline small text-muted'>
             wsj, 
@@ -4771,7 +5455,7 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.chicagotribune.com/2026/12/27/indiana-federal-hemp-laws-cause-confusion/">Indiana, federal hemp laws cause confusion for local businesses</a>
+            <li><a href="https://www.chicagotribune.com/2026/12/27/indiana-federal-hemp-laws-cause-confusion/">Indiana and federal hemp laws cause confusion for local businesses</a>
             <div class='byline small text-muted'>
             chitri, 
             <span class="datetime">2026-12-27-21-37-23 +0000</span></div>
@@ -5037,13 +5721,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/27/us-news/trump-banning-money-transfers-from-us-to-somalia-as-he-blasts-scammers-funding-terror-overseas/">Trump banning money transfers from US to Somalia as he blasts &#8216;scammers&#8217; funding terror overseas</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-27-18-14-27 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html">Ukraine Calls Strike Using Homegrown Ballistic Missiles a Milestone</a>
             <div class='byline small text-muted'>
             nyt, 
@@ -5083,13 +5760,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             wapo, 
             <span class="datetime">2026-12-27-17-49-55 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/27/us/politics/air-force-iran-war-china.html">Secret Report Found Air Force Was Unprepared for Iran War</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-27-17-48-19 +0000</span></div>
             </li>
         
 
@@ -5160,20 +5830,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nypost, 
             <span class="datetime">2026-12-27-16-35-56 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/opinion/riyadh-sets-its-own-policy-22b0892f?mod=rss_worldnews">Opinion | Riyadh Sets Its Own Policy</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-27-16-31-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/27/us-news/mitch-mcconnells-wife-posts-glam-christmas-photo-without-him-as-he-misses-final-votes/">Mitch McConnell&#8217;s wife posts glam Christmas photo without him &#8212; as 84-year-old misses final Senate votes</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-27-16-17-41 +0000</span></div>
             </li>
         
 
@@ -5258,13 +5914,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             wapo, 
             <span class="datetime">2026-12-27-14-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/27/us/new-england-heavy-rainstorm-floods.html">New England Braces for Heavy Rainstorm After Damaging Floods</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-27-13-58-31 +0000</span></div>
             </li>
         
 
@@ -5534,13 +6183,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2026/12/27/us/wildfires-toxic-smoke.html">Wildfire Fighters, Long Exposed to Toxic Smoke, Get New Protections</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-27-10-02-03 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.nytimes.com/2026/12/27/world/americas/el-nino-weather-peru-potatoes.html">Warm Weather Disrupt Peru&#8217;s Potato Harvests, Forcing Restaurants to Ration</a>
             <div class='byline small text-muted'>
             nyt, 
@@ -5611,14 +6253,14 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.washingtonpost.com/lifestyle/2026/12/27/his-service-9-juan-juan-will-rescue-your-cat-if-its-stuck-tree/">His service, &#8216;9 Juan Juan,&#8217; will rescue your cat if it&#8217;s stuck in a tree</a>
+            <li><a href="https://www.washingtonpost.com/immigration/2026/12/27/rushed-into-job-some-ice-recruits-made-unlawful-arrests-used-deadly-force/">Rushed into the job, some ICE recruits made unlawful arrests and used deadly force</a>
             <div class='byline small text-muted'>
             wapo, 
             <span class="datetime">2026-12-27-10-00-00 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.washingtonpost.com/immigration/2026/12/27/rushed-into-job-some-ice-recruits-made-unlawful-arrests-used-deadly-force/">Rushed into the job, some ICE recruits made unlawful arrests and used deadly force</a>
+            <li><a href="https://www.washingtonpost.com/lifestyle/2026/12/27/his-service-9-juan-juan-will-rescue-your-cat-if-its-stuck-tree/">His service, &#8216;9 Juan Juan,&#8217; will rescue your cat if it&#8217;s stuck in a tree</a>
             <div class='byline small text-muted'>
             wapo, 
             <span class="datetime">2026-12-27-10-00-00 +0000</span></div>
@@ -5989,13 +6631,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/26/world-news/israel-targets-hezbollah-chief-of-staff-bilal-abu-issa-in-airstrike-near-beirut/">IDF targets Hezbollah military chief in major strike near Beirut</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-26-22-36-59 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html">Pakistan Shuts Down Al Jazeera&#8217;s Islamabad Bureau</a>
             <div class='byline small text-muted'>
             nyt, 
@@ -6035,13 +6670,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-26-21-32-16 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/26/world-news/trump-administration-warns-american-tourists-of-reported-christmas-ban-in-maldives/">Trump administration warns American tourists of reported Christmas ban in tropical island</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-26-21-27-39 +0000</span></div>
             </li>
         
 
@@ -6129,20 +6757,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html">Rubio Finds in History a Blueprint for a New U.S. Imperialism</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-26-20-18-07 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/investigations/2026/12/26/five-takeaways-posts-ambulance-investigation/">Five takeaways from The Post&#8217;s ambulance investigation</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-26-20-00-00 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.chicagotribune.com/2026/12/26/israeli-leader-warns-against-immediate-threat/">Israeli leader warns against &#8216;immediate threat&#8217; as latest anti-government protest begins</a>
             <div class='byline small text-muted'>
             chitri, 
@@ -6171,24 +6785,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/26/business/chevys-fresh-mex-closes-iconic-sacramento-restaurant-on-christmas-day/">Iconic California Mexican restaurant shuts down on Christmas Day after parent company stops paying rent</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-26-19-07-20 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss">Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC</a>
             <div class='byline small text-muted'>
             bbc, 
             <span class="datetime">2026-12-26-19-03-59 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/business/2026/12/26/what-really-happens-if-you-pay-minimums-your-credit-cards/">What really happens if you pay the minimums on your credit cards</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-26-19-00-00 +0000</span></div>
             </li>
         
 
@@ -6412,7 +7012,7 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <li><a href="https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html">OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding</a>
             <div class='byline small text-muted'>
             nyt, 
-            <span class="datetime">2026-12-26-15-31-45 +0000</span></div>
+            <span class="datetime">2026-12-26-15-31-46 +0000</span></div>
             </li>
         
 
@@ -6476,13 +7076,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-12-26-15-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/26/us/politics/vance-gop-economic-crossroads.html">G.O.P. Arrives at an Economic Crossroads as Vance Makes a Populist Push</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-26-14-58-09 +0000</span></div>
             </li>
         
 
@@ -6815,13 +7408,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html">Inside Trump&#8217;s Mar-a-Lago, a World Outside Washington&#8217;s Reality</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-26-04-12-17 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss">Rescuers search for survivors after deadly Ecuador landslides</a>
             <div class='byline small text-muted'>
             bbc, 
@@ -6948,24 +7534,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/25/business/trump-issues-100-tariff-on-imports-of-coal-used-in-steelmaking-for-additional-national-security/">Trump issues 100% tariff on imports of coal used in steelmaking for &#8216;additional National Security&#8217;</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-25-22-21-13 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.latimes.com/california/story/2026-12-25/rain-on-rose-parade-is-likely-again-with-major-storm-expected-next-week">Rain on the Rose Parade is likely again, with major storm expected next week</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-25-21-37-36 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/25/business/americans-can-get-up-to-20k-for-home-improvements-as-states-revive-energy-rebates-heres-who-qualifies/">Americans can get up to $20K for home improvements as states revive energy rebates: Here&#8217;s who qualifies</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-25-21-17-22 +0000</span></div>
             </li>
         
 
@@ -7074,13 +7646,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html">Finland Says Downed Object Was &#8216;Likely&#8217; a Russian Cruise Missile</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-25-17-47-16 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.wsj.com/tech/personal-tech/super-users-tech-and-media-walmart-spotify-amc-ca288617?mod=pls_whats_news_us_business_f">Every Business in America Wants to Know: Are You a Superuser?</a>
             <div class='byline small text-muted'>
             wsj, 
@@ -7099,13 +7664,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             chitri, 
             <span class="datetime">2026-12-25-16-00-37 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html">Pope Leo, at Christmas, Tells Humanity to &#8216;Rediscover the Meaning of Life&#8217;</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-25-15-50-06 +0000</span></div>
             </li>
         
 
@@ -7200,13 +7758,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.cbc.ca/news/world/russia-ukraine-ceasefire-christmas-9.7474828?cmp=rss">Russia, Ukraine swap accusations over Christmas ceasefire</a>
-            <div class='byline small text-muted'>
-            cbc, 
-            <span class="datetime">2026-12-25-12-11-28 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://missionlocal.org/2026/12/merry-christmas-from-richmond-district-seniors-to-you/">Merry Christmas from Richmond District seniors to you</a>
             <div class='byline small text-muted'>
             missionlocal, 
@@ -7263,20 +7814,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2026/12/25/world/canada/eleanor-mccain-court-new-brunswick.html">Feuds and a Fortune: A French Fry Heiress Takes the Family Firm to Court</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-25-10-01-22 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/25/world/americas/mexico-narco-auction.html">Want a Deal on a Seized Car? A Narco-Linked Hotel? This Auction Is for You.</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-25-10-01-02 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.nytimes.com/2026/12/25/world/americas/mexico-narco-auction.html">Want a Deal on a Seized Car? A Narco-Linked Hotel? This Auction Is for You.</a>
             <div class='byline small text-muted'>
             nyt, 
@@ -7295,13 +7832,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nyt, 
             <span class="datetime">2026-12-25-10-00-55 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/25/world/europe/priest-dj.html">The Priest Who Became a D.J.</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-25-10-00-12 +0000</span></div>
             </li>
         
 
@@ -7767,13 +8297,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2026/12/24/business/singapore-megaspeed-nvidia.html">Singapore to Bring Criminal Charges Against Megaspeed</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-24-16-45-13 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss">Sale of Meta smart glasses banned in Netherlands</a>
             <div class='byline small text-muted'>
             bbc, 
@@ -8089,6 +8612,13 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
+            <li><a href="https://www.latimes.com/business/story/2026-12-24/california-fines-mortgage-firms-for-failing-to-report-on-wildfire-payouts">California fines mortgage companies more than $15 million for failing to report on wildfire payouts</a>
+            <div class='byline small text-muted'>
+            latimes, 
+            <span class="datetime">2026-12-24-11-00-00 +0000</span></div>
+            </li>
+        
+
             <li><a href="https://www.latimes.com/california/story/2026-12-24/veterinarian-claims-coverup-in-police-dog-death-is-awarded-6-million">Veterinarian says L.A. County Sheriff's Department used her name in cover-up of K-9's death, wins $6 million</a>
             <div class='byline small text-muted'>
             latimes, 
@@ -8097,13 +8627,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
         
 
             <li><a href="https://www.latimes.com/california/story/2026-12-24/one-hiker-dies-as-he-friend-plummet-200-feet-on-socal-mountain">Pair of hikers plummet 200 feet on SoCal's highest mountain; 20-year-old is killed</a>
-            <div class='byline small text-muted'>
-            latimes, 
-            <span class="datetime">2026-12-24-11-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.latimes.com/business/story/2026-12-24/california-fines-mortgage-firms-for-failing-to-report-on-wildfire-payouts">California fines mortgage companies more than $15 million for failing to report on wildfire payouts</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-24-11-00-00 +0000</span></div>
@@ -8205,20 +8728,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             bbc, 
             <span class="datetime">2026-12-24-09-11-03 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.cbc.ca/news/world/lana-nusseibeh-controversial-un-secretary-general-candidate-9.7472802?cmp=rss">Controversy swirls around candidate for UN secretary general as organization appoints caretaker leader</a>
-            <div class='byline small text-muted'>
-            cbc, 
-            <span class="datetime">2026-12-24-09-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.cbc.ca/news/world/somali-communities-trump-refugee-deportation-push-9.7472184?cmp=rss">'People are scared': Somali communities in U.S. condemn Trump's refugee deportation push</a>
-            <div class='byline small text-muted'>
-            cbc, 
-            <span class="datetime">2026-12-24-09-00-00 +0000</span></div>
             </li>
         
 
@@ -9090,20 +9599,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.latimes.com/california/story/2026-12-23/flock-safety-license-plate-reader-police-misconduct-records">Flock plans to delete police search logs. Will evidence of surveillance abuses be lost?</a>
-            <div class='byline small text-muted'>
-            latimes, 
-            <span class="datetime">2026-12-23-11-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.latimes.com/politics/story/2026-12-23/fears-of-out-of-control-ai-mount-as-lawmakers-head-home-without-acting">Fears of out-of-control AI mount as lawmakers head home for holidays without acting</a>
-            <div class='byline small text-muted'>
-            latimes, 
-            <span class="datetime">2026-12-23-11-00-00 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.latimes.com/california/story/2026-12-23/lgbtq-catholics-yunuen-trujillo">Arellano: Proudly Catholic and LGBTQ+, she lights the path for others</a>
             <div class='byline small text-muted'>
             latimes, 
@@ -9112,6 +9607,20 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
         
 
             <li><a href="https://www.latimes.com/california/story/2026-12-23/la-speed-camera-citations">New cameras caught 400,000 drivers speeding in L.A. County. Will motorists really pay?</a>
+            <div class='byline small text-muted'>
+            latimes, 
+            <span class="datetime">2026-12-23-11-00-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.latimes.com/california/story/2026-12-23/flock-safety-license-plate-reader-police-misconduct-records">Flock plans to delete police search logs. Will evidence of surveillance abuses be lost?</a>
+            <div class='byline small text-muted'>
+            latimes, 
+            <span class="datetime">2026-12-23-11-00-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.latimes.com/politics/story/2026-12-23/fears-of-out-of-control-ai-mount-as-lawmakers-head-home-without-acting">Fears of out-of-control AI mount as lawmakers head home for holidays without acting</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-23-11-00-00 +0000</span></div>
@@ -9521,13 +10030,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nyt, 
             <span class="datetime">2026-12-22-20-57-35 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.cbc.ca/news/health/health-canada-investigates-prometrium-progesterone-pill-9.7472171?cmp=rss">Health Canada investigates progesterone pill Prometrium after thousands of complaints</a>
-            <div class='byline small text-muted'>
-            cbc, 
-            <span class="datetime">2026-12-22-20-40-53 +0000</span></div>
             </li>
         
 
@@ -10021,14 +10523,14 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.latimes.com/california/story/2026-12-22/2-violent-daytime-attacks-within-hours-in-west-hollywood-spur-outcry">2 violent daytime attacks within hours in West Hollywood spur outcry, call for more patrols</a>
+            <li><a href="https://www.latimes.com/california/story/2026-12-22/catholic-deacon-god-politics-mario-guerra">Arellano: Cigars, bare-knuckle politics and Communion: Inside the dual life of Downey's political kingmaker</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-22-11-00-00 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.latimes.com/california/story/2026-12-22/catholic-deacon-god-politics-mario-guerra">Arellano: Cigars, bare-knuckle politics and Communion: Inside the dual life of Downey's political kingmaker</a>
+            <li><a href="https://www.latimes.com/california/story/2026-12-22/2-violent-daytime-attacks-within-hours-in-west-hollywood-spur-outcry">2 violent daytime attacks within hours in West Hollywood spur outcry, call for more patrols</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-22-11-00-00 +0000</span></div>
@@ -10210,13 +10712,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2026/12/21/world/americas/cuba-us-fuel-openai.html">America&#8217;s New Grip on Cuba</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-22-05-52-42 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://48hills.org/2026/12/review-faith-no-more-exploded-back-onto-live-scene-after-10-long-years/">Review: Faith No More explodes back onto live scene after 10 long years</a>
             <div class='byline small text-muted'>
             48hills, 
@@ -10333,27 +10828,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             chitri, 
             <span class="datetime">2026-12-21-21-08-13 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/us-news/olympian-seeks-3-3-million-over-reflecting-pool-arrest-e9626ae4?mod=rss_usnews">Olympian Seeks $3.3 Million Over Reflecting Pool Arrest</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-21-20-53-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.latimes.com/california/story/2026-12-21/former-la-mayor-bass-lands-new-job-as-co-chair-of-consulting-firm-actum">Former L.A. Mayor Bass lands a new job as co-chair of consulting firm Actum</a>
-            <div class='byline small text-muted'>
-            latimes, 
-            <span class="datetime">2026-12-21-20-35-29 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/21/world/middleeast/israel-protests-security-minister-netanyahu.html">Israel Boosts Security Around Minister Amid Right-Wing Protests</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-21-20-26-17 +0000</span></div>
             </li>
         
     </ul>
