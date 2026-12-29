@@ -19,7 +19,7 @@ title: World News
     </fieldset>
 </section>
 
-<div class="byline small text-muted">List updated <span class="datetime">2026-12-29 02:22 UTC</span>.</div>
+<div class="byline small text-muted">List updated <span class="datetime">2026-12-29 03:17 UTC</span>.</div>
 
 <p>Every aspect of this analysis and app are running in github and completely open source.
 Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> and
@@ -28,59 +28,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
     <h2>Top 1h</h2>
     <ul>
         
-            <li><a href="https://nypost.com/2026/12/28/us-news/jubilant-cuban-americans-party-in-the-streets-of-miamis-little-havana-after-us-strikes/">Jubilant Cuban Americans party in the streets of Miami&#8217;s Little Havana after US strikes: &#8216;Viva Cuba! Viva Trump!&#8217;</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-29-00-19-23 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/28/us-news/bill-de-blasio-attends-nyc-stop-the-war-on-cuba-protest-gal-pal-after-wife-split-cheating-scandal/">Ex-NYC Mayor de Blasio attends &#8216;Stop the War on Cuba&#8217; protest with Arizona ladylove &#8212; after split from wife and cheating scandal</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-29-00-33-51 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/28/us-news/baby-jesus-ripped-from-central-park-nativity-scene/">Baby Jesus ripped from Central Park nativity scene &#8212; following similar Christmas Day NYC heist</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-29-00-34-54 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/28/us-news/la-sheriff-releases-new-photos-of-west-hollywood-pipe-attack-suspect/">New photos emerge of &#8216;armed and dangerous&#8217; suspect in West Hollywood metal pipe attack on tourist</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-29-00-33-50 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/investigations/2026/12/28/photos-videos-show-extent-damage-us-strikes-cuba/">At least 8 buildings damaged after U.S. strikes at Havana Port, visuals show</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-29-00-14-15 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/28/us-news/florida-driver-kills-2-women-in-head-on-crash-before-running-home-and-fatally-shooting-himself/">Florida driver kills 2 women in head-on crash &#8212; before running home and fatally shooting himself</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-29-00-30-11 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/28/us/politics/trump-cuba-lame-duck.html">In Striking Cuba, Trump Defies Post-Midterm Politics</a>
+            <li><a href="https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military">Live Updates: Trump Claims U.S. Faced &#8216;Direct&#8217; Threat While Warning Cuba&#8217;s Leaders</a>
             <div class='byline small text-muted'>
             nyt, 
-            <span class="datetime">2026-12-29-00-15-50 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.latimes.com/california/story/2026-12-28/stolen-santa-ana-chinatown-monument-found-near-scrap-business">Santa Ana Chinatown plaque swiped by 'Grinches' is recovered near scrap business</a>
-            <div class='byline small text-muted'>
-            latimes, 
-            <span class="datetime">2026-12-29-00-26-30 +0000</span></div>
+            <span class="datetime">2026-12-29-01-02-02 +0000</span></div>
             </li>
         
 
@@ -88,13 +39,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             chitri, 
             <span class="datetime">2026-12-29-01-07-36 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military">Live Updates: Trump Claims U.S. Faced &#8216;Direct&#8217; Threat While Warning Cuba&#8217;s Leaders</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-29-01-02-02 +0000</span></div>
             </li>
         
     </ul>
@@ -153,17 +97,17 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/28/us-news/trump-claims-cuba-funds-left-wing-agitators-in-us-and-state-dept-backs-it-up/">CNN claims &#8216;no evidence&#8217; Cuba funds left-wing agitators &#8212; but The Post has receipts</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-28-22-37-36 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://nypost.com/2026/12/28/us-news/nyc-owners-facing-pied-a-terre-tax-told-to-pay-in-protest-heres-whats-behind-the-strategy/">NYC property owners facing pied-a-terre tax told to pay in &#8216;protest&#8217; &#8212; here&#8217;s what&#8217;s behind the strategy</a>
             <div class='byline small text-muted'>
             nypost, 
             <span class="datetime">2026-12-28-23-11-45 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2026/12/28/us-news/trump-claims-cuba-funds-left-wing-agitators-in-us-and-state-dept-backs-it-up/">CNN claims &#8216;no evidence&#8217; Cuba funds left-wing agitators &#8212; but The Post has receipts</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2026-12-28-22-37-36 +0000</span></div>
             </li>
         
 
@@ -222,17 +166,17 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.wsj.com/politics/national-security/commerce-balked-on-blacklisting-dozens-of-firms-including-megaspeed-611acc43?mod=rss_socialpoliticsfeed">The Commerce Department last year failed to blacklist dozens of companies suspected of violating export control laws, declining to take action even as public scrutiny of chip smuggling grew</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-23-02-00-00 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://nypost.com/2026/12/28/us-news/jubilant-cuban-americans-party-in-the-streets-of-miamis-little-havana-after-us-strikes/">Jubilant Cuban Americans party in the streets of Miami&#8217;s Little Havana after US strikes: &#8216;Viva Cuba! Viva Trump!&#8217;</a>
             <div class='byline small text-muted'>
             nypost, 
             <span class="datetime">2026-12-29-00-19-23 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/politics/national-security/commerce-balked-on-blacklisting-dozens-of-firms-including-megaspeed-611acc43?mod=rss_socialpoliticsfeed">The Commerce Department last year failed to blacklist dozens of companies suspected of violating export control laws, declining to take action even as public scrutiny of chip smuggling grew</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-23-02-00-00 +0000</span></div>
             </li>
         
 
@@ -267,118 +211,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nyt, 
             <span class="datetime">2026-12-29-01-02-02 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.startribune.com/trump-says-us-has-launched-strikes-on-cubas-drone-and-missile-program/601955749">US strikes Cuba in a major escalation leading to a diplomatic rupture</a>
-            <div class='byline small text-muted'>
-            startribune, 
-            <span class="datetime">2026-12-29-01-00-02 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/us-news/law/fortunetelling-is-a-crime-in-pennsylvania-a-shopkeeper-is-fighting-back-498a34aa?mod=rss_usnews">Fortunetelling Is a Crime in Pennsylvania. A Shopkeeper Is Fighting Back.</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-29-01-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/28/us-news/nyc-probes-surge-in-listeria-cases-after-deaths-illnesses-skyrocket/">NYC probes surge in Listeria cases after deaths, illnesses skyrocket</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-29-00-55-46 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/28/us/sikh-temple-shooting-california.html">One Dead in Sikh Temple Shooting as Detained Person Is Released</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-29-00-50-59 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/28/us-news/baby-jesus-ripped-from-central-park-nativity-scene/">Baby Jesus ripped from Central Park nativity scene &#8212; following similar Christmas Day NYC heist</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-29-00-34-54 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/28/us-news/bill-de-blasio-attends-nyc-stop-the-war-on-cuba-protest-gal-pal-after-wife-split-cheating-scandal/">Ex-NYC Mayor de Blasio attends &#8216;Stop the War on Cuba&#8217; protest with Arizona ladylove &#8212; after split from wife and cheating scandal</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-29-00-33-51 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/28/us-news/la-sheriff-releases-new-photos-of-west-hollywood-pipe-attack-suspect/">New photos emerge of &#8216;armed and dangerous&#8217; suspect in West Hollywood metal pipe attack on tourist</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-29-00-33-50 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/28/us-news/florida-driver-kills-2-women-in-head-on-crash-before-running-home-and-fatally-shooting-himself/">Florida driver kills 2 women in head-on crash &#8212; before running home and fatally shooting himself</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-29-00-30-11 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.latimes.com/california/story/2026-12-28/stolen-santa-ana-chinatown-monument-found-near-scrap-business">Santa Ana Chinatown plaque swiped by 'Grinches' is recovered near scrap business</a>
-            <div class='byline small text-muted'>
-            latimes, 
-            <span class="datetime">2026-12-29-00-26-30 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/28/us-news/jubilant-cuban-americans-party-in-the-streets-of-miamis-little-havana-after-us-strikes/">Jubilant Cuban Americans party in the streets of Miami&#8217;s Little Havana after US strikes: &#8216;Viva Cuba! Viva Trump!&#8217;</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-29-00-19-23 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/28/us-news/jubilant-cuban-americans-party-in-the-streets-of-miamis-little-havana-after-us-strikes/">Jubilant Cuban Americans party in the streets of Miami&#8217;s Little Havana after US strikes: &#8216;Viva Cuba! Viva Trump!&#8217;</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-29-00-19-23 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/world/2026/12/28/cuba-could-be-next-venezuela-trump-warns-its-vastly-different-foe/">Cuba could be the next Venezuela, Trump warns. But it&#8217;s a vastly different foe.</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-29-00-18-30 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/28/us/politics/trump-cuba-lame-duck.html">In Striking Cuba, Trump Defies Post-Midterm Politics</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-29-00-15-50 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/28/us/politics/trump-cuba-lame-duck.html">In Striking Cuba, Trump Defies Post-Midterm Politics</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-29-00-15-50 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/investigations/2026/12/28/photos-videos-show-extent-damage-us-strikes-cuba/">At least 8 buildings damaged after U.S. strikes at Havana Port, visuals show</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-29-00-14-15 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/investigations/2026/12/28/photos-videos-show-extent-damage-us-strikes-cuba/">At least 8 buildings damaged after U.S. strikes at Havana Port, visuals show</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-29-00-14-15 +0000</span></div>
             </li>
         
     </ul>
@@ -3052,83 +2884,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             cbc, 
             <span class="datetime">2026-12-28-02-16-33 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://48hills.org/2026/12/dateline-havana-how-us-policy-is-devastating-cuba-sanctions-military-invasion/">Dateline Havana: How US policy is devastating the small island country</a>
-            <div class='byline small text-muted'>
-            48hills, 
-            <span class="datetime">2026-12-28-02-00-58 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/world/europe/europe-hasnt-made-this-many-weapons-since-the-cold-war-its-still-not-enough-79db3f63?mod=rss_worldnews">Europe Hasn&#8217;t Made This Many Weapons Since the Cold War. It&#8217;s Still Not Enough.</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-28-02-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/world/europe/europe-hasnt-made-this-many-weapons-since-the-cold-war-its-still-not-enough-79db3f63?mod=pls_whats_news_us_business_f">Europe Hasn&#8217;t Made This Many Weapons Since the Cold War. It&#8217;s Still Not Enough.</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-28-02-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/articles/immigration-agents-shooting-citizens-3da32d0b?mod=rss_usnews">DHS Agents Failed to Aid Many People They Shot&#8212;and Left Some to Die</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-28-02-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/articles/immigration-agents-shooting-citizens-3da32d0b?mod=rss_usnews">DHS Agents Failed to Aid Many People They Shot&#8212;and Left Some to Die</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-28-02-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html">Netanyahu-Led Unrest Poses Early Test for Israel&#8217;s New Government</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-28-01-58-20 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html">Netanyahu-Led Unrest Poses Early Test for Israel&#8217;s New Government</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-28-01-58-20 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/articles/immigration-killings-database-9b1a5e0f?mod=rss_usnews">DHS Agents Have Fired on at Least 51 People Over Two Years. See Our Database.</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-28-01-45-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss">Organisers detained after 21 die at Tiakola concert crush in Cameroon</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-28-01-13-42 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss">Organisers detained after 21 die at Tiakola concert crush in Cameroon</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-28-01-13-42 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/27/us/politics/congress-cuba-war.html">Lawmakers Warn Trump Against Military Action in Cuba</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-28-01-13-15 +0000</span></div>
             </li>
         
     </ul>
@@ -11038,20 +10793,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-22-02-11-59 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/politics/national-security/us-executives-security-clearances-40692526?mod=rss_socialpoliticsfeed">Corporate securities filings show that executives, directors and employees at companies across America have at least occasional access to classified information</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-22-02-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/tech/venture-capital-firms-are-betting-that-more-startups-will-be-worth-1-trillion-0f9bf93c?mod=pls_whats_news_us_business_f">Venture-Capital Firms Are Betting That More Startups Will Be Worth $1 Trillion</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-22-02-00-00 +0000</span></div>
             </li>
         
     </ul>
