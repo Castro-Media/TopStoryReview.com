@@ -19,7 +19,7 @@ title: World News
     </fieldset>
 </section>
 
-<div class="byline small text-muted">List updated <span class="datetime">2026-12-29 05:16 UTC</span>.</div>
+<div class="byline small text-muted">List updated <span class="datetime">2026-12-29 06:17 UTC</span>.</div>
 
 <p>Every aspect of this analysis and app are running in github and completely open source.
 Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> and
@@ -27,47 +27,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
 <div id="top1h" class="col-12">
     <h2>Top 1h</h2>
     <ul>
-        
-            <li><a href="https://nypost.com/2026/12/28/us-news/grinch-slapped-with-hate-crime-for-snatching-baby-jesus-from-nyc-church-nativity-scene-on-christmas/">Grinch who snatched baby Jesus from NYC church nativity slapped with hate crime</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-29-03-47-10 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military">Cuba Updates: Trump Claims U.S. Faced &#8216;Direct&#8217; Threat While Warning Leaders in Havana</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-29-03-24-27 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/finance/currencies/asian-currencies-consolidate-as-traders-assess-u-s-strike-on-cuba-0079af17?mod=rss_markets_main">Singapore Dollar Consolidates Amid Holiday-Thinned Trading</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-29-03-28-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cqn00l7z008zo?at_medium=RSS&at_campaign=rss">Special educational needs reform rollout 'patchy', minister says</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-29-03-11-34 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/heres-the-latest">Here&#8217;s the latest.</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-29-03-16-45 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/heres-the-latest">Here&#8217;s the latest.</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-29-03-16-45 +0000</span></div>
-            </li>
         
     </ul>
 </div>
@@ -111,10 +70,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2026/12/28/world-news/singapore-charges-megaspeed-over-alleged-illegal-transfers-of-nvidia-ai-chips/">Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips</a>
+            <li><a href="https://www.wsj.com/world/china/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-e4704f84?mod=rss_worldnews">Singapore Charges Megaspeed Over Transfer of Servers With Nvidia AI Chips</a>
             <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-28-10-57-49 +0000</span></div>
+            wsj, 
+            <span class="datetime">2026-12-28-06-07-00 +0000</span></div>
             </li>
         
 
@@ -208,17 +167,17 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://missionlocal.org/2026/12/these-latin-holiday-drinks-feel-like-love-and-family-at-christmas-time/">These Latin holiday drinks feel like love and family at Christmas time</a>
-            <div class='byline small text-muted'>
-            missionlocal, 
-            <span class="datetime">2026-12-26-12-00-00 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.wsj.com/politics/national-security/hegseth-called-to-testify-on-iran-war-as-democrats-prepare-to-take-senate-control-77eac695?mod=rss_socialpoliticsfeed">Democrats prepare to scrutinize Hegseth over the Iran war, demanding answers on military strategy, casualties and its mounting costs</a>
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-12-22-19-28-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://missionlocal.org/2026/12/these-latin-holiday-drinks-feel-like-love-and-family-at-christmas-time/">These Latin holiday drinks feel like love and family at Christmas time</a>
+            <div class='byline small text-muted'>
+            missionlocal, 
+            <span class="datetime">2026-12-26-12-00-00 +0000</span></div>
             </li>
         
     </ul>
@@ -227,47 +186,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
 <div id="all1h" class="col-12">
     <h2>All 1h</h2>
     <ul>
-        
-            <li><a href="https://nypost.com/2026/12/28/us-news/grinch-slapped-with-hate-crime-for-snatching-baby-jesus-from-nyc-church-nativity-scene-on-christmas/">Grinch who snatched baby Jesus from NYC church nativity slapped with hate crime</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-29-03-47-10 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/finance/currencies/asian-currencies-consolidate-as-traders-assess-u-s-strike-on-cuba-0079af17?mod=rss_markets_main">Singapore Dollar Consolidates Amid Holiday-Thinned Trading</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-29-03-28-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military">Cuba Updates: Trump Claims U.S. Faced &#8216;Direct&#8217; Threat While Warning Leaders in Havana</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-29-03-24-27 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/heres-the-latest">Here&#8217;s the latest.</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-29-03-16-45 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/heres-the-latest">Here&#8217;s the latest.</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-29-03-16-45 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cqn00l7z008zo?at_medium=RSS&at_campaign=rss">Special educational needs reform rollout 'patchy', minister says</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-29-03-11-34 +0000</span></div>
-            </li>
         
     </ul>
 </div>
@@ -3024,27 +2942,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-12-28-05-12-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.latimes.com/business/story/2026-12-27/shooting-at-sikh-temple-in-california-6-hospitalized-suspect-detained">One dead after shooting erupts during festival at California Sikh temple; 5 remain hospitalized</a>
-            <div class='byline small text-muted'>
-            latimes, 
-            <span class="datetime">2026-12-28-04-55-09 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.latimes.com/california/story/2026-12-27/man-trying-to-go-ice-fishing-in-southern-california-is-critically-hurt">Trio on ill-fated ice fishing trip in Los Angeles County fall through; one man critically hurt</a>
-            <div class='byline small text-muted'>
-            latimes, 
-            <span class="datetime">2026-12-28-04-38-17 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/c9n77mk86jr7o?at_medium=RSS&at_campaign=rss">Public sector workers can't afford pay cuts, TUC leader warns</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-28-04-29-56 +0000</span></div>
             </li>
         
     </ul>
