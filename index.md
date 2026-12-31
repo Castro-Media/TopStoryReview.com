@@ -19,7 +19,7 @@ title: World News
     </fieldset>
 </section>
 
-<div class="byline small text-muted">List updated <span class="datetime">2026-12-31 08:13 UTC</span>.</div>
+<div class="byline small text-muted">List updated <span class="datetime">2026-12-31 09:11 UTC</span>.</div>
 
 <p>Every aspect of this analysis and app are running in github and completely open source.
 Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> and
@@ -27,75 +27,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
 <div id="top1h" class="col-12">
     <h2>Top 1h</h2>
     <ul>
-        
-            <li><a href="https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html">Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-31-06-23-13 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss">New year ceasefire between Russia and Ukraine appears to hold</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-31-06-49-42 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html">How Tehran&#8217;s Secret Plans, and a Critical Mistake, Reshaped the Iran War</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-31-06-15-14 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss">Al Jazeera cameraman killed in drone strike on hotel in Sudan</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-31-06-32-41 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/31/us-news/chicago-mayor-brandon-johnson-faces-backlash-over-remarks-jewish-leaders-call-antisemitic/">Chicago mayor faces backlash over remarks Jewish leaders call antisemitic</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-31-06-30-56 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/31/us-news/25-year-old-inmate-in-distress-dies-on-nycs-rikers-island-marking-15th-death-in-troubled-jail-system/">25-year-old inmate in &#8216;distress&#8217; dies on NYC&#8217;s Rikers Island &#8212; marking 15th death in troubled jail system</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-31-06-29-19 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/31/world-news/nigeria-police-launch-manhunt-for-afrobeats-star-seyi-vibez-after-3-die-in-concert-unrest/">Nigeria police launch manhunt for Afrobeats star after 3 die in concert unrest</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-31-06-10-54 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss">Former Liberia vice-president ordered back to prison over drug charges</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-31-06-48-52 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/finance/stocks/asian-stocks-fall-oil-gains-as-trump-weighs-iran-strikes-92842447?mod=rss_markets_main">Asian Stocks Mixed in Final Session of 2026; Oil Rallies on Iran Concerns</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-31-06-47-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss">New year ceasefire between Russia and Ukraine appears to hold</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-31-06-49-42 +0000</span></div>
-            </li>
         
     </ul>
 </div>
@@ -139,13 +70,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.latimes.com/california/story/2026-12-30/los-angeles-firefighter-attempted-rape-charges-court-documents">L.A. firefighter said he was 'blacked out' during attempted sexual assault of homeless woman, court files show</a>
-            <div class='byline small text-muted'>
-            latimes, 
-            <span class="datetime">2026-12-30-11-00-00 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://nypost.com/2026/12/30/us-news/jeffrey-epsteins-famous-guests-at-zorro-ranch-include-ex-prince-andrew-woody-allen-and-naomi-judd/">Ex-Prince Andrew, Woody Allen and Naomi Judd among famous faces who visited Jeffrey Epstein&#8217;s Zorro Ranch: bombshell report</a>
             <div class='byline small text-muted'>
             nypost, 
@@ -164,6 +88,13 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nypost, 
             <span class="datetime">2026-12-31-01-43-51 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.latimes.com/california/story/2026-12-30/los-angeles-firefighter-attempted-rape-charges-court-documents">L.A. firefighter said he was 'blacked out' during attempted sexual assault of homeless woman, court files show</a>
+            <div class='byline small text-muted'>
+            latimes, 
+            <span class="datetime">2026-12-30-11-00-00 +0000</span></div>
             </li>
         
 
@@ -255,117 +186,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
 <div id="all1h" class="col-12">
     <h2>All 1h</h2>
     <ul>
-        
-            <li><a href="https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss">New year ceasefire between Russia and Ukraine appears to hold</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-31-06-49-42 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss">New year ceasefire between Russia and Ukraine appears to hold</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-31-06-49-42 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss">Former Liberia vice-president ordered back to prison over drug charges</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-31-06-48-52 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/finance/stocks/asian-stocks-fall-oil-gains-as-trump-weighs-iran-strikes-92842447?mod=rss_markets_main">Asian Stocks Mixed in Final Session of 2026; Oil Rallies on Iran Concerns</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-31-06-47-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss">Al Jazeera cameraman killed in drone strike on hotel in Sudan</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-31-06-32-41 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss">Al Jazeera cameraman killed in drone strike on hotel in Sudan</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-31-06-32-41 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/31/us-news/chicago-mayor-brandon-johnson-faces-backlash-over-remarks-jewish-leaders-call-antisemitic/">Chicago mayor faces backlash over remarks Jewish leaders call antisemitic</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-31-06-30-56 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/31/us-news/chicago-mayor-brandon-johnson-faces-backlash-over-remarks-jewish-leaders-call-antisemitic/">Chicago mayor faces backlash over remarks Jewish leaders call antisemitic</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-31-06-30-56 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/31/us-news/25-year-old-inmate-in-distress-dies-on-nycs-rikers-island-marking-15th-death-in-troubled-jail-system/">25-year-old inmate in &#8216;distress&#8217; dies on NYC&#8217;s Rikers Island &#8212; marking 15th death in troubled jail system</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-31-06-29-19 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html">Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-31-06-23-13 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html">Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-31-06-23-13 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html">Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-31-06-23-13 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html">Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-31-06-23-13 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html">How Tehran&#8217;s Secret Plans, and a Critical Mistake, Reshaped the Iran War</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-31-06-15-14 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html">How Tehran&#8217;s Secret Plans, and a Critical Mistake, Reshaped the Iran War</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-31-06-15-14 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/31/world-news/nigeria-police-launch-manhunt-for-afrobeats-star-seyi-vibez-after-3-die-in-concert-unrest/">Nigeria police launch manhunt for Afrobeats star after 3 die in concert unrest</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-31-06-10-54 +0000</span></div>
-            </li>
         
     </ul>
 </div>
@@ -3311,48 +3131,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             bbc, 
             <span class="datetime">2026-12-30-08-25-19 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss">Trump says US talking to Cuba 'on daily basis' after strikes</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-30-07-34-28 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss">Trump says US talking to Cuba 'on daily basis' after strikes</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-30-07-34-28 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/29/world/americas/cuba-attack-injured-man.html">He Was Injured in the Cuba Strike. He&#8217;s Feeling Better Now</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-30-07-20-55 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/29/world/americas/cuba-attack-injured-man.html">He Was Injured in the Cuba Strike. He&#8217;s Feeling Better Now</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-30-07-20-55 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss">AI allegations against award-winning Australian writer prompt magazine to remove stories</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-30-07-09-20 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.latimes.com/california/story/2026-12-29/storm-slams-northern-part-of-state-as-socal-forecast-becomes-more-dire">Rare 'high risk' warning issued for L.A. area Friday as massive storm forecast worsens</a>
-            <div class='byline small text-muted'>
-            latimes, 
-            <span class="datetime">2026-12-30-07-07-51 +0000</span></div>
             </li>
         
     </ul>
