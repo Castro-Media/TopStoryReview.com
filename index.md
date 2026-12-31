@@ -19,7 +19,7 @@ title: World News
     </fieldset>
 </section>
 
-<div class="byline small text-muted">List updated <span class="datetime">2026-12-31 04:12 UTC</span>.</div>
+<div class="byline small text-muted">List updated <span class="datetime">2026-12-31 05:11 UTC</span>.</div>
 
 <p>Every aspect of this analysis and app are running in github and completely open source.
 Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> and
@@ -27,75 +27,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
 <div id="top1h" class="col-12">
     <h2>Top 1h</h2>
     <ul>
-        
-            <li><a href="https://www.wsj.com/politics/policy/trump-considers-new-strikes-on-iran-b885f46a?mod=rss_socialpoliticsfeed">President Trump is weighing new strikes against Iran after weeks of frustration over lack of progress on diplomatic talks and continued Iranian attacks on shipping in the Strait of Hormuz</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-31-02-41-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/world/vance-and-rubio-are-navigating-a-2028-tightrope-after-u-s-strike-on-cuba-67baf742?mod=rss_socialpoliticsfeed">Vice President JD Vance and Secretary of State Marco Rubio are navigating a 2028 tightrope after the U.S. strike on Cuba, as they consider presidential runs</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-31-02-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss">California's Rose Parade postponed for first time ever over relentless storm</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-31-02-19-56 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/finance/weil-gotshal-was-the-bankruptcy-expert-its-own-wind-down-is-getting-messy-c339c2c4?mod=pls_whats_news_us_business_f">Weil Gotshal Was the Bankruptcy Expert. Its Own Wind-Down Is Getting Messy.</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-31-02-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html">A Spy Warning, Trump&#8217;s Silence and the Undoing of Nvidia CEO Jensen Huang</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-31-02-43-03 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/30/us-news/drunk-dad-tries-to-choke-out-good-samaritan-on-frontier-flight-after-she-came-to-his-terrified-daughters-rescue/">Drunk dad on Frontier flight tries to choke female good Samaritan who came to his terrified daughter&#8217;s rescue</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-31-02-11-51 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/30/us-news/california-deputy-dives-into-rushing-river-to-save-woman-stuck-in-car/">Hero cop dives into surging California river to save woman washed downstream by torrent of water</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-31-01-57-56 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/politics/2026/12/30/trump-officials-dc-clash-over-plan-speed-presidents-construction-projects/">Special meeting to speed up Trump&#8217;s construction projects can proceed, judge rules</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-31-02-27-55 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.latimes.com/california/story/2026-12-30/driver-charged-with-hit-and-run-felonies-in-two-deaths">2 women are killed as 3 family members are hit by alleged DUI driver after Christmas gathering</a>
-            <div class='byline small text-muted'>
-            latimes, 
-            <span class="datetime">2026-12-31-02-06-16 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/world/middle-east/u-a-e-says-co-pilot-in-flydubai-attack-made-video-praising-al-qaeda-9cab3df1?mod=rss_worldnews">U.A.E. Says Co-Pilot in FlyDubai Attack Made Video Praising Al Qaeda</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-31-02-15-00 +0000</span></div>
-            </li>
         
     </ul>
 </div>
@@ -201,13 +132,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.wsj.com/politics/policy/from-austin-progressive-to-texas-governor-gina-hinojosas-tightrope-act-begins-3042f263?mod=rss_socialpoliticsfeed">Gina Hinojosa will be sworn in next month as Texas&#8217; first Latina governor, joined by a Democratic lieutenant governor, attorney general and comptroller&#8212;the first members of their party elected statewide in a generation</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-28-01-00-00 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.wsj.com/tech/ai/democrats-rework-their-congressional-agenda-after-attack-on-cuba-fb0e69ef?mod=rss_socialpoliticsfeed">Democrats rework their Congressional agenda after attack on Cuba, and Google says its Gemini AI model was hacked last week. Read more in today&#8217;s What&#8217;s News newsletter.</a>
             <div class='byline small text-muted'>
             wsj, 
@@ -215,17 +139,17 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2026/12/30/us/rose-bowl-parade.html">Rose Parade Postponed for First Time Ever as Storms Hit Southern California</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-31-00-01-04 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.chicagotribune.com/2026/12/30/snap-social-media-addiction-claims/">Snap will pay $350 million to states, including Illinois, and change app over social media addiction claims</a>
             <div class='byline small text-muted'>
             chitri, 
             <span class="datetime">2026-12-30-17-16-20 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/30/us/rose-bowl-parade.html">Rose Parade Postponed for First Time Ever as Storms Hit Southern California</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-31-00-01-04 +0000</span></div>
             </li>
         
 
@@ -249,165 +173,19 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <span class="datetime">2026-12-30-11-00-00 +0000</span></div>
             </li>
         
+
+            <li><a href="https://www.wsj.com/economy/trade/see-how-trumps-policies-are-remaking-global-business-ties-d9badd19?mod=rss_socialeconomyfeed">Since President Trump returned to office, the U.S. has cranked up measures impeding global trade, according to specialists at the Global Trade Alert. History shows such rules can be hard to unwind.</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-27-18-00-00 +0000</span></div>
+            </li>
+        
     </ul>
 </div>
 
 <div id="all1h" class="col-12">
     <h2>All 1h</h2>
     <ul>
-        
-            <li><a href="https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html">Trump Weighing New Round of Major Strikes Against Iran</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-31-02-52-05 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/30/world-news/up-to-12000-americans-feared-trapped-in-cuba-after-us-airstrikes-ground-flights/">Up to 12,000 Americans feared trapped in Cuba after US airstrikes ground flights</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-31-02-46-31 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html">A Spy Warning, Trump&#8217;s Silence and the Undoing of Nvidia CEO Jensen Huang</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-31-02-43-03 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html">A Spy Warning, Trump&#8217;s Silence and the Undoing of Nvidia CEO Jensen Huang</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-31-02-43-03 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/finance/currencies/hawkish-fed-haven-demand-lift-dollar-into-year-end-7179ac78?mod=rss_markets_main">Hawkish Fed, Haven Demand Lift Dollar Into Year-End</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-31-02-43-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/politics/policy/trump-considers-new-strikes-on-iran-b885f46a?mod=rss_socialpoliticsfeed">President Trump is weighing new strikes against Iran after weeks of frustration over lack of progress on diplomatic talks and continued Iranian attacks on shipping in the Strait of Hormuz</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-31-02-41-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/politics/2026/12/30/trump-officials-dc-clash-over-plan-speed-presidents-construction-projects/">Special meeting to speed up Trump&#8217;s construction projects can proceed, judge rules</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2026-12-31-02-27-55 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.chicagotribune.com/2026/12/30/trump-notifies-congress-of-cuba-strikes/">President Trump has formally notified Congress of Cuba strikes, calls attack &#8216;limited, measured, planned&#8217;</a>
-            <div class='byline small text-muted'>
-            chitri, 
-            <span class="datetime">2026-12-31-02-21-15 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss">California's Rose Parade postponed for first time ever over relentless storm</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-31-02-19-56 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss">California's Rose Parade postponed for first time ever over relentless storm</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-31-02-19-56 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html">Trump Weighing New Round of Major Strikes Against Iran</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-31-02-16-17 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/world/middle-east/u-a-e-says-co-pilot-in-flydubai-attack-made-video-praising-al-qaeda-9cab3df1?mod=rss_worldnews">U.A.E. Says Co-Pilot in FlyDubai Attack Made Video Praising Al Qaeda</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-31-02-15-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/30/us-news/drunk-dad-tries-to-choke-out-good-samaritan-on-frontier-flight-after-she-came-to-his-terrified-daughters-rescue/">Drunk dad on Frontier flight tries to choke female good Samaritan who came to his terrified daughter&#8217;s rescue</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-31-02-11-51 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.latimes.com/california/story/2026-12-30/driver-charged-with-hit-and-run-felonies-in-two-deaths">2 women are killed as 3 family members are hit by alleged DUI driver after Christmas gathering</a>
-            <div class='byline small text-muted'>
-            latimes, 
-            <span class="datetime">2026-12-31-02-06-16 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/world/vance-and-rubio-are-navigating-a-2028-tightrope-after-u-s-strike-on-cuba-67baf742?mod=rss_socialpoliticsfeed">Vice President JD Vance and Secretary of State Marco Rubio are navigating a 2028 tightrope after the U.S. strike on Cuba, as they consider presidential runs</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-31-02-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/world/vance-and-rubio-are-navigating-a-2028-tightrope-after-u-s-strike-on-cuba-67baf742?mod=rss_worldnews">Vance and Rubio Are Navigating a 2028 Tightrope After U.S. Strike on Cuba</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-31-02-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/finance/stocks/turbulence-in-the-ai-trade-has-barely-dented-wall-streets-optimistic-outlook-f6f4d108?mod=rss_markets_main">Turbulence in the AI Trade Has Barely Dented Wall Street&#8217;s Optimistic Outlook</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-31-02-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/finance/weil-gotshal-was-the-bankruptcy-expert-its-own-wind-down-is-getting-messy-c339c2c4?mod=rss_markets_main">Weil Gotshal Was the Bankruptcy Expert. Its Own Wind-Down Is Getting Messy.</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-31-02-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/finance/weil-gotshal-was-the-bankruptcy-expert-its-own-wind-down-is-getting-messy-c339c2c4?mod=pls_whats_news_us_business_f">Weil Gotshal Was the Bankruptcy Expert. Its Own Wind-Down Is Getting Messy.</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-31-02-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/30/us-news/california-deputy-dives-into-rushing-river-to-save-woman-stuck-in-car/">Hero cop dives into surging California river to save woman washed downstream by torrent of water</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-31-01-57-56 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/video/world/americas/100000011370979/whos-in-charge-in-cuba.html">Who&#8217;s in Charge in Cuba</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-31-01-57-12 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/video/world/americas/100000011370979/whos-in-charge-in-cuba.html">Who&#8217;s in Charge in Cuba</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-31-01-57-12 +0000</span></div>
-            </li>
         
     </ul>
 </div>
@@ -3290,55 +3068,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nyt, 
             <span class="datetime">2026-12-30-03-55-37 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cq999vg4y8lpo?at_medium=RSS&at_campaign=rss">'Rig and die': Nigeria's controversial social media slogan against voter fraud</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-30-03-31-51 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cq999vg4y8lpo?at_medium=RSS&at_campaign=rss">'Rig and die': Nigeria's controversial social media slogan against voter fraud</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-30-03-31-51 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/29/dining/how-well-eat-in-2027-liquid-meals-smaller-portions-smiling-waiters.html">How We&#8217;ll Eat in 2027: Liquid Meals, Smaller Portions, Smiling Waiters</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-30-03-20-30 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.chicagotribune.com/2026/12/29/police-ohare-passenger-burned-by-electronic-charging-device/">Police: O&#8217;Hare passenger burned by electronic charging device</a>
-            <div class='byline small text-muted'>
-            chitri, 
-            <span class="datetime">2026-12-30-03-17-11 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/world/americas/the-military-empire-behind-cubas-economy-is-unraveling-under-u-s-pressure-94d953fb?mod=rss_worldnews">The Military Empire Behind Cuba&#8217;s Economy Is Unraveling Under U.S. Pressure</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-30-03-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/world/americas/the-military-empire-behind-cubas-economy-is-unraveling-under-u-s-pressure-94d953fb?mod=rss_worldnews">The Military Empire Behind Cuba&#8217;s Economy Is Unraveling Under U.S. Pressure</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-30-03-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/business/energy-oil/this-analyst-nailed-the-iran-wars-impact-on-oil-heres-what-she-thinks-is-next-2b162c8f?mod=pls_whats_news_us_business_f">This Analyst Nailed the Iran War&#8217;s Impact on Oil. Here&#8217;s What She Thinks Is Next.</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2026-12-30-03-00-00 +0000</span></div>
             </li>
         
     </ul>
@@ -10954,13 +10683,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-12-24-04-29-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss">South Korea's 'divorce of the century' closes as court confirms $700m settlement</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-24-03-20-17 +0000</span></div>
             </li>
         
     </ul>
