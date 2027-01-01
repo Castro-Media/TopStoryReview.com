@@ -19,7 +19,7 @@ title: World News
     </fieldset>
 </section>
 
-<div class="byline small text-muted">List updated <span class="datetime">2027-01-01 06:18 UTC</span>.</div>
+<div class="byline small text-muted">List updated <span class="datetime">2027-01-01 07:11 UTC</span>.</div>
 
 <p>Every aspect of this analysis and app are running in github and completely open source.
 Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> and
@@ -27,47 +27,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
 <div id="top1h" class="col-12">
     <h2>Top 1h</h2>
     <ul>
-        
-            <li><a href="https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss">Trump raises US auto tariffs on Canada in trade war escalation</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2027-01-01-04-10-27 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/31/us-news/north-carolina-vandal-must-take-mom-to-dinner-at-outback-steakhouse-as-part-of-unusual-probation-conditions/">North Carolina vandal must take mom to dinner at Outback Steakhouse as part of unusual probation conditions</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2027-01-01-04-41-12 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/31/us-news/southern-california-storm-triggers-topanga-rescues-river-airlift-and-rose-parade-delay/">Storm chaos sparks dramatic California rescues as crews evacuate families and airlift stranded man</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2027-01-01-04-01-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/31/us/california-supreme-court-newsom-commutations.html">California Supreme Court Rejects Newsom&#8217;s Request to Clear Death Row</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2027-01-01-03-58-20 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/31/arts/music/louie-perez-dead.html">Louie P&#233;rez, Co-Founder of Los Lobos, Dies at 73</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2027-01-01-04-21-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss">Trump raises US auto tariffs on Canada in trade war escalation</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2027-01-01-04-10-27 +0000</span></div>
-            </li>
         
     </ul>
 </div>
@@ -194,7 +153,7 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.wsj.com/world/americas/before-the-u-s-strike-cubas-tourism-industry-was-already-in-free-fall-48d1ce60?mod=rss_worldnews">Before the U.S. Strike, Cuba&#8217;s Tourism Industry Was Already in Free Fall</a>
+            <li><a href="https://www.wsj.com/world/americas/before-the-u-s-strike-cubas-tourism-industry-was-already-in-free-fall-48d1ce60?mod=pls_whats_news_us_business_f">Before the U.S. Strike, Cuba&#8217;s Tourism Industry Was Already in Free Fall</a>
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2027-01-01-00-00-00 +0000</span></div>
@@ -227,47 +186,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
 <div id="all1h" class="col-12">
     <h2>All 1h</h2>
     <ul>
-        
-            <li><a href="https://nypost.com/2026/12/31/us-news/north-carolina-vandal-must-take-mom-to-dinner-at-outback-steakhouse-as-part-of-unusual-probation-conditions/">North Carolina vandal must take mom to dinner at Outback Steakhouse as part of unusual probation conditions</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2027-01-01-04-41-12 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/31/arts/music/louie-perez-dead.html">Louie P&#233;rez, Co-Founder of Los Lobos, Dies at 73</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2027-01-01-04-21-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss">Trump raises US auto tariffs on Canada in trade war escalation</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2027-01-01-04-10-27 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss">Trump raises US auto tariffs on Canada in trade war escalation</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2027-01-01-04-10-27 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/31/us-news/southern-california-storm-triggers-topanga-rescues-river-airlift-and-rose-parade-delay/">Storm chaos sparks dramatic California rescues as crews evacuate families and airlift stranded man</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2027-01-01-04-01-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/31/us/california-supreme-court-newsom-commutations.html">California Supreme Court Rejects Newsom&#8217;s Request to Clear Death Row</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2027-01-01-03-58-20 +0000</span></div>
-            </li>
         
     </ul>
 </div>
@@ -3171,55 +3089,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nypost, 
             <span class="datetime">2026-12-31-06-10-54 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2026/12/31/world-news/ukrainian-prisoner-of-war-valentyn-zubriychuk-proposes-to-girlfriend-on-camera-after-2-years-in-captivity/">Ukrainian prisoner of war proposes to girlfriend on camera after 2 years in captivity</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2026-12-31-05-45-40 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/30/world/notable-deaths-2026-cuba-north-korea.html">The Lives They Lived</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-31-05-42-27 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.latimes.com/california/story/2026-12-30/earthquake-magnitude-3-2-quake-strikes-off-el-segundo">Magnitude 3.2 earthquake strikes in the ocean off El Segundo</a>
-            <div class='byline small text-muted'>
-            latimes, 
-            <span class="datetime">2026-12-31-05-29-49 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/31/world/americas/cuba-fight-us-trump.html">Cuba&#8217;s Leaders Say They Are Ready for a Fight After U.S. Strikes on Havana</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-31-05-01-20 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/31/world/americas/cuba-fight-us-trump.html">Cuba&#8217;s Leaders Say They Are Ready for a Fight After U.S. Strikes on Havana</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-31-05-01-20 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/31/world/europe/wildfire-climate-change-scotland-cairngorms.html">Wildfire Was Rare in Highland Scotland. Now It&#8217;s Charred, and Scared.</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-31-05-01-10 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/31/world/europe/wildfire-climate-change-scotland-cairngorms.html">Wildfire Was Rare in Highland Scotland. Now It&#8217;s Charred, and Scared.</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-31-05-01-10 +0000</span></div>
             </li>
         
     </ul>
@@ -11136,13 +11005,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-25-06-24-42 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.latimes.com/california/story/2026-12-24/bird-flu-threat-la-county-issues-health-order-as-new-cases-are-tied-to-live-poultry-markets">Bird flu threat: L.A. County issues health order as new cases are tied to live poultry markets</a>
-            <div class='byline small text-muted'>
-            latimes, 
-            <span class="datetime">2026-12-25-05-02-18 +0000</span></div>
             </li>
         
     </ul>
