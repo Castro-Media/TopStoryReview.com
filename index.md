@@ -19,7 +19,7 @@ title: World News
     </fieldset>
 </section>
 
-<div class="byline small text-muted">List updated <span class="datetime">2027-01-02 07:10 UTC</span>.</div>
+<div class="byline small text-muted">List updated <span class="datetime">2027-01-02 08:12 UTC</span>.</div>
 
 <p>Every aspect of this analysis and app are running in github and completely open source.
 Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> and
@@ -27,6 +27,75 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
 <div id="top1h" class="col-12">
     <h2>Top 1h</h2>
     <ul>
+        
+            <li><a href="https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss">What we know about US and Israel's latest strikes on Iran</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2027-01-02-06-21-36 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss">David Miliband says 2027 'shaping up to be year of living dangerously'</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2027-01-02-06-01-22 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2027/01/02/us-news/jetblue-plane-that-slid-down-florida-runway-on-its-nose-in-fiery-scene-was-also-involved-in-famous-2005-emergency-landing/">JetBlue plane that slid down Florida runway on its nose was also involved in famous fiery 2005 landing</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2027-01-02-06-01-59 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-trump-interview.html">Trump, in Interview, Says He Wants Victory Over Iran, Not a Deal</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2027-01-02-06-14-05 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2027/01/02/us-news/arkansas-mom-lauren-mcdaniel-discovers-stranger-had-been-living-in-her-basement/">Arkansas mom discovers stranger living in her basement &#8212; after hearing terrifying sound</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2027-01-02-06-05-54 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2027/01/02/business/iran-war-strait-of-hormuz.html">Iran Has Upended How Oil Is Shipped With Attacks on Tankers</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2027-01-02-06-35-55 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/heres-the-latest">Here&#8217;s the latest.</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2027-01-02-06-18-41 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss">What we know about US and Israel's latest strikes on Iran</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2027-01-02-06-21-36 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss">What we know about US and Israel's latest strikes on Iran</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2027-01-02-06-21-36 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-trump-interview.html">Trump, in Interview, Says He Wants Victory Over Iran, Not a Deal</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2027-01-02-06-14-05 +0000</span></div>
+            </li>
         
     </ul>
 </div>
@@ -70,10 +139,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2027/01/01/us-news/us-drops-mother-of-all-bombs-on-iran-for-first-time/">US drops &#8216;Mother of All Bombs&#8217; on Iran for first time during fresh airstrikes: report</a>
+            <li><a href="https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss">Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles</a>
             <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2027-01-02-02-09-05 +0000</span></div>
+            bbc, 
+            <span class="datetime">2027-01-01-21-48-47 +0000</span></div>
             </li>
         
 
@@ -84,24 +153,24 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html">Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2027-01-01-20-25-15 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2027/01/01/us-news/tahoe-traffic-nightmare-as-cars-abandoned-at-donner-pass/">Massive convoy stuck on dangerous California mountain pass amid monster blizzard &#8211; with no end in sight</a>
+            <li><a href="https://nypost.com/2027/01/01/us-news/hakeem-jeffries-calls-for-pause-on-advanced-ai-development-days-before-democrats-take-control-of-congress/">Hakeem Jeffries calls for pause on advanced AI development days before Democrats take control of Congress</a>
             <div class='byline small text-muted'>
             nypost, 
-            <span class="datetime">2027-01-01-23-47-37 +0000</span></div>
+            <span class="datetime">2027-01-01-21-19-04 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/tel-aviv-jerusalem-and-other-israeli-cities-are-under-fire-from-iranian-missiles">Tel Aviv, Jerusalem and other Israeli cities are under fire from Iranian missiles.</a>
+            <li><a href="https://nypost.com/2027/01/01/us-news/cuba-ramped-up-drone-program-after-us-captured-maduro-rely-on-china-for-parts-intel-report/">Cuba ramped up drone program after US captured Maduro, rely on China for parts: intel report</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2027-01-01-15-39-35 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2027/01/01/world/middleeast/airstrikes-target-iran-top-leaders.html">Airstrikes on Iran Target Area Where Mojtaba Khamenei Was Believed to Be</a>
             <div class='byline small text-muted'>
             nyt, 
-            <span class="datetime">2027-01-02-00-34-37 +0000</span></div>
+            <span class="datetime">2027-01-02-01-10-45 +0000</span></div>
             </li>
         
     </ul>
@@ -153,17 +222,17 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-havana-commercial-planes-flights.html">At Time of U.S. Strike on Cuba, Data Shows Commercial Planes Were Flying Near Havana</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-29-03-03-12 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://nypost.com/2027/01/01/us-news/hakeem-jeffries-calls-for-pause-on-advanced-ai-development-days-before-democrats-take-control-of-congress/">Hakeem Jeffries calls for pause on advanced AI development days before Democrats take control of Congress</a>
             <div class='byline small text-muted'>
             nypost, 
             <span class="datetime">2027-01-01-21-19-04 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-havana-commercial-planes-flights.html">At Time of U.S. Strike on Cuba, Data Shows Commercial Planes Were Flying Near Havana</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2026-12-29-03-03-12 +0000</span></div>
             </li>
         
 
@@ -187,6 +256,82 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
     <h2>All 1h</h2>
     <ul>
         
+            <li><a href="https://www.nytimes.com/2027/01/02/business/iran-war-strait-of-hormuz.html">Iran Has Upended How Oil Is Shipped With Attacks on Tankers</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2027-01-02-06-35-55 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss">What we know about US and Israel's latest strikes on Iran</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2027-01-02-06-21-36 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss">What we know about US and Israel's latest strikes on Iran</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2027-01-02-06-21-36 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss">What we know about US and Israel's latest strikes on Iran</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2027-01-02-06-21-36 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/heres-the-latest">Here&#8217;s the latest.</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2027-01-02-06-18-41 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-trump-interview.html">Trump, in Interview, Says He Wants Victory Over Iran, Not a Deal</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2027-01-02-06-14-05 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-trump-interview.html">Trump, in Interview, Says He Wants Victory Over Iran, Not a Deal</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2027-01-02-06-14-05 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2027/01/02/us-news/arkansas-mom-lauren-mcdaniel-discovers-stranger-had-been-living-in-her-basement/">Arkansas mom discovers stranger living in her basement &#8212; after hearing terrifying sound</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2027-01-02-06-05-54 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2027/01/02/us-news/jetblue-plane-that-slid-down-florida-runway-on-its-nose-in-fiery-scene-was-also-involved-in-famous-2005-emergency-landing/">JetBlue plane that slid down Florida runway on its nose was also involved in famous fiery 2005 landing</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2027-01-02-06-01-59 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss">David Miliband says 2027 'shaping up to be year of living dangerously'</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2027-01-02-06-01-22 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss">David Miliband says 2027 'shaping up to be year of living dangerously'</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2027-01-02-06-01-22 +0000</span></div>
+            </li>
+        
     </ul>
 </div>
 
@@ -194,6 +339,118 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
     <h2>All 24h</h2>
     <ul>
         
+            <li><a href="https://www.nytimes.com/2027/01/02/business/iran-war-strait-of-hormuz.html">Iran Has Upended How Oil Is Shipped With Attacks on Tankers</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2027-01-02-06-35-55 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss">What we know about US and Israel's latest strikes on Iran</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2027-01-02-06-21-36 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss">What we know about US and Israel's latest strikes on Iran</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2027-01-02-06-21-36 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss">What we know about US and Israel's latest strikes on Iran</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2027-01-02-06-21-36 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/heres-the-latest">Here&#8217;s the latest.</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2027-01-02-06-18-41 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-trump-interview.html">Trump, in Interview, Says He Wants Victory Over Iran, Not a Deal</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2027-01-02-06-14-05 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-trump-interview.html">Trump, in Interview, Says He Wants Victory Over Iran, Not a Deal</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2027-01-02-06-14-05 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2027/01/02/us-news/arkansas-mom-lauren-mcdaniel-discovers-stranger-had-been-living-in-her-basement/">Arkansas mom discovers stranger living in her basement &#8212; after hearing terrifying sound</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2027-01-02-06-05-54 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2027/01/02/us-news/jetblue-plane-that-slid-down-florida-runway-on-its-nose-in-fiery-scene-was-also-involved-in-famous-2005-emergency-landing/">JetBlue plane that slid down Florida runway on its nose was also involved in famous fiery 2005 landing</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2027-01-02-06-01-59 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss">David Miliband says 2027 'shaping up to be year of living dangerously'</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2027-01-02-06-01-22 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss">David Miliband says 2027 'shaping up to be year of living dangerously'</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2027-01-02-06-01-22 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iraqs-military-command-reports-attacks-on-sites-belonging-to-a-militia-linked-to-iran">Iraq&#8217;s military command reports attacks on sites belonging to a militia linked to Iran.</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2027-01-02-05-08-25 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iraqs-military-command-reports-attacks-on-sites-belonging-to-a-militia-linked-to-iran">Iraq&#8217;s military command reports attacks on sites belonging to a militia linked to Iran.</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2027-01-02-05-08-25 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2027/01/01/us/politics/trump-iran-strikes-end-game.html">Massive Strikes in Iran and Trump&#8217;s Unclear End Game</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2027-01-02-05-03-33 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2027/01/01/us/politics/trump-iran-strikes-end-game.html">Massive Strikes in Iran and Trump&#8217;s Unclear End Game</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2027-01-02-05-03-33 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2027/01/01/us/politics/trump-iran-strikes-end-game.html">Massive Strikes in Iran and Trump&#8217;s Unclear End Game</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2027-01-02-05-03-33 +0000</span></div>
+            </li>
+        
+
             <li><a href="https://nypost.com/2027/01/01/world-news/israeli-pm-eisenkot-warns-iran-offensive-could-be-prolonged/">Israeli PM Eisenkot warns Iran offensive could be prolonged: &#8216;The time has come&#8217;</a>
             <div class='byline small text-muted'>
             nypost, 
@@ -229,45 +486,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/heres-the-latest">Here&#8217;s the latest.</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2027-01-02-04-33-56 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/heres-the-latest">Here&#8217;s the latest.</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2027-01-02-04-33-56 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://nypost.com/2027/01/01/world-news/iran-was-weeks-away-from-securing-chemical-weapons-materials-like-aerosolized-fentanyl-before-bombing-trump/">Iran was weeks away from securing chemical weapons materials, like aerosolized fentanyl, Trump says</a>
             <div class='byline small text-muted'>
             nypost, 
             <span class="datetime">2027-01-02-04-28-32 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2027/01/01/us/politics/trump-iran-strikes-end-game.html">Massive Strikes and an Unclear End Game</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2027-01-02-04-22-02 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2027/01/01/us/politics/trump-iran-strikes-end-game.html">Massive Strikes and an Unclear End Game</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2027-01-02-04-22-02 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2027/01/01/us/politics/trump-iran-strikes-end-game.html">Massive Strikes and an Unclear End Game</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2027-01-02-04-22-02 +0000</span></div>
             </li>
         
 
@@ -341,24 +563,31 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-trump-interview.html">Trump, in Interview, Says He Wants Victory Over Iran, Not a Deal</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2027-01-02-03-34-52 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-trump-interview.html">Trump, in Interview, Says He Wants Victory Over Iran, Not a Deal</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2027-01-02-03-34-52 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.latimes.com/california/story/2027-01-01/stewart-brand-noted-futurist-who-published-whole-earth-catalog-dies">Stewart Brand, visionary futurist whose 'Whole Earth Catalog' inspired a generation, dies</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2027-01-02-03-31-17 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss">Analysis: Trump reignites Iran war and readies for fight with Congress</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2027-01-02-03-28-53 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss">Analysis: Trump reignites Iran war and readies for fight with Congress</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2027-01-02-03-28-53 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss">Analysis: Trump reignites Iran war and readies for fight with Congress</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2027-01-02-03-28-53 +0000</span></div>
             </li>
         
 
@@ -509,6 +738,13 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
+            <li><a href="https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss">Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2027-01-02-02-33-52 +0000</span></div>
+            </li>
+        
+
             <li><a href="https://nypost.com/2027/01/01/us-news/california-storm-causes-highway-collapse-mudslides-and-flash-floods-across-state/">Highway suddenly collapses into ravine as monster storm brings flash floods, mudslides across LA</a>
             <div class='byline small text-muted'>
             nypost, 
@@ -537,21 +773,21 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2027/01/01/us-news/us-drops-mother-of-all-bombs-on-iran-for-first-time/">US drops &#8216;Mother of All Bombs&#8217; on Iran for first time during fresh airstrikes: report</a>
+            <li><a href="https://nypost.com/2027/01/01/us-news/us-drops-mother-of-all-bombs-on-iran-for-first-time/">US drops &#8216;Mother of All Bombs&#8217; on Iran for first time during fresh airstrikes</a>
             <div class='byline small text-muted'>
             nypost, 
             <span class="datetime">2027-01-02-02-09-05 +0000</span></div>
             </li>
         
 
-            <li><a href="https://nypost.com/2027/01/01/us-news/us-drops-mother-of-all-bombs-on-iran-for-first-time/">US drops &#8216;Mother of All Bombs&#8217; on Iran for first time during fresh airstrikes: report</a>
+            <li><a href="https://nypost.com/2027/01/01/us-news/us-drops-mother-of-all-bombs-on-iran-for-first-time/">US drops &#8216;Mother of All Bombs&#8217; on Iran for first time during fresh airstrikes</a>
             <div class='byline small text-muted'>
             nypost, 
             <span class="datetime">2027-01-02-02-09-05 +0000</span></div>
             </li>
         
 
-            <li><a href="https://nypost.com/2027/01/01/us-news/us-drops-mother-of-all-bombs-on-iran-for-first-time/">US drops &#8216;Mother of All Bombs&#8217; on Iran for first time during fresh airstrikes: report</a>
+            <li><a href="https://nypost.com/2027/01/01/us-news/us-drops-mother-of-all-bombs-on-iran-for-first-time/">US drops &#8216;Mother of All Bombs&#8217; on Iran for first time during fresh airstrikes</a>
             <div class='byline small text-muted'>
             nypost, 
             <span class="datetime">2027-01-02-02-09-05 +0000</span></div>
@@ -740,7 +976,7 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2027/01/01/us-news/vandal-hurls-paint-at-vincent-van-goghs-iconic-starry-night-in-moma-protest/">Vandal arrested after hurling paint at Vincent van Gogh&#8217;s iconic &#8216;Starry Night&#8217; in bizarre anti-Israel protest at MoMA</a>
+            <li><a href="https://nypost.com/2027/01/01/us-news/vandal-hurls-paint-at-vincent-van-goghs-iconic-starry-night-in-moma-protest/">Vandal arrested after hurling paint at Vincent van Gogh&#8217;s iconic &#8216;Starry Night&#8217; in bizarre anti-Israel stunt at MoMA</a>
             <div class='byline small text-muted'>
             nypost, 
             <span class="datetime">2027-01-02-01-49-36 +0000</span></div>
@@ -807,6 +1043,13 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nyt, 
             <span class="datetime">2027-01-02-01-47-32 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo?at_medium=RSS&at_campaign=rss">'Elbows up': How Carney's Canada is pushing back against Trump</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2027-01-02-01-47-25 +0000</span></div>
             </li>
         
 
@@ -877,20 +1120,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nyt, 
             <span class="datetime">2027-01-02-01-21-49 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iraqs-military-command-reports-attacks-on-sites-belonging-to-a-militia-linked-to-iran">Iraq&#8217;s military command reports attacks on sites belonging to a militia linked to Iran.</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2027-01-02-01-20-19 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iraqs-military-command-reports-attacks-on-sites-belonging-to-a-militia-linked-to-iran">Iraq&#8217;s military command reports attacks on sites belonging to a militia linked to Iran.</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2027-01-02-01-20-19 +0000</span></div>
             </li>
         
 
@@ -1265,13 +1494,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss">Burnham urged alternative to Iran strikes in Trump call, No 10 says</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2027-01-01-23-42-46 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://nypost.com/2027/01/01/us-news/nfl-qb-brothers-fuel-central-california-economy-with-career-earnings/">The NFL bros secretly supercharging huge swathes of California&#8217;s economy &#8212; and the idea even they admit was &#8216;crazy&#8217;</a>
             <div class='byline small text-muted'>
             nypost, 
@@ -1353,20 +1575,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nypost, 
             <span class="datetime">2027-01-01-23-19-23 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2027/01/01/us-news/iran-issues-vehement-threat-to-us-as-trump-renews-strikes/">Iran issues vehement threat to US as Trump renews strikes: &#8216;Unprecedented global economic crisis&#8217;</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2027-01-01-23-19-23 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2027/01/01/world/americas/colombia-airstrike-kills-29-suspected-paramilitaries.html">At Least 31 Killed in Colombia Airstrike Targeting Paramilitaries</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2027-01-01-23-17-52 +0000</span></div>
             </li>
         
 
@@ -1654,13 +1862,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             startribune, 
             <span class="datetime">2027-01-01-20-45-05 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss">Truck explosion in New York City injures eight people</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2027-01-01-20-38-39 +0000</span></div>
             </li>
         
 
@@ -2210,13 +2411,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/c9p88knenvzeo?at_medium=RSS&at_campaign=rss">Board advances four of Trump's controversial DC renovation projects</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2027-01-01-15-02-17 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://nypost.com/2027/01/01/us-news/inside-the-bruising-2027-elections-set-to-test-both-parties/">Inside the bruising 2027 elections set to test both parties &#8212; and send message to nation</a>
             <div class='byline small text-muted'>
             nypost, 
@@ -2280,13 +2474,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/ckpdd4v6xzx8o?at_medium=RSS&at_campaign=rss">Louie P&#233;rez, co-founder of La Bamba hitmakers Los Lobos, dies at 73</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2027-01-01-13-48-33 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss">'A flood of emotions' - One year on from deadly Swiss ski resort fire</a>
             <div class='byline small text-muted'>
             bbc, 
@@ -2326,13 +2513,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             missionlocal, 
             <span class="datetime">2027-01-01-12-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss">In pictures: World rings in new year with spectacular celebrations</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2027-01-01-11-47-07 +0000</span></div>
             </li>
         
 
@@ -2392,14 +2572,14 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.latimes.com/california/story/2027-01-01/amid-lax-federal-oversight-california-sued-slew-of-firms-in-2026">Amid lax federal oversight, California sued a slate of big companies in 2026</a>
+            <li><a href="https://www.latimes.com/california/story/2027-01-01/why-grocery-prices-still-feel-high-tomatoes-beef-bread">Tomatoes, beef, bread: High grocery prices turn staples into luxury food for many families</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2027-01-01-11-00-00 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.latimes.com/california/story/2027-01-01/why-grocery-prices-still-feel-high-tomatoes-beef-bread">Tomatoes, beef, bread: High grocery prices turn staples into luxury food for many families</a>
+            <li><a href="https://www.latimes.com/california/story/2027-01-01/amid-lax-federal-oversight-california-sued-slew-of-firms-in-2026">Amid lax federal oversight, California sued a slate of big companies in 2026</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2027-01-01-11-00-00 +0000</span></div>
@@ -2574,14 +2754,14 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.washingtonpost.com/politics/2026/11/29/house-lawmakers-aiming-child-friendly-changes-next-congress/">House lawmakers aiming for child-friendly rule changes in next Congress</a>
+            <li><a href="https://www.washingtonpost.com/politics/2027/01/01/how-new-gop-minority-leaders-plan-navigate-new-democratic-majority/">How the new GOP minority leaders plan to navigate the Democratic majority</a>
             <div class='byline small text-muted'>
             wapo, 
             <span class="datetime">2027-01-01-10-00-00 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.washingtonpost.com/politics/2027/01/01/how-new-gop-minority-leaders-plan-navigate-new-democratic-majority/">How the new GOP minority leaders plan to navigate the Democratic majority</a>
+            <li><a href="https://www.washingtonpost.com/politics/2026/11/29/house-lawmakers-aiming-child-friendly-changes-next-congress/">House lawmakers aiming for child-friendly rule changes in next Congress</a>
             <div class='byline small text-muted'>
             wapo, 
             <span class="datetime">2027-01-01-10-00-00 +0000</span></div>
@@ -2671,48 +2851,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <span class="datetime">2027-01-01-08-59-50 +0000</span></div>
             </li>
         
-
-            <li><a href="https://www.washingtonpost.com/politics/2026/12/31/trump-lincoln-memorial-promenade-moves-forward-after-panel-vote/">Panel advances Trump plan to build plaza at Lincoln Memorial, paint Eisenhower building</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2027-01-01-06-53-34 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/videos/cw5y1y0lg1gmo?at_medium=RSS&at_campaign=rss">Why it's getting easier to end your subscriptions</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2027-01-01-06-41-47 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/videos/cw5y1y0lg1gmo?at_medium=RSS&at_campaign=rss">Why it's getting easier to end your subscriptions</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2027-01-01-06-41-47 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/videos/cq5y1nr00r2mo?at_medium=RSS&at_campaign=rss">Could you be entitled to a &#163;100 energy payment?</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2027-01-01-06-18-08 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/videos/cq5y1nr00r2mo?at_medium=RSS&at_campaign=rss">Could you be entitled to a &#163;100 energy payment?</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2027-01-01-06-18-08 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2027/01/01/us-news/trump-pledges-to-make-2027-the-greatest-year-in-us-history-in-nye-message/">Trump pledges to make 2027 &#8216;the greatest year&#8217; in US history in powerful NYE message &#8212; as he hosts Mar-a-Lago bash</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2027-01-01-06-02-14 +0000</span></div>
-            </li>
-        
     </ul>
 </div>
 
@@ -2720,6 +2858,118 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
     <h2>All 7d</h2>
     <ul>
         
+            <li><a href="https://www.nytimes.com/2027/01/02/business/iran-war-strait-of-hormuz.html">Iran Has Upended How Oil Is Shipped With Attacks on Tankers</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2027-01-02-06-35-55 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss">What we know about US and Israel's latest strikes on Iran</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2027-01-02-06-21-36 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss">What we know about US and Israel's latest strikes on Iran</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2027-01-02-06-21-36 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss">What we know about US and Israel's latest strikes on Iran</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2027-01-02-06-21-36 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/heres-the-latest">Here&#8217;s the latest.</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2027-01-02-06-18-41 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-trump-interview.html">Trump, in Interview, Says He Wants Victory Over Iran, Not a Deal</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2027-01-02-06-14-05 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-trump-interview.html">Trump, in Interview, Says He Wants Victory Over Iran, Not a Deal</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2027-01-02-06-14-05 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2027/01/02/us-news/arkansas-mom-lauren-mcdaniel-discovers-stranger-had-been-living-in-her-basement/">Arkansas mom discovers stranger living in her basement &#8212; after hearing terrifying sound</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2027-01-02-06-05-54 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://nypost.com/2027/01/02/us-news/jetblue-plane-that-slid-down-florida-runway-on-its-nose-in-fiery-scene-was-also-involved-in-famous-2005-emergency-landing/">JetBlue plane that slid down Florida runway on its nose was also involved in famous fiery 2005 landing</a>
+            <div class='byline small text-muted'>
+            nypost, 
+            <span class="datetime">2027-01-02-06-01-59 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss">David Miliband says 2027 'shaping up to be year of living dangerously'</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2027-01-02-06-01-22 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss">David Miliband says 2027 'shaping up to be year of living dangerously'</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2027-01-02-06-01-22 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iraqs-military-command-reports-attacks-on-sites-belonging-to-a-militia-linked-to-iran">Iraq&#8217;s military command reports attacks on sites belonging to a militia linked to Iran.</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2027-01-02-05-08-25 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iraqs-military-command-reports-attacks-on-sites-belonging-to-a-militia-linked-to-iran">Iraq&#8217;s military command reports attacks on sites belonging to a militia linked to Iran.</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2027-01-02-05-08-25 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2027/01/01/us/politics/trump-iran-strikes-end-game.html">Massive Strikes in Iran and Trump&#8217;s Unclear End Game</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2027-01-02-05-03-33 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2027/01/01/us/politics/trump-iran-strikes-end-game.html">Massive Strikes in Iran and Trump&#8217;s Unclear End Game</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2027-01-02-05-03-33 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/2027/01/01/us/politics/trump-iran-strikes-end-game.html">Massive Strikes in Iran and Trump&#8217;s Unclear End Game</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2027-01-02-05-03-33 +0000</span></div>
+            </li>
+        
+
             <li><a href="https://nypost.com/2027/01/01/world-news/israeli-pm-eisenkot-warns-iran-offensive-could-be-prolonged/">Israeli PM Eisenkot warns Iran offensive could be prolonged: &#8216;The time has come&#8217;</a>
             <div class='byline small text-muted'>
             nypost, 
@@ -2755,45 +3005,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/heres-the-latest">Here&#8217;s the latest.</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2027-01-02-04-33-56 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/heres-the-latest">Here&#8217;s the latest.</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2027-01-02-04-33-56 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://nypost.com/2027/01/01/world-news/iran-was-weeks-away-from-securing-chemical-weapons-materials-like-aerosolized-fentanyl-before-bombing-trump/">Iran was weeks away from securing chemical weapons materials, like aerosolized fentanyl, Trump says</a>
             <div class='byline small text-muted'>
             nypost, 
             <span class="datetime">2027-01-02-04-28-32 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2027/01/01/us/politics/trump-iran-strikes-end-game.html">Massive Strikes and an Unclear End Game</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2027-01-02-04-22-02 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2027/01/01/us/politics/trump-iran-strikes-end-game.html">Massive Strikes and an Unclear End Game</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2027-01-02-04-22-02 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2027/01/01/us/politics/trump-iran-strikes-end-game.html">Massive Strikes and an Unclear End Game</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2027-01-02-04-22-02 +0000</span></div>
             </li>
         
 
@@ -2867,24 +3082,31 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-trump-interview.html">Trump, in Interview, Says He Wants Victory Over Iran, Not a Deal</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2027-01-02-03-34-52 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-trump-interview.html">Trump, in Interview, Says He Wants Victory Over Iran, Not a Deal</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2027-01-02-03-34-52 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.latimes.com/california/story/2027-01-01/stewart-brand-noted-futurist-who-published-whole-earth-catalog-dies">Stewart Brand, visionary futurist whose 'Whole Earth Catalog' inspired a generation, dies</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2027-01-02-03-31-17 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss">Analysis: Trump reignites Iran war and readies for fight with Congress</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2027-01-02-03-28-53 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss">Analysis: Trump reignites Iran war and readies for fight with Congress</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2027-01-02-03-28-53 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss">Analysis: Trump reignites Iran war and readies for fight with Congress</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2027-01-02-03-28-53 +0000</span></div>
             </li>
         
 
@@ -3035,6 +3257,13 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
+            <li><a href="https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss">Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2027-01-02-02-33-52 +0000</span></div>
+            </li>
+        
+
             <li><a href="https://nypost.com/2027/01/01/us-news/california-storm-causes-highway-collapse-mudslides-and-flash-floods-across-state/">Highway suddenly collapses into ravine as monster storm brings flash floods, mudslides across LA</a>
             <div class='byline small text-muted'>
             nypost, 
@@ -3063,21 +3292,21 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2027/01/01/us-news/us-drops-mother-of-all-bombs-on-iran-for-first-time/">US drops &#8216;Mother of All Bombs&#8217; on Iran for first time during fresh airstrikes: report</a>
+            <li><a href="https://nypost.com/2027/01/01/us-news/us-drops-mother-of-all-bombs-on-iran-for-first-time/">US drops &#8216;Mother of All Bombs&#8217; on Iran for first time during fresh airstrikes</a>
             <div class='byline small text-muted'>
             nypost, 
             <span class="datetime">2027-01-02-02-09-05 +0000</span></div>
             </li>
         
 
-            <li><a href="https://nypost.com/2027/01/01/us-news/us-drops-mother-of-all-bombs-on-iran-for-first-time/">US drops &#8216;Mother of All Bombs&#8217; on Iran for first time during fresh airstrikes: report</a>
+            <li><a href="https://nypost.com/2027/01/01/us-news/us-drops-mother-of-all-bombs-on-iran-for-first-time/">US drops &#8216;Mother of All Bombs&#8217; on Iran for first time during fresh airstrikes</a>
             <div class='byline small text-muted'>
             nypost, 
             <span class="datetime">2027-01-02-02-09-05 +0000</span></div>
             </li>
         
 
-            <li><a href="https://nypost.com/2027/01/01/us-news/us-drops-mother-of-all-bombs-on-iran-for-first-time/">US drops &#8216;Mother of All Bombs&#8217; on Iran for first time during fresh airstrikes: report</a>
+            <li><a href="https://nypost.com/2027/01/01/us-news/us-drops-mother-of-all-bombs-on-iran-for-first-time/">US drops &#8216;Mother of All Bombs&#8217; on Iran for first time during fresh airstrikes</a>
             <div class='byline small text-muted'>
             nypost, 
             <span class="datetime">2027-01-02-02-09-05 +0000</span></div>
@@ -3266,7 +3495,7 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2027/01/01/us-news/vandal-hurls-paint-at-vincent-van-goghs-iconic-starry-night-in-moma-protest/">Vandal arrested after hurling paint at Vincent van Gogh&#8217;s iconic &#8216;Starry Night&#8217; in bizarre anti-Israel protest at MoMA</a>
+            <li><a href="https://nypost.com/2027/01/01/us-news/vandal-hurls-paint-at-vincent-van-goghs-iconic-starry-night-in-moma-protest/">Vandal arrested after hurling paint at Vincent van Gogh&#8217;s iconic &#8216;Starry Night&#8217; in bizarre anti-Israel stunt at MoMA</a>
             <div class='byline small text-muted'>
             nypost, 
             <span class="datetime">2027-01-02-01-49-36 +0000</span></div>
@@ -3333,6 +3562,13 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nyt, 
             <span class="datetime">2027-01-02-01-47-32 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo?at_medium=RSS&at_campaign=rss">'Elbows up': How Carney's Canada is pushing back against Trump</a>
+            <div class='byline small text-muted'>
+            bbc, 
+            <span class="datetime">2027-01-02-01-47-25 +0000</span></div>
             </li>
         
 
@@ -3403,20 +3639,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nyt, 
             <span class="datetime">2027-01-02-01-21-49 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iraqs-military-command-reports-attacks-on-sites-belonging-to-a-militia-linked-to-iran">Iraq&#8217;s military command reports attacks on sites belonging to a militia linked to Iran.</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2027-01-02-01-20-19 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iraqs-military-command-reports-attacks-on-sites-belonging-to-a-militia-linked-to-iran">Iraq&#8217;s military command reports attacks on sites belonging to a militia linked to Iran.</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2027-01-02-01-20-19 +0000</span></div>
             </li>
         
 
@@ -3791,13 +4013,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss">Burnham urged alternative to Iran strikes in Trump call, No 10 says</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2027-01-01-23-42-46 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://nypost.com/2027/01/01/us-news/nfl-qb-brothers-fuel-central-california-economy-with-career-earnings/">The NFL bros secretly supercharging huge swathes of California&#8217;s economy &#8212; and the idea even they admit was &#8216;crazy&#8217;</a>
             <div class='byline small text-muted'>
             nypost, 
@@ -3879,20 +4094,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nypost, 
             <span class="datetime">2027-01-01-23-19-23 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2027/01/01/us-news/iran-issues-vehement-threat-to-us-as-trump-renews-strikes/">Iran issues vehement threat to US as Trump renews strikes: &#8216;Unprecedented global economic crisis&#8217;</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2027-01-01-23-19-23 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2027/01/01/world/americas/colombia-airstrike-kills-29-suspected-paramilitaries.html">At Least 31 Killed in Colombia Airstrike Targeting Paramilitaries</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2027-01-01-23-17-52 +0000</span></div>
             </li>
         
 
@@ -4180,13 +4381,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             startribune, 
             <span class="datetime">2027-01-01-20-45-05 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss">Truck explosion in New York City injures eight people</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2027-01-01-20-38-39 +0000</span></div>
             </li>
         
 
@@ -4736,13 +4930,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/c9p88knenvzeo?at_medium=RSS&at_campaign=rss">Board advances four of Trump's controversial DC renovation projects</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2027-01-01-15-02-17 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://nypost.com/2027/01/01/us-news/inside-the-bruising-2027-elections-set-to-test-both-parties/">Inside the bruising 2027 elections set to test both parties &#8212; and send message to nation</a>
             <div class='byline small text-muted'>
             nypost, 
@@ -4806,13 +4993,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/ckpdd4v6xzx8o?at_medium=RSS&at_campaign=rss">Louie P&#233;rez, co-founder of La Bamba hitmakers Los Lobos, dies at 73</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2027-01-01-13-48-33 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss">'A flood of emotions' - One year on from deadly Swiss ski resort fire</a>
             <div class='byline small text-muted'>
             bbc, 
@@ -4852,13 +5032,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             missionlocal, 
             <span class="datetime">2027-01-01-12-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss">In pictures: World rings in new year with spectacular celebrations</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2027-01-01-11-47-07 +0000</span></div>
             </li>
         
 
@@ -4918,14 +5091,14 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.latimes.com/california/story/2027-01-01/amid-lax-federal-oversight-california-sued-slew-of-firms-in-2026">Amid lax federal oversight, California sued a slate of big companies in 2026</a>
+            <li><a href="https://www.latimes.com/california/story/2027-01-01/why-grocery-prices-still-feel-high-tomatoes-beef-bread">Tomatoes, beef, bread: High grocery prices turn staples into luxury food for many families</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2027-01-01-11-00-00 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.latimes.com/california/story/2027-01-01/why-grocery-prices-still-feel-high-tomatoes-beef-bread">Tomatoes, beef, bread: High grocery prices turn staples into luxury food for many families</a>
+            <li><a href="https://www.latimes.com/california/story/2027-01-01/amid-lax-federal-oversight-california-sued-slew-of-firms-in-2026">Amid lax federal oversight, California sued a slate of big companies in 2026</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2027-01-01-11-00-00 +0000</span></div>
@@ -5100,14 +5273,14 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.washingtonpost.com/politics/2026/11/29/house-lawmakers-aiming-child-friendly-changes-next-congress/">House lawmakers aiming for child-friendly rule changes in next Congress</a>
+            <li><a href="https://www.washingtonpost.com/politics/2027/01/01/how-new-gop-minority-leaders-plan-navigate-new-democratic-majority/">How the new GOP minority leaders plan to navigate the Democratic majority</a>
             <div class='byline small text-muted'>
             wapo, 
             <span class="datetime">2027-01-01-10-00-00 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.washingtonpost.com/politics/2027/01/01/how-new-gop-minority-leaders-plan-navigate-new-democratic-majority/">How the new GOP minority leaders plan to navigate the Democratic majority</a>
+            <li><a href="https://www.washingtonpost.com/politics/2026/11/29/house-lawmakers-aiming-child-friendly-changes-next-congress/">House lawmakers aiming for child-friendly rule changes in next Congress</a>
             <div class='byline small text-muted'>
             wapo, 
             <span class="datetime">2027-01-01-10-00-00 +0000</span></div>
@@ -5275,13 +5448,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss">Trump raises US auto tariffs on Canada in trade war escalation</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2027-01-01-04-10-27 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.nytimes.com/2026/12/31/us/politics/epa-lee-zeldin-acting-un-ambassador.html">Trump Chooses E.P.A. Administrator Lee Zeldin as Acting Ambassador to the U.N.</a>
             <div class='byline small text-muted'>
             nyt, 
@@ -5328,13 +5494,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2027-01-01-03-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss">California's Rose Parade postponed for first time ever over relentless storm</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2027-01-01-02-43-08 +0000</span></div>
             </li>
         
 
@@ -6353,13 +6512,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss">Actor sues over Grand Theft Auto 6 character's resemblance to him</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-31-17-09-13 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://48hills.org/2026/12/our-top-stories-of-2026-from-flock-cameras-to-dancing-frogs/">Our top stories of 2026, from Flock cameras to dancing frogs</a>
             <div class='byline small text-muted'>
             48hills, 
@@ -6504,13 +6656,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             cbc, 
             <span class="datetime">2026-12-31-15-17-28 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss">Why has the US banned Chinese cars?</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-31-15-16-36 +0000</span></div>
             </li>
         
 
@@ -6780,14 +6925,14 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.latimes.com/business/story/2026-12-31/ai-boom-brought-billions-in-investment-tech-layoffs-still-surged-in-2026">Silicon Valley's tech workers faced a new reality in 2026: AI boom, shrinking workforces</a>
+            <li><a href="https://www.latimes.com/business/story/2026-12-31/as-measles-cases-keep-surging-federal-public-health-officials-are-sitting-on-their-hands">Hiltzik: As measles cases continue to surge, federal public health officials are sitting on their hands</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-31-11-00-00 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.latimes.com/business/story/2026-12-31/as-measles-cases-keep-surging-federal-public-health-officials-are-sitting-on-their-hands">Hiltzik: As measles cases continue to surge, federal public health officials are sitting on their hands</a>
+            <li><a href="https://www.latimes.com/business/story/2026-12-31/ai-boom-brought-billions-in-investment-tech-layoffs-still-surged-in-2026">Silicon Valley's tech workers faced a new reality in 2026: AI boom, shrinking workforces</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-31-11-00-00 +0000</span></div>
@@ -6829,14 +6974,14 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.latimes.com/california/story/2026-12-31/how-blogger-triggered-criminal-probe-of-socal-school-officials">How digging by a blogger triggered a criminal probe of Ventura County school officials</a>
+            <li><a href="https://www.latimes.com/california/story/2026-12-31/burbank-becomes-first-u-s-city-with-dsa-backed-council-majority">Burbank becomes first U.S. city with council majority backed by democratic socialists</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-31-11-00-00 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.latimes.com/california/story/2026-12-31/burbank-becomes-first-u-s-city-with-dsa-backed-council-majority">Burbank becomes first U.S. city with council majority backed by democratic socialists</a>
+            <li><a href="https://www.latimes.com/california/story/2026-12-31/how-blogger-triggered-criminal-probe-of-socal-school-officials">How digging by a blogger triggered a criminal probe of Ventura County school officials</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-31-11-00-00 +0000</span></div>
@@ -7725,13 +7870,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss">Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-30-18-49-24 +0000</span></div>
-            </li>
-        
-
             <li><a href="https://www.wsj.com/world/asia/high-in-the-himalayas-engineers-tackle-a-plumbing-puzzle-to-avert-deadly-floods-70739308?mod=rss_worldnews">High in the Himalayas, Engineers Tackle a Plumbing Puzzle to Avert Deadly Floods</a>
             <div class='byline small text-muted'>
             wsj, 
@@ -8180,14 +8318,14 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.latimes.com/california/story/2026-12-30/los-angeles-firefighter-attempted-rape-charges-court-documents">L.A. firefighter said he was 'blacked out' during attempted sexual assault of homeless woman, court files show</a>
+            <li><a href="https://www.latimes.com/california/story/2026-12-30/storms-will-further-saturate-socal-hillsides-boosting-landslide-risk">'Relentless' El Ni&#241;o storms saturating hillsides, creating a recipe for disaster</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-30-11-00-00 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.latimes.com/california/story/2026-12-30/storms-will-further-saturate-socal-hillsides-boosting-landslide-risk">'Relentless' El Ni&#241;o storms saturating hillsides, creating a recipe for disaster</a>
+            <li><a href="https://www.latimes.com/california/story/2026-12-30/los-angeles-firefighter-attempted-rape-charges-court-documents">L.A. firefighter said he was 'blacked out' during attempted sexual assault of homeless woman, court files show</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-30-11-00-00 +0000</span></div>
@@ -8433,6 +8571,13 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
         
 
             <li><a href="https://www.wsj.com/business/energy-oil/this-analyst-nailed-the-iran-wars-impact-on-oil-heres-what-she-thinks-is-next-2b162c8f?mod=rss_markets_main">This Analyst Nailed the Iran War&#8217;s Impact on Oil. Here&#8217;s What She Thinks Is Next.</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-30-03-00-00 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.wsj.com/world/americas/the-military-empire-behind-cubas-economy-is-unraveling-under-u-s-pressure-94d953fb?mod=rss_worldnews">The Military Empire Behind Cuba&#8217;s Economy Is Unraveling Under U.S. Pressure</a>
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-12-30-03-00-00 +0000</span></div>
@@ -9195,14 +9340,14 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.latimes.com/business/technology/story/2026-12-29/hidden-scanner-found-in-claude-app-raises-questions-about-ai-privacy">A hidden scanner found in Claude's desktop app raises questions about AI privacy</a>
+            <li><a href="https://www.latimes.com/business/story/2026-12-29/bots-for-tots-why-la-moms-are-using-ai-to-raise-their-kids">Carpool schedules, lunch menus, teacher interactions: How L.A. parents use AI agents at home</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-29-11-00-00 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.latimes.com/business/story/2026-12-29/bots-for-tots-why-la-moms-are-using-ai-to-raise-their-kids">Carpool schedules, lunch menus, teacher interactions: How L.A. parents use AI agents at home</a>
+            <li><a href="https://www.latimes.com/business/technology/story/2026-12-29/hidden-scanner-found-in-claude-app-raises-questions-about-ai-privacy">A hidden scanner found in Claude's desktop app raises questions about AI privacy</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-29-11-00-00 +0000</span></div>
@@ -9216,14 +9361,14 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.latimes.com/california/story/2026-12-29/olivia-kim-quinn-killing-autopsy-shows-cause-of-death">Autopsy shows cause of death in controversial killing of Olivia Kim Quinn</a>
+            <li><a href="https://www.latimes.com/california/story/2026-12-29/california-los-angeles-storm-el-nino-flooding-mudslide">'Onslaught' of California storms begins as El Ni&#241;o brings days of rain, flooding, mudslide threat</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-29-11-00-00 +0000</span></div>
             </li>
         
 
-            <li><a href="https://www.latimes.com/california/story/2026-12-29/california-los-angeles-storm-el-nino-flooding-mudslide">'Onslaught' of California storms begins as El Ni&#241;o brings days of rain, flooding, mudslide threat</a>
+            <li><a href="https://www.latimes.com/california/story/2026-12-29/olivia-kim-quinn-killing-autopsy-shows-cause-of-death">Autopsy shows cause of death in controversial killing of Olivia Kim Quinn</a>
             <div class='byline small text-muted'>
             latimes, 
             <span class="datetime">2026-12-29-11-00-00 +0000</span></div>
@@ -10252,6 +10397,13 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
+            <li><a href="https://www.wsj.com/personal-finance/retirement/a-guide-to-picking-a-continuing-care-retirement-community-a11ffd80?mod=rss_markets_main">A Guide to Picking a Continuing-Care Retirement Community</a>
+            <div class='byline small text-muted'>
+            wsj, 
+            <span class="datetime">2026-12-27-20-00-00 +0000</span></div>
+            </li>
+        
+
             <li><a href="https://www.chicagotribune.com/2026/12/27/caribbean-nations-mediate-cuba-usa/">A group of Caribbean nations offers to mediate as tensions between the US and Cuba escalate</a>
             <div class='byline small text-muted'>
             chitri, 
@@ -10319,13 +10471,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             wsj, 
             <span class="datetime">2026-12-27-18-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss">Funeral held for Hezbollah commander killed in Israeli strike</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2026-12-27-17-51-10 +0000</span></div>
             </li>
         
 
