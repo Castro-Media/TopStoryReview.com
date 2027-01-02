@@ -19,7 +19,7 @@ title: World News
     </fieldset>
 </section>
 
-<div class="byline small text-muted">List updated <span class="datetime">2027-01-02 11:08 UTC</span>.</div>
+<div class="byline small text-muted">List updated <span class="datetime">2027-01-02 12:13 UTC</span>.</div>
 
 <p>Every aspect of this analysis and app are running in github and completely open source.
 Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> and
@@ -27,75 +27,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
 <div id="top1h" class="col-12">
     <h2>Top 1h</h2>
     <ul>
-        
-            <li><a href="https://nypost.com/2027/01/02/us-news/iran-was-accelerating-plots-to-kill-trump-first-family-and-senior-us-officials-before-airstrikes-mike-waltz-says/">Iran was &#8216;accelerating&#8217; assassination plots against Trump, First Family and senior US officials, Waltz says</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2027-01-02-09-28-30 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss">Burnham urged alternative to Iran strikes in Trump call, No 10 says</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2027-01-02-09-53-19 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss">What we know about US and Israel's latest strikes on Iran</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2027-01-02-09-33-32 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.chicagotribune.com/2027/01/02/today-in-history-malheur-national-wildlife-refuge-seized/">Today in History: Malheur National Wildlife Refuge seized</a>
-            <div class='byline small text-muted'>
-            chitri, 
-            <span class="datetime">2027-01-02-09-30-35 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2027/01/02/world/middleeast/what-we-know-us-israeli-strikes-iran-retaliation.html">What We Know About the U.S.-Israeli Strikes, and Iran&#8217;s Retaliation</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2027-01-02-09-45-02 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/heres-the-latest">Here&#8217;s the latest.</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2027-01-02-09-46-12 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes">Iran Retaliates After Widespread U.S.-Israeli Strikes</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2027-01-02-09-45-26 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss">Burnham urged alternative to Iran strikes in Trump call, No 10 says</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2027-01-02-09-53-19 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/heres-the-latest">Here&#8217;s the latest.</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2027-01-02-09-46-12 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2027/01/02/world/middleeast/what-we-know-us-israeli-strikes-iran-retaliation.html">What We Know About the U.S.-Israeli Strikes, and Iran&#8217;s Retaliation</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2027-01-02-09-45-02 +0000</span></div>
-            </li>
         
     </ul>
 </div>
@@ -111,10 +42,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.washingtonpost.com/nation/2027/01/01/new-year-new-laws-jan-1-brings-lower-drug-costs-higher-minimum-wage-ai-regulations/">New year, new laws: Jan. 1 brings lower drug costs, higher minimum wage, AI regulations</a>
+            <li><a href="https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss">Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt</a>
             <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2027-01-01-10-00-00 +0000</span></div>
+            bbc, 
+            <span class="datetime">2027-01-01-19-52-32 +0000</span></div>
             </li>
         
 
@@ -132,10 +63,10 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss">'Every step we take is a victory': One year on from deadly Swiss ski resort fire</a>
+            <li><a href="https://nypost.com/2027/01/01/us-news/hakeem-jeffries-calls-for-pause-on-advanced-ai-development-days-before-democrats-take-control-of-congress/">Hakeem Jeffries calls for pause on advanced AI development days before Democrats take control of Congress</a>
             <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2027-01-01-15-21-46 +0000</span></div>
+            nypost, 
+            <span class="datetime">2027-01-01-21-19-04 +0000</span></div>
             </li>
         
 
@@ -146,10 +77,17 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             </li>
         
 
-            <li><a href="https://nypost.com/2027/01/01/us-news/hakeem-jeffries-calls-for-pause-on-advanced-ai-development-days-before-democrats-take-control-of-congress/">Hakeem Jeffries calls for pause on advanced AI development days before Democrats take control of Congress</a>
+            <li><a href="https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html">Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them</a>
             <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2027-01-01-21-19-04 +0000</span></div>
+            nyt, 
+            <span class="datetime">2027-01-01-20-25-15 +0000</span></div>
+            </li>
+        
+
+            <li><a href="https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/tel-aviv-jerusalem-and-other-israeli-cities-are-under-fire-from-iranian-missiles">Tel Aviv, Jerusalem and other Israeli cities are under fire from Iranian missiles.</a>
+            <div class='byline small text-muted'>
+            nyt, 
+            <span class="datetime">2027-01-02-00-34-37 +0000</span></div>
             </li>
         
 
@@ -164,13 +102,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             nyt, 
             <span class="datetime">2027-01-02-01-10-45 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2027/01/01/us-news/tahoe-traffic-nightmare-as-cars-abandoned-at-donner-pass/">Massive convoy stuck on dangerous California mountain pass amid monster blizzard &#8211; with no end in sight</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2027-01-01-23-47-37 +0000</span></div>
             </li>
         
     </ul>
@@ -255,96 +186,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
 <div id="all1h" class="col-12">
     <h2>All 1h</h2>
     <ul>
-        
-            <li><a href="https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss">Burnham urged alternative to Iran strikes in Trump call, No 10 says</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2027-01-02-09-53-19 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss">Burnham urged alternative to Iran strikes in Trump call, No 10 says</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2027-01-02-09-53-19 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/heres-the-latest">Here&#8217;s the latest.</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2027-01-02-09-46-12 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/heres-the-latest">Here&#8217;s the latest.</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2027-01-02-09-46-12 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes">Iran Retaliates After Widespread U.S.-Israeli Strikes</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2027-01-02-09-45-26 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2027/01/02/world/middleeast/what-we-know-us-israeli-strikes-iran-retaliation.html">What We Know About the U.S.-Israeli Strikes, and Iran&#8217;s Retaliation</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2027-01-02-09-45-02 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2027/01/02/world/middleeast/what-we-know-us-israeli-strikes-iran-retaliation.html">What We Know About the U.S.-Israeli Strikes, and Iran&#8217;s Retaliation</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2027-01-02-09-45-02 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss">What we know about US and Israel's latest strikes on Iran</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2027-01-02-09-33-32 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss">What we know about US and Israel's latest strikes on Iran</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2027-01-02-09-33-32 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss">What we know about US and Israel's latest strikes on Iran</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2027-01-02-09-33-32 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.chicagotribune.com/2027/01/02/today-in-history-malheur-national-wildlife-refuge-seized/">Today in History: Malheur National Wildlife Refuge seized</a>
-            <div class='byline small text-muted'>
-            chitri, 
-            <span class="datetime">2027-01-02-09-30-35 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2027/01/02/us-news/iran-was-accelerating-plots-to-kill-trump-first-family-and-senior-us-officials-before-airstrikes-mike-waltz-says/">Iran was &#8216;accelerating&#8217; assassination plots against Trump, First Family and senior US officials, Waltz says</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2027-01-02-09-28-30 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://nypost.com/2027/01/02/us-news/iran-was-accelerating-plots-to-kill-trump-first-family-and-senior-us-officials-before-airstrikes-mike-waltz-says/">Iran was &#8216;accelerating&#8217; assassination plots against Trump, First Family and senior US officials, Waltz says</a>
-            <div class='byline small text-muted'>
-            nypost, 
-            <span class="datetime">2027-01-02-09-28-30 +0000</span></div>
-            </li>
         
     </ul>
 </div>
@@ -2681,188 +2522,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             wapo, 
             <span class="datetime">2027-01-01-11-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.cbc.ca/news/world/israeli-strikes-gaza-january-1-9.7478867?cmp=rss">7 members of same family among 20 killed in Israeli strikes across Gaza: health officials</a>
-            <div class='byline small text-muted'>
-            cbc, 
-            <span class="datetime">2027-01-01-10-54-22 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss">Energy bills rise for millions as price cap jumps by 26%</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2027-01-01-10-43-50 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss">Energy bills rise for millions as price cap jumps by 26%</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2027-01-01-10-43-50 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss">Ra&#250;l Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country</a>
-            <div class='byline small text-muted'>
-            bbc, 
-            <span class="datetime">2027-01-01-10-41-37 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2027/01/01/world/asia/cambodia-scam-crypto-north-korea.html">Cambodia Says It Arrested a North Korean Cyber Scammer</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2027-01-01-10-41-08 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2027/01/01/world/asia/cambodia-scam-crypto-north-korea.html">Cambodia Says It Arrested a North Korean Cyber Scammer</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2027-01-01-10-41-08 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/finance/banking/hometown-banks-across-america-are-hard-pressed-to-find-their-next-ceo-b4fd1aa2?mod=rss_markets_main">Hometown Banks Across America Are Hard-Pressed to Find Their Next CEO</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2027-01-01-10-30-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.wsj.com/tech/ai/construction-industry-autonomous-excavator-bba3937b?mod=pls_whats_news_us_business_f">Forget Humanoids. The Real Robot Revolution Is 52 Tons of Construction Muscle.</a>
-            <div class='byline small text-muted'>
-            wsj, 
-            <span class="datetime">2027-01-01-10-30-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2027/01/01/world/middleeast/riyadh-saudi-arabia-houthi-attacks.html">Attacks Bring War Home to Saudi Arabia&#8217;s Capital, Stirring Fear and Resolve</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2027-01-01-10-08-46 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html">Planning Board Approves Trump Golf Course and Advances Other Prized Projects</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2027-01-01-10-07-39 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2027/01/01/world/americas/trump-us-strikes-cuba-government.html">Despite U.S. Strike, Many Cubans Doubt Their Leaders Will Give In to Trump</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2027-01-01-10-02-06 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2027/01/01/world/americas/trump-us-strikes-cuba-government.html">Despite U.S. Strike, Many Cubans Doubt Their Leaders Will Give In to Trump</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2027-01-01-10-02-06 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2027/01/01/business/economy/somalia-trump-remittances-ban.html">Trump&#8217;s Ban on Payments to Somalia May Backfire</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2027-01-01-10-02-02 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2027/01/01/business/economy/somalia-trump-remittances-ban.html">Trump&#8217;s Ban on Payments to Somalia May Backfire</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2027-01-01-10-02-02 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2027/01/01/arts/friedrich-christian-flick-dead.html">He Spent His Life Collecting Art, but Couldn&#8217;t Escape His Family&#8217;s Past</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2027-01-01-10-01-34 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2027/01/01/us/republicans-majority-democrats.html">A New Dilemma for Republicans in Congress: Cooperate or Capitulate</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2027-01-01-10-01-33 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2027/01/01/business/congress-social-security-benefits.html">The Coming Collision Between Congress&#8217;s Wish List and Social Security</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2027-01-01-10-00-45 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2027/01/01/us/one-suspect-4-sets-of-bones-and-absolutely-no-justice.html">One Suspect, 4 Sets of Bones and &#8216;Absolutely No Justice&#8217;</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2027-01-01-10-00-29 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/business/2027/01/01/try-no-spend-january-your-new-year-resolution/">This 2027 move sounds extreme, but it could be just what your finances need</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2027-01-01-10-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/politics/2027/01/01/how-democrats-are-strategizing-make-most-investigating-trump/">Democrats have a strategy to make the most of investigating Trump</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2027-01-01-10-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/politics/2026/11/29/house-lawmakers-aiming-child-friendly-changes-next-congress/">House lawmakers aiming for child-friendly rule changes in next Congress</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2027-01-01-10-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/politics/2027/01/01/how-new-gop-minority-leaders-plan-navigate-new-democratic-majority/">How the new GOP minority leaders plan to navigate the Democratic majority</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2027-01-01-10-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/nation/2027/01/01/ellis-island-white-europeans-enjoyed-virtual-open-door/">At Ellis Island, White Europeans enjoyed a virtual open door</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2027-01-01-10-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/health/2027/01/01/nine-things-i-wish-id-done-when-starting-glp-1/">Nine things I wish I&#8217;d done when starting a GLP-1</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2027-01-01-10-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.washingtonpost.com/nation/2027/01/01/new-year-new-laws-jan-1-brings-lower-drug-costs-higher-minimum-wage-ai-regulations/">New year, new laws: Jan. 1 brings lower drug costs, higher minimum wage, AI regulations</a>
-            <div class='byline small text-muted'>
-            wapo, 
-            <span class="datetime">2027-01-01-10-00-00 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2027/01/01/world/middleeast/israel-settlers-protests-violence.html">How Israeli Settlers and Soccer &#8216;Ultras&#8217; Are Stoking Violent Protests</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2027-01-01-09-59-03 +0000</span></div>
             </li>
         
     </ul>
@@ -11101,13 +10760,6 @@ Check out the <a href="https://github.com/Castro-Media/Analysis">analysis</a> an
             <div class='byline small text-muted'>
             bbc, 
             <span class="datetime">2026-12-26-10-59-20 +0000</span></div>
-            </li>
-        
-
-            <li><a href="https://www.nytimes.com/2026/12/26/business/picklr-bankruptcy-pickleball-slows.html">Do We Really Need All Those Pickleball Courts?</a>
-            <div class='byline small text-muted'>
-            nyt, 
-            <span class="datetime">2026-12-26-10-01-08 +0000</span></div>
             </li>
         
     </ul>
